@@ -1,0 +1,34 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.layer
+// jinterface NamedInterface
+// jabstract NamedInterface getName_0
+val NamedInterface__sinit = ref<jl>(0LL)
+implement NamedInterface__clinit (): jl = let
+  val jret = ref<jl>(0LL)
+in
+  try
+    (
+    if (!NamedInterface__sinit != 0LL) then
+      (
+        (!jret := 0LL; $raise JRet())
+      );
+    !NamedInterface__sinit := 1LL;
+    0LL
+    )
+  with ~JRet() => !jret
+end
+

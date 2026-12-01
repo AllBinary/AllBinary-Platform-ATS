@@ -1,0 +1,45 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.game.layer
+// jinterface VehicleLayerInterface extends LayerInterface VehiclePropertiesCompositeInterface
+// jabstract VehicleLayerInterface getGameKeyEventList_0
+// jabstract VehicleLayerInterface getSpeedBasicDecimal_0
+// jabstract VehicleLayerInterface isReadyForExplosion_0
+// jabstract VehicleLayerInterface getRotationAnimationInterface_0
+// jabstract VehicleLayerInterface setRotationAnimationInterface_1
+// jabstract VehicleLayerInterface isDestroyed_0
+// jabstract VehicleLayerInterface isFinish_0
+// jabstract VehicleLayerInterface getFinalPosition_0
+// jabstract VehicleLayerInterface handleFinish_0
+// jabstract VehicleLayerInterface getGeographicMapCellPositionTracking_0
+// jabstract VehicleLayerInterface getGeographicMapCellHistoryArray_0
+// jabstract VehicleLayerInterface setGeographicMapCellHistoryArray_1
+val VehicleLayerInterface__sinit = ref<jl>(0LL)
+implement VehicleLayerInterface__clinit (): jl = let
+  val jret = ref<jl>(0LL)
+in
+  try
+    (
+    if (!VehicleLayerInterface__sinit != 0LL) then
+      (
+        (!jret := 0LL; $raise JRet())
+      );
+    !VehicleLayerInterface__sinit := 1LL;
+    0LL
+    )
+  with ~JRet() => !jret
+end
+

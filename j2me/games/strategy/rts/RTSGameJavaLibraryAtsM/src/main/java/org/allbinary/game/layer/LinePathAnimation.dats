@@ -1,0 +1,121 @@
+//
+// * 
+// * AllBinary Open License Version 1 
+// * Copyright (c) 2022 AllBinary 
+// *  
+// * By agreeing to this license you and any business entity you represent are 
+// * legally bound to the AllBinary Open License Version 1 legal agreement. 
+// *  
+// * You may obtain the AllBinary Open License Version 1 legal agreement from 
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+// *  
+// * Created By: Travis Berthelot 
+// *   
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.game.layer
+// jclass LinePathAnimation extends Object
+val LinePathAnimation__sinit = ref<jl>(0LL)
+val LinePathAnimation__sv_instance = ref<jl>(0LL)
+implement LinePathAnimation__sget_instance (): jl = let
+in
+  (
+    jr_discard(LinePathAnimation__clinit());
+    !LinePathAnimation__sv_instance
+  )
+end
+implement LinePathAnimation__sset_instance (p_v: jl): jl = let
+in
+  (
+    jr_discard(LinePathAnimation__clinit());
+    !LinePathAnimation__sv_instance := p_v;
+    p_v
+  )
+end
+implement LinePathAnimation__clinit (): jl = let
+  val jret = ref<jl>(0LL)
+in
+  try
+    (
+    if (!LinePathAnimation__sinit != 0LL) then
+      (
+        (!jret := 0LL; $raise JRet())
+      );
+    !LinePathAnimation__sinit := 1LL;
+    jr_discard(Object__clinit());
+    !LinePathAnimation__sv_instance := LinePathAnimation__new_0();
+    0LL
+    )
+  with ~JRet() => !jret
+end
+implement LinePathAnimation__initFields (p_this: jl): jl = let
+in
+  (
+    0LL
+  )
+end
+implement LinePathAnimation__init_0 (p_this: jl): jl = let
+  val jret = ref<jl>(0LL)
+in
+  try
+    (
+    jr_discard(Object__init_0(p_this));
+    if (!jexc != 0LL) then
+      (
+        (!jret := 0LL; $raise JRet())
+      );
+    LinePathAnimation__initFields(p_this)
+    )
+  with ~JRet() => !jret
+end
+implement LinePathAnimation__new_0 (): jl = let
+  val l_this = ref<jl>(0LL)
+  val jret = ref<jl>(0LL)
+in
+  try
+    (
+    jr_discard(LinePathAnimation__clinit());
+    !l_this := jnew(jcid_LinePathAnimation, jsize_LinePathAnimation);
+    jr_discard(LinePathAnimation__init_0(!l_this));
+    if (!jexc != 0LL) then
+      (
+        (!jret := 0LL; $raise JRet())
+      );
+    !l_this
+    )
+  with ~JRet() => !jret
+end
+implement LinePathAnimation__s_getInstance_0 (): jl = let
+  val jret = ref<jl>(0LL)
+in
+  try
+    (
+    jr_discard(LinePathAnimation__clinit());
+    (!jret := LinePathAnimation__sget_instance(); $raise JRet());
+    0LL
+    )
+  with ~JRet() => !jret
+end
+implement LinePathAnimation__m_paint_4__pOOOO (p_this: jl, p_p_graphics: jl, p_p_point: jl, p_p_nextPoint: jl, p_p_tiledLayer: jl): jl = let
+  val l_l_graphics = ref<jl>(0LL)
+  val l_l_point = ref<jl>(0LL)
+  val l_l_nextPoint = ref<jl>(0LL)
+  val l_l_tiledLayer = ref<jl>(0LL)
+  val jret = ref<jl>(0LL)
+in
+  try
+    (
+    !l_l_graphics := p_p_graphics;
+    !l_l_point := p_p_point;
+    !l_l_nextPoint := p_p_nextPoint;
+    !l_l_tiledLayer := p_p_tiledLayer;
+    jr_discard(jm_drawLine_4__hIIII(!l_l_graphics, jm_getX_0(!l_l_nextPoint), jm_getY_0(!l_l_nextPoint), jm_getX_0(!l_l_point), jm_getY_0(!l_l_point)));
+    if (!jexc != 0LL) then
+      (
+        (!jret := 0LL; $raise JRet())
+      );
+    0LL
+    )
+  with ~JRet() => !jret
+end
+

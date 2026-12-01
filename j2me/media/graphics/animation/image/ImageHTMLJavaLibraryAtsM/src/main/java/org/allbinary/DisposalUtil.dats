@@ -1,0 +1,118 @@
+//
+// * 
+// * AllBinary Open License Version 1 
+// * Copyright (c) 2022 AllBinary 
+// *  
+// * By agreeing to this license you and any business entity you represent are 
+// * legally bound to the AllBinary Open License Version 1 legal agreement. 
+// *  
+// * You may obtain the AllBinary Open License Version 1 legal agreement from 
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+// *  
+// * Created By: Travis Berthelot 
+// *   
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary
+// jclass DisposalUtil extends Object
+val DisposalUtil__sinit = ref<jl>(0LL)
+val DisposalUtil__sv_instance = ref<jl>(0LL)
+implement DisposalUtil__sget_instance (): jl = let
+in
+  (
+    jr_discard(DisposalUtil__clinit());
+    !DisposalUtil__sv_instance
+  )
+end
+implement DisposalUtil__sset_instance (p_v: jl): jl = let
+in
+  (
+    jr_discard(DisposalUtil__clinit());
+    !DisposalUtil__sv_instance := p_v;
+    p_v
+  )
+end
+implement DisposalUtil__clinit (): jl = let
+  val jret = ref<jl>(0LL)
+in
+  try
+    (
+    if (!DisposalUtil__sinit != 0LL) then
+      (
+        (!jret := 0LL; $raise JRet())
+      );
+    !DisposalUtil__sinit := 1LL;
+    jr_discard(Object__clinit());
+    !DisposalUtil__sv_instance := DisposalUtil__new_0();
+    0LL
+    )
+  with ~JRet() => !jret
+end
+implement DisposalUtil__initFields (p_this: jl): jl = let
+in
+  (
+    0LL
+  )
+end
+implement DisposalUtil__init_0 (p_this: jl): jl = let
+  val jret = ref<jl>(0LL)
+in
+  try
+    (
+    jr_discard(Object__init_0(p_this));
+    if (!jexc != 0LL) then
+      (
+        (!jret := 0LL; $raise JRet())
+      );
+    DisposalUtil__initFields(p_this)
+    )
+  with ~JRet() => !jret
+end
+implement DisposalUtil__new_0 (): jl = let
+  val l_this = ref<jl>(0LL)
+  val jret = ref<jl>(0LL)
+in
+  try
+    (
+    jr_discard(DisposalUtil__clinit());
+    !l_this := jnew(jcid_DisposalUtil, jsize_DisposalUtil);
+    jr_discard(DisposalUtil__init_0(!l_this));
+    if (!jexc != 0LL) then
+      (
+        (!jret := 0LL; $raise JRet())
+      );
+    !l_this
+    )
+  with ~JRet() => !jret
+end
+implement DisposalUtil__s_getInstance_0 (): jl = let
+  val jret = ref<jl>(0LL)
+in
+  try
+    (
+    jr_discard(DisposalUtil__clinit());
+    (!jret := DisposalUtil__sget_instance(); $raise JRet());
+    0LL
+    )
+  with ~JRet() => !jret
+end
+implement DisposalUtil__m_dispose_1__pO (p_this: jl, p_p_resource: jl): jl = let
+  val l_l_resource = ref<jl>(0LL)
+  val jret = ref<jl>(0LL)
+in
+  try
+    (
+    !l_l_resource := p_p_resource;
+    if jt(jnot(jm_isDisposed_0(!l_l_resource))) then
+      (
+        jr_discard(jm_dispose_0(!l_l_resource));
+        if (!jexc != 0LL) then
+          (
+            (!jret := 0LL; $raise JRet())
+          )
+      );
+    0LL
+    )
+  with ~JRet() => !jret
+end
+

@@ -1,0 +1,147 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary.business</groupId>
+    <artifactId>BlisketJavaLibraryPAts</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>BlisketJavaLibraryPAts</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+    
+    <dependencies>
+        <dependency>
+            <groupId>junit</groupId>
+            <artifactId>junit</artifactId>
+            <version>3.8.1</version>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+    
+    <modules>
+
+        <!--
+        <module>../../j2me/AllBinaryJ2MELibraryAtsP</module>
+        -->
+        <!--
+        <module>../data/DataJavaLibraryAtsM</module>
+        -->
+
+        <module>../licensing/TestServiceClientInfoJavaLibraryAtsM</module>        
+
+        <module>../data/DataTableInterfacesAtsM</module>
+        
+        <module>../QueueJavaLibraryAtsM</module>
+        
+        <!--
+        <module>../TokenizerJavaLibraryAtsM</module>
+        -->
+
+        <module>../logging/LogConfigTypeFreeblisketJavaLibraryAtsM</module>
+
+        <module>../JavaUtilLibraryAtsM</module>
+        <module>../NullInitInfoJavaLibraryAtsM</module>        
+        <module>../InitInfoJavaLibraryAtsM</module>
+        <module>../PreLoaderHttpJavaLibraryAtsM</module>
+        
+        <module>../TagsBaseJavaLibraryAtsM</module>
+        <module>../CustomLoaderJavaLibraryAtsM</module>
+        
+        <!--
+        <module>../logic/data/file/FileJ2SEJavaLibraryAtsM</module>
+        <module>../logic/data/file/FileJavaLibraryAtsM</module>
+        -->
+
+        <module>../data/SQLAllBinaryJavaLibraryAtsM</module>
+
+        <!--
+        <module>../licensing/FileLicenseInitInfoJavaLibraryAtsM</module>
+        -->
+
+        <module>../DocumentObjectModelJavaLibraryAtsM</module>
+
+        <module>../VisualStyleJavaLibraryAtsM</module>
+
+        <module>../ConfigurationJavaLibraryAtsM</module>
+
+        <module>../VisualTransformBaseJavaLibraryAtsM</module>
+
+        <module>../CategoryBaseJavaLibraryAtsM</module>
+        <module>../CategoryJavaLibraryAtsM</module>
+
+        <module>../UserJavaLibraryAtsM</module>
+
+        <module>../PaymentGatewayBaseJavaLibraryAtsM</module>
+
+        <module>../data/vo/EntitiesBlisketVOJavaLibraryAtsM</module>
+        <module>../PaymentGatewayJavaLibraryAtsM</module>
+        <module>../data/vo/EntitiesOrderHistoryVOJavaLibraryAtsM</module>
+        <module>../data/vo/EntityPaymentGatewayVOJavaLibraryAtsM</module>
+        <module>../data/vo/EntityStoreFrontVOJavaLibraryAtsM</module>
+
+        <module>../data/EntitiesBlisketBaseInterfacesJavaLibraryAtsM</module>
+        <module>../data/EntitiesBlisketBaseJavaLibraryAtsM</module>
+        
+        <module>../data/EntitiesAdvertisementBaseJavaLibraryAtsM</module>
+        <module>../data/EntityOrderHistoryJavaLibraryAtsM</module>
+        <module>../data/EntityPaymentGatewayJavaLibraryAtsM</module>
+        <module>../data/EntityVisualTransformJavaLibraryAtsM</module>
+        <module>../data/EntityUserJavaLibraryAtsM</module>
+        <module>../data/EntityWorkflowJavaLibraryAtsM</module>
+
+        <module>../SMTPConfigurationJavaLibraryAtsM</module>
+        <module>../SMTPBaseJavaLibraryAtsM</module>
+
+        <module>../VisualTransformJavaLibraryAtsM</module>
+
+        <module>../../replace_these_stub_projects/allbinary_src/YourRuntimeEnvironmentJavaLibraryAtsM</module>
+        <module>../GatewayJavaLibraryAtsM</module>
+        
+        <module>../WorkflowBaseJavaLibraryAtsM</module>
+        <module>../WorkflowJavaLibraryAtsM</module>
+
+        <module>../IdGeneratorUsingFilesJavaLibraryAtsM</module>
+        <module>../BlisketPreVOJavaLibraryAtsM</module>
+
+        <!-- 
+        EntitiesOrderHistoryVOJavaLibrary
+        UserJavaLibrary
+        -->
+        
+        <module>../BlisketVOJavaLibraryAtsM</module>
+
+        <module>../UserCommerceJavaLibraryAtsM</module>
+
+        <module>../CustomizerValidatorsJavaLibraryAtsM</module>
+
+        <!-- 
+        AllBinaryCacheForShiftOneJavaLibrary
+        AllBinaryJSECacheJavaLibrary
+        ColorJavaLibrary
+        ImageJavaLibrary
+        -->
+        
+        <module>../logic/data/file/FileMediaJ2SEJavaLibraryAtsM</module>
+        <module>../BlisketBaseJavaLibraryAtsM</module>
+
+        <module>../logging/LoggingGAEAllAtsM</module>
+        <module>../BlisketJavaLibraryAtsM</module>
+        
+    </modules>
+
+</project>
+

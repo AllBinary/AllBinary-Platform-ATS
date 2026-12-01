@@ -1,0 +1,38 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.business.advertisement.campaign
+// jinterface AdvertisementCampaignInterface
+// jabstract AdvertisementCampaignInterface getName_0
+// jabstract AdvertisementCampaignInterface getComponent_0
+// jabstract AdvertisementCampaignInterface setName_1
+// jabstract AdvertisementCampaignInterface setComponentName_1
+// jabstract AdvertisementCampaignInterface search_1
+val AdvertisementCampaignInterface__sinit = ref<jl>(0LL)
+implement AdvertisementCampaignInterface__clinit (): jl = let
+  val jret = ref<jl>(0LL)
+in
+  try
+    (
+    if (!AdvertisementCampaignInterface__sinit != 0LL) then
+      (
+        (!jret := 0LL; $raise JRet())
+      );
+    !AdvertisementCampaignInterface__sinit := 1LL;
+    0LL
+    )
+  with ~JRet() => !jret
+end
+

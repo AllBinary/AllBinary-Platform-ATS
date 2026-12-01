@@ -1,0 +1,248 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.media.image
+// jclass ImageScaleUtil extends Object
+val ImageScaleUtil__sinit = ref<jl>(0LL)
+val ImageScaleUtil__sv_instance = ref<jl>(0LL)
+implement ImageScaleUtil__sget_instance (): jl = let
+in
+  (
+    jr_discard(ImageScaleUtil__clinit());
+    !ImageScaleUtil__sv_instance
+  )
+end
+implement ImageScaleUtil__sset_instance (p_v: jl): jl = let
+in
+  (
+    jr_discard(ImageScaleUtil__clinit());
+    !ImageScaleUtil__sv_instance := p_v;
+    p_v
+  )
+end
+implement ImageScaleUtil__clinit (): jl = let
+  val jret = ref<jl>(0LL)
+in
+  try
+    (
+    if (!ImageScaleUtil__sinit != 0LL) then
+      (
+        (!jret := 0LL; $raise JRet())
+      );
+    !ImageScaleUtil__sinit := 1LL;
+    jr_discard(Object__clinit());
+    !ImageScaleUtil__sv_instance := ImageScaleUtil__new_0();
+    0LL
+    )
+  with ~JRet() => !jret
+end
+implement ImageScaleUtil__initFields (p_this: jl): jl = let
+in
+  (
+    0LL
+  )
+end
+implement ImageScaleUtil__s_getInstance_0 (): jl = let
+  val jret = ref<jl>(0LL)
+in
+  try
+    (
+    jr_discard(ImageScaleUtil__clinit());
+    (!jret := ImageScaleUtil__sget_instance(); $raise JRet());
+    0LL
+    )
+  with ~JRet() => !jret
+end
+implement ImageScaleUtil__init_0 (p_this: jl): jl = let
+  val jret = ref<jl>(0LL)
+in
+  try
+    (
+    jr_discard(Object__init_0(p_this));
+    if (!jexc != 0LL) then
+      (
+        (!jret := 0LL; $raise JRet())
+      );
+    jr_discard(ImageScaleUtil__initFields(p_this));
+    0LL
+    )
+  with ~JRet() => !jret
+end
+implement ImageScaleUtil__new_0 (): jl = let
+  val l_this = ref<jl>(0LL)
+  val jret = ref<jl>(0LL)
+in
+  try
+    (
+    jr_discard(ImageScaleUtil__clinit());
+    !l_this := jnew(jcid_ImageScaleUtil, jsize_ImageScaleUtil);
+    jr_discard(ImageScaleUtil__init_0(!l_this));
+    if (!jexc != 0LL) then
+      (
+        (!jret := 0LL; $raise JRet())
+      );
+    !l_this
+    )
+  with ~JRet() => !jret
+end
+implement ImageScaleUtil__m_createImage2_7__pOODDDDZ (p_this: jl, p_p_imageCache: jl, p_p_originalImage: jl, p_p_scaleNominatorX: jl, p_p_scaleDenominatorX: jl, p_p_scaleNominatorY: jl, p_p_scaleDenominatorY: jl, p_p_cached: jl): jl = let
+  val l_l_imageCache = ref<jl>(0LL)
+  val l_l_originalImage = ref<jl>(0LL)
+  val l_l_scaleNominatorX = ref<jl>(0LL)
+  val l_l_scaleDenominatorX = ref<jl>(0LL)
+  val l_l_scaleNominatorY = ref<jl>(0LL)
+  val l_l_scaleDenominatorY = ref<jl>(0LL)
+  val l_l_cached = ref<jl>(0LL)
+  val jret = ref<jl>(0LL)
+in
+  try
+    (
+    !l_l_imageCache := p_p_imageCache;
+    !l_l_originalImage := p_p_originalImage;
+    !l_l_scaleNominatorX := p_p_scaleNominatorX;
+    !l_l_scaleDenominatorX := p_p_scaleDenominatorX;
+    !l_l_scaleNominatorY := p_p_scaleNominatorY;
+    !l_l_scaleDenominatorY := p_p_scaleDenominatorY;
+    !l_l_cached := p_p_cached;
+    (!jret := jm_createImage3_8__hOODDDDZZ(p_this, !l_l_imageCache, !l_l_originalImage, !l_l_scaleNominatorX, !l_l_scaleDenominatorX, !l_l_scaleNominatorY, !l_l_scaleDenominatorY, !l_l_cached, 1LL); $raise JRet());
+    0LL
+    )
+  with ~JRet() => !jret
+end
+implement ImageScaleUtil__m_createImage3_8__pOODDDDZZ (p_this: jl, p_p_imageCache: jl, p_p_originalImage: jl, p_p_scaleNominatorX: jl, p_p_scaleDenominatorX: jl, p_p_scaleNominatorY: jl, p_p_scaleDenominatorY: jl, p_p_cached: jl, p_p_mutable: jl): jl = let
+  val l_l_imageCache = ref<jl>(0LL)
+  val l_l_originalImage = ref<jl>(0LL)
+  val l_l_scaleNominatorX = ref<jl>(0LL)
+  val l_l_scaleDenominatorX = ref<jl>(0LL)
+  val l_l_scaleNominatorY = ref<jl>(0LL)
+  val l_l_scaleDenominatorY = ref<jl>(0LL)
+  val l_l_cached = ref<jl>(0LL)
+  val l_l_mutable = ref<jl>(0LL)
+  val l_l_scaleX = ref<jl>(0LL)
+  val l_l_scaleY = ref<jl>(0LL)
+  val jret = ref<jl>(0LL)
+in
+  try
+    (
+    !l_l_imageCache := p_p_imageCache;
+    !l_l_originalImage := p_p_originalImage;
+    !l_l_scaleNominatorX := p_p_scaleNominatorX;
+    !l_l_scaleDenominatorX := p_p_scaleDenominatorX;
+    !l_l_scaleNominatorY := p_p_scaleNominatorY;
+    !l_l_scaleDenominatorY := p_p_scaleDenominatorY;
+    !l_l_cached := p_p_cached;
+    !l_l_mutable := p_p_mutable;
+    !l_l_scaleX := jd2f(jd((jf(!l_l_scaleNominatorX) / jf(!l_l_scaleDenominatorX))));
+    !l_l_scaleY := jd2f(jd((jf(!l_l_scaleNominatorY) / jf(!l_l_scaleDenominatorY))));
+    (!jret := jm_createImage_5__hOODDZ(p_this, !l_l_imageCache, !l_l_originalImage, !l_l_scaleX, !l_l_scaleY, !l_l_cached); $raise JRet());
+    0LL
+    )
+  with ~JRet() => !jret
+end
+implement ImageScaleUtil__m_createImage_5__pOODDZ (p_this: jl, p_p_imageCache: jl, p_p_originalImage: jl, p_p_scaleX: jl, p_p_scaleY: jl, p_p_cached: jl): jl = let
+  val l_l_imageCache = ref<jl>(0LL)
+  val l_l_originalImage = ref<jl>(0LL)
+  val l_l_scaleX = ref<jl>(0LL)
+  val l_l_scaleY = ref<jl>(0LL)
+  val l_l_cached = ref<jl>(0LL)
+  val jret = ref<jl>(0LL)
+in
+  try
+    (
+    !l_l_imageCache := p_p_imageCache;
+    !l_l_originalImage := p_p_originalImage;
+    !l_l_scaleX := p_p_scaleX;
+    !l_l_scaleY := p_p_scaleY;
+    !l_l_cached := p_p_cached;
+    (!jret := jm_createImageInternal_3__hODD(p_this, !l_l_originalImage, !l_l_scaleX, !l_l_scaleY); $raise JRet());
+    0LL
+    )
+  with ~JRet() => !jret
+end
+implement ImageScaleUtil__m_createImageInternal_3__pODD (p_this: jl, p_p_originalImage: jl, p_p_scaleX: jl, p_p_scaleY: jl): jl = let
+  val l_l_originalImage = ref<jl>(0LL)
+  val l_l_scaleX = ref<jl>(0LL)
+  val l_l_scaleY = ref<jl>(0LL)
+  val l_l_image = ref<jl>(0LL)
+  val l_l_originalPlayNImage = ref<jl>(0LL)
+  val l_l_originalHTMLImage = ref<jl>(0LL)
+  val l_l_originalHTMLImage_2 = ref<jl>(0LL)
+  val l_l_htmlImage = ref<jl>(0LL)
+  val l_l_canvasImage = ref<jl>(0LL)
+  val l_l_canvasSurface = ref<jl>(0LL)
+  val jret = ref<jl>(0LL)
+in
+  try
+    (
+    !l_l_originalImage := p_p_originalImage;
+    !l_l_scaleX := p_p_scaleX;
+    !l_l_scaleY := p_p_scaleY;
+    !l_l_image := jm_getInstance_2__hII(ImageCreationUtil__s_getInstance_0(), jr_d2i((jd2f(jd((jf(jd2f(jl2d(jm_getWidth_0(!l_l_originalImage)))) * jf(!l_l_scaleX)))))), jr_d2i((jd2f(jd((jf(jd2f(jl2d(jm_getHeight_0(!l_l_originalImage)))) * jf(!l_l_scaleY)))))));
+    if (!jexc != 0LL) then
+      (
+        (!jret := 0LL; $raise JRet())
+      );
+    if jt(jm_isMutable_0(!l_l_image)) then
+      (
+        !l_l_originalPlayNImage := 0LL;
+        if jt(jm_isMutable_0(!l_l_originalImage)) then
+          (
+            !l_l_originalHTMLImage := !l_l_originalImage;
+            !l_l_originalPlayNImage := jm_getImage_0(!l_l_originalHTMLImage);
+            if (!jexc != 0LL) then
+              (
+                (!jret := 0LL; $raise JRet())
+              )
+          )
+        else
+          (
+            !l_l_originalHTMLImage_2 := !l_l_originalImage;
+            !l_l_originalPlayNImage := jm_getImage_0(!l_l_originalHTMLImage_2);
+            if (!jexc != 0LL) then
+              (
+                (!jret := 0LL; $raise JRet())
+              )
+          );
+        !l_l_htmlImage := !l_l_image;
+        !l_l_canvasImage := jm_getImage_0(!l_l_htmlImage);
+        if (!jexc != 0LL) then
+          (
+            (!jret := 0LL; $raise JRet())
+          );
+        !l_l_canvasSurface := jm_getCanvasSurface_1__hO(!l_l_htmlImage, !l_l_canvasImage);
+        if (!jexc != 0LL) then
+          (
+            (!jret := 0LL; $raise JRet())
+          );
+        jr_discard(jm_drawImage_9__hOIIIIIIUU(!l_l_canvasSurface, !l_l_originalPlayNImage, 0LL, 0LL, jm_getWidth_0(!l_l_image), jm_getHeight_0(!l_l_image), 0LL, 0LL, jm_width_0(!l_l_originalPlayNImage), jm_height_0(!l_l_originalPlayNImage)));
+        if (!jexc != 0LL) then
+          (
+            (!jret := 0LL; $raise JRet())
+          );
+        (!jret := !l_l_image; $raise JRet())
+      )
+    else
+      (
+        jr_discard(jthrow(Exception__new_1(jr_str("Not Mutable"))));
+        if (!jexc != 0LL) then
+          (
+            (!jret := 0LL; $raise JRet())
+          )
+      );
+    0LL
+    )
+  with ~JRet() => !jret
+end
+

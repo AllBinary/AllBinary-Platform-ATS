@@ -1,0 +1,37 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.animation.compound
+// jinterface CompoundAnimationInterface extends AnimationInterface
+// jabstract CompoundAnimationInterface nextAnimation_0
+// jabstract CompoundAnimationInterface previousAnimation_0
+// jabstract CompoundAnimationInterface setAnimation_1
+// jabstract CompoundAnimationInterface getCurrentAnimation_0
+val CompoundAnimationInterface__sinit = ref<jl>(0LL)
+implement CompoundAnimationInterface__clinit (): jl = let
+  val jret = ref<jl>(0LL)
+in
+  try
+    (
+    if (!CompoundAnimationInterface__sinit != 0LL) then
+      (
+        (!jret := 0LL; $raise JRet())
+      );
+    !CompoundAnimationInterface__sinit := 1LL;
+    0LL
+    )
+  with ~JRet() => !jret
+end
+

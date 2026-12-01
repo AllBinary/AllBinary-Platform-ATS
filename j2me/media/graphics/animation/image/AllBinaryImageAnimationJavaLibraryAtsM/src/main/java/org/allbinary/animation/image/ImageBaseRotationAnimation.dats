@@ -1,0 +1,196 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.animation.image
+// jclass ImageBaseRotationAnimation extends RotationAnimation
+// jfield ImageBaseRotationAnimation image anchor
+val ImageBaseRotationAnimation__sinit = ref<jl>(0LL)
+implement ImageBaseRotationAnimation__clinit (): jl = let
+  val jret = ref<jl>(0LL)
+in
+  try
+    (
+    if (!ImageBaseRotationAnimation__sinit != 0LL) then
+      (
+        (!jret := 0LL; $raise JRet())
+      );
+    !ImageBaseRotationAnimation__sinit := 1LL;
+    jr_discard(RotationAnimation__clinit());
+    0LL
+    )
+  with ~JRet() => !jret
+end
+implement ImageBaseRotationAnimation__initFields (p_this: jl): jl = let
+  val jret = ref<jl>(0LL)
+in
+  try
+    (
+    jr_discard(ImageBaseRotationAnimation__uset_anchor(p_this, Anchor__sget_TOP_LEFT()));
+    if (!jexc != 0LL) then
+      (
+        (!jret := 0LL; $raise JRet())
+      );
+    0LL
+    )
+  with ~JRet() => !jret
+end
+implement ImageBaseRotationAnimation__init_4 (p_this: jl, p_p_image: jl, p_p_angleInfo: jl, p_p_totalAngle: jl, p_p_animationBehavior: jl): jl = let
+  val l_l_image = ref<jl>(0LL)
+  val l_l_angleInfo = ref<jl>(0LL)
+  val l_l_totalAngle = ref<jl>(0LL)
+  val l_l_animationBehavior = ref<jl>(0LL)
+  val jret = ref<jl>(0LL)
+in
+  try
+    (
+    !l_l_image := p_p_image;
+    !l_l_angleInfo := p_p_angleInfo;
+    !l_l_totalAngle := p_p_totalAngle;
+    !l_l_animationBehavior := p_p_animationBehavior;
+    jr_discard(RotationAnimation__init_3(p_this, !l_l_angleInfo, CircularIndexUtil__s_createInstance_1__hI(jidiv(!l_l_totalAngle, jm_getAngleIncrement_0(jm_getAngleIncrementInfo_0(!l_l_angleInfo)))), !l_l_animationBehavior));
+    if (!jexc != 0LL) then
+      (
+        (!jret := 0LL; $raise JRet())
+      );
+    jr_discard(ImageBaseRotationAnimation__initFields(p_this));
+    jr_discard(ImageBaseRotationAnimation__uset_image(p_this, !l_l_image));
+    0LL
+    )
+  with ~JRet() => !jret
+end
+implement ImageBaseRotationAnimation__new_4 (p_p_image: jl, p_p_angleInfo: jl, p_p_totalAngle: jl, p_p_animationBehavior: jl): jl = let
+  val l_this = ref<jl>(0LL)
+  val jret = ref<jl>(0LL)
+in
+  try
+    (
+    jr_discard(ImageBaseRotationAnimation__clinit());
+    !l_this := jnew(jcid_ImageBaseRotationAnimation, jsize_ImageBaseRotationAnimation);
+    jr_discard(ImageBaseRotationAnimation__init_4(!l_this, p_p_image, p_p_angleInfo, p_p_totalAngle, p_p_animationBehavior));
+    if (!jexc != 0LL) then
+      (
+        (!jret := 0LL; $raise JRet())
+      );
+    !l_this
+    )
+  with ~JRet() => !jret
+end
+implement ImageBaseRotationAnimation__m_getAnimationSize_0 (p_this: jl): jl = let
+  val jret = ref<jl>(0LL)
+in
+  try
+    (
+    (!jret := jm_getSize_0(p_this); $raise JRet());
+    0LL
+    )
+  with ~JRet() => !jret
+end
+implement ImageBaseRotationAnimation__m_setSequence_1__pA (p_this: jl, p_p_sequence: jl): jl = let
+  val l_l_sequence = ref<jl>(0LL)
+in
+  (
+    !l_l_sequence := p_p_sequence;
+    0LL
+  )
+end
+implement ImageBaseRotationAnimation__m_getSequence_0 (p_this: jl): jl = let
+  val jret = ref<jl>(0LL)
+in
+  try
+    (
+    (!jret := PrimitiveIntUtil__s_getArrayInstance_0(); $raise JRet());
+    0LL
+    )
+  with ~JRet() => !jret
+end
+implement ImageBaseRotationAnimation__m_paintXY_3__pOII (p_this: jl, p_p_graphics: jl, p_p_x: jl, p_p_y: jl): jl = let
+  val l_l_graphics = ref<jl>(0LL)
+  val l_l_x = ref<jl>(0LL)
+  val l_l_y = ref<jl>(0LL)
+  val jret = ref<jl>(0LL)
+in
+  try
+    (
+    !l_l_graphics := p_p_graphics;
+    !l_l_x := p_p_x;
+    !l_l_y := p_p_y;
+    jr_discard(jm_drawImage_4__hOIII(!l_l_graphics, ImageBaseRotationAnimation__uget_image(p_this), !l_l_x, !l_l_y, ImageBaseRotationAnimation__uget_anchor(p_this)));
+    if (!jexc != 0LL) then
+      (
+        (!jret := 0LL; $raise JRet())
+      );
+    0LL
+    )
+  with ~JRet() => !jret
+end
+implement ImageBaseRotationAnimation__m_getImage_0 (p_this: jl): jl = let
+  val jret = ref<jl>(0LL)
+in
+  try
+    (
+    (!jret := ImageBaseRotationAnimation__uget_image(p_this); $raise JRet());
+    0LL
+    )
+  with ~JRet() => !jret
+end
+implement ImageBaseRotationAnimation__m_getWidth_0 (p_this: jl): jl = let
+  val jret = ref<jl>(0LL)
+in
+  try
+    (
+    (!jret := jm_getWidth_0(ImageBaseRotationAnimation__uget_image(p_this)); $raise JRet());
+    0LL
+    )
+  with ~JRet() => !jret
+end
+implement ImageBaseRotationAnimation__m_getHeight_0 (p_this: jl): jl = let
+  val jret = ref<jl>(0LL)
+in
+  try
+    (
+    (!jret := jm_getHeight_0(ImageBaseRotationAnimation__uget_image(p_this)); $raise JRet());
+    0LL
+    )
+  with ~JRet() => !jret
+end
+implement ImageBaseRotationAnimation__m_close_0 (p_this: jl): jl = let
+  val jret = ref<jl>(0LL)
+in
+  try
+    (
+    jr_discard(jm_disposeImage_1__hO(DisposalUtil__s_getInstance_0(), ImageBaseRotationAnimation__uget_image(p_this)));
+    if (!jexc != 0LL) then
+      (
+        (!jret := 0LL; $raise JRet())
+      );
+    0LL
+    )
+  with ~JRet() => !jret
+end
+implement ImageBaseRotationAnimation__m_finalize_0 (p_this: jl): jl = let
+  val jret = ref<jl>(0LL)
+in
+  try
+    (
+    jr_discard(jm_disposeImage_1__hO(DisposalUtil__s_getInstance_0(), ImageBaseRotationAnimation__uget_image(p_this)));
+    if (!jexc != 0LL) then
+      (
+        (!jret := 0LL; $raise JRet())
+      );
+    0LL
+    )
+  with ~JRet() => !jret
+end
+

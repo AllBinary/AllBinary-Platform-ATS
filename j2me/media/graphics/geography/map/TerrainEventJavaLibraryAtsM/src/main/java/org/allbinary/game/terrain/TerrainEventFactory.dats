@@ -1,0 +1,82 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.game.terrain
+// jclass TerrainEventFactory extends Object implements AllBinaryEventObjectFactoryInterface
+val TerrainEventFactory__sinit = ref<jl>(0LL)
+implement TerrainEventFactory__clinit (): jl = let
+  val jret = ref<jl>(0LL)
+in
+  try
+    (
+    if (!TerrainEventFactory__sinit != 0LL) then
+      (
+        (!jret := 0LL; $raise JRet())
+      );
+    !TerrainEventFactory__sinit := 1LL;
+    jr_discard(Object__clinit());
+    0LL
+    )
+  with ~JRet() => !jret
+end
+implement TerrainEventFactory__initFields (p_this: jl): jl = let
+in
+  (
+    0LL
+  )
+end
+implement TerrainEventFactory__init_0 (p_this: jl): jl = let
+  val jret = ref<jl>(0LL)
+in
+  try
+    (
+    jr_discard(Object__init_0(p_this));
+    if (!jexc != 0LL) then
+      (
+        (!jret := 0LL; $raise JRet())
+      );
+    jr_discard(TerrainEventFactory__initFields(p_this));
+    0LL
+    )
+  with ~JRet() => !jret
+end
+implement TerrainEventFactory__new_0 (): jl = let
+  val l_this = ref<jl>(0LL)
+  val jret = ref<jl>(0LL)
+in
+  try
+    (
+    jr_discard(TerrainEventFactory__clinit());
+    !l_this := jnew(jcid_TerrainEventFactory, jsize_TerrainEventFactory);
+    jr_discard(TerrainEventFactory__init_0(!l_this));
+    if (!jexc != 0LL) then
+      (
+        (!jret := 0LL; $raise JRet())
+      );
+    !l_this
+    )
+  with ~JRet() => !jret
+end
+implement TerrainEventFactory__m_getInstance_0 (p_this: jl): jl = let
+  val jret = ref<jl>(0LL)
+in
+  try
+    (
+    (!jret := TerrainEvent__new_1(jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())); $raise JRet());
+    0LL
+    )
+  with ~JRet() => !jret
+end
+
