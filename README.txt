@@ -1,4 +1,4 @@
-                             AllBinary Platform ATS (Postiats)
+                             AllBinary Platform Applied Type System (ATS/Postiats)
 
 What is it?
 
