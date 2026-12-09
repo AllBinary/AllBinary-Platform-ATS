@@ -210,7 +210,7 @@ in
     !l_l_deviceId := p_p_deviceId;
     while (true)
       (
-        jr_discard(jm_putF_3__hSOU(CustomTextBox__uget_logUtil(p_this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hU(StringMaker__new_0(), jgetf_SPACE(CommonSeps__s_getInstance_0())), !l_l_keyCode)), p_this, jgetf_KEY_PRESSED(CustomTextBox__uget_gameInputStrings(p_this))));
+        jr_discard(jm_putF_3__hSOU(CustomTextBox__uget_logUtil(p_this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_SPACE(CommonSeps__s_getInstance_0())), !l_l_keyCode)), p_this, jgetf_KEY_PRESSED(CustomTextBox__uget_gameInputStrings(p_this))));
         if (!jexc != 0LL) then
           (
             $break

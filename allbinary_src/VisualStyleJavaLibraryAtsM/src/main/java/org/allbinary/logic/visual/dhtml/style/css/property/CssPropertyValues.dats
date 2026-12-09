@@ -378,7 +378,7 @@ in
             (!jret := 0LL; $raise JRet())
           )
       );
-    (!jret := ModDomHelper__s_createNameValueIndexNodes_4__hOUSO(!l_l_document, jgetf_VALUES(CssPropertyData__s_getInstance_0()), jgetf_NAME(CssPropertyValueData__s_getInstance_0()), CssPropertyValues__uget_propertyValueVector(p_this)); $raise JRet());
+    (!jret := ModDomHelper__s_createNameValueIndexNodes_4__hOSSO(!l_l_document, jgetf_VALUES(CssPropertyData__s_getInstance_0()), jgetf_NAME(CssPropertyValueData__s_getInstance_0()), CssPropertyValues__uget_propertyValueVector(p_this)); $raise JRet());
     0LL
     )
   with ~JRet() => !jret

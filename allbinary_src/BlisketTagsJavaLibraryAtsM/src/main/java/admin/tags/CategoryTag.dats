@@ -257,7 +257,7 @@ in
                   (
                     $break
                   );
-                if jt(jb((jm_compareTo_1__hU(jm_getCommand_0(p_this), jgetf_VIEW(CategoryData__s_getInstance_0())) = 0LL))) then
+                if jt(jb((jm_compareTo_1__hS(jm_getCommand_0(p_this), jgetf_VIEW(CategoryData__s_getInstance_0())) = 0LL))) then
                   (
                     !l_l_output := jm_viewCategory_0(p_this);
                     if (!jexc != 0LL) then
@@ -273,7 +273,7 @@ in
                           )
                       )
                   )
-                else (if jt(jb((jm_compareTo_1__hU(jm_getCommand_0(p_this), jgetf_VIEW(CategoryData__s_getInstance_0())) = 0LL))) then
+                else (if jt(jb((jm_compareTo_1__hS(jm_getCommand_0(p_this), jgetf_VIEW(CategoryData__s_getInstance_0())) = 0LL))) then
                   (
                     !l_l_output_2 := jm_viewCategories_0(p_this);
                     if (!jexc != 0LL) then

@@ -277,7 +277,7 @@ in
   try
     (
     !l_l_document := p_p_document;
-    !l_l_node := jm_createElement_1__hU(!l_l_document, jgetf_NAME(HtmlMetasData__s_getInstance_0()));
+    !l_l_node := jm_createElement_1__hS(!l_l_document, jgetf_NAME(HtmlMetasData__s_getInstance_0()));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

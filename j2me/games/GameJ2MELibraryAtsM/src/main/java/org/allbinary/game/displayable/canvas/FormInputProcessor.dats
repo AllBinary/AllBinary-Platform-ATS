@@ -125,7 +125,7 @@ in
     !l_l_deviceId := p_p_deviceId;
     while (true)
       (
-        jr_discard(PreLogUtil__s_put_3__hSOU(jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hU(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_KEY_CODE_LABEL(FormInputProcessor__uget_inputFactory(p_this))), !l_l_keyCode), jgetf_SPACE(CommonSeps__s_getInstance_0())), jgetf_DEVICE_ID_LABEL(FormInputProcessor__uget_inputFactory(p_this))), !l_l_deviceId)), p_this, jgetf_KEY_PRESSED(FormInputProcessor__uget_gameInputStrings(p_this))));
+        jr_discard(PreLogUtil__s_put_3__hSOU(jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_KEY_CODE_LABEL(FormInputProcessor__uget_inputFactory(p_this))), !l_l_keyCode), jgetf_SPACE(CommonSeps__s_getInstance_0())), jgetf_DEVICE_ID_LABEL(FormInputProcessor__uget_inputFactory(p_this))), !l_l_deviceId)), p_this, jgetf_KEY_PRESSED(FormInputProcessor__uget_gameInputStrings(p_this))));
         if (!jexc != 0LL) then
           (
             $break
@@ -190,7 +190,7 @@ in
           );
         if jt(jm_isEnter_1__hO(FormInputProcessor__uget_platformKeyFactory(p_this), !l_l_input)) then
           (
-            jr_discard(PreLogUtil__s_put_3__hSOU(jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hU(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_KEY_CODE_LABEL(FormInputProcessor__uget_inputFactory(p_this))), !l_l_keyCode), jgetf_SPACE(CommonSeps__s_getInstance_0())), jgetf_DEVICE_ID_LABEL(FormInputProcessor__uget_inputFactory(p_this))), !l_l_deviceId)), p_this, jgetf_KEY_RELEASED(FormInputProcessor__uget_gameInputStrings(p_this))));
+            jr_discard(PreLogUtil__s_put_3__hSOU(jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_KEY_CODE_LABEL(FormInputProcessor__uget_inputFactory(p_this))), !l_l_keyCode), jgetf_SPACE(CommonSeps__s_getInstance_0())), jgetf_DEVICE_ID_LABEL(FormInputProcessor__uget_inputFactory(p_this))), !l_l_deviceId)), p_this, jgetf_KEY_RELEASED(FormInputProcessor__uget_gameInputStrings(p_this))));
             if (!jexc != 0LL) then
               (
                 $break

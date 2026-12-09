@@ -73,7 +73,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    !l_l_workFlowNode := jm_createElement_1__hU(BasicWorkFlow__uget_workFlowDoc(p_this), jgetf_WORKFLOW(WorkFlowData__s_getInstance_0()));
+    !l_l_workFlowNode := jm_createElement_1__hS(BasicWorkFlow__uget_workFlowDoc(p_this), jgetf_WORKFLOW(WorkFlowData__s_getInstance_0()));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -376,7 +376,7 @@ in
           (
             $break
           );
-        !l_l_node := jm_createElement_1__hU(!l_l_document, jgetf_WORKFLOW(WorkFlowData__s_getInstance_0()));
+        !l_l_node := jm_createElement_1__hS(!l_l_document, jgetf_WORKFLOW(WorkFlowData__s_getInstance_0()));
         if (!jexc != 0LL) then
           (
             $break

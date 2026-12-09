@@ -137,7 +137,7 @@ in
       (
         (!jret := BasicGenerator__new_0(); $raise JRet())
       )
-    else (if jt(jb((jm_compareTo_1__hU(!l_l_type, jgetf_FILE(InputOutputTypeData__s_getInstance_0())) = 0LL))) then
+    else (if jt(jb((jm_compareTo_1__hS(!l_l_type, jgetf_FILE(InputOutputTypeData__s_getInstance_0())) = 0LL))) then
       (
         (!jret := StoreFileGenerator__new_1(!l_l_transformInfoInterface); $raise JRet())
       )

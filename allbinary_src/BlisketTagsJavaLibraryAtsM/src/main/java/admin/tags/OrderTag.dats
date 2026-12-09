@@ -252,7 +252,7 @@ in
               (
                 $break
               );
-            jr_discard(jm_put_2__hUS(OrderTag__uget_propertiesHashMap(p_this), jgetf_NAME(StoreFrontData__s_getInstance_0()), OrderTag__uget_storeName(p_this)));
+            jr_discard(jm_put_2__hSS(OrderTag__uget_propertiesHashMap(p_this), jgetf_NAME(StoreFrontData__s_getInstance_0()), OrderTag__uget_storeName(p_this)));
             if (!jexc != 0LL) then
               (
                 $break

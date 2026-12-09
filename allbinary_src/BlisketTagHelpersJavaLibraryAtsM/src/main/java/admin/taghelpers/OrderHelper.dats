@@ -69,7 +69,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    !l_l_storeName := jm_get_1__hU(!l_l_propertiesHashMap, jgetf_NAME(StoreFrontData__s_getInstance_0()));
+    !l_l_storeName := jm_get_1__hS(!l_l_propertiesHashMap, jgetf_NAME(StoreFrontData__s_getInstance_0()));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

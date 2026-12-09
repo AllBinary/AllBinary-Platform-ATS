@@ -111,7 +111,7 @@ in
     (
     !l_l_value := p_p_value;
     jr_discard(GenericViewTag__uset_file(p_this, !l_l_value));
-    jr_discard(jm_put_2__hUS(jm_getPropertiesHashMap_0(p_this), jgetf_FILE(InputOutputTypeData__s_getInstance_0()), GenericViewTag__uget_file(p_this)));
+    jr_discard(jm_put_2__hSS(jm_getPropertiesHashMap_0(p_this), jgetf_FILE(InputOutputTypeData__s_getInstance_0()), GenericViewTag__uget_file(p_this)));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

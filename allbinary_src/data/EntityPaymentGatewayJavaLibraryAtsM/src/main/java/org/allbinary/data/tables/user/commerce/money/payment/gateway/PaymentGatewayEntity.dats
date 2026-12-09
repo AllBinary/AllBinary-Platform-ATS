@@ -715,7 +715,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_append_1__hU(!l_l_stringBuffer, jgetf_NAME(StoreFrontData__s_getInstance_0())));
+    jr_discard(jm_append_1__hS(!l_l_stringBuffer, jgetf_NAME(StoreFrontData__s_getInstance_0())));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

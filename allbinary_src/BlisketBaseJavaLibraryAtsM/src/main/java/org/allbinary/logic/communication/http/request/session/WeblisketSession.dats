@@ -92,7 +92,7 @@ in
       );
     if jt(jb((jm_getStoreName_0(p_this) = 0LL))) then
       (
-        jr_discard(jm_setStoreName_1__hO(p_this, jm_get_1__hU(!l_l_propertiesHashMap, jgetf_NAME(StoreFrontData__s_getInstance_0()))));
+        jr_discard(jm_setStoreName_1__hO(p_this, jm_get_1__hS(!l_l_propertiesHashMap, jgetf_NAME(StoreFrontData__s_getInstance_0()))));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
@@ -246,7 +246,7 @@ in
   try
     (
     !l_l_value := p_p_value;
-    jr_discard(jm_setAttribute_2__hUS(WeblisketSession__uget_session(p_this), jgetf_NAME(StoreFrontData__s_getInstance_0()), !l_l_value));
+    jr_discard(jm_setAttribute_2__hSS(WeblisketSession__uget_session(p_this), jgetf_NAME(StoreFrontData__s_getInstance_0()), !l_l_value));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -330,7 +330,7 @@ implement WeblisketSession__m_getStoreName_0 (p_this: jl): jl = let
 in
   try
     (
-    (!jret := jm_getAttribute_1__hU(WeblisketSession__uget_session(p_this), jgetf_NAME(StoreFrontData__s_getInstance_0())); $raise JRet());
+    (!jret := jm_getAttribute_1__hS(WeblisketSession__uget_session(p_this), jgetf_NAME(StoreFrontData__s_getInstance_0())); $raise JRet());
     0LL
     )
   with ~JRet() => !jret

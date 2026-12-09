@@ -119,7 +119,7 @@ in
             (!jret := 0LL; $raise JRet())
           )
       );
-    !l_l_propertyValuesNode := DomSearchHelper__s_getNode_2__hUU(jgetf_VALUES(CssPropertyData__s_getInstance_0()), jm_getChildNodes_0(!l_l_node));
+    !l_l_propertyValuesNode := DomSearchHelper__s_getNode_2__hSU(jgetf_VALUES(CssPropertyData__s_getInstance_0()), jm_getChildNodes_0(!l_l_node));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

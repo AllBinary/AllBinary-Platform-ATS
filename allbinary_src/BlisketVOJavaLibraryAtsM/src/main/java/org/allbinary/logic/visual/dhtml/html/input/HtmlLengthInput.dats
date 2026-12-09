@@ -105,7 +105,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(HtmlLengthInput__u_addAttribute_2__hSI(p_this, HtmlLengthInput__uget_MAXLENGTH(p_this), jr_alen(p_this)));
+    jr_discard(HtmlLengthInput__u_addAttribute_2__hSI(p_this, HtmlLengthInput__uget_MAXLENGTH(p_this), HtmlLengthInput__uget_length(p_this)));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
