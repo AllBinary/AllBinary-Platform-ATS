@@ -128,7 +128,7 @@ implement StraightMultiProjectileWeaponPart__m_processScore_5__pOIIOO__xAllBinar
   val l_l_increment = ref<jl>(0LL)
   val l_l_next = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N74369 = ref<bool>(false)
+  val l_jfirst_N68965 = ref<bool>(false)
   val jret = ref<jl>(0LL)
 in
   try
@@ -168,25 +168,25 @@ in
     !l_l_next := ji((0LL - !l_l_halfWidth));
     (
       !l_l_index := 0LL;
-      !l_jfirst_N74369 := true;
+      !l_jfirst_N68965 := true;
       while (true)
         (
-          if not(!l_jfirst_N74369) then
+          if not(!l_jfirst_N68965) then
             (
               !l_l_index := ji((!l_l_index + 1LL))
             );
-          !l_jfirst_N74369 := false;
+          !l_jfirst_N68965 := false;
           if not(jt(jb((!l_l_index < StraightMultiProjectileWeaponPart__uget_total(p_this))))) then
             (
               $break
             );
-          !l_l_sine := (jlmul(!l_l_next, jm_sin_1__hI(StraightMultiProjectileWeaponPart__uget_noDecimalTrigTable(p_this), !l_l_angle)));
+          !l_l_sine := (ji((!l_l_next * jm_sin_1__hI(StraightMultiProjectileWeaponPart__uget_noDecimalTrigTable(p_this), !l_l_angle))));
           if (!jexc != 0LL) then
             (
               $break
             );
           !l_l_beamX := ji((jldiv(!l_l_sine, jgetf_SCALE(StraightMultiProjectileWeaponPart__uget_noDecimalTrigTable(p_this)))));
-          !l_l_cosine := (jlmul(!l_l_next, jm_cos_1__hI(StraightMultiProjectileWeaponPart__uget_noDecimalTrigTable(p_this), !l_l_angle)));
+          !l_l_cosine := (ji((!l_l_next * jm_cos_1__hI(StraightMultiProjectileWeaponPart__uget_noDecimalTrigTable(p_this), !l_l_angle))));
           if (!jexc != 0LL) then
             (
               $break
@@ -197,7 +197,7 @@ in
             (
               $break
             );
-          jr_discard(jm_append_1(!l_l_allbinaryLayerManager, jr_strOf(!l_l_weaponLayer)));
+          jr_discard(jm_append_1__hO__xWeaponLayer(!l_l_allbinaryLayerManager, !l_l_weaponLayer));
           if (!jexc != 0LL) then
             (
               $break

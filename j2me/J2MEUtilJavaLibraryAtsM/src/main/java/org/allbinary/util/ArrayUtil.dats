@@ -100,7 +100,7 @@ in
     (
     !l_l_original := p_p_original;
     !l_l_newLength := p_p_newLength;
-    (!jret := jm_copyOfType_3__hAIU(p_this, !l_l_original, !l_l_newLength, jr_classNameOf(!l_l_original)); $raise JRet());
+    (!jret := jm_copyOfType_3__hAIU(p_this, !l_l_original, !l_l_newLength, jr_classOfObject(!l_l_original)); $raise JRet());
     0LL
     )
   with ~JRet() => !jret
@@ -338,7 +338,7 @@ implement ArrayUtil__m_reverse_1__pA__xintA (p_this: jl, p_p_intArray: jl): jl =
   val l_l_temp = ref<jl>(0LL)
   val l_l_size = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N70021 = ref<bool>(false)
+  val l_jfirst_N68923 = ref<bool>(false)
   val jret = ref<jl>(0LL)
 in
   try
@@ -349,14 +349,14 @@ in
     !l_l_size := jidiv(!l_l_length, 2LL);
     (
       !l_l_index := 0LL;
-      !l_jfirst_N70021 := true;
+      !l_jfirst_N68923 := true;
       while (true)
         (
-          if not(!l_jfirst_N70021) then
+          if not(!l_jfirst_N68923) then
             (
               !l_l_index := ji((!l_l_index + 1LL))
             );
-          !l_jfirst_N70021 := false;
+          !l_jfirst_N68923 := false;
           if not(jt(jb((!l_l_index <= !l_l_size)))) then
             (
               $break
@@ -395,9 +395,9 @@ implement ArrayUtil__m_flip_3__pAII__xintA_int_int (p_this: jl, p_p_intArray: jl
   val l_l_index = ref<jl>(0LL)
   val l_l_rowIndex = ref<jl>(0LL)
   val l_l_y = ref<jl>(0LL)
-  val l_jfirst_N70424 = ref<bool>(false)
+  val l_jfirst_N69326 = ref<bool>(false)
   val l_l_x = ref<jl>(0LL)
-  val l_jfirst_N70432 = ref<bool>(false)
+  val l_jfirst_N69334 = ref<bool>(false)
   val jret = ref<jl>(0LL)
 in
   try
@@ -411,28 +411,28 @@ in
     !l_l_rowIndex := 0LL;
     (
       !l_l_y := 0LL;
-      !l_jfirst_N70424 := true;
+      !l_jfirst_N69326 := true;
       while (true)
         (
-          if not(!l_jfirst_N70424) then
+          if not(!l_jfirst_N69326) then
             (
               !l_l_y := ji((!l_l_y + 1LL))
             );
-          !l_jfirst_N70424 := false;
+          !l_jfirst_N69326 := false;
           if not(jt(jb((!l_l_y <= jidiv(!l_l_length, 2LL))))) then
             (
               $break
             );
           (
             !l_l_x := 0LL;
-            !l_jfirst_N70432 := true;
+            !l_jfirst_N69334 := true;
             while (true)
               (
-                if not(!l_jfirst_N70432) then
+                if not(!l_jfirst_N69334) then
                   (
                     !l_l_x := ji((!l_l_x + 1LL))
                   );
-                !l_jfirst_N70432 := false;
+                !l_jfirst_N69334 := false;
                 if not(jt(jb((!l_l_x < !l_l_width)))) then
                   (
                     $break
@@ -477,9 +477,9 @@ implement ArrayUtil__m_toStringFromTwoDimensionaArray_1__pA__xintAA (p_this: jl,
   val l_l_endIndex = ref<jl>(0LL)
   val l_l_endIndex2 = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N71144 = ref<bool>(false)
+  val l_jfirst_N70046 = ref<bool>(false)
   val l_l_index2 = ref<jl>(0LL)
-  val l_jfirst_N71191 = ref<bool>(false)
+  val l_jfirst_N70093 = ref<bool>(false)
   val jret = ref<jl>(0LL)
 in
   try
@@ -503,14 +503,14 @@ in
       );
     (
       !l_l_index := 0LL;
-      !l_jfirst_N71144 := true;
+      !l_jfirst_N70046 := true;
       while (true)
         (
-          if not(!l_jfirst_N71144) then
+          if not(!l_jfirst_N70046) then
             (
               !l_l_index := ji((!l_l_index + 1LL))
             );
-          !l_jfirst_N71144 := false;
+          !l_jfirst_N70046 := false;
           if not(jt(jb((!l_l_index < !l_l_endIndex)))) then
             (
               $break
@@ -522,14 +522,14 @@ in
             );
           (
             !l_l_index2 := 0LL;
-            !l_jfirst_N71191 := true;
+            !l_jfirst_N70093 := true;
             while (true)
               (
-                if not(!l_jfirst_N71191) then
+                if not(!l_jfirst_N70093) then
                   (
                     !l_l_index2 := ji((!l_l_index2 + 1LL))
                   );
-                !l_jfirst_N71191 := false;
+                !l_jfirst_N70093 := false;
                 if not(jt(jb((!l_l_index2 < !l_l_endIndex2)))) then
                   (
                     $break
@@ -576,7 +576,7 @@ implement ArrayUtil__m_toStringFromObjectArray_1__pA__xAnyA (p_this: jl, p_p_obj
   val l_l_stringBuffer = ref<jl>(0LL)
   val l_l_commonSeps = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N71693 = ref<bool>(false)
+  val l_jfirst_N70595 = ref<bool>(false)
   val jret = ref<jl>(0LL)
 in
   try
@@ -594,14 +594,14 @@ in
       );
     (
       !l_l_index := 0LL;
-      !l_jfirst_N71693 := true;
+      !l_jfirst_N70595 := true;
       while (true)
         (
-          if not(!l_jfirst_N71693) then
+          if not(!l_jfirst_N70595) then
             (
               !l_l_index := ji((!l_l_index + 1LL))
             );
-          !l_jfirst_N71693 := false;
+          !l_jfirst_N70595 := false;
           if not(jt(jb((!l_l_index < jr_alen(!l_l_objectArray))))) then
             (
               $break
@@ -632,7 +632,7 @@ implement ArrayUtil__m_toStringFromByteArray_1__pA__xbyteA (p_this: jl, p_p_byte
   val l_l_stringBuffer = ref<jl>(0LL)
   val l_l_commonSeps = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N72073 = ref<bool>(false)
+  val l_jfirst_N70975 = ref<bool>(false)
   val jret = ref<jl>(0LL)
 in
   try
@@ -650,14 +650,14 @@ in
       );
     (
       !l_l_index := 0LL;
-      !l_jfirst_N72073 := true;
+      !l_jfirst_N70975 := true;
       while (true)
         (
-          if not(!l_jfirst_N72073) then
+          if not(!l_jfirst_N70975) then
             (
               !l_l_index := ji((!l_l_index + 1LL))
             );
-          !l_jfirst_N72073 := false;
+          !l_jfirst_N70975 := false;
           if not(jt(jb((!l_l_index < jr_alen(!l_l_byteArray))))) then
             (
               $break

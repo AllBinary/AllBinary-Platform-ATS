@@ -59,7 +59,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(NullUtil__uset_NULL_CLASS(p_this, jr_classNameOf(NullUtil__uget_NULL_OBJECT(p_this))));
+    jr_discard(NullUtil__uset_NULL_CLASS(p_this, jr_classOfObject(NullUtil__uget_NULL_OBJECT(p_this))));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

@@ -105,7 +105,7 @@ in
       );
     jr_discard(AllBinaryLayer__initFields(p_this));
     !l_l_localName := 0LL;
-    !l_l_localName := jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), !l_l_name), jgetf_COLON(CommonSeps__s_getInstance_0())), Integer__s_toHexString_1__hI(jm_hashCode_1__hO(TsUtil__s_getInstance_0(), p_this))));
+    !l_l_localName := jm_toString_0(jm_append_1__hU(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), !l_l_name), jgetf_COLON(CommonSeps__s_getInstance_0())), Integer__s_toHexString_1__hI(jm_hashCode_1__hO(TsUtil__s_getInstance_0(), p_this))));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -116,7 +116,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_setPosition_3__hIII(p_this, jm_getX_0(!l_l_point), jm_getY_0(!l_l_point), jm_getZ_0(!l_l_point)));
+    jr_discard(jm_setPosition_3__hUUU(p_this, jm_getX_0(!l_l_point), jm_getY_0(!l_l_point), jm_getZ_0(!l_l_point)));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -528,7 +528,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_append_1(!l_l_stringBuffer, jr_strOf(AllBinaryLayer__sget_TYPE())));
+    jr_discard(jm_append_1__hS(!l_l_stringBuffer, AllBinaryLayer__sget_TYPE()));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -543,7 +543,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_append_1__hS(!l_l_stringBuffer, jgetf_X_LABEL(!l_l_positionStrings)));
+    jr_discard(jm_append_1__hU(!l_l_stringBuffer, jgetf_X_LABEL(!l_l_positionStrings)));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -558,7 +558,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_append_1__hS(!l_l_stringBuffer, jgetf_Y_LABEL(!l_l_positionStrings)));
+    jr_discard(jm_append_1__hU(!l_l_stringBuffer, jgetf_Y_LABEL(!l_l_positionStrings)));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -573,7 +573,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_append_1__hS(!l_l_stringBuffer, jgetf_Z_LABEL(!l_l_positionStrings)));
+    jr_discard(jm_append_1__hU(!l_l_stringBuffer, jgetf_Z_LABEL(!l_l_positionStrings)));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

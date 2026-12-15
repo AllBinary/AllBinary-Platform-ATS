@@ -142,7 +142,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    !l_l_clazz := jr_classNameOf(Log__uget_anyType(p_this));
+    !l_l_clazz := jr_classOfObject(Log__uget_anyType(p_this));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

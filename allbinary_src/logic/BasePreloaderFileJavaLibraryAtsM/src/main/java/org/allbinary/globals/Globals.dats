@@ -164,7 +164,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_append_1__hS(!l_l_stringBuffer, jr_classNameOf(!l_l_classLoader)));
+    jr_discard(jm_append_1__hS(!l_l_stringBuffer, jm_getName_0(jr_classOfObject(!l_l_classLoader))));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

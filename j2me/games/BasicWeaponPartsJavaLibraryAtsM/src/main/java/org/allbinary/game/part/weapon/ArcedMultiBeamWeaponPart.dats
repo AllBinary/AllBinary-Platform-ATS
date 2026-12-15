@@ -105,7 +105,7 @@ implement ArcedMultiBeamWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLayerMan
   val l_l_next = ref<jl>(0LL)
   val l_l_weaponLayer = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N73862 = ref<bool>(false)
+  val l_jfirst_N68501 = ref<bool>(false)
   val jret = ref<jl>(0LL)
 in
   try
@@ -121,14 +121,14 @@ in
     !l_l_weaponLayer := 0LL;
     (
       !l_l_index := 0LL;
-      !l_jfirst_N73862 := true;
+      !l_jfirst_N68501 := true;
       while (true)
         (
-          if not(!l_jfirst_N73862) then
+          if not(!l_jfirst_N68501) then
             (
               !l_l_index := ji((!l_l_index + 1LL))
             );
-          !l_jfirst_N73862 := false;
+          !l_jfirst_N68501 := false;
           if not(jt(jb((!l_l_index < ArcedMultiBeamWeaponPart__uget_total(p_this))))) then
             (
               $break
@@ -138,7 +138,7 @@ in
             (
               $break
             );
-          jr_discard(jm_append_1(!l_l_allbinaryLayerManager, jr_strOf(!l_l_weaponLayer)));
+          jr_discard(jm_append_1__hO__xWeaponLayer(!l_l_allbinaryLayerManager, !l_l_weaponLayer));
           if (!jexc != 0LL) then
             (
               $break

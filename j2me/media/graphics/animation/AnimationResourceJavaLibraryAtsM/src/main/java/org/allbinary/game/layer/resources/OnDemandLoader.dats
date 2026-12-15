@@ -133,7 +133,7 @@ implement OnDemandLoader__m_initAll_2__pOS__xImageCache_String (p_this: jl, p_p_
   val l_l_portion = ref<jl>(0LL)
   val l_l_onDemandResources = ref<jl>(0LL)
   val l_l_onDemandIndex = ref<jl>(0LL)
-  val l_jfirst_N70819 = ref<bool>(false)
+  val l_jfirst_N67639 = ref<bool>(false)
   val jret = ref<jl>(0LL)
 in
   try
@@ -145,15 +145,15 @@ in
     !l_l_onDemandResources := 0LL;
     (
       !l_l_onDemandIndex := jm_size_0(OnDemandLoader__uget_onDemandResourcesFactory(p_this));
-      !l_jfirst_N70819 := true;
+      !l_jfirst_N67639 := true;
       while (true)
         (
-          !l_jfirst_N70819 := false;
+          !l_jfirst_N67639 := false;
           if not(jt(jb((jr_predec(l_l_onDemandIndex) >= 0LL)))) then
             (
               $break
             );
-          !l_l_onDemandResources := jm_removeAt_1(OnDemandLoader__uget_onDemandResourcesFactory(p_this), !l_l_onDemandIndex);
+          !l_l_onDemandResources := jm_remove_1__hI(OnDemandLoader__uget_onDemandResourcesFactory(p_this), !l_l_onDemandIndex);
           if (!jexc != 0LL) then
             (
               $break
@@ -187,7 +187,7 @@ implement OnDemandLoader__m_initLevel_4__pOOIS__xLayerPlacementInterfaceBasicArr
   val l_l_onDemandArray = ref<jl>(0LL)
   val l_l_onDemandResources = ref<jl>(0LL)
   val l_l_onDemandIndex = ref<jl>(0LL)
-  val l_jfirst_N71443 = ref<bool>(false)
+  val l_jfirst_N68263 = ref<bool>(false)
   val jret = ref<jl>(0LL)
 in
   try
@@ -216,15 +216,15 @@ in
     !l_l_onDemandResources := 0LL;
     (
       !l_l_onDemandIndex := jr_alen(!l_l_onDemandArray);
-      !l_jfirst_N71443 := true;
+      !l_jfirst_N68263 := true;
       while (true)
         (
-          !l_jfirst_N71443 := false;
+          !l_jfirst_N68263 := false;
           if not(jt(jb((jr_predec(l_l_onDemandIndex) >= 0LL)))) then
             (
               $break
             );
-          !l_l_onDemandResources := jm_removeAt_1(OnDemandLoader__uget_onDemandResourcesFactory(p_this), jr_aget(!l_l_onDemandArray, !l_l_onDemandIndex));
+          !l_l_onDemandResources := jm_remove_1__hI(OnDemandLoader__uget_onDemandResourcesFactory(p_this), jr_aget(!l_l_onDemandArray, !l_l_onDemandIndex));
           if (!jexc != 0LL) then
             (
               $break

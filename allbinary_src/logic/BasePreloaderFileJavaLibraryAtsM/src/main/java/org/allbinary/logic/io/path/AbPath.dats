@@ -105,6 +105,7 @@ in
 end
 implement AbPath__s_createAbPath_0 (): jl = let
   val l_l_EMPTY_STRING = ref<jl>(0LL)
+  val l_jreturn_N66708 = ref<jl>(0LL)
   val l_l_ex = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -118,7 +119,12 @@ in
           (
             $break
           );
-        (!jret := AbPath__new_2(!l_l_EMPTY_STRING, !l_l_EMPTY_STRING); $raise JRet());
+        !l_jreturn_N66708 := AbPath__new_2(!l_l_EMPTY_STRING, !l_l_EMPTY_STRING);
+        if (!jexc != 0LL) then
+          (
+            $break
+          );
+        (!jret := !l_jreturn_N66708; $raise JRet());
         $break
       );
     if ((!jexc != 0LL) && (jr_catch(jcid_Exception))) then
@@ -363,7 +369,7 @@ in
             (!jret := 0LL; $raise JRet())
           )
       );
-    jr_discard(jm_append_1(!l_l_stringBuffer, jr_strOf(jm_getPath_0(p_this))));
+    jr_discard(jm_append_1__hO(!l_l_stringBuffer, jm_getPath_0(p_this)));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

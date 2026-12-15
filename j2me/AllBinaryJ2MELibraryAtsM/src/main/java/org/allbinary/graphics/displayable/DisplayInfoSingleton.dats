@@ -232,7 +232,7 @@ end
 implement DisplayInfoSingleton__init_0 (p_this: jl): jl = let
   val l_l_size = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N78942 = ref<bool>(false)
+  val l_jfirst_N69628 = ref<bool>(false)
   val jret = ref<jl>(0LL)
 in
   try
@@ -246,14 +246,14 @@ in
     !l_l_size := jr_alen(DisplayInfoSingleton__uget_last(p_this));
     (
       !l_l_index := 0LL;
-      !l_jfirst_N78942 := true;
+      !l_jfirst_N69628 := true;
       while (true)
         (
-          if not(!l_jfirst_N78942) then
+          if not(!l_jfirst_N69628) then
             (
               !l_l_index := ji((!l_l_index + 1LL))
             );
-          !l_jfirst_N78942 := false;
+          !l_jfirst_N69628 := false;
           if not(jt(jb((!l_l_index < !l_l_size)))) then
             (
               $break
@@ -1103,7 +1103,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_append_1(!l_l_stringBuffer, jr_strOf(((if jt(jm_isPortrait_0(p_this)) then DisplayInfoSingleton__uget_PORTRAIT(p_this) else DisplayInfoSingleton__uget_LANDSCAPE(p_this)) : jl))));
+    jr_discard(jm_append_1__hO(!l_l_stringBuffer, ((if jt(jm_isPortrait_0(p_this)) then DisplayInfoSingleton__uget_PORTRAIT(p_this) else DisplayInfoSingleton__uget_LANDSCAPE(p_this)) : jl)));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

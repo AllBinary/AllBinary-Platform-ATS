@@ -107,7 +107,7 @@ in
     (
     !l_l_width := p_p_width;
     !l_l_height := p_p_height;
-    !l_l_image := jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), jr_classNameOf(p_this), !l_l_width, !l_l_height);
+    !l_l_image := jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), jm_getName_0(jr_classOfObject(p_this)), !l_l_width, !l_l_height);
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -131,7 +131,7 @@ in
     !l_l_height := p_p_height;
     !l_l_maxScaleX := p_p_maxScaleX;
     !l_l_maxScaleY := p_p_maxScaleY;
-    !l_l_image := jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), jr_classNameOf(p_this), ji((jr_d2i((jd2f(jd((jf(jd2f(jl2d(!l_l_width))) * jf(!l_l_maxScaleX)))))) + 1LL)), ji((jr_d2i((jd2f(jd((jf(jd2f(jl2d(!l_l_height))) * jf(!l_l_maxScaleY)))))) + 1LL)));
+    !l_l_image := jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), jm_getName_0(jr_classOfObject(p_this)), ji((jr_d2i((jd2f(jd((jf(jd2f(jl2d(!l_l_width))) * jf(!l_l_maxScaleX)))))) + 1LL)), ji((jr_d2i((jd2f(jd((jf(jd2f(jl2d(!l_l_height))) * jf(!l_l_maxScaleY)))))) + 1LL)));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

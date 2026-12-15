@@ -244,10 +244,10 @@ end
 implement BasicArrayList__m_remove_1__pO__xAny (p_this: jl, p_p_anyType: jl): jl = let
   val l_l_anyType = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N69308 = ref<bool>(false)
+  val l_jfirst_N68405 = ref<bool>(false)
   val l_l_numMoved = ref<jl>(0LL)
   val l_l_index_2 = ref<jl>(0LL)
-  val l_jfirst_N68906 = ref<bool>(false)
+  val l_jfirst_N68003 = ref<bool>(false)
   val l_l_numMoved_2 = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -258,14 +258,14 @@ in
       (
         (
           !l_l_index := 0LL;
-          !l_jfirst_N69308 := true;
+          !l_jfirst_N68405 := true;
           while (true)
             (
-              if not(!l_jfirst_N69308) then
+              if not(!l_jfirst_N68405) then
                 (
                   !l_l_index := ji((!l_l_index + 1LL))
                 );
-              !l_jfirst_N69308 := false;
+              !l_jfirst_N68405 := false;
               if not(jt(jb((!l_l_index < BasicArrayList__uget_currentIndex(p_this))))) then
                 (
                   $break
@@ -299,14 +299,14 @@ in
       (
         (
           !l_l_index_2 := 0LL;
-          !l_jfirst_N68906 := true;
+          !l_jfirst_N68003 := true;
           while (true)
             (
-              if not(!l_jfirst_N68906) then
+              if not(!l_jfirst_N68003) then
                 (
                   !l_l_index_2 := ji((!l_l_index_2 + 1LL))
                 );
-              !l_jfirst_N68906 := false;
+              !l_jfirst_N68003 := false;
               if not(jt(jb((!l_l_index_2 < BasicArrayList__uget_currentIndex(p_this))))) then
                 (
                   $break
@@ -346,7 +346,7 @@ implement BasicArrayList__m_removeAll2_1__pO__xBasicArrayList (p_this: jl, p_p_l
   val l_l_result = ref<jl>(0LL)
   val l_l_size = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N69795 = ref<bool>(false)
+  val l_jfirst_N68892 = ref<bool>(false)
   val jret = ref<jl>(0LL)
 in
   try
@@ -360,19 +360,19 @@ in
       );
     (
       !l_l_index := 0LL;
-      !l_jfirst_N69795 := true;
+      !l_jfirst_N68892 := true;
       while (true)
         (
-          if not(!l_jfirst_N69795) then
+          if not(!l_jfirst_N68892) then
             (
               !l_l_index := ji((!l_l_index + 1LL))
             );
-          !l_jfirst_N69795 := false;
+          !l_jfirst_N68892 := false;
           if not(jt(jb((!l_l_index < !l_l_size)))) then
             (
               $break
             );
-          if jt(jm_remove_1__hO(p_this, jm_get_1__hI(!l_l_list, !l_l_index))) then
+          if jt(jm_remove_1__hO__xAny(p_this, jm_get_1__hI(!l_l_list, !l_l_index))) then
             ()
           else
             (
@@ -393,7 +393,7 @@ implement BasicArrayList__m_addAll2_1__pO__xBasicArrayList (p_this: jl, p_p_list
   val l_l_list = ref<jl>(0LL)
   val l_l_listSize = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N70110 = ref<bool>(false)
+  val l_jfirst_N69207 = ref<bool>(false)
   val jret = ref<jl>(0LL)
 in
   try
@@ -407,14 +407,14 @@ in
     !l_l_listSize := jgetf_currentIndex(!l_l_list);
     (
       !l_l_index := 0LL;
-      !l_jfirst_N70110 := true;
+      !l_jfirst_N69207 := true;
       while (true)
         (
-          if not(!l_jfirst_N70110) then
+          if not(!l_jfirst_N69207) then
             (
               !l_l_index := ji((!l_l_index + 1LL))
             );
-          !l_jfirst_N70110 := false;
+          !l_jfirst_N69207 := false;
           if not(jt(jb((!l_l_index < !l_l_listSize)))) then
             (
               $break
@@ -448,7 +448,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    (!jret := jm_addAll_1__hA(p_this, !l_l_newObjectArray); $raise JRet());
+    (!jret := jm_addAll_1__hA__xAnyA(p_this, !l_l_newObjectArray); $raise JRet());
     0LL
     )
   with ~JRet() => !jret
@@ -527,9 +527,9 @@ end
 implement BasicArrayList__m_indexOf_1__pO__xAny (p_this: jl, p_p_anyType: jl): jl = let
   val l_l_anyType = ref<jl>(0LL)
   val l_l_i = ref<jl>(0LL)
-  val l_jfirst_N71421 = ref<bool>(false)
+  val l_jfirst_N70518 = ref<bool>(false)
   val l_l_i_2 = ref<jl>(0LL)
-  val l_jfirst_N71272 = ref<bool>(false)
+  val l_jfirst_N70369 = ref<bool>(false)
   val jret = ref<jl>(0LL)
 in
   try
@@ -539,14 +539,14 @@ in
       (
         (
           !l_l_i := 0LL;
-          !l_jfirst_N71421 := true;
+          !l_jfirst_N70518 := true;
           while (true)
             (
-              if not(!l_jfirst_N71421) then
+              if not(!l_jfirst_N70518) then
                 (
                   !l_l_i := ji((!l_l_i + 1LL))
                 );
-              !l_jfirst_N71421 := false;
+              !l_jfirst_N70518 := false;
               if not(jt(jb((!l_l_i < BasicArrayList__uget_currentIndex(p_this))))) then
                 (
                   $break
@@ -566,14 +566,14 @@ in
       (
         (
           !l_l_i_2 := 0LL;
-          !l_jfirst_N71272 := true;
+          !l_jfirst_N70369 := true;
           while (true)
             (
-              if not(!l_jfirst_N71272) then
+              if not(!l_jfirst_N70369) then
                 (
                   !l_l_i_2 := ji((!l_l_i_2 + 1LL))
                 );
-              !l_jfirst_N71272 := false;
+              !l_jfirst_N70369 := false;
               if not(jt(jb((!l_l_i_2 < BasicArrayList__uget_currentIndex(p_this))))) then
                 (
                   $break
@@ -597,9 +597,9 @@ end
 implement BasicArrayList__m_lastIndexOf_1__pO__xAny (p_this: jl, p_p_anyType: jl): jl = let
   val l_l_anyType = ref<jl>(0LL)
   val l_l_i = ref<jl>(0LL)
-  val l_jfirst_N71814 = ref<bool>(false)
+  val l_jfirst_N70911 = ref<bool>(false)
   val l_l_i_2 = ref<jl>(0LL)
-  val l_jfirst_N71656 = ref<bool>(false)
+  val l_jfirst_N70753 = ref<bool>(false)
   val jret = ref<jl>(0LL)
 in
   try
@@ -609,14 +609,14 @@ in
       (
         (
           !l_l_i := ji((BasicArrayList__uget_currentIndex(p_this) - 1LL));
-          !l_jfirst_N71814 := true;
+          !l_jfirst_N70911 := true;
           while (true)
             (
-              if not(!l_jfirst_N71814) then
+              if not(!l_jfirst_N70911) then
                 (
                   !l_l_i := ji((!l_l_i - 1LL))
                 );
-              !l_jfirst_N71814 := false;
+              !l_jfirst_N70911 := false;
               if not(jt(jb((!l_l_i >= 0LL)))) then
                 (
                   $break
@@ -636,14 +636,14 @@ in
       (
         (
           !l_l_i_2 := ji((BasicArrayList__uget_currentIndex(p_this) - 1LL));
-          !l_jfirst_N71656 := true;
+          !l_jfirst_N70753 := true;
           while (true)
             (
-              if not(!l_jfirst_N71656) then
+              if not(!l_jfirst_N70753) then
                 (
                   !l_l_i_2 := ji((!l_l_i_2 - 1LL))
                 );
-              !l_jfirst_N71656 := false;
+              !l_jfirst_N70753 := false;
               if not(jt(jb((!l_l_i_2 >= 0LL)))) then
                 (
                   $break
@@ -771,21 +771,21 @@ in
 end
 implement BasicArrayList__m_clear_0 (p_this: jl): jl = let
   val l_l_i = ref<jl>(0LL)
-  val l_jfirst_N72856 = ref<bool>(false)
+  val l_jfirst_N71953 = ref<bool>(false)
   val jret = ref<jl>(0LL)
 in
   try
     (
     (
       !l_l_i := 0LL;
-      !l_jfirst_N72856 := true;
+      !l_jfirst_N71953 := true;
       while (true)
         (
-          if not(!l_jfirst_N72856) then
+          if not(!l_jfirst_N71953) then
             (
               !l_l_i := ji((!l_l_i + 1LL))
             );
-          !l_jfirst_N72856 := false;
+          !l_jfirst_N71953 := false;
           if not(jt(jb((!l_l_i < BasicArrayList__uget_currentIndex(p_this))))) then
             (
               $break
@@ -857,7 +857,7 @@ in
     !l_l_objectArray := p_p_objectArray;
     if jt(jb((jr_alen(!l_l_objectArray) < BasicArrayList__uget_currentIndex(p_this)))) then
       (
-        (!jret := jm_copyOfType_3__hAIU(BasicArrayList__uget_arrayUtil(p_this), BasicArrayList__uget_objectArray(p_this), BasicArrayList__uget_currentIndex(p_this), jr_classNameOf(!l_l_objectArray)); $raise JRet())
+        (!jret := jm_copyOfType_3__hAIU(BasicArrayList__uget_arrayUtil(p_this), BasicArrayList__uget_objectArray(p_this), BasicArrayList__uget_currentIndex(p_this), jr_classOfObject(!l_l_objectArray)); $raise JRet())
       );
     jr_discard(jr_arraycopy(BasicArrayList__uget_objectArray(p_this), 0LL, !l_l_objectArray, 0LL, BasicArrayList__uget_currentIndex(p_this)));
     if (!jexc != 0LL) then
@@ -882,7 +882,7 @@ implement BasicArrayList__m_clone_0 (p_this: jl): jl = let
   val l_l_list = ref<jl>(0LL)
   val l_l_anyType = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N73795 = ref<bool>(false)
+  val l_jfirst_N72892 = ref<bool>(false)
   val jret = ref<jl>(0LL)
 in
   try
@@ -900,14 +900,14 @@ in
     !l_l_anyType := 0LL;
     (
       !l_l_index := 0LL;
-      !l_jfirst_N73795 := true;
+      !l_jfirst_N72892 := true;
       while (true)
         (
-          if not(!l_jfirst_N73795) then
+          if not(!l_jfirst_N72892) then
             (
               !l_l_index := ji((!l_l_index + 1LL))
             );
-          !l_jfirst_N73795 := false;
+          !l_jfirst_N72892 := false;
           if not(jt(jb((!l_l_index < !l_l_size)))) then
             (
               $break
@@ -937,7 +937,7 @@ implement BasicArrayList__m_toString_0 (p_this: jl): jl = let
   val l_l_COMMA_SEP = ref<jl>(0LL)
   val l_l_stringBuffer = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N74097 = ref<bool>(false)
+  val l_jfirst_N73194 = ref<bool>(false)
   val jret = ref<jl>(0LL)
 in
   try
@@ -954,14 +954,14 @@ in
       );
     (
       !l_l_index := 0LL;
-      !l_jfirst_N74097 := true;
+      !l_jfirst_N73194 := true;
       while (true)
         (
-          if not(!l_jfirst_N74097) then
+          if not(!l_jfirst_N73194) then
             (
               !l_l_index := ji((!l_l_index + 1LL))
             );
-          !l_jfirst_N74097 := false;
+          !l_jfirst_N73194 := false;
           if not(jt(jb((!l_l_index < BasicArrayList__uget_currentIndex(p_this))))) then
             (
               $break

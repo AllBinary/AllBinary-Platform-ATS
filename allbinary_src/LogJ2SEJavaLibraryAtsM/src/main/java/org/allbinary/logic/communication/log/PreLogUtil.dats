@@ -128,9 +128,9 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    if jt(jb((jr_classNameOf(!l_l_anyType) != 0LL))) then
+    if jt(jb((jm_getName_0(jr_classOfObject(!l_l_anyType)) != 0LL))) then
       (
-        !l_l_className := jr_newString1(jr_classNameOf(!l_l_anyType));
+        !l_l_className := jr_newString1(jm_getName_0(jr_classOfObject(!l_l_anyType)));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())

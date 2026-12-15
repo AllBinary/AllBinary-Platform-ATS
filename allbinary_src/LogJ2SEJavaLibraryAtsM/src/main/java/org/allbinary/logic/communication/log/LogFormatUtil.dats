@@ -185,7 +185,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_append_1(!l_l_stringBuffer, jr_strOf(jm_getO_1__hO__xAny(p_this, !l_l_exception))));
+    jr_discard(jm_append_1__hO(!l_l_stringBuffer, jm_getO_1__hO__xAny(p_this, !l_l_exception)));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -335,7 +335,7 @@ in
           );
         if jt(jb((!l_l_exception != jgetf_NULL_OBJECT(LogFormatUtil__uget_nullUtil(p_this))))) then
           (
-            jr_discard(jm_append_1__hS(!l_l_stringBuffer, jm_getStackTrace_1__hO__xThrowable(LogFormatUtil__uget_exceptionUtil(p_this), !l_l_exception)));
+            jr_discard(jm_append_1__hU(!l_l_stringBuffer, jm_getStackTrace_1__hO__xThrowable(LogFormatUtil__uget_exceptionUtil(p_this), !l_l_exception)));
             if (!jexc != 0LL) then
               (
                 (!jret := 0LL; $raise JRet())

@@ -212,7 +212,7 @@ implement BasicAI__m_getName_0 (p_this: jl): jl = let
 in
   try
     (
-    (!jret := jr_classNameOf(p_this); $raise JRet());
+    (!jret := jm_getName_0(jr_classOfObject(p_this)); $raise JRet());
     0LL
     )
   with ~JRet() => !jret
@@ -243,7 +243,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_append_1__hS(!l_l_stringBuffer, CanvasUtil__s_getKeyName_1__hI(jm_getLastKey_0(p_this))));
+    jr_discard(jm_append_1__hU(!l_l_stringBuffer, CanvasUtil__s_getKeyName_1__hI(jm_getLastKey_0(p_this))));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

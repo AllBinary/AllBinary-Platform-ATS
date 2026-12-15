@@ -169,9 +169,9 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    if jt(jb((jr_classNameOf(!l_l_anyType) != 0LL))) then
+    if jt(jb((jm_getName_0(jr_classOfObject(!l_l_anyType)) != 0LL))) then
       (
-        !l_l_className := jr_newString1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_classNameOf(!l_l_anyType)), jgetf_COLON(CommonSeps__s_getInstance_0())), Integer__s_toHexString_1__hI(jm_hashCode_1__hO__xAny(TsUtil__s_getInstance_0(), !l_l_anyType)))));
+        !l_l_className := jr_newString1(jm_toString_0(jm_append_1__hU(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(jr_classOfObject(!l_l_anyType))), jgetf_COLON(CommonSeps__s_getInstance_0())), Integer__s_toHexString_1__hI(jm_hashCode_1__hO__xAny(TsUtil__s_getInstance_0(), !l_l_anyType)))));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
@@ -249,7 +249,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    if jt(jb((jr_classNameOf(!l_l_anyType) != 0LL))) then
+    if jt(jb((jm_getName_0(jr_classOfObject(!l_l_anyType)) != 0LL))) then
       (
         !l_l_hashCodeValue := jm_hashCode_1__hO__xAny(TsUtil__s_getInstance_0(), !l_l_anyType);
         if (!jexc != 0LL) then
@@ -261,7 +261,7 @@ in
           (
             (!jret := 0LL; $raise JRet())
           );
-        !l_l_className := jr_newString1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_classNameOf(!l_l_anyType)), jgetf_COLON(CommonSeps__s_getInstance_0())), !l_l_hexString)));
+        !l_l_className := jr_newString1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(jr_classOfObject(!l_l_anyType))), jgetf_COLON(CommonSeps__s_getInstance_0())), !l_l_hexString)));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())

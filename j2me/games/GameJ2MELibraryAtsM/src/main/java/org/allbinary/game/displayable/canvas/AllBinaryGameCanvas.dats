@@ -644,7 +644,7 @@ in
   try
     (
     !l_l_eventObject := p_p_eventObject;
-    jr_discard(ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), p_this));
+    jr_discard(ForcedLogUtil__s_log_2__hUO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), p_this));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -720,7 +720,7 @@ in
       );
     if jt(jb((AllBinaryGameCanvas__uget_currentTouchInputFactory(p_this) != NoButtonsTouchInputFactory__s_getInstance_0()))) then
       (
-        jr_discard(jm_toggle_2__hZU(AllBinaryGameCanvas__uget_touchButtonFactory(p_this), jm_isPaused_0(p_this), jm_getList_0(AllBinaryGameCanvas__uget_currentTouchInputFactory(p_this))));
+        jr_discard(jm_toggle_2__hZU__xboolean_BasicArrayList(AllBinaryGameCanvas__uget_touchButtonFactory(p_this), jm_isPaused_0(p_this), jm_getList_0(AllBinaryGameCanvas__uget_currentTouchInputFactory(p_this))));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
@@ -878,7 +878,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_setMenuForm_1__hU(p_this, CommandCurrentSelectionFormFactory__s_getInstance_8__hSAOOIZUU(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), !l_l_items, !l_l_rectangle, !l_l_formType, 25LL, 0LL, jm_getBackgroundBasicColor_0(AllBinaryGameCanvas__uget_gameLayerManager(p_this)), jm_getForegroundBasicColor_0(AllBinaryGameCanvas__uget_gameLayerManager(p_this)))));
+    jr_discard(jm_setMenuForm_1__hU(p_this, CommandCurrentSelectionFormFactory__s_getInstance_8__hSAOOIZUU__xString_ABCustomItemA_Rectangle_FormType_int_boolean_BasicColor_BasicColor(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), !l_l_items, !l_l_rectangle, !l_l_formType, 25LL, 0LL, jm_getBackgroundBasicColor_0(AllBinaryGameCanvas__uget_gameLayerManager(p_this)), jm_getForegroundBasicColor_0(AllBinaryGameCanvas__uget_gameLayerManager(p_this)))));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -967,7 +967,7 @@ implement AllBinaryGameCanvas__m_updateMenu2_0 (p_this: jl): jl = let
   val l_l_items = ref<jl>(0LL)
   val l_l_size = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N112531 = ref<bool>(false)
+  val l_jfirst_N87079 = ref<bool>(false)
   val l_l_formType = ref<jl>(0LL)
   val l_l_rectangle = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -1002,19 +1002,19 @@ in
     !l_l_size := jr_alen(!l_l_items);
     (
       !l_l_index := 0LL;
-      !l_jfirst_N112531 := true;
+      !l_jfirst_N87079 := true;
       while (true)
         (
-          if not(!l_jfirst_N112531) then
+          if not(!l_jfirst_N87079) then
             (
               !l_l_index := ji((!l_l_index + 1LL))
             );
-          !l_jfirst_N112531 := false;
+          !l_jfirst_N87079 := false;
           if not(jt(jb((!l_l_index < !l_l_size)))) then
             (
               $break
             );
-          jr_discard(jm_append_1(!l_l_scrollSelectionForm, jr_strOf(jr_aget(!l_l_items, !l_l_index))));
+          jr_discard(jm_append_1__hO(!l_l_scrollSelectionForm, jr_aget(!l_l_items, !l_l_index)));
           if (!jexc != 0LL) then
             (
               $break
@@ -1064,7 +1064,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_toggle_2__hZU(AllBinaryGameCanvas__uget_touchButtonFactory(p_this), jm_isPaused_0(p_this), jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0())));
+    jr_discard(jm_toggle_2__hZU__xboolean_BasicArrayList(AllBinaryGameCanvas__uget_touchButtonFactory(p_this), jm_isPaused_0(p_this), jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0())));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -1103,7 +1103,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_toggle_2__hZU(AllBinaryGameCanvas__uget_touchButtonFactory(p_this), jm_isPaused_0(p_this), jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0())));
+    jr_discard(jm_toggle_2__hZU__xboolean_BasicArrayList(AllBinaryGameCanvas__uget_touchButtonFactory(p_this), jm_isPaused_0(p_this), jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0())));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -1323,7 +1323,7 @@ implement AllBinaryGameCanvas__m_processorInit_0 (p_this: jl): jl = let
 in
   try
     (
-    jr_discard(jm_setMainStateProcessor_1__hU(p_this, Processor__s_getInstance_0()));
+    jr_discard(jm_setMainStateProcessor_1__hU__xProcessor(p_this, Processor__s_getInstance_0()));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -1408,7 +1408,7 @@ in
             (!jret := 0LL; $raise JRet())
           )
       );
-    jr_discard(jm_setGameInputProcessor_1__hU(p_this, Processor__s_getInstance_0()));
+    jr_discard(jm_setGameInputProcessor_1__hU__xProcessor(p_this, Processor__s_getInstance_0()));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -1446,7 +1446,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_setEndGameProcessor_1__hU(p_this, Processor__s_getInstance_0()));
+    jr_discard(jm_setEndGameProcessor_1__hU__xProcessor(p_this, Processor__s_getInstance_0()));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -1466,12 +1466,12 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_setEndGamePaintable_1__hU(p_this, NullPaintable__s_getInstance_0()));
+    jr_discard(jm_setEndGamePaintable_1__hU__xPaintable(p_this, NullPaintable__s_getInstance_0()));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_setIntermissionPaintable_1__hU(p_this, NullPaintable__s_getInstance_0()));
+    jr_discard(jm_setIntermissionPaintable_1__hU__xPaintable(p_this, NullPaintable__s_getInstance_0()));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -1514,7 +1514,7 @@ in
       )
     else
       (
-        jr_discard(jm_setIntermissionPaintable_1__hU(p_this, NullPaintable__s_getInstance_0()));
+        jr_discard(jm_setIntermissionPaintable_1__hU__xPaintable(p_this, NullPaintable__s_getInstance_0()));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
@@ -1583,7 +1583,7 @@ in
           (
             (!jret := 0LL; $raise JRet())
           );
-        jr_discard(jm_putF_3__hSOS(AllBinaryGameCanvas__uget_logUtil(p_this), jm_toString_0(jm_appendboolean_1__hZ(jm_append_1__hS(StringMaker__new_0(), jr_str("Sound Changing To: ")), jm_isFeature_1__hU(!l_l_features, jgetf_SOUND(!l_l_gameFeatureFactory)))), p_this, jr_str("initConfigurable")));
+        jr_discard(jm_putF_3__hSOS(AllBinaryGameCanvas__uget_logUtil(p_this), jm_toString_0(jm_appendboolean_1__hU(jm_append_1__hS(StringMaker__new_0(), jr_str("Sound Changing To: ")), jm_isFeature_1__hU(!l_l_features, jgetf_SOUND(!l_l_gameFeatureFactory)))), p_this, jr_str("initConfigurable")));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
@@ -1728,12 +1728,12 @@ in
     if jt(jb((!l_l_nextTouchInput != AllBinaryGameCanvas__uget_currentTouchInputFactory(p_this)))) then
       (
         jr_discard(AllBinaryGameCanvas__uset_currentTouchInputFactory(p_this, !l_l_nextTouchInput));
-        jr_discard(PreLogUtil__s_put_3__hSOS(jm_toString_0(AllBinaryGameCanvas__uget_currentTouchInputFactory(p_this)), p_this, jgetf_UDPATE_CURRENT_TOUCH_INPUT_FACTORY(AllBinaryGameCanvas__uget_gameInputStrings(p_this))));
+        jr_discard(PreLogUtil__s_put_3__hSOU(jm_toString_0(AllBinaryGameCanvas__uget_currentTouchInputFactory(p_this)), p_this, jgetf_UDPATE_CURRENT_TOUCH_INPUT_FACTORY(AllBinaryGameCanvas__uget_gameInputStrings(p_this))));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
           );
-        jr_discard(jm_toggle_2__hZU(AllBinaryGameCanvas__uget_touchButtonFactory(p_this), jm_isPaused_0(p_this), jm_getList_0(AllBinaryGameCanvas__uget_currentTouchInputFactory(p_this))));
+        jr_discard(jm_toggle_2__hZU__xboolean_BasicArrayList(AllBinaryGameCanvas__uget_touchButtonFactory(p_this), jm_isPaused_0(p_this), jm_getList_0(AllBinaryGameCanvas__uget_currentTouchInputFactory(p_this))));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
@@ -1772,7 +1772,7 @@ in
       (
         if jt(jb((ji((jm_getCurrentLevel_0(jm_getGameInfo_0(AllBinaryGameCanvas__uget_gameLayerManager(p_this))) - jm_getStartLevel_0(p_this))) = 1LL))) then
           (
-            jr_discard(jm_setTouchPaintableP_1__hU(p_this, NullPaintable__s_getInstance_0()));
+            jr_discard(jm_setTouchPaintableP_1__hU__xPaintable(p_this, NullPaintable__s_getInstance_0()));
             if (!jexc != 0LL) then
               (
                 (!jret := 0LL; $raise JRet())
@@ -1788,7 +1788,7 @@ implement AllBinaryGameCanvas__m_postInitTouch_0 (p_this: jl): jl = let
 in
   try
     (
-    jr_discard(jm_setTouchButtonsPaintable_1__hU(p_this, TouchButtonsPaintableFactory__s_getInstance_1__hU(jm_getForegroundBasicColor_0(AllBinaryGameCanvas__uget_gameLayerManager(p_this)))));
+    jr_discard(jm_setTouchButtonsPaintable_1__hU(p_this, TouchButtonsPaintableFactory__s_getInstance_1__hU__xBasicColor(jm_getForegroundBasicColor_0(AllBinaryGameCanvas__uget_gameLayerManager(p_this)))));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -1888,7 +1888,7 @@ in
                 (!jret := 0LL; $raise JRet())
               )
           );
-        jr_discard(jm_addCommand_1__hU(p_this, jgetf_SAVE(!l_l_gameCommandsFactory)));
+        jr_discard(jm_addCommand_1__hS(p_this, jgetf_SAVE(!l_l_gameCommandsFactory)));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
@@ -2021,7 +2021,7 @@ in
           (
             (!jret := 0LL; $raise JRet())
           );
-        jr_discard(jm_setStartLevel_1__hI(p_this, jm_getCurrentLevel_0(jm_getGameInfo_0(AllBinaryGameCanvas__uget_gameLayerManager(p_this)))));
+        jr_discard(jm_setStartLevel_1__hU(p_this, jm_getCurrentLevel_0(jm_getGameInfo_0(AllBinaryGameCanvas__uget_gameLayerManager(p_this)))));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
@@ -2037,7 +2037,7 @@ in
       )
     else (if jt(jm_isFeature_1__hU(!l_l_features, jgetf_HIDE_SCREEN_BUTTONS(AllBinaryGameCanvas__uget_touchFeatureFactory(p_this)))) then
       (
-        jr_discard(jm_setTouchPaintableP_1__hU(p_this, NullPaintable__s_getInstance_0()));
+        jr_discard(jm_setTouchPaintableP_1__hU__xPaintable(p_this, NullPaintable__s_getInstance_0()));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
@@ -2045,7 +2045,7 @@ in
       )
     else
       (
-        jr_discard(jm_setTouchPaintableP_1__hU(p_this, NullPaintable__s_getInstance_0()));
+        jr_discard(jm_setTouchPaintableP_1__hU__xPaintable(p_this, NullPaintable__s_getInstance_0()));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
@@ -2277,7 +2277,7 @@ in
 end
 implement AllBinaryGameCanvas__m_removeAllGameKeyInputListeners2_0 (p_this: jl): jl = let
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N121372 = ref<bool>(false)
+  val l_jfirst_N95920 = ref<bool>(false)
   val l_l_playerGameInput = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -2290,14 +2290,14 @@ in
       );
     (
       !l_l_index := ji((jm_size_0(AllBinaryGameCanvas__uget_localPlayerGameInputList(p_this)) - 1LL));
-      !l_jfirst_N121372 := true;
+      !l_jfirst_N95920 := true;
       while (true)
         (
-          if not(!l_jfirst_N121372) then
+          if not(!l_jfirst_N95920) then
             (
               !l_l_index := ji((!l_l_index - 1LL))
             );
-          !l_jfirst_N121372 := false;
+          !l_jfirst_N95920 := false;
           if not(jt(jb((!l_l_index >= 0LL)))) then
             (
               $break
@@ -2372,7 +2372,7 @@ in
       )
     else
       (
-        jr_discard(jm_setEndGameProcessor_1__hU(p_this, Processor__s_getInstance_0()));
+        jr_discard(jm_setEndGameProcessor_1__hU__xProcessor(p_this, Processor__s_getInstance_0()));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
@@ -2544,7 +2544,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_setHighScoresPaintable_1__hU(p_this, NullPaintable__s_getInstance_0()));
+    jr_discard(jm_setHighScoresPaintable_1__hU__xPaintable(p_this, NullPaintable__s_getInstance_0()));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -2641,7 +2641,7 @@ in
             (!jret := 0LL; $raise JRet())
           )
       );
-    jr_discard(jm_setBasicColorP_1__hU(AllBinaryGameCanvas__uget_colorFillPaintable(p_this), jm_getBackgroundBasicColor_0(AllBinaryGameCanvas__uget_gameLayerManager(p_this))));
+    jr_discard(jm_setBasicColorP_1__hU__xBasicColor(AllBinaryGameCanvas__uget_colorFillPaintable(p_this), jm_getBackgroundBasicColor_0(AllBinaryGameCanvas__uget_gameLayerManager(p_this))));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -2658,12 +2658,12 @@ end
 implement AllBinaryGameCanvas__m_buildGame2_0 (p_this: jl): jl = let
   val l_l_playerGameInput = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N123968 = ref<bool>(false)
+  val l_jfirst_N98516 = ref<bool>(false)
   val jret = ref<jl>(0LL)
 in
   try
     (
-    jr_discard(PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_ENABLE_PLAYER_GAME_INPUTS(AllBinaryGameCanvas__uget_gameInputStrings(p_this))), jm_size_0(AllBinaryGameCanvas__uget_localPlayerGameInputList(p_this)))), p_this, AllBinaryGameCanvas__uget_BUILD_GAME(p_this)));
+    jr_discard(PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_appendint_1__hI(jm_append_1__hU(StringMaker__new_0(), jgetf_ENABLE_PLAYER_GAME_INPUTS(AllBinaryGameCanvas__uget_gameInputStrings(p_this))), jm_size_0(AllBinaryGameCanvas__uget_localPlayerGameInputList(p_this)))), p_this, AllBinaryGameCanvas__uget_BUILD_GAME(p_this)));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -2671,14 +2671,14 @@ in
     !l_l_playerGameInput := 0LL;
     (
       !l_l_index := ji((jm_size_0(AllBinaryGameCanvas__uget_localPlayerGameInputList(p_this)) - 1LL));
-      !l_jfirst_N123968 := true;
+      !l_jfirst_N98516 := true;
       while (true)
         (
-          if not(!l_jfirst_N123968) then
+          if not(!l_jfirst_N98516) then
             (
               !l_l_index := ji((!l_l_index - 1LL))
             );
-          !l_jfirst_N123968 := false;
+          !l_jfirst_N98516 := false;
           if not(jt(jb((!l_l_index >= 0LL)))) then
             (
               $break
@@ -2688,7 +2688,7 @@ in
             (
               $break
             );
-          jr_discard(PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_ENABLE_PLAYER_GAME_INPUT(AllBinaryGameCanvas__uget_gameInputStrings(p_this))), jm_toString_0(!l_l_playerGameInput))), p_this, AllBinaryGameCanvas__uget_BUILD_GAME(p_this)));
+          jr_discard(PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hU(StringMaker__new_0(), jgetf_ENABLE_PLAYER_GAME_INPUT(AllBinaryGameCanvas__uget_gameInputStrings(p_this))), jm_toString_0(!l_l_playerGameInput))), p_this, AllBinaryGameCanvas__uget_BUILD_GAME(p_this)));
           if (!jexc != 0LL) then
             (
               $break
@@ -2720,7 +2720,7 @@ in
   try
     (
     !l_l_playerGameInput := p_p_playerGameInput;
-    jr_discard(jm_addListenerForPlayer_2__hOI__xPlayerGameInput_int(GameKeyEventHandler__s_getInstance_0(), !l_l_playerGameInput, jm_getPlayerInputId_0(!l_l_playerGameInput)));
+    jr_discard(jm_addListenerForPlayer_2__hOU(GameKeyEventHandler__s_getInstance_0(), !l_l_playerGameInput, jm_getPlayerInputId_0(!l_l_playerGameInput)));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -2876,7 +2876,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_setBasicColorP_2__hOU(AllBinaryGameCanvas__uget_basicSetColorUtil(p_this), !l_l_graphics, jm_getForegroundBasicColor_0(AllBinaryGameCanvas__uget_gameLayerManager(p_this))));
+    jr_discard(jm_setBasicColorP_2__hOU__xGraphics_BasicColor(AllBinaryGameCanvas__uget_basicSetColorUtil(p_this), !l_l_graphics, jm_getForegroundBasicColor_0(AllBinaryGameCanvas__uget_gameLayerManager(p_this))));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -3522,7 +3522,7 @@ implement AllBinaryGameCanvas__m_run3_0 (p_this: jl): jl = let
 in
   try
     (
-    jr_discard(jm_setStartTime_1__hL(AllBinaryGameCanvas__uget_loopTimeHelper(p_this), jm_setStartTime_0(AllBinaryGameCanvas__uget_gameTickTimeDelayHelper(p_this))));
+    jr_discard(jm_setStartTime_1__hU(AllBinaryGameCanvas__uget_loopTimeHelper(p_this), jm_setStartTime_0(AllBinaryGameCanvas__uget_gameTickTimeDelayHelper(p_this))));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -3944,7 +3944,7 @@ end
 implement AllBinaryGameCanvas__m_clearPlayerGameInputList_0 (p_this: jl): jl = let
   val l_l_playerGameInput = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N133367 = ref<bool>(false)
+  val l_jfirst_N107915 = ref<bool>(false)
   val jret = ref<jl>(0LL)
 in
   try
@@ -3952,14 +3952,14 @@ in
     !l_l_playerGameInput := 0LL;
     (
       !l_l_index := ji((jm_size_0(AllBinaryGameCanvas__uget_localPlayerGameInputList(p_this)) - 1LL));
-      !l_jfirst_N133367 := true;
+      !l_jfirst_N107915 := true;
       while (true)
         (
-          if not(!l_jfirst_N133367) then
+          if not(!l_jfirst_N107915) then
             (
               !l_l_index := ji((!l_l_index - 1LL))
             );
-          !l_jfirst_N133367 := false;
+          !l_jfirst_N107915 := false;
           if not(jt(jb((!l_l_index >= 0LL)))) then
             (
               $break

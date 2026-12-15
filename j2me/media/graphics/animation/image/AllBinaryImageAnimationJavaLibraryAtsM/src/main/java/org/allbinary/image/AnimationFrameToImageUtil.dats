@@ -111,7 +111,7 @@ in
     !l_l_width := p_p_width;
     !l_l_height := p_p_height;
     !l_l_animationInterface := p_p_animationInterface;
-    !l_l_image := jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), jr_classNameOf(AnimationFrameToImageUtil__sget_instance()), (jishr((ji((!l_l_width * 3LL))), 1LL)), (jishr((ji((!l_l_height * 3LL))), 1LL)));
+    !l_l_image := jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), jm_getName_0(jr_classOfObject(AnimationFrameToImageUtil__sget_instance())), (jishr((ji((!l_l_width * 3LL))), 1LL)), (jishr((ji((!l_l_height * 3LL))), 1LL)));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -156,7 +156,7 @@ in
     !l_l_width := p_p_width;
     !l_l_height := p_p_height;
     !l_l_animationInterface := p_p_animationInterface;
-    !l_l_image := jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), jr_classNameOf(AnimationFrameToImageUtil__sget_instance()), !l_l_width, !l_l_height);
+    !l_l_image := jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), jm_getName_0(jr_classOfObject(AnimationFrameToImageUtil__sget_instance())), !l_l_width, !l_l_height);
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

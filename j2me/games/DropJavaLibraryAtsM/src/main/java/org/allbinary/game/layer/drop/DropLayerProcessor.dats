@@ -104,7 +104,7 @@ implement DropLayerProcessor__m_process_1__pO__xAllBinaryLayerManager (p_this: j
   val l_l_layerInterface = ref<jl>(0LL)
   val l_l_dropLayerInterface = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N70146 = ref<bool>(false)
+  val l_jfirst_N67918 = ref<bool>(false)
   val jret = ref<jl>(0LL)
 in
   try
@@ -124,14 +124,14 @@ in
     !l_l_dropLayerInterface := 0LL;
     (
       !l_l_index := 0LL;
-      !l_jfirst_N70146 := true;
+      !l_jfirst_N67918 := true;
       while (true)
         (
-          if not(!l_jfirst_N70146) then
+          if not(!l_jfirst_N67918) then
             (
               !l_l_index := ji((!l_l_index + 1LL))
             );
-          !l_jfirst_N70146 := false;
+          !l_jfirst_N67918 := false;
           if not(jt(jb((!l_l_index < !l_l_size)))) then
             (
               $break
@@ -147,7 +147,7 @@ in
             (
               $break
             );
-          jr_discard(jm_append_1(!l_l_allBinaryLayerManager, jr_strOf(!l_l_layerInterface)));
+          jr_discard(jm_append_1__hO__xAllBinaryLayer(!l_l_allBinaryLayerManager, !l_l_layerInterface));
           if (!jexc != 0LL) then
             (
               $break

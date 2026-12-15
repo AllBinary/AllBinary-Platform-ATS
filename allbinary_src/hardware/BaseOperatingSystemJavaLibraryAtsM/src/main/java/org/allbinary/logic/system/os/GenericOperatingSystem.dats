@@ -92,7 +92,7 @@ in
             (!jret := 0LL; $raise JRet())
           )
       );
-    if jt(jm_isEmpty_1__hU(!l_l_stringValidationUtil, jm_getArch_0(!l_l_systemProperties))) then
+    if jt(jm_isEmpty_1__hU__xString(!l_l_stringValidationUtil, jm_getArch_0(!l_l_systemProperties))) then
       (
         jr_discard(GenericOperatingSystem__uset_osArch(p_this, !l_l_EMPTY_STRING))
       )
@@ -104,7 +104,7 @@ in
             (!jret := 0LL; $raise JRet())
           )
       );
-    if jt(jm_isEmpty_1__hU(!l_l_stringValidationUtil, jm_getVersion_0(!l_l_systemProperties))) then
+    if jt(jm_isEmpty_1__hU__xString(!l_l_stringValidationUtil, jm_getVersion_0(!l_l_systemProperties))) then
       (
         jr_discard(GenericOperatingSystem__uset_osVersion(p_this, !l_l_EMPTY_STRING))
       )
@@ -259,7 +259,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_append_1(!l_l_osBuffer, jr_strOf(jm_getArch_0(p_this))));
+    jr_discard(jm_append_1__hO(!l_l_osBuffer, jm_getArch_0(p_this)));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -269,7 +269,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_append_1(!l_l_osBuffer, jr_strOf(jm_getVersion_0(p_this))));
+    jr_discard(jm_append_1__hO(!l_l_osBuffer, jm_getVersion_0(p_this)));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

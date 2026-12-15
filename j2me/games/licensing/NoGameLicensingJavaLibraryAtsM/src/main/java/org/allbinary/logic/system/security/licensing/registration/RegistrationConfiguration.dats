@@ -128,7 +128,7 @@ implement RegistrationConfiguration__m_toString_0 (p_this: jl): jl = let
 in
   try
     (
-    (!jret := jm_toString_0(jm_append_1(jm_append_1__hS(StringMaker__new_0(), jr_str("Registration Code: ")), jr_strOf(jm_getRegistrationCode_0(p_this)))); $raise JRet());
+    (!jret := jm_toString_0(jm_append_1__hO(jm_append_1__hS(StringMaker__new_0(), jr_str("Registration Code: ")), jm_getRegistrationCode_0(p_this))); $raise JRet());
     0LL
     )
   with ~JRet() => !jret

@@ -101,7 +101,7 @@ implement DamageableBaseBehavior__m_getName_0 (p_this: jl): jl = let
 in
   try
     (
-    (!jret := jr_classNameOf(p_this); $raise JRet());
+    (!jret := jm_getName_0(jr_classOfObject(p_this)); $raise JRet());
     0LL
     )
   with ~JRet() => !jret

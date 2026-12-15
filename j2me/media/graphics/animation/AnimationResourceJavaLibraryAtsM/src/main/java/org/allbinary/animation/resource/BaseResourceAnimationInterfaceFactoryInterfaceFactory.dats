@@ -266,7 +266,7 @@ in
     (
     !l_l_resource := p_p_resource;
     !l_l_rectangleArrayOfArrays := p_p_rectangleArrayOfArrays;
-    jr_discard(jm_put_2__hSA(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_rectangleArrayOfArraysHashtable(p_this), !l_l_resource, !l_l_rectangleArrayOfArrays));
+    jr_discard(jm_put_2__hSA__xString_RectangleAA(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_rectangleArrayOfArraysHashtable(p_this), !l_l_resource, !l_l_rectangleArrayOfArrays));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -315,7 +315,7 @@ implement BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_toString_0 (p
 in
   try
     (
-    (!jret := jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_classNameOf(p_this)), jgetf_SEMICOLON(CommonSeps__s_getInstance_0())), jgetf_SPACE(CommonSeps__s_getInstance_0())), BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_name(p_this))); $raise JRet());
+    (!jret := jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(jr_classOfObject(p_this))), jgetf_SEMICOLON(CommonSeps__s_getInstance_0())), jgetf_SPACE(CommonSeps__s_getInstance_0())), BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_name(p_this))); $raise JRet());
     0LL
     )
   with ~JRet() => !jret

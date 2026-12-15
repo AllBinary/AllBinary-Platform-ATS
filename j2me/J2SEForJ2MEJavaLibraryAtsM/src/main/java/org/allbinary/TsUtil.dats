@@ -171,7 +171,7 @@ in
         (
           (!jret := 0LL; $raise JRet())
         );
-      jr_discard(jm_getRecord_3__hIAI(!l_l_recordStore, !l_l_recordId, !l_l_data, 0LL));
+      jr_discard(jm_getRecord_3__hIAI__xint_byteA_int(!l_l_recordStore, !l_l_recordId, !l_l_data, 0LL));
       if (!jexc != 0LL) then
         (
           (!jret := 0LL; $raise JRet())
@@ -231,7 +231,7 @@ in
   try
     (
     !l_l_anyType := p_p_anyType;
-    (!jret := jm_getClassLoader_0(jr_classNameOf(!l_l_anyType)); $raise JRet());
+    (!jret := jm_getClassLoader_0(jr_classOfObject(!l_l_anyType)); $raise JRet());
     0LL
     )
   with ~JRet() => !jret

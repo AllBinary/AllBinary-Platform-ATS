@@ -148,7 +148,7 @@ in
   try
     (
     !l_l_classLoader := p_p_classLoader;
-    jr_discard(jm_putF_3__hSOS(ResourceUtil__uget_logUtil(p_this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("Resource Loader: ")), jr_classNameOf(!l_l_classLoader))), p_this, jr_str("setClassLoader")));
+    jr_discard(jm_putF_3__hSOS(ResourceUtil__uget_logUtil(p_this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("Resource Loader: ")), jm_getName_0(jr_classOfObject(!l_l_classLoader)))), p_this, jr_str("setClassLoader")));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -221,7 +221,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    !l_l_inputStream := jm_getResourceAsStream_1__hS(jr_classNameOf(!l_l_resource), !l_l_resourcePath);
+    !l_l_inputStream := jm_getResourceAsStream_1__hS(jr_classOfObject(!l_l_resource), !l_l_resourcePath);
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

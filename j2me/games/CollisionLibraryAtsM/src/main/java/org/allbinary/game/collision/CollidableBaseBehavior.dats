@@ -107,7 +107,7 @@ implement CollidableBaseBehavior__m_getName_0 (p_this: jl): jl = let
 in
   try
     (
-    (!jret := jr_classNameOf(p_this); $raise JRet());
+    (!jret := jm_getName_0(jr_classOfObject(p_this)); $raise JRet());
     0LL
     )
   with ~JRet() => !jret
@@ -142,7 +142,7 @@ in
     (
     !l_l_ownerLayer := p_p_ownerLayer;
     !l_l_allbinaryCollidableLayer := p_p_allbinaryCollidableLayer;
-    jr_discard(jthrow(Exception__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_NOT_IMPLEMENTED(CollidableBaseBehavior__uget_commonStrings(p_this))), jgetf_COLON_SEP(CommonLabels__s_getInstance_0())), jr_classNameOf(p_this))))));
+    jr_discard(jthrow(Exception__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_NOT_IMPLEMENTED(CollidableBaseBehavior__uget_commonStrings(p_this))), jgetf_COLON_SEP(CommonLabels__s_getInstance_0())), jm_getName_0(jr_classOfObject(p_this)))))));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

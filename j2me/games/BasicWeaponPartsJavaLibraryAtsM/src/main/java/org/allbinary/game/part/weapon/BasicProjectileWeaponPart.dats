@@ -119,7 +119,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_append_1(!l_l_allbinaryLayerManager, jr_strOf(!l_l_weaponLayer)));
+    jr_discard(jm_append_1__hO__xWeaponLayer(!l_l_allbinaryLayerManager, !l_l_weaponLayer));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

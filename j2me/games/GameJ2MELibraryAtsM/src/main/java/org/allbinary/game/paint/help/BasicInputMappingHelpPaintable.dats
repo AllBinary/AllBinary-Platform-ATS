@@ -100,7 +100,7 @@ implement BasicInputMappingHelpPaintable__m_update_2__pOO__xGameKey_Input (p_thi
   val l_l_gameKey = ref<jl>(0LL)
   val l_l_list = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N69665 = ref<bool>(false)
+  val l_jfirst_N67709 = ref<bool>(false)
   val jret = ref<jl>(0LL)
 in
   try
@@ -129,14 +129,14 @@ in
     !l_l_list := 0LL;
     (
       !l_l_index := 0LL;
-      !l_jfirst_N69665 := true;
+      !l_jfirst_N67709 := true;
       while (true)
         (
-          if not(!l_jfirst_N69665) then
+          if not(!l_jfirst_N67709) then
             (
               !l_l_index := ji((!l_l_index + 1LL))
             );
-          !l_jfirst_N69665 := false;
+          !l_jfirst_N67709 := false;
           if not(jt(jb((!l_l_index < !l_l_size)))) then
             (
               $break
@@ -161,7 +161,7 @@ in
             (
               $break
             );
-          jr_discard(jr_aset(!l_l_keyInfo, !l_l_index, jm_toString_0(jm_append_1(jm_append_1__hS(jm_append_1__hS(!l_l_stringMaker, jm_getName_0(!l_l_gameInputMapping)), !l_l_EQUAL), jr_strOf(jm_get_1__hO__xBasicArrayList(p_this, !l_l_list))))));
+          jr_discard(jr_aset(!l_l_keyInfo, !l_l_index, jm_toString_0(jm_append_1__hO(jm_append_1__hS(jm_append_1__hS(!l_l_stringMaker, jm_getName_0(!l_l_gameInputMapping)), !l_l_EQUAL), jm_get_1__hO__xBasicArrayList(p_this, !l_l_list)))));
           if (!jexc != 0LL) then
             (
               $break
@@ -172,7 +172,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(HelpPaintable__m_setInputInfoP_1__hA(p_this, !l_l_keyInfo));
+    jr_discard(HelpPaintable__m_setInputInfoP_1__hA__xStringA(p_this, !l_l_keyInfo));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -189,7 +189,7 @@ implement BasicInputMappingHelpPaintable__m_get_1__pO__xBasicArrayList (p_this: 
   val l_l_key = ref<jl>(0LL)
   val l_l_size = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N70340 = ref<bool>(false)
+  val l_jfirst_N68384 = ref<bool>(false)
   val jret = ref<jl>(0LL)
 in
   try
@@ -214,14 +214,14 @@ in
       );
     (
       !l_l_index := 0LL;
-      !l_jfirst_N70340 := true;
+      !l_jfirst_N68384 := true;
       while (true)
         (
-          if not(!l_jfirst_N70340) then
+          if not(!l_jfirst_N68384) then
             (
               !l_l_index := ji((!l_l_index + 1LL))
             );
-          !l_jfirst_N70340 := false;
+          !l_jfirst_N68384 := false;
           if not(jt(jb((!l_l_index < !l_l_size)))) then
             (
               $break

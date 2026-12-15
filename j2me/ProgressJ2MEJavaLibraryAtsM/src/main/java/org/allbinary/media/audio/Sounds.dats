@@ -100,7 +100,7 @@ implement Sounds__m_init_0 (p_this: jl): jl = let
   val l_l_indexString = ref<jl>(0LL)
   val l_l_stringBuffer = ref<jl>(0LL)
   val l_l_i = ref<jl>(0LL)
-  val l_jfirst_N82586 = ref<bool>(false)
+  val l_jfirst_N67383 = ref<bool>(false)
   val l_l_soundInterface = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -145,14 +145,14 @@ in
       );
     (
       !l_l_i := 0LL;
-      !l_jfirst_N82586 := true;
+      !l_jfirst_N67383 := true;
       while (true)
         (
-          if not(!l_jfirst_N82586) then
+          if not(!l_jfirst_N67383) then
             (
               !l_l_i := ji((!l_l_i + 1LL))
             );
-          !l_jfirst_N82586 := false;
+          !l_jfirst_N67383 := false;
           if not(jt(jb((!l_l_i < jr_alen(!l_l_soundInterfaceArray))))) then
             (
               $break
@@ -189,12 +189,12 @@ in
                 (
                   $break
                 );
-              jr_discard(jm_append_1__hS(!l_l_stringBuffer, jgetf_SOUND(Sounds__uget_soundStrings(p_this))));
+              jr_discard(jm_append_1__hU(!l_l_stringBuffer, jgetf_SOUND(Sounds__uget_soundStrings(p_this))));
               if (!jexc != 0LL) then
                 (
                   $break
                 );
-              jr_discard(jm_append_1__hS(!l_l_stringBuffer, jr_classNameOf(!l_l_soundInterface)));
+              jr_discard(jm_append_1__hS(!l_l_stringBuffer, jm_getName_0(jr_classOfObject(!l_l_soundInterface))));
               if (!jexc != 0LL) then
                 (
                   $break
@@ -209,7 +209,7 @@ in
                 (
                   $break
                 );
-              jr_discard(jm_addNormalPortion_2__hIS(!l_l_progressCanvas, 100LL, jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_INIT_SOUND(Sounds__uget_soundStrings(p_this))), !l_l_indexString))));
+              jr_discard(jm_addNormalPortion_2__hIS(!l_l_progressCanvas, 100LL, jm_toString_0(jm_append_1__hS(jm_append_1__hU(StringMaker__new_0(), jgetf_INIT_SOUND(Sounds__uget_soundStrings(p_this))), !l_l_indexString))));
               if (!jexc != 0LL) then
                 (
                   $break
@@ -240,12 +240,12 @@ implement Sounds__m_stopAll_0 (p_this: jl): jl = let
   val l_l_progressCanvas = ref<jl>(0LL)
   val l_l_player = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N83543 = ref<bool>(false)
+  val l_jfirst_N68340 = ref<bool>(false)
   val jret = ref<jl>(0LL)
 in
   try
     (
-    jr_discard(jm_putF_3__hSOS(Sounds__uget_logUtil(p_this), jgetf_START(Sounds__uget_commonStrings(p_this)), p_this, jgetf_STOP_ALL(Sounds__uget_soundStrings(p_this))));
+    jr_discard(jm_putF_3__hSOU(Sounds__uget_logUtil(p_this), jgetf_START(Sounds__uget_commonStrings(p_this)), p_this, jgetf_STOP_ALL(Sounds__uget_soundStrings(p_this))));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -263,14 +263,14 @@ in
     !l_l_player := 0LL;
     (
       !l_l_index := 0LL;
-      !l_jfirst_N83543 := true;
+      !l_jfirst_N68340 := true;
       while (true)
         (
-          if not(!l_jfirst_N83543) then
+          if not(!l_jfirst_N68340) then
             (
               !l_l_index := ji((!l_l_index + 1LL))
             );
-          !l_jfirst_N83543 := false;
+          !l_jfirst_N68340 := false;
           if not(jt(jb((!l_l_index < jr_alen(!l_l_soundInterfaceArray))))) then
             (
               $break
@@ -289,7 +289,7 @@ in
                     (
                       $break
                     );
-                  jr_discard(jm_addPortion_3__hISI(!l_l_progressCanvas, 100LL, jgetf_STOPPING_SOUND(Sounds__uget_soundStrings(p_this)), !l_l_index));
+                  jr_discard(jm_addPortion_3__hIUI(!l_l_progressCanvas, 100LL, jgetf_STOPPING_SOUND(Sounds__uget_soundStrings(p_this)), !l_l_index));
                   if (!jexc != 0LL) then
                     (
                       $break
@@ -311,12 +311,12 @@ implement Sounds__m_closeAll_0 (p_this: jl): jl = let
   val l_l_progressCanvas = ref<jl>(0LL)
   val l_l_player = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N84048 = ref<bool>(false)
+  val l_jfirst_N68845 = ref<bool>(false)
   val jret = ref<jl>(0LL)
 in
   try
     (
-    jr_discard(jm_putF_3__hSOS(Sounds__uget_logUtil(p_this), jgetf_START(Sounds__uget_commonStrings(p_this)), p_this, jgetf_CLOSE_ALL(Sounds__uget_soundStrings(p_this))));
+    jr_discard(jm_putF_3__hSOU(Sounds__uget_logUtil(p_this), jgetf_START(Sounds__uget_commonStrings(p_this)), p_this, jgetf_CLOSE_ALL(Sounds__uget_soundStrings(p_this))));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -334,14 +334,14 @@ in
     !l_l_player := 0LL;
     (
       !l_l_index := 0LL;
-      !l_jfirst_N84048 := true;
+      !l_jfirst_N68845 := true;
       while (true)
         (
-          if not(!l_jfirst_N84048) then
+          if not(!l_jfirst_N68845) then
             (
               !l_l_index := ji((!l_l_index + 1LL))
             );
-          !l_jfirst_N84048 := false;
+          !l_jfirst_N68845 := false;
           if not(jt(jb((!l_l_index < jr_alen(!l_l_soundInterfaceArray))))) then
             (
               $break
@@ -360,7 +360,7 @@ in
                     (
                       $break
                     );
-                  jr_discard(jm_addPortion_3__hISI(!l_l_progressCanvas, 100LL, jgetf_CLOSING_SOUND(Sounds__uget_soundStrings(p_this)), !l_l_index));
+                  jr_discard(jm_addPortion_3__hIUI(!l_l_progressCanvas, 100LL, jgetf_CLOSING_SOUND(Sounds__uget_soundStrings(p_this)), !l_l_index));
                   if (!jexc != 0LL) then
                     (
                       $break

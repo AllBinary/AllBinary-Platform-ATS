@@ -280,7 +280,7 @@ implement NullClip__m_getLineInfo_0 (p_this: jl): jl = let
 in
   try
     (
-    (!jret := Info__new_2(jr_classNameOf(p_this), NullAudioFormat__sget_NULL_AUDIO_FORMAT()); $raise JRet());
+    (!jret := Info__new_2(jr_classOfObject(p_this), NullAudioFormat__sget_NULL_AUDIO_FORMAT()); $raise JRet());
     0LL
     )
   with ~JRet() => !jret

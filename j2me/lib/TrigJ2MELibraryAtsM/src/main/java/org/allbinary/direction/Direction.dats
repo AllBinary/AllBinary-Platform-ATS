@@ -183,7 +183,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_append_1(!l_l_stringBuffer, jr_strOf(jm_getOtherName_0(p_this))));
+    jr_discard(jm_append_1__hO(!l_l_stringBuffer, jm_getOtherName_0(p_this)));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
