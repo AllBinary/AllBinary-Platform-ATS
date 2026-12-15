@@ -168,7 +168,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    !l_l_gameConfigurationTextInput := jm_get_1__hO(GameConfigurationTextInput__sget_hashtable(), !l_l_anyType);
+    !l_l_gameConfigurationTextInput := jm_get_1__hO__xAny(GameConfigurationTextInput__sget_hashtable(), !l_l_anyType);
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

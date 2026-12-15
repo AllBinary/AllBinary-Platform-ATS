@@ -109,7 +109,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_paint_1__hO(!l_l_paintableInterface, !l_l_graphics));
+    jr_discard(jm_paint_1__hO__xGraphics(!l_l_paintableInterface, !l_l_graphics));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

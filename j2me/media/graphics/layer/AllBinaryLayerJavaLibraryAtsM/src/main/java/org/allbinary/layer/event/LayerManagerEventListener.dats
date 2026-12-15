@@ -68,7 +68,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement LayerManagerEventListener__m_onEvent_1__pO (p_this: jl, p_p_eventObject: jl): jl = let
+implement LayerManagerEventListener__m_onEvent_1__pO__xAllBinaryEventObject (p_this: jl, p_p_eventObject: jl): jl = let
   val l_l_eventObject = ref<jl>(0LL)
 in
   (
@@ -76,7 +76,7 @@ in
     0LL
   )
 end
-implement LayerManagerEventListener__m_onCreateLayerManagerEvent_1__pO (p_this: jl, p_p_layerManagerEvent: jl): jl = let
+implement LayerManagerEventListener__m_onCreateLayerManagerEvent_1__pO__xLayerManagerEvent (p_this: jl, p_p_layerManagerEvent: jl): jl = let
   val l_l_layerManagerEvent = ref<jl>(0LL)
 in
   (
@@ -84,7 +84,7 @@ in
     0LL
   )
 end
-implement LayerManagerEventListener__m_onDeleteLayerManagerEvent_1__pO (p_this: jl, p_p_layerManagerEvent: jl): jl = let
+implement LayerManagerEventListener__m_onDeleteLayerManagerEvent_1__pO__xLayerManagerEvent (p_this: jl, p_p_layerManagerEvent: jl): jl = let
   val l_l_layerManagerEvent = ref<jl>(0LL)
 in
   (

@@ -191,6 +191,445 @@
             <optional>true</optional>
         </dependency>
 
+        <!-- C3: ABHashSet of LogJ2SEJavaLibraryAts is used by a dependency (an optional dependency of a dependency is not transitive, and the C3 module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>LogJ2SEJavaLibraryAts</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- C3: AllBinaryMediaManager of NotDeviceSpecificNoMediaMIDP1LibraryAts is used by a dependency (an optional dependency of a dependency is not transitive, and the C3 module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>NotDeviceSpecificNoMediaMIDP1LibraryAts</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- C3: (added to NotDeviceSpecificNoMediaMIDP1LibraryAts) of NullCustomUIPreJavaLibraryAts is used by a dependency (an optional dependency of a dependency is not transitive, and the C3 module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>NullCustomUIPreJavaLibraryAts</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- C3: (added to NotDeviceSpecificNoMediaMIDP1LibraryAts) of J2MEForJ2MEJavaLibraryAts is used by a dependency (an optional dependency of a dependency is not transitive, and the C3 module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>J2MEForJ2MEJavaLibraryAts</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- C3: (added to NotDeviceSpecificNoMediaMIDP1LibraryAts) of GameConfigurationJavaLibraryAts is used by a dependency (an optional dependency of a dependency is not transitive, and the C3 module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>GameConfigurationJavaLibraryAts</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- C3: (added to NotDeviceSpecificNoMediaMIDP1LibraryAts) of NoHardwareJavaLibraryAts is used by a dependency (an optional dependency of a dependency is not transitive, and the C3 module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>NoHardwareJavaLibraryAts</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- C3: (added to NotDeviceSpecificNoMediaMIDP1LibraryAts) of ApplicationStatisticsJ2MELibraryAts is used by a dependency (an optional dependency of a dependency is not transitive, and the C3 module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>ApplicationStatisticsJ2MELibraryAts</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- C3: (added to NotDeviceSpecificNoMediaMIDP1LibraryAts) of NoSystemJavaLibraryAts is used by a dependency (an optional dependency of a dependency is not transitive, and the C3 module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>NoSystemJavaLibraryAts</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- C3: (added to NotDeviceSpecificNoMediaMIDP1LibraryAts) of GameConfigurationJ2MEJavaLibraryAts is used by a dependency (an optional dependency of a dependency is not transitive, and the C3 module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>GameConfigurationJ2MEJavaLibraryAts</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- C3: (added to NotDeviceSpecificNoMediaMIDP1LibraryAts) of TempJavaLibraryAts is used by a dependency (an optional dependency of a dependency is not transitive, and the C3 module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>TempJavaLibraryAts</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- C3: (added to NotDeviceSpecificNoMediaMIDP1LibraryAts) of TouchJ2MENoneJavaLibraryAts is used by a dependency (an optional dependency of a dependency is not transitive, and the C3 module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>TouchJ2MENoneJavaLibraryAts</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- C3: (added to NullCustomUIPreJavaLibraryAts) of OpenGLESBaseJavaLibraryAts is used by a dependency (an optional dependency of a dependency is not transitive, and the C3 module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>OpenGLESBaseJavaLibraryAts</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- C3: (added to NullCustomUIPreJavaLibraryAts) of J2MEOnlyJavaLibraryAts is used by a dependency (an optional dependency of a dependency is not transitive, and the C3 module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>J2MEOnlyJavaLibraryAts</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- C3: (added to NullCustomUIPreJavaLibraryAts) of OpenGLNoneJavaLibraryAts is used by a dependency (an optional dependency of a dependency is not transitive, and the C3 module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>OpenGLNoneJavaLibraryAts</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- C3: (added to GameConfigurationJavaLibraryAts) of TempBaseJavaLibraryAts is used by a dependency (an optional dependency of a dependency is not transitive, and the C3 module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>TempBaseJavaLibraryAts</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- C3: (added to ApplicationStatisticsJ2MELibraryAts) of BaseMathLibraryAts is used by a dependency (an optional dependency of a dependency is not transitive, and the C3 module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>BaseMathLibraryAts</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- C3: AllBinarySensorManager of NoSensorJavaLibraryAts is used by a dependency (an optional dependency of a dependency is not transitive, and the C3 module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>NoSensorJavaLibraryAts</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- C3: (added to NoSensorJavaLibraryAts) of GameResourceNoneJavaLibraryAts is used by a dependency (an optional dependency of a dependency is not transitive, and the C3 module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary.game</groupId>
+            <artifactId>GameResourceNoneJavaLibraryAts</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- C3: (added to NoSensorJavaLibraryAts) of PCResourceLibraryAts is used by a dependency (an optional dependency of a dependency is not transitive, and the C3 module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>PCResourceLibraryAts</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- C3: (added to PCResourceLibraryAts) of J2MEUtilJavaLibraryAts is used by a dependency (an optional dependency of a dependency is not transitive, and the C3 module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>J2MEUtilJavaLibraryAts</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- C3: CommandForm of FormJMEJavaLibraryAts is used by a dependency (an optional dependency of a dependency is not transitive, and the C3 module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>FormJMEJavaLibraryAts</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- C3: (added to FormJMEJavaLibraryAts) of NullCustomUIJavaLibraryAts is used by a dependency (an optional dependency of a dependency is not transitive, and the C3 module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>NullCustomUIJavaLibraryAts</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- C3: (added to FormJMEJavaLibraryAts) of MotionGestureBaseJavaLibraryAts is used by a dependency (an optional dependency of a dependency is not transitive, and the C3 module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>MotionGestureBaseJavaLibraryAts</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- C3: (added to FormJMEJavaLibraryAts) of AnimationLibraryAts is used by a dependency (an optional dependency of a dependency is not transitive, and the C3 module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>AnimationLibraryAts</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- C3: (added to FormJMEJavaLibraryAts) of GameInputPCMotionJavaLibraryAts is used by a dependency (an optional dependency of a dependency is not transitive, and the C3 module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>GameInputPCMotionJavaLibraryAts</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- C3: (added to FormJMEJavaLibraryAts) of ProgressJ2MEJavaLibraryAts is used by a dependency (an optional dependency of a dependency is not transitive, and the C3 module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>ProgressJ2MEJavaLibraryAts</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- C3: (added to FormJMEJavaLibraryAts) of NoSWTJavaLibraryAts is used by a dependency (an optional dependency of a dependency is not transitive, and the C3 module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>NoSWTJavaLibraryAts</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- C3: (added to FormJMEJavaLibraryAts) of GameInputPCJavaLibraryAts is used by a dependency (an optional dependency of a dependency is not transitive, and the C3 module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>GameInputPCJavaLibraryAts</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- C3: (added to FormJMEJavaLibraryAts) of GameInputPersistanceLibraryAts is used by a dependency (an optional dependency of a dependency is not transitive, and the C3 module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>GameInputPersistanceLibraryAts</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- C3: CompleteMotionGestureInputToGameMotionGestureInput of NoTouchButtonJavaLibraryAts is used by a dependency (an optional dependency of a dependency is not transitive, and the C3 module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>NoTouchButtonJavaLibraryAts</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- C3: DisposalUtil of ImageJ2MEJavaLibraryAts is used by a dependency (an optional dependency of a dependency is not transitive, and the C3 module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary.media.image</groupId>
+            <artifactId>ImageJ2MEJavaLibraryAts</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- C3: EndGameInfo of GameLicensingOnlyDemoJavaLibraryAts is used by a dependency (an optional dependency of a dependency is not transitive, and the C3 module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>GameLicensingOnlyDemoJavaLibraryAts</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- C3: (added to GameLicensingOnlyDemoJavaLibraryAts) of FileLicenseInitInfoJavaLibraryAts is used by a dependency (an optional dependency of a dependency is not transitive, and the C3 module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>FileLicenseInitInfoJavaLibraryAts</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- C3: (added to GameLicensingOnlyDemoJavaLibraryAts) of YourSecurityJavaLibraryAts is used by a dependency (an optional dependency of a dependency is not transitive, and the C3 module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>YourSecurityJavaLibraryAts</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- C3: (added to GameLicensingOnlyDemoJavaLibraryAts) of FileJ2SEJavaLibraryAts is used by a dependency (an optional dependency of a dependency is not transitive, and the C3 module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>FileJ2SEJavaLibraryAts</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- C3: (added to GameLicensingOnlyDemoJavaLibraryAts) of DebugJavaLibraryAts is used by a dependency (an optional dependency of a dependency is not transitive, and the C3 module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>DebugJavaLibraryAts</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- C3: (added to GameLicensingOnlyDemoJavaLibraryAts) of BasePreloaderFileJavaLibraryAts is used by a dependency (an optional dependency of a dependency is not transitive, and the C3 module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>BasePreloaderFileJavaLibraryAts</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- C3: (added to FileJ2SEJavaLibraryAts) of GameInputNoPersistanceLibraryAts is used by a dependency (an optional dependency of a dependency is not transitive, and the C3 module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>GameInputNoPersistanceLibraryAts</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- C3: FullScreenUtil of FullScreenNoneJavaLibraryAts is used by a dependency (an optional dependency of a dependency is not transitive, and the C3 module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>FullScreenNoneJavaLibraryAts</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- C3: GameAdStateFactory of AdvertisementClientNoneJavaLibraryAts is used by a dependency (an optional dependency of a dependency is not transitive, and the C3 module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>AdvertisementClientNoneJavaLibraryAts</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- C3: (added to AdvertisementClientNoneJavaLibraryAts) of GameLicensingNullJavaLibraryAts is used by a dependency (an optional dependency of a dependency is not transitive, and the C3 module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>GameLicensingNullJavaLibraryAts</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- C3: HighScore of GameScoresBaseJ2MELibraryAts is used by a dependency (an optional dependency of a dependency is not transitive, and the C3 module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>GameScoresBaseJ2MELibraryAts</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- C3: ItemColorFactory of J2MEWindowingJavaLibraryAts is used by a dependency (an optional dependency of a dependency is not transitive, and the C3 module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>J2MEWindowingJavaLibraryAts</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- C3: LockablePaintable of GameLicensingBaseJavaLibraryAts is used by a dependency (an optional dependency of a dependency is not transitive, and the C3 module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>GameLicensingBaseJavaLibraryAts</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- C3: (added to GameLicensingBaseJavaLibraryAts) of NoGyroSensorJavaLibraryAts is used by a dependency (an optional dependency of a dependency is not transitive, and the C3 module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>NoGyroSensorJavaLibraryAts</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- C3: (added to GameLicensingBaseJavaLibraryAts) of J2MEExceptionLibraryAts is used by a dependency (an optional dependency of a dependency is not transitive, and the C3 module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>J2MEExceptionLibraryAts</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- C3: (added to GameLicensingBaseJavaLibraryAts) of ScreenCaptureNoneJavaLibraryAts is used by a dependency (an optional dependency of a dependency is not transitive, and the C3 module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>ScreenCaptureNoneJavaLibraryAts</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- C3: OpenGLESImage of OpenGLESNullImageJavaLibraryAts is used by a dependency (an optional dependency of a dependency is not transitive, and the C3 module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>OpenGLESNullImageJavaLibraryAts</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- C3: Player (javax.microedition.media) and ConnectorImpl (through microemu-javase-nullAts) of microemu-jsr-135-no-javaxAts are used by a dependency (an optional dependency of a dependency is not transitive, and the C3 module of a project compiles every file of its dependencies; s11: not the multiplayer AllBinaryGameClientBase Player the closure adder picked) -->
+        <dependency>
+            <groupId>org.microemu</groupId>
+            <artifactId>microemu-jsr-135-no-javaxAts</artifactId>
+            <version>3.0.0-SNAPSHOT</version>
+            <optional>true</optional>
+        </dependency>
     </dependencies>
 
     <!-- Planned language build: PlannedLanguagePomBuildUpdater -->

@@ -85,12 +85,12 @@ in
         (!jret := 0LL; $raise JRet())
       );
     jr_discard(Driver__initFields(p_this));
-    jr_discard(jm_setTurnSpeed_1__hO(p_this, !l_l_turnSpeed));
+    jr_discard(jm_setTurnSpeed_1__hO__xInteger(p_this, !l_l_turnSpeed));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_setTrackPathSelectionSkill_1__hO(p_this, !l_l_trackPathSelectionSkill));
+    jr_discard(jm_setTrackPathSelectionSkill_1__hO__xInteger(p_this, !l_l_trackPathSelectionSkill));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -127,7 +127,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement Driver__m_setTurnSpeed_1__pO (p_this: jl, p_p_turnSpeed: jl): jl = let
+implement Driver__m_setTurnSpeed_1__pO__xInteger (p_this: jl, p_p_turnSpeed: jl): jl = let
   val l_l_turnSpeed = ref<jl>(0LL)
 in
   (
@@ -146,7 +146,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement Driver__m_setTrackPathSelectionSkill_1__pO (p_this: jl, p_p_trackPathSelectionSkill: jl): jl = let
+implement Driver__m_setTrackPathSelectionSkill_1__pO__xInteger (p_this: jl, p_p_trackPathSelectionSkill: jl): jl = let
   val l_l_trackPathSelectionSkill = ref<jl>(0LL)
 in
   (
@@ -165,7 +165,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement Driver__m_setAggression_1__pO (p_this: jl, p_p_aggression: jl): jl = let
+implement Driver__m_setAggression_1__pO__xAggression (p_this: jl, p_p_aggression: jl): jl = let
   val l_l_aggression = ref<jl>(0LL)
 in
   (

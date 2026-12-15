@@ -106,14 +106,14 @@ in
     )
   with ~JRet() => !jret
 end
-implement BasicColorCacheFactory__m_add_1__pO (p_this: jl, p_p_basicDefaultColor: jl): jl = let
+implement BasicColorCacheFactory__m_add_1__pO__xBasicColor (p_this: jl, p_p_basicDefaultColor: jl): jl = let
   val l_l_basicDefaultColor = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_basicDefaultColor := p_p_basicDefaultColor;
-    jr_discard(jm_put_2__hOO(BasicColorCacheFactory__uget_hashtable(p_this), Integer__new_1(jm_intValue_0(!l_l_basicDefaultColor)), !l_l_basicDefaultColor));
+    jr_discard(jm_put_2__hOO__xInteger_BasicColor(BasicColorCacheFactory__uget_hashtable(p_this), Integer__new_1(jm_intValue_0(!l_l_basicDefaultColor)), !l_l_basicDefaultColor));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -122,7 +122,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement BasicColorCacheFactory__m_getAndOrCreate_1__pO (p_this: jl, p_p_integer: jl): jl = let
+implement BasicColorCacheFactory__m_getAndOrCreate_1__pO__xInteger (p_this: jl, p_p_integer: jl): jl = let
   val l_l_integer = ref<jl>(0LL)
   val l_l_basicColor = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -130,7 +130,7 @@ in
   try
     (
     !l_l_integer := p_p_integer;
-    !l_l_basicColor := jm_get_1__hO(BasicColorCacheFactory__uget_hashtable(p_this), !l_l_integer);
+    !l_l_basicColor := jm_get_1__hO__xInteger(BasicColorCacheFactory__uget_hashtable(p_this), !l_l_integer);
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -142,7 +142,7 @@ in
           (
             (!jret := 0LL; $raise JRet())
           );
-        jr_discard(jm_put_2__hOO(BasicColorCacheFactory__uget_hashtable(p_this), !l_l_integer, !l_l_basicColor));
+        jr_discard(jm_put_2__hOO__xInteger_BasicColor(BasicColorCacheFactory__uget_hashtable(p_this), !l_l_integer, !l_l_basicColor));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())

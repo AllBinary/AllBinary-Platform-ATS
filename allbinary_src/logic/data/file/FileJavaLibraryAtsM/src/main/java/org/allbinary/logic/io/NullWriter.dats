@@ -93,7 +93,7 @@ in
     0LL
   )
 end
-implement NullWriter__m_write_3__pAII (p_this: jl, p_p_cbuf: jl, p_p_off: jl, p_p_len: jl): jl = let
+implement NullWriter__m_write_3__pAII__xcharA_int_int (p_this: jl, p_p_cbuf: jl, p_p_off: jl, p_p_len: jl): jl = let
   val l_l_cbuf = ref<jl>(0LL)
   val l_l_off = ref<jl>(0LL)
   val l_l_len = ref<jl>(0LL)

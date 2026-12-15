@@ -82,7 +82,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement AllBinaryAdjustedSpriteRotationAnimation__m_paintXY_3__pOII (p_this: jl, p_p_g: jl, p_p_x: jl, p_p_y: jl): jl = let
+implement AllBinaryAdjustedSpriteRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int (p_this: jl, p_p_g: jl, p_p_x: jl, p_p_y: jl): jl = let
   val l_l_g = ref<jl>(0LL)
   val l_l_x = ref<jl>(0LL)
   val l_l_y = ref<jl>(0LL)
@@ -98,7 +98,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_paint_1__hO(p_this, !l_l_g));
+    jr_discard(jm_paint_1__hO__xGraphics(p_this, !l_l_g));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

@@ -110,14 +110,14 @@ in
     )
   with ~JRet() => !jret
 end
-implement GameKeyCompleteMotionGestureInputEventFactory__m_add_1__pO (p_this: jl, p_p_gameKeyCompleteMotionGestureInputEvent: jl): jl = let
+implement GameKeyCompleteMotionGestureInputEventFactory__m_add_1__pO__xGameKeyCompleteMotionGestureInputEvent (p_this: jl, p_p_gameKeyCompleteMotionGestureInputEvent: jl): jl = let
   val l_l_gameKeyCompleteMotionGestureInputEvent = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_gameKeyCompleteMotionGestureInputEvent := p_p_gameKeyCompleteMotionGestureInputEvent;
-    jr_discard(jm_add_1__hO(GameKeyCompleteMotionGestureInputEventFactory__uget_eventList(p_this), !l_l_gameKeyCompleteMotionGestureInputEvent));
+    jr_discard(jm_add_1__hO__xGameKeyCompleteMotionGestureInputEvent(GameKeyCompleteMotionGestureInputEventFactory__uget_eventList(p_this), !l_l_gameKeyCompleteMotionGestureInputEvent));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

@@ -97,7 +97,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement AllBinaryVisualDebugVibration__m_updateMeasurement_1__pO (p_this: jl, p_p_graphics: jl): jl = let
+implement AllBinaryVisualDebugVibration__m_updateMeasurement_1__pO__xGraphics (p_this: jl, p_p_graphics: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
   val l_l_font = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -137,7 +137,7 @@ in
     0LL
   )
 end
-implement AllBinaryVisualDebugVibration__m_paint_1__pO (p_this: jl, p_p_graphics: jl): jl = let
+implement AllBinaryVisualDebugVibration__m_paint_1__pO__xGraphics (p_this: jl, p_p_graphics: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -147,7 +147,7 @@ in
     if jt(jm_isTimeTNT_0(AllBinaryVisualDebugVibration__uget_timeDelayHelper(p_this))) then
       (
         jr_discard(jsetf_delay(AllBinaryVisualDebugVibration__uget_timeDelayHelper(p_this), Integer__sget_MAX_VALUE()));
-        jr_discard(jm_process_1__hO(AllBinaryVisualDebugVibration__uget_myFontProcessor(p_this), !l_l_graphics));
+        jr_discard(jm_process_1__hO__xGraphics(AllBinaryVisualDebugVibration__uget_myFontProcessor(p_this), !l_l_graphics));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())

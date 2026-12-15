@@ -99,10 +99,10 @@ in
     )
   with ~JRet() => !jret
 end
-implement SpriteIndexedAnimation__m_setBasicColorP_1__pO (p_this: jl, p_p_basicColor: jl): jl = let
+implement SpriteIndexedAnimation__m_setBasicColorP_1__pO__xBasicColor (p_this: jl, p_p_basicColor: jl): jl = let
   val l_l_basicColor = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N73762 = ref<bool>(false)
+  val l_jfirst_N73789 = ref<bool>(false)
   val jret = ref<jl>(0LL)
 in
   try
@@ -110,14 +110,14 @@ in
     !l_l_basicColor := p_p_basicColor;
     (
       !l_l_index := 0LL;
-      !l_jfirst_N73762 := true;
+      !l_jfirst_N73789 := true;
       while (true)
         (
-          if not(!l_jfirst_N73762) then
+          if not(!l_jfirst_N73789) then
             (
               !l_l_index := ji((!l_l_index + 1LL))
             );
-          !l_jfirst_N73762 := false;
+          !l_jfirst_N73789 := false;
           if not(jt(jb((!l_l_index < jr_alen(SpriteIndexedAnimation__uget_basicColorArray(p_this)))))) then
             (
               $break
@@ -158,7 +158,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement SpriteIndexedAnimation__m_paintFrame_4__pOIII (p_this: jl, p_p_graphics: jl, p_p_frame: jl, p_p_x: jl, p_p_y: jl): jl = let
+implement SpriteIndexedAnimation__m_paintFrame_4__pOIII__xGraphics_int_int_int (p_this: jl, p_p_graphics: jl, p_p_frame: jl, p_p_x: jl, p_p_y: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
   val l_l_frame = ref<jl>(0LL)
   val l_l_x = ref<jl>(0LL)
@@ -181,7 +181,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_paint_1__hO(SpriteIndexedAnimation__uget_sprite(p_this), !l_l_graphics));
+    jr_discard(jm_paint_1__hO__xGraphics(SpriteIndexedAnimation__uget_sprite(p_this), !l_l_graphics));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -190,7 +190,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement SpriteIndexedAnimation__m_paintXY_3__pOII (p_this: jl, p_p_graphics: jl, p_p_x: jl, p_p_y: jl): jl = let
+implement SpriteIndexedAnimation__m_paintXY_3__pOII__xGraphics_int_int (p_this: jl, p_p_graphics: jl, p_p_x: jl, p_p_y: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
   val l_l_x = ref<jl>(0LL)
   val l_l_y = ref<jl>(0LL)
@@ -206,7 +206,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_paint_1__hO(SpriteIndexedAnimation__uget_sprite(p_this), !l_l_graphics));
+    jr_discard(jm_paint_1__hO__xGraphics(SpriteIndexedAnimation__uget_sprite(p_this), !l_l_graphics));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -215,14 +215,14 @@ in
     )
   with ~JRet() => !jret
 end
-implement SpriteIndexedAnimation__m_paint_1__pO (p_this: jl, p_p_graphics: jl): jl = let
+implement SpriteIndexedAnimation__m_paint_1__pO__xGraphics (p_this: jl, p_p_graphics: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_graphics := p_p_graphics;
-    jr_discard(jm_paint_1__hO(SpriteIndexedAnimation__uget_sprite(p_this), !l_l_graphics));
+    jr_discard(jm_paint_1__hO__xGraphics(SpriteIndexedAnimation__uget_sprite(p_this), !l_l_graphics));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -322,7 +322,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement SpriteIndexedAnimation__m_setSequence_1__pA (p_this: jl, p_p_sequence: jl): jl = let
+implement SpriteIndexedAnimation__m_setSequence_1__pA__xintA (p_this: jl, p_p_sequence: jl): jl = let
   val l_l_sequence = ref<jl>(0LL)
 in
   (

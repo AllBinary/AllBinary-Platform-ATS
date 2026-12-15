@@ -99,7 +99,7 @@ in
       );
     jr_discard(WeaponLayer__initFields(p_this));
     jr_discard(WeaponLayer__uset_initAnimationInterface(p_this, !l_l_animationInterface));
-    jr_discard(jm_setAnimationInterface_1__hO(p_this, !l_l_animationInterface));
+    jr_discard(jm_setAnimationInterface_1__hO__xAnimation(p_this, !l_l_animationInterface));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -128,14 +128,14 @@ in
     )
   with ~JRet() => !jret
 end
-implement WeaponLayer__m_setCollidableInferface_1__pO (p_this: jl, p_p_collidableInferface: jl): jl = let
+implement WeaponLayer__m_setCollidableInferface_1__pO__xCollidableBaseBehavior (p_this: jl, p_p_collidableInferface: jl): jl = let
   val l_l_collidableInferface = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_collidableInferface := p_p_collidableInferface;
-    jr_discard(MultiPlayerGameLayer__m_setCollidableInferface_1__hO(p_this, !l_l_collidableInferface));
+    jr_discard(MultiPlayerGameLayer__m_setCollidableInferface_1__hO__xCollidableBaseBehavior(p_this, !l_l_collidableInferface));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -164,7 +164,7 @@ in
     0LL
   )
 end
-implement WeaponLayer__m_init_5__pOIIOO (p_this: jl, p_p_sourceLayerInterface: jl, p_p_angle: jl, p_p_otherAngle: jl, p_p_weaponProperties: jl, p_p_scoreable: jl): jl = let
+implement WeaponLayer__m_init_5__pOIIOO__xAllBinaryLayer_int_int_WeaponProperties_ScoreableInterface (p_this: jl, p_p_sourceLayerInterface: jl, p_p_angle: jl, p_p_otherAngle: jl, p_p_weaponProperties: jl, p_p_scoreable: jl): jl = let
   val l_l_sourceLayerInterface = ref<jl>(0LL)
   val l_l_angle = ref<jl>(0LL)
   val l_l_otherAngle = ref<jl>(0LL)
@@ -179,7 +179,7 @@ in
     !l_l_otherAngle := p_p_otherAngle;
     !l_l_weaponProperties := p_p_weaponProperties;
     !l_l_scoreable := p_p_scoreable;
-    jr_discard(jm_setWeaponPropertiesP_1__hO(p_this, !l_l_weaponProperties));
+    jr_discard(jm_setWeaponPropertiesP_1__hO__xWeaponProperties(p_this, !l_l_weaponProperties));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -194,12 +194,12 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_setOwnerLayerInterface_1__hO(p_this, !l_l_sourceLayerInterface));
+    jr_discard(jm_setOwnerLayerInterface_1__hO__xAllBinaryLayer(p_this, !l_l_sourceLayerInterface));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_init_1__hO(WeaponLayer__uget_collidableWeaponBehavior(p_this), !l_l_sourceLayerInterface));
+    jr_discard(jm_init_1__hO__xAllBinaryLayer(WeaponLayer__uget_collidableWeaponBehavior(p_this), !l_l_sourceLayerInterface));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -264,7 +264,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement WeaponLayer__m_processTick_1__pO (p_this: jl, p_p_allBinaryLayerManager: jl): jl = let
+implement WeaponLayer__m_processTick_1__pO__xAllBinaryLayerManager (p_this: jl, p_p_allBinaryLayerManager: jl): jl = let
   val l_l_allBinaryLayerManager = ref<jl>(0LL)
   val l_l_indexedAnimationInterface = ref<jl>(0LL)
   val l_l_currentFrame = ref<jl>(0LL)
@@ -470,7 +470,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement WeaponLayer__m_setAnimationInterface_1__pO (p_this: jl, p_p_animationInterface: jl): jl = let
+implement WeaponLayer__m_setAnimationInterface_1__pO__xAnimation (p_this: jl, p_p_animationInterface: jl): jl = let
   val l_l_animationInterface = ref<jl>(0LL)
 in
   (
@@ -499,7 +499,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement WeaponLayer__m_setInitAnimationInterfaceP_1__pO (p_this: jl, p_p_initAnimationInterface: jl): jl = let
+implement WeaponLayer__m_setInitAnimationInterfaceP_1__pO__xAnimation (p_this: jl, p_p_initAnimationInterface: jl): jl = let
   val l_l_initAnimationInterface = ref<jl>(0LL)
 in
   (
@@ -528,7 +528,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement WeaponLayer__m_setOwnerLayerInterface_1__pO (p_this: jl, p_p_sourceLayerInterface: jl): jl = let
+implement WeaponLayer__m_setOwnerLayerInterface_1__pO__xAllBinaryLayer (p_this: jl, p_p_sourceLayerInterface: jl): jl = let
   val l_l_sourceLayerInterface = ref<jl>(0LL)
 in
   (
@@ -537,7 +537,7 @@ in
     0LL
   )
 end
-implement WeaponLayer__m_paint_1__pO (p_this: jl, p_p_graphics: jl): jl = let
+implement WeaponLayer__m_paint_1__pO__xGraphics (p_this: jl, p_p_graphics: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
   val l_l_viewPosition = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -550,7 +550,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_paintXY_3__hOII(WeaponLayer__uget_animationInterface(p_this), !l_l_graphics, ji((jm_getX_0(!l_l_viewPosition) - jm_getHalfWidth_0(p_this))), ji((jm_getY_0(!l_l_viewPosition) - jm_getHalfHeight_0(p_this)))));
+    jr_discard(jm_paintXY_3__hOII__xGraphics_int_int(WeaponLayer__uget_animationInterface(p_this), !l_l_graphics, ji((jm_getX_0(!l_l_viewPosition) - jm_getHalfWidth_0(p_this))), ji((jm_getY_0(!l_l_viewPosition) - jm_getHalfHeight_0(p_this)))));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -559,7 +559,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement WeaponLayer__m_paintThreed_1__pO (p_this: jl, p_p_graphics: jl): jl = let
+implement WeaponLayer__m_paintThreed_1__pO__xGraphics (p_this: jl, p_p_graphics: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
   val l_l_viewPosition = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -572,7 +572,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_paintThreedXYZ_4__hOIII(WeaponLayer__uget_animationInterface(p_this), !l_l_graphics, ji((jm_getX_0(!l_l_viewPosition) - jm_getHalfWidth_0(p_this))), ji((jm_getY_0(!l_l_viewPosition) - jm_getHalfHeight_0(p_this))), ji((jm_getZ_0(!l_l_viewPosition) - jm_getHalfDepth_0(p_this)))));
+    jr_discard(jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(WeaponLayer__uget_animationInterface(p_this), !l_l_graphics, ji((jm_getX_0(!l_l_viewPosition) - jm_getHalfWidth_0(p_this))), ji((jm_getY_0(!l_l_viewPosition) - jm_getHalfHeight_0(p_this))), ji((jm_getZ_0(!l_l_viewPosition) - jm_getHalfDepth_0(p_this)))));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -591,7 +591,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement WeaponLayer__m_setMovement_1__pO (p_this: jl, p_p_movement: jl): jl = let
+implement WeaponLayer__m_setMovement_1__pO__xMovement (p_this: jl, p_p_movement: jl): jl = let
   val l_l_movement = ref<jl>(0LL)
 in
   (
@@ -631,7 +631,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement WeaponLayer__m_setWeaponPropertiesP_1__pO (p_this: jl, p_p_weaponProperties: jl): jl = let
+implement WeaponLayer__m_setWeaponPropertiesP_1__pO__xWeaponProperties (p_this: jl, p_p_weaponProperties: jl): jl = let
   val l_l_weaponProperties = ref<jl>(0LL)
 in
   (
@@ -660,14 +660,14 @@ in
     )
   with ~JRet() => !jret
 end
-implement WeaponLayer__m_set_1__pO (p_this: jl, p_p_gl: jl): jl = let
+implement WeaponLayer__m_set_1__pO__xGL (p_this: jl, p_p_gl: jl): jl = let
   val l_l_gl = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_gl := p_p_gl;
-    jr_discard(jm_set_1__hO(WeaponLayer__uget_initAnimationInterface(p_this), !l_l_gl));
+    jr_discard(jm_set_1__hO__xGL(WeaponLayer__uget_initAnimationInterface(p_this), !l_l_gl));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

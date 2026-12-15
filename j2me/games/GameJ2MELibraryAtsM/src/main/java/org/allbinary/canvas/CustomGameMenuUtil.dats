@@ -82,7 +82,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    if jt(AppletUtil__s_isAppletLoader_1__hO(!l_l_canvas)) then
+    if jt(AppletUtil__s_isAppletLoader_1__hO__xMyCanvas(!l_l_canvas)) then
       ()
     else (if jt(J2MEUtil__s_isHTML_0()) then
       ()

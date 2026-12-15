@@ -110,7 +110,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement WaypointRunnableSelectedLogHelper__m_start_1__pO (p_this: jl, p_p_pathFindingLayerInterface: jl): jl = let
+implement WaypointRunnableSelectedLogHelper__m_start_1__pO__xPathFindingLayerInterface (p_this: jl, p_p_pathFindingLayerInterface: jl): jl = let
   val l_l_pathFindingLayerInterface = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -126,7 +126,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement WaypointRunnableSelectedLogHelper__m_end_1__pO (p_this: jl, p_p_pathFindingLayerInterface: jl): jl = let
+implement WaypointRunnableSelectedLogHelper__m_end_1__pO__xPathFindingLayerInterface (p_this: jl, p_p_pathFindingLayerInterface: jl): jl = let
   val l_l_pathFindingLayerInterface = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in

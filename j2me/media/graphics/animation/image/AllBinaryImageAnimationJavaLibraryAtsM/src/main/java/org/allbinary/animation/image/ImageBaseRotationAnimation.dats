@@ -97,7 +97,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ImageBaseRotationAnimation__m_setSequence_1__pA (p_this: jl, p_p_sequence: jl): jl = let
+implement ImageBaseRotationAnimation__m_setSequence_1__pA__xintA (p_this: jl, p_p_sequence: jl): jl = let
   val l_l_sequence = ref<jl>(0LL)
 in
   (
@@ -115,7 +115,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ImageBaseRotationAnimation__m_paintXY_3__pOII (p_this: jl, p_p_graphics: jl, p_p_x: jl, p_p_y: jl): jl = let
+implement ImageBaseRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int (p_this: jl, p_p_graphics: jl, p_p_x: jl, p_p_y: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
   val l_l_x = ref<jl>(0LL)
   val l_l_y = ref<jl>(0LL)

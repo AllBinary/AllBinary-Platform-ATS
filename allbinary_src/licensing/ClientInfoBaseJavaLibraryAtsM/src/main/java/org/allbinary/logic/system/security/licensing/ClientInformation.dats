@@ -272,7 +272,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    !l_l_hardwareInterface := jm_getInstance_1__hO(SystemHardwareFactory__s_getInstance_0(), !l_l_genericOperatingSystem);
+    !l_l_hardwareInterface := jm_getInstance_1__hO__xGenericOperatingSystem(SystemHardwareFactory__s_getInstance_0(), !l_l_genericOperatingSystem);
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -311,15 +311,15 @@ in
     )
   with ~JRet() => !jret
 end
-implement ClientInformation__m_isLargerOrDifferentServerList_1__pO (p_this: jl, p_p_list: jl): jl = let
+implement ClientInformation__m_isLargerOrDifferentServerList_1__pO__xBasicArrayList (p_this: jl, p_p_list: jl): jl = let
   val l_l_list = ref<jl>(0LL)
   val l_l_size = ref<jl>(0LL)
   val l_l_currentSize = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N89900 = ref<bool>(false)
+  val l_jfirst_N89949 = ref<bool>(false)
   val l_l_newServerName = ref<jl>(0LL)
   val l_l_index2 = ref<jl>(0LL)
-  val l_jfirst_N89982 = ref<bool>(false)
+  val l_jfirst_N90031 = ref<bool>(false)
   val l_l_nextOldServerName = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -342,14 +342,14 @@ in
       );
     (
       !l_l_index := !l_l_size;
-      !l_jfirst_N89900 := true;
+      !l_jfirst_N89949 := true;
       while (true)
         (
-          if not(!l_jfirst_N89900) then
+          if not(!l_jfirst_N89949) then
             (
               !l_l_index := ji((!l_l_index - 1LL))
             );
-          !l_jfirst_N89900 := false;
+          !l_jfirst_N89949 := false;
           if not(jt(jb((!l_l_index >= 0LL)))) then
             (
               $break
@@ -361,14 +361,14 @@ in
             );
           (
             !l_l_index2 := !l_l_currentSize;
-            !l_jfirst_N89982 := true;
+            !l_jfirst_N90031 := true;
             while (true)
               (
-                if not(!l_jfirst_N89982) then
+                if not(!l_jfirst_N90031) then
                   (
                     !l_l_index2 := ji((!l_l_index2 - 1LL))
                   );
-                !l_jfirst_N89982 := false;
+                !l_jfirst_N90031 := false;
                 if not(jt(jb((!l_l_index2 >= 0LL)))) then
                   (
                     $break
@@ -418,7 +418,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ClientInformation__m_setOperatingSystemInterface_1__pO (p_this: jl, p_p_operatingSystemInterface: jl): jl = let
+implement ClientInformation__m_setOperatingSystemInterface_1__pO__xGenericOperatingSystem (p_this: jl, p_p_operatingSystemInterface: jl): jl = let
   val l_l_operatingSystemInterface = ref<jl>(0LL)
 in
   (
@@ -436,7 +436,7 @@ in
     0LL
   )
 end
-implement ClientInformation__m_setLicenseServers_1__pO (p_this: jl, p_p_licenseServers: jl): jl = let
+implement ClientInformation__m_setLicenseServers_1__pO__xBasicArrayList (p_this: jl, p_p_licenseServers: jl): jl = let
   val l_l_licenseServers = ref<jl>(0LL)
 in
   (

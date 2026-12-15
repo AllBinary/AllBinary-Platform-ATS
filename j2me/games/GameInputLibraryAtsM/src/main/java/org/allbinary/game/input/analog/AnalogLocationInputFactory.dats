@@ -116,7 +116,7 @@ in
           (
             (!jret := 0LL; $raise JRet())
           );
-        jr_discard(jm_add_1__hO(AnalogLocationInputFactory__uget_list(p_this), !l_l_analogLocationInput));
+        jr_discard(jm_add_1__hO__xAnalogLocationInput(AnalogLocationInputFactory__uget_list(p_this), !l_l_analogLocationInput));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())

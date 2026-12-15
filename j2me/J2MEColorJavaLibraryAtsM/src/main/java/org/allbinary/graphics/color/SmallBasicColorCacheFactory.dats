@@ -121,7 +121,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement SmallBasicColorCacheFactory__m_add_1__pO (p_this: jl, p_p_basicDefaultColor: jl): jl = let
+implement SmallBasicColorCacheFactory__m_add_1__pO__xBasicColor (p_this: jl, p_p_basicDefaultColor: jl): jl = let
   val l_l_basicDefaultColor = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -185,7 +185,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_add_1__hO(p_this, !l_l_basicColor));
+    jr_discard(jm_add_1__hO__xBasicColor(p_this, !l_l_basicColor));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

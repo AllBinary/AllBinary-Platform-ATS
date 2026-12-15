@@ -181,7 +181,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement HumanRTSPlayerGameInput__m_setAllBinaryGameLayerManager_1__pO (p_this: jl, p_p_allBinaryGameLayerManager: jl): jl = let
+implement HumanRTSPlayerGameInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager (p_this: jl, p_p_allBinaryGameLayerManager: jl): jl = let
   val l_l_allBinaryGameLayerManager = ref<jl>(0LL)
   val l_l_geographicMapCompositeInterface = ref<jl>(0LL)
   val l_l_geographicMapInterface = ref<jl>(0LL)
@@ -205,7 +205,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement HumanRTSPlayerGameInput__m_processDraggingMotionInput_1__pO (p_this: jl, p_p_layerManager: jl): jl = let
+implement HumanRTSPlayerGameInput__m_processDraggingMotionInput_1__pO__xAllBinaryLayerManager (p_this: jl, p_p_layerManager: jl): jl = let
   val l_l_layerManager = ref<jl>(0LL)
   val l_l_motionGestureEvent = ref<jl>(0LL)
   val l_l_motionGestureInput = ref<jl>(0LL)
@@ -240,7 +240,7 @@ in
           (
             (!jret := 0LL; $raise JRet())
           );
-        if jt(jm_isInForm_1__hO(jm_getCurrentScrollSelectionForm_0(jm_getRtsPlayerLayerInterface_0(p_this)), !l_l_point)) then
+        if jt(jm_isInForm_1__hO__xGPoint(jm_getCurrentScrollSelectionForm_0(jm_getRtsPlayerLayerInterface_0(p_this)), !l_l_point)) then
           (
             jr_discard(HumanRTSPlayerGameInput__uset_isDragging(p_this, jm_processSticky_4__hOUOO(!l_l_rtsFormInput, jm_getSelectedRtsLayer_0(p_this), jm_getRtsPlayerLayerInterface_0(p_this), !l_l_layerManager, !l_l_point)));
             if (!jexc != 0LL) then
@@ -256,7 +256,7 @@ in
           (
             (!jret := 0LL; $raise JRet())
           );
-        if jt(jm_isInForm_1__hO(jm_getCurrentScrollSelectionForm_0(jm_getRtsPlayerLayerInterface_0(p_this)), !l_l_point_2)) then
+        if jt(jm_isInForm_1__hO__xGPoint(jm_getCurrentScrollSelectionForm_0(jm_getRtsPlayerLayerInterface_0(p_this)), !l_l_point_2)) then
           (
             jr_discard(jm_processAtPoint_4__hOUOO(!l_l_rtsFormInput, jm_getSelectedRtsLayer_0(p_this), jm_getRtsPlayerLayerInterface_0(p_this), !l_l_layerManager, !l_l_point_2));
             if (!jexc != 0LL) then
@@ -267,7 +267,7 @@ in
         else (if jt(jm_isStickyItemSelected_0(!l_l_rtsFormInput)) then
           (
             !l_l_previousRtsFormInput := !l_l_rtsFormInput;
-            jr_discard(jm_select_1__hO(p_this, !l_l_motionGestureEvent));
+            jr_discard(jm_select_1__hO__xMotionGestureEvent(p_this, !l_l_motionGestureEvent));
             if (!jexc != 0LL) then
               (
                 (!jret := 0LL; $raise JRet())
@@ -290,7 +290,7 @@ in
           )
         else
           (
-            jr_discard(jm_select_1__hO(p_this, !l_l_motionGestureEvent));
+            jr_discard(jm_select_1__hO__xMotionGestureEvent(p_this, !l_l_motionGestureEvent));
             if (!jexc != 0LL) then
               (
                 (!jret := 0LL; $raise JRet())
@@ -327,7 +327,7 @@ implement HumanRTSPlayerGameInput__m_makeSelection_0 (p_this: jl): jl = let
   val l_l_stringBuffer = ref<jl>(0LL)
   val l_l_rtsLayer = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N100889 = ref<bool>(false)
+  val l_jfirst_N101017 = ref<bool>(false)
   val l_l_viewPosition = ref<jl>(0LL)
   val l_l_gameLayer = ref<jl>(0LL)
   val l_l_lastRTSLayer = ref<jl>(0LL)
@@ -431,14 +431,14 @@ in
     !l_l_rtsLayer := 0LL;
     (
       !l_l_index := ji((jm_size_0(!l_l_rtsLayerList) - 1LL));
-      !l_jfirst_N100889 := true;
+      !l_jfirst_N101017 := true;
       while (true)
         (
-          if not(!l_jfirst_N100889) then
+          if not(!l_jfirst_N101017) then
             (
               !l_l_index := ji((!l_l_index - 1LL))
             );
-          !l_jfirst_N100889 := false;
+          !l_jfirst_N101017 := false;
           if not(jt(jb((!l_l_index >= 0LL)))) then
             (
               $break
@@ -510,7 +510,7 @@ in
                 (
                   $break
                 );
-              jr_discard(jm_addSelectedRTSLayer_1__hO(jm_getSelectedBuildingPlayerGameInput_0(p_this), !l_l_rtsLayer));
+              jr_discard(jm_addSelectedRTSLayer_1__hO__xRTSLayer(jm_getSelectedBuildingPlayerGameInput_0(p_this), !l_l_rtsLayer));
               if (!jexc != 0LL) then
                 (
                   $break
@@ -537,7 +537,7 @@ in
               (
                 (!jret := 0LL; $raise JRet())
               );
-            jr_discard(jm_setSelectedRtsLayer_1__hO(p_this, !l_l_lastRTSLayer));
+            jr_discard(jm_setSelectedRtsLayer_1__hO__xRTSLayer(p_this, !l_l_lastRTSLayer));
             if (!jexc != 0LL) then
               (
                 (!jret := 0LL; $raise JRet())
@@ -553,10 +553,10 @@ in
     )
   with ~JRet() => !jret
 end
-implement HumanRTSPlayerGameInput__m_processSelectionBoxMotionInput_1__pO (p_this: jl, p_p_layerManager: jl): jl = let
+implement HumanRTSPlayerGameInput__m_processSelectionBoxMotionInput_1__pO__xAllBinaryLayerManager (p_this: jl, p_p_layerManager: jl): jl = let
   val l_l_layerManager = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N102105 = ref<bool>(false)
+  val l_jfirst_N102233 = ref<bool>(false)
   val l_l_motionGestureEvent = ref<jl>(0LL)
   val l_l_motionGestureInput = ref<jl>(0LL)
   val l_l_point = ref<jl>(0LL)
@@ -567,14 +567,14 @@ in
     !l_l_layerManager := p_p_layerManager;
     (
       !l_l_index := ji((jm_size_0(jm_getMotionGestureInputList_0(p_this)) - 1LL));
-      !l_jfirst_N102105 := true;
+      !l_jfirst_N102233 := true;
       while (true)
         (
-          if not(!l_jfirst_N102105) then
+          if not(!l_jfirst_N102233) then
             (
               !l_l_index := ji((!l_l_index - 1LL))
             );
-          !l_jfirst_N102105 := false;
+          !l_jfirst_N102233 := false;
           if not(jt(jb((!l_l_index >= 0LL)))) then
             (
               $break
@@ -632,7 +632,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement HumanRTSPlayerGameInput__m_processMotionInput_1__pO (p_this: jl, p_p_layerManager: jl): jl = let
+implement HumanRTSPlayerGameInput__m_processMotionInput_1__pO__xAllBinaryLayerManager (p_this: jl, p_p_layerManager: jl): jl = let
   val l_l_layerManager = ref<jl>(0LL)
   val l_l_endDrag = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -642,14 +642,14 @@ in
     !l_l_layerManager := p_p_layerManager;
     if jt(jb((jm_size_0(jm_getMotionGestureInputList_0(p_this)) > 0LL))) then
       (
-        !l_l_endDrag := jm_processDraggingMotionInput_1__hO(p_this, !l_l_layerManager);
+        !l_l_endDrag := jm_processDraggingMotionInput_1__hO__xAllBinaryLayerManager(p_this, !l_l_layerManager);
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
           );
         if jt(jnot(HumanRTSPlayerGameInput__uget_isDragging(p_this))) then
           (
-            jr_discard(jm_processSelectionBoxMotionInput_1__hO(p_this, !l_l_layerManager));
+            jr_discard(jm_processSelectionBoxMotionInput_1__hO__xAllBinaryLayerManager(p_this, !l_l_layerManager));
             if (!jexc != 0LL) then
               (
                 (!jret := 0LL; $raise JRet())
@@ -669,7 +669,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement HumanRTSPlayerGameInput__m_setSelectedRtsFormInput_1__pO (p_this: jl, p_p_selectedRtsFormInput: jl): jl = let
+implement HumanRTSPlayerGameInput__m_setSelectedRtsFormInput_1__pO__xRTSFormInput (p_this: jl, p_p_selectedRtsFormInput: jl): jl = let
   val l_l_selectedRtsFormInput = ref<jl>(0LL)
   val l_l_logUtil = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -682,12 +682,12 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_putF_3__hSOS(HumanRTSPlayerGameInput__uget_logUtil(p_this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START(CommonLabels__s_getInstance_0())), jm_toString_1__hO(StringUtil__s_getInstance_0(), !l_l_selectedRtsFormInput))), p_this, jr_str("setSelectedRtsFormInput")));
+    jr_discard(jm_putF_3__hSOS(HumanRTSPlayerGameInput__uget_logUtil(p_this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START(CommonLabels__s_getInstance_0())), jm_toString_1__hO__xRTSFormInput(StringUtil__s_getInstance_0(), !l_l_selectedRtsFormInput))), p_this, jr_str("setSelectedRtsFormInput")));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(RTSPlayerGameInput__m_setSelectedRtsFormInput_1__hO(p_this, !l_l_selectedRtsFormInput));
+    jr_discard(RTSPlayerGameInput__m_setSelectedRtsFormInput_1__hO__xRTSFormInput(p_this, !l_l_selectedRtsFormInput));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -701,7 +701,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement HumanRTSPlayerGameInput__m_updateFormForLayer_1__pO (p_this: jl, p_p_rtsLayer: jl): jl = let
+implement HumanRTSPlayerGameInput__m_updateFormForLayer_1__pO__xRTSLayer (p_this: jl, p_p_rtsLayer: jl): jl = let
   val l_l_rtsLayer = ref<jl>(0LL)
   val l_l_scrollSelectionForm = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -726,7 +726,7 @@ in
           (
             (!jret := 0LL; $raise JRet())
           );
-        jr_discard(jm_setSelectedRtsLayer_1__hO(p_this, !l_l_rtsLayer));
+        jr_discard(jm_setSelectedRtsLayer_1__hO__xRTSLayer(p_this, !l_l_rtsLayer));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
@@ -754,7 +754,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement HumanRTSPlayerGameInput__m_updateForm_2__pOO (p_this: jl, p_p_scrollSelectionForm: jl, p_p_rtfFormInput: jl): jl = let
+implement HumanRTSPlayerGameInput__m_updateForm_2__pOO__xScrollSelectionForm_RTSFormInput (p_this: jl, p_p_scrollSelectionForm: jl, p_p_rtfFormInput: jl): jl = let
   val l_l_scrollSelectionForm = ref<jl>(0LL)
   val l_l_rtfFormInput = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -763,12 +763,12 @@ in
     (
     !l_l_scrollSelectionForm := p_p_scrollSelectionForm;
     !l_l_rtfFormInput := p_p_rtfFormInput;
-    jr_discard(jm_setCurrentScrollSelectionForm_1__hO(jm_getRtsPlayerLayerInterface_0(p_this), !l_l_scrollSelectionForm));
+    jr_discard(jm_setCurrentScrollSelectionForm_1__hO__xScrollSelectionForm(jm_getRtsPlayerLayerInterface_0(p_this), !l_l_scrollSelectionForm));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_setSelectedRtsFormInput_1__hO(p_this, !l_l_rtfFormInput));
+    jr_discard(jm_setSelectedRtsFormInput_1__hO__xRTSFormInput(p_this, !l_l_rtfFormInput));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -777,7 +777,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement HumanRTSPlayerGameInput__m_setSelectedRTSLayer_2__pOO (p_this: jl, p_p_rtSLayer: jl, p_p_geographicMapCellPosition: jl): jl = let
+implement HumanRTSPlayerGameInput__m_setSelectedRTSLayer_2__pOO__xCollidableDestroyableDamageableLayer_GeographicMapCellPosition (p_this: jl, p_p_rtSLayer: jl, p_p_geographicMapCellPosition: jl): jl = let
   val l_l_rtSLayer = ref<jl>(0LL)
   val l_l_geographicMapCellPosition = ref<jl>(0LL)
   val l_l_gameCanvas = ref<jl>(0LL)
@@ -822,7 +822,7 @@ in
           (
             (!jret := 0LL; $raise JRet())
           );
-        jr_discard(jm_updateFormForLayer_1__hO(p_this, !l_l_rtsLayer));
+        jr_discard(jm_updateFormForLayer_1__hO__xRTSLayer(p_this, !l_l_rtsLayer));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
@@ -831,7 +831,7 @@ in
           (
             if jt(jm_isSelfUpgradeable_0(!l_l_rtsLayer)) then
               (
-                jr_discard(jm_updateCurrentTouchInputFactory_1__hO(!l_l_gameCanvas, RTSTouchButtonsBuilder__new_0()));
+                jr_discard(jm_updateCurrentTouchInputFactory_1__hO__xRTSTouchButtonsBuilder(!l_l_gameCanvas, RTSTouchButtonsBuilder__new_0()));
                 if (!jexc != 0LL) then
                   (
                     (!jret := 0LL; $raise JRet())
@@ -839,7 +839,7 @@ in
               )
             else
               (
-                jr_discard(jm_updateCurrentTouchInputFactory_1__hO(!l_l_gameCanvas, NoBuildingSelectedTouchButtonsBuilder__new_0()));
+                jr_discard(jm_updateCurrentTouchInputFactory_1__hO__xNoBuildingSelectedTouchButtonsBuilder(!l_l_gameCanvas, NoBuildingSelectedTouchButtonsBuilder__new_0()));
                 if (!jexc != 0LL) then
                   (
                     (!jret := 0LL; $raise JRet())
@@ -861,7 +861,7 @@ in
                     (!jret := 0LL; $raise JRet())
                   )
               );
-            jr_discard(jm_updateCurrentTouchInputFactory_1__hO(!l_l_gameCanvas, !l_l_endLevelTouchButtonsBuilder));
+            jr_discard(jm_updateCurrentTouchInputFactory_1__hO__xEndLevelTouchButtonsBuilder(!l_l_gameCanvas, !l_l_endLevelTouchButtonsBuilder));
             if (!jexc != 0LL) then
               (
                 (!jret := 0LL; $raise JRet())
@@ -892,7 +892,7 @@ in
           );
         if jt(jb((jm_getGameState_0(!l_l_gameCanvas) = jgetf_PLAYING_GAME_STATE(HumanRTSPlayerGameInput__uget_gameStateFactory(p_this))))) then
           (
-            jr_discard(jm_updateCurrentTouchInputFactory_1__hO(!l_l_gameCanvas, NoBuildingSelectedTouchButtonsBuilder__new_0()));
+            jr_discard(jm_updateCurrentTouchInputFactory_1__hO__xNoBuildingSelectedTouchButtonsBuilder(!l_l_gameCanvas, NoBuildingSelectedTouchButtonsBuilder__new_0()));
             if (!jexc != 0LL) then
               (
                 (!jret := 0LL; $raise JRet())
@@ -913,19 +913,19 @@ in
                     (!jret := 0LL; $raise JRet())
                   )
               );
-            jr_discard(jm_updateCurrentTouchInputFactory_1__hO(!l_l_gameCanvas, !l_l_endLevelNoBuildingSelectedTouchButtonsBuilder));
+            jr_discard(jm_updateCurrentTouchInputFactory_1__hO__xEndLevelNoBuildingSelectedTouchButtonsBuilder(!l_l_gameCanvas, !l_l_endLevelNoBuildingSelectedTouchButtonsBuilder));
             if (!jexc != 0LL) then
               (
                 (!jret := 0LL; $raise JRet())
               )
           )
       );
-    jr_discard(jm_setSelectedGeographicCellPosition_1__hO(jm_getSelectedRtsFormInput_0(p_this), !l_l_geographicMapCellPosition));
+    jr_discard(jm_setSelectedGeographicCellPosition_1__hO__xGeographicMapCellPosition(jm_getSelectedRtsFormInput_0(p_this), !l_l_geographicMapCellPosition));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_setSelectedRTSLayer_1__hO(jm_getSelectedBuildingPlayerGameInput_0(p_this), !l_l_rtSLayer));
+    jr_discard(jm_setSelectedRTSLayer_1__hO__xCollidableDestroyableDamageableLayer(jm_getSelectedBuildingPlayerGameInput_0(p_this), !l_l_rtSLayer));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -970,7 +970,7 @@ in
           (
             (!jret := 0LL; $raise JRet())
           );
-        jr_discard(jm_update_1__hO(HumanRTSPlayerGameInput__uget_multiSelectPaintable(p_this), !l_l_list));
+        jr_discard(jm_update_1__hO__xBasicArrayList(HumanRTSPlayerGameInput__uget_multiSelectPaintable(p_this), !l_l_list));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
@@ -1006,7 +1006,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement HumanRTSPlayerGameInput__m_paint_1__pO (p_this: jl, p_p_graphics: jl): jl = let
+implement HumanRTSPlayerGameInput__m_paint_1__pO__xGraphics (p_this: jl, p_p_graphics: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
   val l_l_rectX1 = ref<jl>(0LL)
   val l_l_rectY1 = ref<jl>(0LL)
@@ -1017,7 +1017,7 @@ in
   try
     (
     !l_l_graphics := p_p_graphics;
-    jr_discard(RTSPlayerGameInput__m_paint_1__hO(p_this, !l_l_graphics));
+    jr_discard(RTSPlayerGameInput__m_paint_1__hO__xGraphics(p_this, !l_l_graphics));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -1077,14 +1077,14 @@ in
     )
   with ~JRet() => !jret
 end
-implement HumanRTSPlayerGameInput__m_onMotionGestureEvent_1__pO (p_this: jl, p_p_motionGestureEvent: jl): jl = let
+implement HumanRTSPlayerGameInput__m_onMotionGestureEvent_1__pO__xMotionGestureEvent (p_this: jl, p_p_motionGestureEvent: jl): jl = let
   val l_l_motionGestureEvent = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_motionGestureEvent := p_p_motionGestureEvent;
-    jr_discard(jm_add_1__hO(jm_getMotionGestureInputList_0(p_this), !l_l_motionGestureEvent));
+    jr_discard(jm_add_1__hO__xMotionGestureEvent(jm_getMotionGestureInputList_0(p_this), !l_l_motionGestureEvent));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -1093,7 +1093,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement HumanRTSPlayerGameInput__m_onScrolledMotionGestureEvent_1__pO (p_this: jl, p_p_motionGestureEvent: jl): jl = let
+implement HumanRTSPlayerGameInput__m_onScrolledMotionGestureEvent_1__pO__xMotionGestureEvent (p_this: jl, p_p_motionGestureEvent: jl): jl = let
   val l_l_motionGestureEvent = ref<jl>(0LL)
 in
   (
@@ -1111,7 +1111,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement HumanRTSPlayerGameInput__m_setSelectedRtsLayer_1__pO (p_this: jl, p_p_selectedRtsLayer: jl): jl = let
+implement HumanRTSPlayerGameInput__m_setSelectedRtsLayer_1__pO__xCollidableDestroyableDamageableLayer (p_this: jl, p_p_selectedRtsLayer: jl): jl = let
   val l_l_selectedRtsLayer = ref<jl>(0LL)
 in
   (

@@ -141,7 +141,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement NullRaceTrackGeographicMap__m_getCellPositionsAt_3__pOAA (p_this: jl, p_p_layer: jl, p_p_currentCellPositionArray: jl, p_p_cellPositionArray: jl): jl = let
+implement NullRaceTrackGeographicMap__m_getCellPositionsAt_3__pOAA__xLayer_GeographicMapCellPositionAA_GeographicMapCellPositionAA (p_this: jl, p_p_layer: jl, p_p_currentCellPositionArray: jl, p_p_cellPositionArray: jl): jl = let
   val l_l_layer = ref<jl>(0LL)
   val l_l_currentCellPositionArray = ref<jl>(0LL)
   val l_l_cellPositionArray = ref<jl>(0LL)
@@ -231,7 +231,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement NullRaceTrackGeographicMap__m_getCellTypeAt_1__pO (p_this: jl, p_p_geographicMapCellPosition: jl): jl = let
+implement NullRaceTrackGeographicMap__m_getCellTypeAt_1__pO__xGeographicMapCellPosition (p_this: jl, p_p_geographicMapCellPosition: jl): jl = let
   val l_l_geographicMapCellPosition = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -317,7 +317,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement NullRaceTrackGeographicMap__m_setRaceTrackInfo_1__pO (p_this: jl, p_p_aRaceTrackInfo: jl): jl = let
+implement NullRaceTrackGeographicMap__m_setRaceTrackInfo_1__pO__xRaceTrackInfo (p_this: jl, p_p_aRaceTrackInfo: jl): jl = let
   val l_l_aRaceTrackInfo = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -347,7 +347,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement NullRaceTrackGeographicMap__m_setRaceTrackData_1__pO (p_this: jl, p_p_raceTrackData: jl): jl = let
+implement NullRaceTrackGeographicMap__m_setRaceTrackData_1__pO__xRaceTrackData (p_this: jl, p_p_raceTrackData: jl): jl = let
   val l_l_raceTrackData = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in

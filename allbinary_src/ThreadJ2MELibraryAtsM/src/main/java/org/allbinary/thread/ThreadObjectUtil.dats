@@ -91,7 +91,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ThreadObjectUtil__m_notifyObject_1__pO (p_this: jl, p_p_anyType: jl): jl = let
+implement ThreadObjectUtil__m_notifyObject_1__pO__xAny (p_this: jl, p_p_anyType: jl): jl = let
   val l_l_anyType = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -107,7 +107,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ThreadObjectUtil__m_waitObject_1__pO (p_this: jl, p_p_anyType: jl): jl = let
+implement ThreadObjectUtil__m_waitObject_1__pO__xAny (p_this: jl, p_p_anyType: jl): jl = let
   val l_l_anyType = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -123,7 +123,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ThreadObjectUtil__m_waitObjectFor_2__pOL (p_this: jl, p_p_anyType: jl, p_p_delay: jl): jl = let
+implement ThreadObjectUtil__m_waitObjectFor_2__pOL__xAny_long (p_this: jl, p_p_anyType: jl, p_p_delay: jl): jl = let
   val l_l_anyType = ref<jl>(0LL)
   val l_l_delay = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -132,7 +132,7 @@ in
     (
     !l_l_anyType := p_p_anyType;
     !l_l_delay := p_p_delay;
-    jr_discard(jm_waitFor_2__hOL(TsUtil__s_getInstance_0(), !l_l_anyType, !l_l_delay));
+    jr_discard(jm_waitFor_2__hOL__xAny_long(TsUtil__s_getInstance_0(), !l_l_anyType, !l_l_delay));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -141,7 +141,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ThreadObjectUtil__m_processThread_1__pO (p_this: jl, p_p_runnable: jl): jl = let
+implement ThreadObjectUtil__m_processThread_1__pO__xRunnable (p_this: jl, p_p_runnable: jl): jl = let
   val l_l_runnable = ref<jl>(0LL)
   val l_l_thread = ref<jl>(0LL)
   val jret = ref<jl>(0LL)

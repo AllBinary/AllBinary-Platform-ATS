@@ -180,7 +180,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement IndexedAnimation__m_setSequence_1__pA (p_this: jl, p_p_sequence: jl): jl = let
+implement IndexedAnimation__m_setSequence_1__pA__xintA (p_this: jl, p_p_sequence: jl): jl = let
   val l_l_sequence = ref<jl>(0LL)
 in
   (
@@ -198,7 +198,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement IndexedAnimation__m_setState_1__pO (p_this: jl, p_p_indexedAnimation: jl): jl = let
+implement IndexedAnimation__m_setState_1__pO__xIndexedAnimation (p_this: jl, p_p_indexedAnimation: jl): jl = let
   val l_l_indexedAnimation = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in

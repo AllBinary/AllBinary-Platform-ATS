@@ -74,12 +74,12 @@ in
       );
     while (true)
       (
-        !l_l_audioInputStream := AudioSystem__s_getAudioInputStream_1__hO(!l_l_inputStream);
+        !l_l_audioInputStream := AudioSystem__s_getAudioInputStream_1__hO__xInputStream(!l_l_inputStream);
         if (!jexc != 0LL) then
           (
             $break
           );
-        !l_l_clip := jm_create_1__hO(p_this, !l_l_audioInputStream);
+        !l_l_clip := jm_create_1__hO__xAudioInputStream(p_this, !l_l_audioInputStream);
         if (!jexc != 0LL) then
           (
             $break
@@ -141,7 +141,7 @@ implement PCClipWavPlayer__m_close_0 (p_this: jl): jl = let
 in
   try
     (
-    jr_discard(jm_runTask_1__hO(MusicThreadPool__s_getInstance_0(), PCClipWavPlayer_1__new_1(p_this)));
+    jr_discard(jm_runTask_1__hO__xARunnable(MusicThreadPool__s_getInstance_0(), PCClipWavPlayer_1__new_1(p_this)));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -189,7 +189,7 @@ implement PCClipWavPlayer__m_start_0 (p_this: jl): jl = let
 in
   try
     (
-    jr_discard(jm_runTask_1__hO(MusicThreadPool__s_getInstance_0(), PCClipWavPlayer_2__new_1(p_this)));
+    jr_discard(jm_runTask_1__hO__xARunnable(MusicThreadPool__s_getInstance_0(), PCClipWavPlayer_2__new_1(p_this)));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -227,7 +227,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement PCClipWavPlayer__m_create_1__pO (p_this: jl, p_p_audioInputStream: jl): jl = let
+implement PCClipWavPlayer__m_create_1__pO__xAudioInputStream (p_this: jl, p_p_audioInputStream: jl): jl = let
   val l_l_audioInputStream = ref<jl>(0LL)
   val l_l_clip = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -245,7 +245,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_open_1__hO(!l_l_clip, !l_l_audioInputStream));
+    jr_discard(jm_open_1__hO__xAudioInputStream(!l_l_clip, !l_l_audioInputStream));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -260,7 +260,7 @@ implement PCClipWavPlayer__m_stop_0 (p_this: jl): jl = let
 in
   try
     (
-    jr_discard(jm_runTask_1__hO(MusicThreadPool__s_getInstance_0(), PCClipWavPlayer_3__new_1(p_this)));
+    jr_discard(jm_runTask_1__hO__xARunnable(MusicThreadPool__s_getInstance_0(), PCClipWavPlayer_3__new_1(p_this)));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -384,11 +384,11 @@ in
     )
   with ~JRet() => !jret
 end
-implement PCClipWavPlayer__m_update_1__pO (p_this: jl, p_p_event: jl): jl = let
+implement PCClipWavPlayer__m_update_1__pO__xLineEvent (p_this: jl, p_p_event: jl): jl = let
   val l_l_event = ref<jl>(0LL)
   val l_l_size = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N85687 = ref<bool>(false)
+  val l_jfirst_N85747 = ref<bool>(false)
   val l_l_listener = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -404,14 +404,14 @@ in
           );
         (
           !l_l_index := 0LL;
-          !l_jfirst_N85687 := true;
+          !l_jfirst_N85747 := true;
           while (true)
             (
-              if not(!l_jfirst_N85687) then
+              if not(!l_jfirst_N85747) then
                 (
                   !l_l_index := ji((!l_l_index + 1LL))
                 );
-              !l_jfirst_N85687 := false;
+              !l_jfirst_N85747 := false;
               if not(jt(jb((!l_l_index < !l_l_size)))) then
                 (
                   $break

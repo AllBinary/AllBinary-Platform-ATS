@@ -242,7 +242,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ImageArrayBaseRotationAnimation__m_setSequence_1__pA (p_this: jl, p_p_sequence: jl): jl = let
+implement ImageArrayBaseRotationAnimation__m_setSequence_1__pA__xintA (p_this: jl, p_p_sequence: jl): jl = let
   val l_l_sequence = ref<jl>(0LL)
 in
   (
@@ -260,7 +260,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ImageArrayBaseRotationAnimation__m_setImageArray_1__pA (p_this: jl, p_p_imageArray: jl): jl = let
+implement ImageArrayBaseRotationAnimation__m_setImageArray_1__pA__xImageA (p_this: jl, p_p_imageArray: jl): jl = let
   val l_l_imageArray = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -278,7 +278,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ImageArrayBaseRotationAnimation__m_paintXY_3__pOII (p_this: jl, p_p_graphics: jl, p_p_x: jl, p_p_y: jl): jl = let
+implement ImageArrayBaseRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int (p_this: jl, p_p_graphics: jl, p_p_x: jl, p_p_y: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
   val l_l_x = ref<jl>(0LL)
   val l_l_y = ref<jl>(0LL)
@@ -302,10 +302,10 @@ implement ImageArrayBaseRotationAnimation__m_close_0 (p_this: jl): jl = let
   val l_l_disposalUtil = ref<jl>(0LL)
   val l_l_size2 = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N75155 = ref<bool>(false)
+  val l_jfirst_N75182 = ref<bool>(false)
   val l_l_size = ref<jl>(0LL)
   val l_l_index_2 = ref<jl>(0LL)
-  val l_jfirst_N75324 = ref<bool>(false)
+  val l_jfirst_N75351 = ref<bool>(false)
   val jret = ref<jl>(0LL)
 in
   try
@@ -318,14 +318,14 @@ in
     !l_l_size2 := jr_alen(ImageArrayBaseRotationAnimation__uget_imageArray(p_this));
     (
       !l_l_index := 0LL;
-      !l_jfirst_N75155 := true;
+      !l_jfirst_N75182 := true;
       while (true)
         (
-          if not(!l_jfirst_N75155) then
+          if not(!l_jfirst_N75182) then
             (
               !l_l_index := ji((!l_l_index + 1LL))
             );
-          !l_jfirst_N75155 := false;
+          !l_jfirst_N75182 := false;
           if not(jt(jb((!l_l_index < !l_l_size2)))) then
             (
               $break
@@ -344,14 +344,14 @@ in
     !l_l_size := jr_alen(ImageArrayBaseRotationAnimation__uget_originalImageArray(p_this));
     (
       !l_l_index_2 := 0LL;
-      !l_jfirst_N75324 := true;
+      !l_jfirst_N75351 := true;
       while (true)
         (
-          if not(!l_jfirst_N75324) then
+          if not(!l_jfirst_N75351) then
             (
               !l_l_index_2 := ji((!l_l_index_2 + 1LL))
             );
-          !l_jfirst_N75324 := false;
+          !l_jfirst_N75351 := false;
           if not(jt(jb((!l_l_index_2 < !l_l_size)))) then
             (
               $break
@@ -380,10 +380,10 @@ implement ImageArrayBaseRotationAnimation__m_finalize_0 (p_this: jl): jl = let
   val l_l_disposalUtil = ref<jl>(0LL)
   val l_l_size2 = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N75613 = ref<bool>(false)
+  val l_jfirst_N75640 = ref<bool>(false)
   val l_l_size = ref<jl>(0LL)
   val l_l_index_2 = ref<jl>(0LL)
-  val l_jfirst_N75782 = ref<bool>(false)
+  val l_jfirst_N75809 = ref<bool>(false)
   val jret = ref<jl>(0LL)
 in
   try
@@ -396,14 +396,14 @@ in
     !l_l_size2 := jr_alen(ImageArrayBaseRotationAnimation__uget_imageArray(p_this));
     (
       !l_l_index := 0LL;
-      !l_jfirst_N75613 := true;
+      !l_jfirst_N75640 := true;
       while (true)
         (
-          if not(!l_jfirst_N75613) then
+          if not(!l_jfirst_N75640) then
             (
               !l_l_index := ji((!l_l_index + 1LL))
             );
-          !l_jfirst_N75613 := false;
+          !l_jfirst_N75640 := false;
           if not(jt(jb((!l_l_index < !l_l_size2)))) then
             (
               $break
@@ -422,14 +422,14 @@ in
     !l_l_size := jr_alen(ImageArrayBaseRotationAnimation__uget_originalImageArray(p_this));
     (
       !l_l_index_2 := 0LL;
-      !l_jfirst_N75782 := true;
+      !l_jfirst_N75809 := true;
       while (true)
         (
-          if not(!l_jfirst_N75782) then
+          if not(!l_jfirst_N75809) then
             (
               !l_l_index_2 := ji((!l_l_index_2 + 1LL))
             );
-          !l_jfirst_N75782 := false;
+          !l_jfirst_N75809 := false;
           if not(jt(jb((!l_l_index_2 < !l_l_size)))) then
             (
               $break

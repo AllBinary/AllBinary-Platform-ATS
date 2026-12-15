@@ -96,7 +96,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement TiledLayerUtil__m_keepOnBorderdMapX_4__pOIII (p_this: jl, p_p_terrainTiledLayer: jl, p_p_x: jl, p_p_width: jl, p_p_mapBorderBufferWidth: jl): jl = let
+implement TiledLayerUtil__m_keepOnBorderdMapX_4__pOIII__xAllBinaryTiledLayer_int_int_int (p_this: jl, p_p_terrainTiledLayer: jl, p_p_x: jl, p_p_width: jl, p_p_mapBorderBufferWidth: jl): jl = let
   val l_l_terrainTiledLayer = ref<jl>(0LL)
   val l_l_x = ref<jl>(0LL)
   val l_l_width = ref<jl>(0LL)
@@ -130,7 +130,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement TiledLayerUtil__m_keepOnBorderdMapY_4__pOIII (p_this: jl, p_p_terrainTiledLayer: jl, p_p_y: jl, p_p_height: jl, p_p_mapBorderBufferHeight: jl): jl = let
+implement TiledLayerUtil__m_keepOnBorderdMapY_4__pOIII__xAllBinaryTiledLayer_int_int_int (p_this: jl, p_p_terrainTiledLayer: jl, p_p_y: jl, p_p_height: jl, p_p_mapBorderBufferHeight: jl): jl = let
   val l_l_terrainTiledLayer = ref<jl>(0LL)
   val l_l_y = ref<jl>(0LL)
   val l_l_height = ref<jl>(0LL)
@@ -164,7 +164,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement TiledLayerUtil__m_keepOnMapX_3__pOII (p_this: jl, p_p_terrainTiledLayer: jl, p_p_x: jl, p_p_width: jl): jl = let
+implement TiledLayerUtil__m_keepOnMapX_3__pOII__xAllBinaryTiledLayer_int_int (p_this: jl, p_p_terrainTiledLayer: jl, p_p_x: jl, p_p_width: jl): jl = let
   val l_l_terrainTiledLayer = ref<jl>(0LL)
   val l_l_x = ref<jl>(0LL)
   val l_l_width = ref<jl>(0LL)
@@ -196,7 +196,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement TiledLayerUtil__m_keepOnMapY_3__pOII (p_this: jl, p_p_terrainTiledLayer: jl, p_p_y: jl, p_p_height: jl): jl = let
+implement TiledLayerUtil__m_keepOnMapY_3__pOII__xAllBinaryTiledLayer_int_int (p_this: jl, p_p_terrainTiledLayer: jl, p_p_y: jl, p_p_height: jl): jl = let
   val l_l_terrainTiledLayer = ref<jl>(0LL)
   val l_l_y = ref<jl>(0LL)
   val l_l_height = ref<jl>(0LL)

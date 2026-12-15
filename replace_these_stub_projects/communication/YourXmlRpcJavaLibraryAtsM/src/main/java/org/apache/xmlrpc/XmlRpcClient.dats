@@ -83,7 +83,7 @@ in
     0LL
   )
 end
-implement XmlRpcClient__m_execute_2__pSO (p_this: jl, p_p_method: jl, p_p_params: jl): jl = let
+implement XmlRpcClient__m_execute_2__pSO__xString_BasicArrayList (p_this: jl, p_p_method: jl, p_p_params: jl): jl = let
   val l_l_method = ref<jl>(0LL)
   val l_l_params = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -97,7 +97,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement XmlRpcClient__m_executeWithCrypt_3__pSOO (p_this: jl, p_p_method: jl, p_p_params: jl, p_p_cryptInterface: jl): jl = let
+implement XmlRpcClient__m_executeWithCrypt_3__pSOO__xString_BasicArrayList_CryptInterface (p_this: jl, p_p_method: jl, p_p_params: jl, p_p_cryptInterface: jl): jl = let
   val l_l_method = ref<jl>(0LL)
   val l_l_params = ref<jl>(0LL)
   val l_l_cryptInterface = ref<jl>(0LL)

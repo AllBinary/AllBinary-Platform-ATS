@@ -95,7 +95,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement NullPlayerGameInputComposite__m_processInput_1__pO (p_this: jl, p_p_layerManager: jl): jl = let
+implement NullPlayerGameInputComposite__m_processInput_1__pO__xAllBinaryLayerManager (p_this: jl, p_p_layerManager: jl): jl = let
   val l_l_layerManager = ref<jl>(0LL)
 in
   (

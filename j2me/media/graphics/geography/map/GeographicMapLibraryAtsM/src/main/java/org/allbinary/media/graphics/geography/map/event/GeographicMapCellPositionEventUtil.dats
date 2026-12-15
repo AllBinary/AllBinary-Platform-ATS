@@ -85,7 +85,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement GeographicMapCellPositionEventUtil__m_update_1__pO (p_this: jl, p_p_geographicMapCellPositionTracking: jl): jl = let
+implement GeographicMapCellPositionEventUtil__m_update_1__pO__xGeographicMapCellPositionTracking (p_this: jl, p_p_geographicMapCellPositionTracking: jl): jl = let
   val l_l_geographicMapCellPositionTracking = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -106,7 +106,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement GeographicMapCellPositionEventUtil__m_remove_1__pO (p_this: jl, p_p_geographicMapCellPositionTracking: jl): jl = let
+implement GeographicMapCellPositionEventUtil__m_remove_1__pO__xGeographicMapCellPositionTracking (p_this: jl, p_p_geographicMapCellPositionTracking: jl): jl = let
   val l_l_geographicMapCellPositionTracking = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in

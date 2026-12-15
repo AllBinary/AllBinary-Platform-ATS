@@ -106,7 +106,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement HardwareFactory__m_getInstance_1__pO (p_this: jl, p_p_os: jl): jl = let
+implement HardwareFactory__m_getInstance_1__pO__xOperatingSystemInterface (p_this: jl, p_p_os: jl): jl = let
   val l_l_os = ref<jl>(0LL)
   val l_l_e = ref<jl>(0LL)
   val jret = ref<jl>(0LL)

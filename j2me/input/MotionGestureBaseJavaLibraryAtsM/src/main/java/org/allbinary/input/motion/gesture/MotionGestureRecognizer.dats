@@ -163,7 +163,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement MotionGestureRecognizer__m_processPressedMotionEvent_3__pOII (p_this: jl, p_p_current: jl, p_p_deviceId: jl, p_p_button: jl): jl = let
+implement MotionGestureRecognizer__m_processPressedMotionEvent_3__pOII__xGPoint_int_int (p_this: jl, p_p_current: jl, p_p_deviceId: jl, p_p_button: jl): jl = let
   val l_l_current = ref<jl>(0LL)
   val l_l_deviceId = ref<jl>(0LL)
   val l_l_button = ref<jl>(0LL)
@@ -187,12 +187,12 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_setCurrentPoint_1__hO(!l_l_event, !l_l_current));
+    jr_discard(jm_setCurrentPoint_1__hO__xGPoint(!l_l_event, !l_l_current));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_fireEvent_1__hO(MotionGestureRecognizer__uget_motionGesturesHandler(p_this), !l_l_event));
+    jr_discard(jm_fireEvent_1__hO__xMotionGestureEvent(MotionGestureRecognizer__uget_motionGesturesHandler(p_this), !l_l_event));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -202,7 +202,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement MotionGestureRecognizer__m_processReleasedMotionEvent_3__pOII (p_this: jl, p_p_current: jl, p_p_deviceId: jl, p_p_button: jl): jl = let
+implement MotionGestureRecognizer__m_processReleasedMotionEvent_3__pOII__xGPoint_int_int (p_this: jl, p_p_current: jl, p_p_deviceId: jl, p_p_button: jl): jl = let
   val l_l_current = ref<jl>(0LL)
   val l_l_deviceId = ref<jl>(0LL)
   val l_l_button = ref<jl>(0LL)
@@ -224,12 +224,12 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_setCurrentPoint_1__hO(!l_l_event, !l_l_current));
+    jr_discard(jm_setCurrentPoint_1__hO__xGPoint(!l_l_event, !l_l_current));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_fireEvent_1__hO(MotionGestureRecognizer__uget_motionGesturesHandler(p_this), !l_l_event));
+    jr_discard(jm_fireEvent_1__hO__xMotionGestureEvent(MotionGestureRecognizer__uget_motionGesturesHandler(p_this), !l_l_event));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -239,7 +239,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement MotionGestureRecognizer__m_processDraggedMotionEvent_3__pOII (p_this: jl, p_p_current: jl, p_p_deviceId: jl, p_p_buttonMask: jl): jl = let
+implement MotionGestureRecognizer__m_processDraggedMotionEvent_3__pOII__xGPoint_int_int (p_this: jl, p_p_current: jl, p_p_deviceId: jl, p_p_buttonMask: jl): jl = let
   val l_l_current = ref<jl>(0LL)
   val l_l_deviceId = ref<jl>(0LL)
   val l_l_buttonMask = ref<jl>(0LL)
@@ -270,7 +270,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_setP2_1__hO(MotionGestureRecognizer__uget_line(p_this), !l_l_current));
+    jr_discard(jm_setP2_1__hO__xGPoint(MotionGestureRecognizer__uget_line(p_this), !l_l_current));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -373,7 +373,7 @@ in
       );
     jr_discard(MotionGestureRecognizer__uset_previous(p_this, !l_l_current));
     jr_discard(MotionGestureRecognizer__uset_intermediate(p_this, !l_l_current));
-    !l_l_event := jm_getInstance_1__hO(MotionGestureRecognizer__uget_motionEventCircularPool(p_this), !l_l_newMotionGesture);
+    !l_l_event := jm_getInstance_1__hO__xMotionGestureInput(MotionGestureRecognizer__uget_motionEventCircularPool(p_this), !l_l_newMotionGesture);
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -383,12 +383,12 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_setCurrentPoint_1__hO(!l_l_event, !l_l_current));
+    jr_discard(jm_setCurrentPoint_1__hO__xGPoint(!l_l_event, !l_l_current));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_fireEvent_1__hO(MotionGestureRecognizer__uget_motionGesturesHandler(p_this), !l_l_event));
+    jr_discard(jm_fireEvent_1__hO__xMotionGestureEvent(MotionGestureRecognizer__uget_motionGesturesHandler(p_this), !l_l_event));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -398,7 +398,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement MotionGestureRecognizer__m_processMovedMotionEvent_3__pOII (p_this: jl, p_p_current: jl, p_p_deviceId: jl, p_p_button: jl): jl = let
+implement MotionGestureRecognizer__m_processMovedMotionEvent_3__pOII__xGPoint_int_int (p_this: jl, p_p_current: jl, p_p_deviceId: jl, p_p_button: jl): jl = let
   val l_l_current = ref<jl>(0LL)
   val l_l_deviceId = ref<jl>(0LL)
   val l_l_button = ref<jl>(0LL)
@@ -420,12 +420,12 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_setCurrentPoint_1__hO(!l_l_event, !l_l_current));
+    jr_discard(jm_setCurrentPoint_1__hO__xGPoint(!l_l_event, !l_l_current));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_fireEvent_1__hO(MotionGestureRecognizer__uget_movedMotionGesturesHandler(p_this), !l_l_event));
+    jr_discard(jm_fireEvent_1__hO__xMotionGestureEvent(MotionGestureRecognizer__uget_movedMotionGesturesHandler(p_this), !l_l_event));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -435,7 +435,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement MotionGestureRecognizer__m_processScrolledMotionEvent_3__pOII (p_this: jl, p_p_current: jl, p_p_deviceId: jl, p_p_button: jl): jl = let
+implement MotionGestureRecognizer__m_processScrolledMotionEvent_3__pOII__xGPoint_int_int (p_this: jl, p_p_current: jl, p_p_deviceId: jl, p_p_button: jl): jl = let
   val l_l_current = ref<jl>(0LL)
   val l_l_deviceId = ref<jl>(0LL)
   val l_l_button = ref<jl>(0LL)
@@ -463,7 +463,7 @@ in
       (
         !l_l_newMotionGesture := jgetf_SCROLL_DOWN(!l_l_touchMotionGestureFactory)
       ));
-    !l_l_event := jm_getInstance_1__hO(MotionGestureRecognizer__uget_motionEventCircularPool(p_this), !l_l_newMotionGesture);
+    !l_l_event := jm_getInstance_1__hO__xMotionGestureInput(MotionGestureRecognizer__uget_motionEventCircularPool(p_this), !l_l_newMotionGesture);
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -473,12 +473,12 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_setCurrentPoint_1__hO(!l_l_event, !l_l_current));
+    jr_discard(jm_setCurrentPoint_1__hO__xGPoint(!l_l_event, !l_l_current));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_fireEvent_1__hO(MotionGestureRecognizer__uget_scrolledMotionGesturesHandler(p_this), !l_l_event));
+    jr_discard(jm_fireEvent_1__hO__xMotionGestureEvent(MotionGestureRecognizer__uget_scrolledMotionGesturesHandler(p_this), !l_l_event));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

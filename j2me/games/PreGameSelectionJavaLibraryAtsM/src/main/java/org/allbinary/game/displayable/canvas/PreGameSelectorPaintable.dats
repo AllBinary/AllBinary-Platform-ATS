@@ -107,7 +107,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement PreGameSelectorPaintable__m_paint_1__pO (p_this: jl, p_p_graphics: jl): jl = let
+implement PreGameSelectorPaintable__m_paint_1__pO__xGraphics (p_this: jl, p_p_graphics: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -119,12 +119,12 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_paint_3__hOSI(PreGameSelectorPaintable__uget_canvasDrawLineString(p_this), !l_l_graphics, PreGameSelectorPaintable__uget_title(p_this), 0LL));
+    jr_discard(jm_paint_3__hOSI__xGraphics_String_int(PreGameSelectorPaintable__uget_canvasDrawLineString(p_this), !l_l_graphics, PreGameSelectorPaintable__uget_title(p_this), 0LL));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_paint_1__hO(jm_getPreGameSelectionForm_0(p_this), !l_l_graphics));
+    jr_discard(jm_paint_1__hO__xGraphics(jm_getPreGameSelectionForm_0(p_this), !l_l_graphics));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

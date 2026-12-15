@@ -113,7 +113,7 @@ in
       );
     jr_discard(MotionGestureEvent__initFields(p_this));
     jr_discard(MotionGestureEvent__uset_id(p_this, !l_l_id));
-    jr_discard(jm_setMotionGesture_1__hO(p_this, !l_l_motionGesture));
+    jr_discard(jm_setMotionGesture_1__hO__xMotionGestureInput(p_this, !l_l_motionGesture));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -149,7 +149,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement MotionGestureEvent__m_setMotionGesture_1__pO (p_this: jl, p_p_motionGesture: jl): jl = let
+implement MotionGestureEvent__m_setMotionGesture_1__pO__xMotionGestureInput (p_this: jl, p_p_motionGesture: jl): jl = let
   val l_l_motionGesture = ref<jl>(0LL)
 in
   (
@@ -168,7 +168,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement MotionGestureEvent__m_setPreviousPoint_1__pO (p_this: jl, p_p_previousPoint: jl): jl = let
+implement MotionGestureEvent__m_setPreviousPoint_1__pO__xGPoint (p_this: jl, p_p_previousPoint: jl): jl = let
   val l_l_previousPoint = ref<jl>(0LL)
 in
   (
@@ -187,7 +187,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement MotionGestureEvent__m_setCurrentPoint_1__pO (p_this: jl, p_p_currentPoint: jl): jl = let
+implement MotionGestureEvent__m_setCurrentPoint_1__pO__xGPoint (p_this: jl, p_p_currentPoint: jl): jl = let
   val l_l_currentPoint = ref<jl>(0LL)
 in
   (

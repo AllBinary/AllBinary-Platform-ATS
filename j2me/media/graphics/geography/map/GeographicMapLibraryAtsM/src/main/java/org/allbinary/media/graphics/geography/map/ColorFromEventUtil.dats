@@ -110,7 +110,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ColorFromEventUtil__m_getForegroundColor_1__pO (p_this: jl, p_p_gameCanvasInterface: jl): jl = let
+implement ColorFromEventUtil__m_getForegroundColor_1__pO__xAllBinaryGameCanvas (p_this: jl, p_p_gameCanvasInterface: jl): jl = let
   val l_l_gameCanvasInterface = ref<jl>(0LL)
   val l_l_color = ref<jl>(0LL)
   val l_l_geographicMapCompositeInterface = ref<jl>(0LL)

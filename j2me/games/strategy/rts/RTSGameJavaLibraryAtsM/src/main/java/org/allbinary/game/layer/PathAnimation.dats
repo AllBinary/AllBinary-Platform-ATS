@@ -104,7 +104,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement PathAnimation__m_setAllBinaryGameLayerManager_1__pO (p_this: jl, p_p_allBinaryGameLayerManager: jl): jl = let
+implement PathAnimation__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager (p_this: jl, p_p_allBinaryGameLayerManager: jl): jl = let
   val l_l_allBinaryGameLayerManager = ref<jl>(0LL)
 in
   (
@@ -119,7 +119,7 @@ in
     0LL
   )
 end
-implement PathAnimation__m_paintXY_3__pOII (p_this: jl, p_p_graphics: jl, p_p_x: jl, p_p_y: jl): jl = let
+implement PathAnimation__m_paintXY_3__pOII__xGraphics_int_int (p_this: jl, p_p_graphics: jl, p_p_x: jl, p_p_y: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
   val l_l_x = ref<jl>(0LL)
   val l_l_y = ref<jl>(0LL)
@@ -135,7 +135,7 @@ implement PathAnimation__m_paintXY_3__pOII (p_this: jl, p_p_graphics: jl, p_p_x:
   val l_l_point = ref<jl>(0LL)
   val l_l_start = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N76923 = ref<bool>(false)
+  val l_jfirst_N76938 = ref<bool>(false)
   val l_l_e = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -187,14 +187,14 @@ in
                 !l_l_start := ji((!l_l_size - 2LL));
                 (
                   !l_l_index := 0LL;
-                  !l_jfirst_N76923 := true;
+                  !l_jfirst_N76938 := true;
                   while (true)
                     (
-                      if not(!l_jfirst_N76923) then
+                      if not(!l_jfirst_N76938) then
                         (
                           !l_l_index := ji((!l_l_index + 1LL))
                         );
-                      !l_jfirst_N76923 := false;
+                      !l_jfirst_N76938 := false;
                       if not(jt(jb((!l_l_index < ji((!l_l_size - 1LL)))))) then
                         (
                           $break
@@ -212,7 +212,7 @@ in
                               $break
                             )
                         )
-                      else (if jt(jm_isVisited_1__hO(!l_l_geographicMapCellHistory, !l_l_geographicMapCellPosition)) then
+                      else (if jt(jm_isVisited_1__hO__xGeographicMapCellPosition(!l_l_geographicMapCellHistory, !l_l_geographicMapCellPosition)) then
                         (
                           jr_discard(jm_setBasicColorP_1__hO(p_this, PathAnimation__uget_endColor(p_this)));
                           if (!jexc != 0LL) then
@@ -258,7 +258,7 @@ in
                         (
                           $break
                         );
-                      jr_discard(jm_paint_4__hOOOO(PathAnimation__uget_linePathAnimation(p_this), !l_l_graphics, !l_l_point, !l_l_nextPoint, !l_l_tiledLayer));
+                      jr_discard(jm_paint_4__hOOOO__xGraphics_GPoint_GPoint_AllBinaryTiledLayer(PathAnimation__uget_linePathAnimation(p_this), !l_l_graphics, !l_l_point, !l_l_nextPoint, !l_l_tiledLayer));
                       if (!jexc != 0LL) then
                         (
                           $break

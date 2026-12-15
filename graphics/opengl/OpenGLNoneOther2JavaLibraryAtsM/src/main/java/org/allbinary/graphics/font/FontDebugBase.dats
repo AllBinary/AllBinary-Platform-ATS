@@ -91,7 +91,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement FontDebugBase__m_debugMetrics_4__pODOO (p_this: jl, p_p_currentFont: jl, p_p_convertedTextSize: jl, p_p_displayMetrics: jl, p_p_stringBuffer: jl): jl = let
+implement FontDebugBase__m_debugMetrics_4__pODOO__xFont_float_Any_StringMaker (p_this: jl, p_p_currentFont: jl, p_p_convertedTextSize: jl, p_p_displayMetrics: jl, p_p_stringBuffer: jl): jl = let
   val l_l_currentFont = ref<jl>(0LL)
   val l_l_convertedTextSize = ref<jl>(0LL)
   val l_l_displayMetrics = ref<jl>(0LL)
@@ -105,7 +105,7 @@ in
     0LL
   )
 end
-implement FontDebugBase__m_debugDpi_2__pIO (p_this: jl, p_p_densityDpi: jl, p_p_stringBuffer: jl): jl = let
+implement FontDebugBase__m_debugDpi_2__pIO__xint_StringMaker (p_this: jl, p_p_densityDpi: jl, p_p_stringBuffer: jl): jl = let
   val l_l_densityDpi = ref<jl>(0LL)
   val l_l_stringBuffer = ref<jl>(0LL)
 in
@@ -115,7 +115,7 @@ in
     0LL
   )
 end
-implement FontDebugBase__m_debugDimension_4__pODIO (p_this: jl, p_p_currentFont: jl, p_p_convertedTextSize: jl, p_p_longestDimensionTotalPixels: jl, p_p_stringBuffer: jl): jl = let
+implement FontDebugBase__m_debugDimension_4__pODIO__xFont_float_int_StringMaker (p_this: jl, p_p_currentFont: jl, p_p_convertedTextSize: jl, p_p_longestDimensionTotalPixels: jl, p_p_stringBuffer: jl): jl = let
   val l_l_currentFont = ref<jl>(0LL)
   val l_l_convertedTextSize = ref<jl>(0LL)
   val l_l_longestDimensionTotalPixels = ref<jl>(0LL)

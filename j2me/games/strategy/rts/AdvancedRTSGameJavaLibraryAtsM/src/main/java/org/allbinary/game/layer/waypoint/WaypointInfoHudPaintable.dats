@@ -83,7 +83,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement WaypointInfoHudPaintable__m_updateMeasurement_1__pO (p_this: jl, p_p_graphics: jl): jl = let
+implement WaypointInfoHudPaintable__m_updateMeasurement_1__pO__xGraphics (p_this: jl, p_p_graphics: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
   val l_l_font = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -91,7 +91,7 @@ in
   try
     (
     !l_l_graphics := p_p_graphics;
-    jr_discard(SelectionHudPaintable__m_updateMeasurement_1__hO(p_this, !l_l_graphics));
+    jr_discard(SelectionHudPaintable__m_updateMeasurement_1__hO__xGraphics(p_this, !l_l_graphics));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -136,7 +136,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement WaypointInfoHudPaintable__m_setRtsLayer_1__pO (p_this: jl, p_p_rtsLayer: jl): jl = let
+implement WaypointInfoHudPaintable__m_setRtsLayer_1__pO__xRTSLayer (p_this: jl, p_p_rtsLayer: jl): jl = let
   val l_l_rtsLayer = ref<jl>(0LL)
 in
   (
@@ -155,19 +155,19 @@ in
     )
   with ~JRet() => !jret
 end
-implement WaypointInfoHudPaintable__m_paint_1__pO (p_this: jl, p_p_graphics: jl): jl = let
+implement WaypointInfoHudPaintable__m_paint_1__pO__xGraphics (p_this: jl, p_p_graphics: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_graphics := p_p_graphics;
-    jr_discard(SelectionHudPaintable__m_paint_1__hO(p_this, !l_l_graphics));
+    jr_discard(SelectionHudPaintable__m_paint_1__hO__xGraphics(p_this, !l_l_graphics));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_paint_2__hOI(WaypointInfoHudPaintable__uget_keyvalueDrawString(p_this), !l_l_graphics, WaypointInfoHudPaintable__uget_textLine2Y(p_this)));
+    jr_discard(jm_paint_2__hOI__xGraphics_int(WaypointInfoHudPaintable__uget_keyvalueDrawString(p_this), !l_l_graphics, WaypointInfoHudPaintable__uget_textLine2Y(p_this)));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

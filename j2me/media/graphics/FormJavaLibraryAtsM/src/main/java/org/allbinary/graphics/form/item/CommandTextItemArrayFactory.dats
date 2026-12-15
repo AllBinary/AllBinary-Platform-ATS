@@ -81,7 +81,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement CommandTextItemArrayFactory__m_getInstance_3__pOOO (p_this: jl, p_p_vector: jl, p_p_backgroundBasicColor: jl, p_p_foregroundBasicColor: jl): jl = let
+implement CommandTextItemArrayFactory__m_getInstance_3__pOOO__xAny_BasicColor_BasicColor (p_this: jl, p_p_vector: jl, p_p_backgroundBasicColor: jl, p_p_foregroundBasicColor: jl): jl = let
   val l_l_vector = ref<jl>(0LL)
   val l_l_backgroundBasicColor = ref<jl>(0LL)
   val l_l_foregroundBasicColor = ref<jl>(0LL)
@@ -93,12 +93,12 @@ implement CommandTextItemArrayFactory__m_getInstance_3__pOOO (p_this: jl, p_p_ve
   val l_l_isLargeEnoughDisplayForBigMenu = ref<jl>(0LL)
   val l_l_command = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N73682 = ref<bool>(false)
+  val l_jfirst_N73899 = ref<bool>(false)
   val l_l_aBoolean = ref<jl>(0LL)
   val l_l_textItemArray = ref<jl>(0LL)
   val l_l_size2 = ref<jl>(0LL)
   val l_l_index_2 = ref<jl>(0LL)
-  val l_jfirst_N74217 = ref<bool>(false)
+  val l_jfirst_N74434 = ref<bool>(false)
   val jret = ref<jl>(0LL)
 in
   try
@@ -111,7 +111,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    !l_l_size := jm_getSize_1__hO(!l_l_vectorUtil, !l_l_vector);
+    !l_l_size := jm_getSize_1__hO__xAny(!l_l_vectorUtil, !l_l_vector);
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -140,26 +140,26 @@ in
     !l_l_command := 0LL;
     (
       !l_l_index := 0LL;
-      !l_jfirst_N73682 := true;
+      !l_jfirst_N73899 := true;
       while (true)
         (
-          if not(!l_jfirst_N73682) then
+          if not(!l_jfirst_N73899) then
             (
               !l_l_index := ji((!l_l_index + 1LL))
             );
-          !l_jfirst_N73682 := false;
+          !l_jfirst_N73899 := false;
           if not(jt(jb((!l_l_index < !l_l_size)))) then
             (
               $break
             );
-          !l_l_command := jm_elementAt_2__hOI(!l_l_vectorUtil, !l_l_vector, !l_l_index);
+          !l_l_command := jm_elementAt_2__hOI__xAny_int(!l_l_vectorUtil, !l_l_vector, !l_l_index);
           if (!jexc != 0LL) then
             (
               $break
             );
           if jt(jb((jm_getPriority_0(!l_l_command) < !l_l_priorityLimit))) then
             (
-              !l_l_aBoolean := jm_visit_1__hO(CommandTextItemArrayFactory__uget_visitorInterface(p_this), !l_l_command);
+              !l_l_aBoolean := jm_visit_1__hO__xCommand(CommandTextItemArrayFactory__uget_visitorInterface(p_this), !l_l_command);
               if (!jexc != 0LL) then
                 (
                   $break
@@ -171,7 +171,7 @@ in
                     (
                       $break
                     );
-                  jr_discard(jm_add_1__hO(CommandTextItemArrayFactory__uget_list(p_this), !l_l_textItem));
+                  jr_discard(jm_add_1__hO__xCommandTextItem(CommandTextItemArrayFactory__uget_list(p_this), !l_l_textItem));
                   if (!jexc != 0LL) then
                     (
                       $break
@@ -192,14 +192,14 @@ in
     !l_l_size2 := jr_alen(!l_l_textItemArray);
     (
       !l_l_index_2 := 0LL;
-      !l_jfirst_N74217 := true;
+      !l_jfirst_N74434 := true;
       while (true)
         (
-          if not(!l_jfirst_N74217) then
+          if not(!l_jfirst_N74434) then
             (
               !l_l_index_2 := ji((!l_l_index_2 + 1LL))
             );
-          !l_jfirst_N74217 := false;
+          !l_jfirst_N74434 := false;
           if not(jt(jb((!l_l_index_2 < !l_l_size2)))) then
             (
               $break

@@ -82,7 +82,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement CommonGameInitialization__m_init_3__pOOI (p_this: jl, p_p_abeClientInformation: jl, p_p_commandListener: jl, p_p_level: jl): jl = let
+implement CommonGameInitialization__m_init_3__pOOI__xAbeClientInformationInterface_CommandListener_int (p_this: jl, p_p_abeClientInformation: jl, p_p_commandListener: jl, p_p_level: jl): jl = let
   val l_l_abeClientInformation = ref<jl>(0LL)
   val l_l_commandListener = ref<jl>(0LL)
   val l_l_level = ref<jl>(0LL)
@@ -95,7 +95,7 @@ in
     !l_l_abeClientInformation := p_p_abeClientInformation;
     !l_l_commandListener := p_p_commandListener;
     !l_l_level := p_p_level;
-    jr_discard(BaseGameInitialization__m_init_3__hOOI(p_this, !l_l_abeClientInformation, !l_l_commandListener, !l_l_level));
+    jr_discard(BaseGameInitialization__m_init_3__hOOI__xAbeClientInformationInterface_CommandListener_int(p_this, !l_l_abeClientInformation, !l_l_commandListener, !l_l_level));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

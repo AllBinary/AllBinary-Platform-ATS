@@ -98,7 +98,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement UpDownVectorAI__m_processAI_1__pO (p_this: jl, p_p_allBinaryLayerManager: jl): jl = let
+implement UpDownVectorAI__m_processAI_1__pO__xAllBinaryLayerManager (p_this: jl, p_p_allBinaryLayerManager: jl): jl = let
   val l_l_allBinaryLayerManager = ref<jl>(0LL)
   val l_l_y = ref<jl>(0LL)
   val l_l_basicDecimal = ref<jl>(0LL)
@@ -154,7 +154,7 @@ in
     else
       (
         jr_discard(UpDownVectorAI__uset_index(p_this, 0LL));
-        jr_discard(jm_processAI_1__hO(p_this, !l_l_allBinaryLayerManager));
+        jr_discard(jm_processAI_1__hO__xAllBinaryLayerManager(p_this, !l_l_allBinaryLayerManager));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())

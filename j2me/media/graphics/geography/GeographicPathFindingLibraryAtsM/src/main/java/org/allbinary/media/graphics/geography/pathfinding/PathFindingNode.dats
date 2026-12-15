@@ -67,7 +67,7 @@ in
       );
     jr_discard(PathFindingNode__initFields(p_this));
     jr_discard(PathFindingNode__uset_parent(p_this, !l_l_parent));
-    jr_discard(jm_setGeographicMapCellPositionP_1__hO(p_this, !l_l_geographicMapCellPosition));
+    jr_discard(jm_setGeographicMapCellPositionP_1__hO__xGeographicMapCellPosition(p_this, !l_l_geographicMapCellPosition));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -111,7 +111,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement PathFindingNode__m_setGeographicMapCellPositionP_1__pO (p_this: jl, p_p_geographicMapCellPosition: jl): jl = let
+implement PathFindingNode__m_setGeographicMapCellPositionP_1__pO__xGeographicMapCellPosition (p_this: jl, p_p_geographicMapCellPosition: jl): jl = let
   val l_l_geographicMapCellPosition = ref<jl>(0LL)
 in
   (

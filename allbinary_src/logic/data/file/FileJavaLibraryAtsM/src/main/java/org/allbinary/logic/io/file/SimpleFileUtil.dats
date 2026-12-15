@@ -163,7 +163,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement SimpleFileUtil__m_loadFileAsList_3__pOIA (p_this: jl, p_p_inputStream: jl, p_p_max: jl, p_p_byteArray1: jl): jl = let
+implement SimpleFileUtil__m_loadFileAsList_3__pOIA__xInputStream_int_byteA (p_this: jl, p_p_inputStream: jl, p_p_max: jl, p_p_byteArray1: jl): jl = let
   val l_l_inputStream = ref<jl>(0LL)
   val l_l_max = ref<jl>(0LL)
   val l_l_byteArray1 = ref<jl>(0LL)
@@ -179,7 +179,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement SimpleFileUtil__m_loadFileAsListReturnLine_4__pOIAI (p_this: jl, p_p_inputStream: jl, p_p_max: jl, p_p_byteArray1: jl, p_p_includeReturnLine: jl): jl = let
+implement SimpleFileUtil__m_loadFileAsListReturnLine_4__pOIAI__xInputStream_int_byteA_int (p_this: jl, p_p_inputStream: jl, p_p_max: jl, p_p_byteArray1: jl, p_p_includeReturnLine: jl): jl = let
   val l_l_inputStream = ref<jl>(0LL)
   val l_l_max = ref<jl>(0LL)
   val l_l_byteArray1 = ref<jl>(0LL)
@@ -223,7 +223,7 @@ in
           (
             $break
           );
-        jr_discard(jm_close_1__hO(SimpleFileUtil__uget_streamUtil(p_this), !l_l_inputStream));
+        jr_discard(jm_close_1__hO__xInputStream(SimpleFileUtil__uget_streamUtil(p_this), !l_l_inputStream));
         if (!jexc != 0LL) then
           (
             $break
@@ -234,7 +234,7 @@ in
       (
         !l_l_e := !jexc;
         !jexc := 0LL;
-        jr_discard(jm_close_1__hO(SimpleFileUtil__uget_streamUtil(p_this), !l_l_inputStream));
+        jr_discard(jm_close_1__hO__xInputStream(SimpleFileUtil__uget_streamUtil(p_this), !l_l_inputStream));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
@@ -300,12 +300,12 @@ in
     )
   with ~JRet() => !jret
 end
-implement SimpleFileUtil__m_createStringFromArrayOfStrings_1__pA (p_this: jl, p_p_stringArray: jl): jl = let
+implement SimpleFileUtil__m_createStringFromArrayOfStrings_1__pA__xStringA (p_this: jl, p_p_stringArray: jl): jl = let
   val l_l_stringArray = ref<jl>(0LL)
   val l_l_stringMaker = ref<jl>(0LL)
   val l_l_size = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N71858 = ref<bool>(false)
+  val l_jfirst_N73413 = ref<bool>(false)
   val jret = ref<jl>(0LL)
 in
   try
@@ -319,14 +319,14 @@ in
     !l_l_size := jr_alen(!l_l_stringArray);
     (
       !l_l_index := 0LL;
-      !l_jfirst_N71858 := true;
+      !l_jfirst_N73413 := true;
       while (true)
         (
-          if not(!l_jfirst_N71858) then
+          if not(!l_jfirst_N73413) then
             (
               !l_l_index := ji((!l_l_index + 1LL))
             );
-          !l_jfirst_N71858 := false;
+          !l_jfirst_N73413 := false;
           if not(jt(jb((!l_l_index < !l_l_size)))) then
             (
               $break

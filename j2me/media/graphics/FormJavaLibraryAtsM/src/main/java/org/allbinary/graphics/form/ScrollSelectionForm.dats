@@ -187,7 +187,7 @@ in
               (
                 $break
               );
-            jr_discard(jm_putF_3__hSOS(!l_l_logUtil, jgetf_EXCEPTION(!l_l_commonStrings), !l_l_logUtil, jgetf_EXCEPTION(!l_l_commonStrings)));
+            jr_discard(jm_putF_3__hSOS__xString_LogUtil_String(!l_l_logUtil, jgetf_EXCEPTION(!l_l_commonStrings), !l_l_logUtil, jgetf_EXCEPTION(!l_l_commonStrings)));
             if (!jexc != 0LL) then
               (
                 $break
@@ -318,7 +318,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ScrollSelectionForm__m_init_2__pOO (p_this: jl, p_p_rectangle: jl, p_p_formType: jl): jl = let
+implement ScrollSelectionForm__m_init_2__pOO__xRectangle_FormType (p_this: jl, p_p_rectangle: jl, p_p_formType: jl): jl = let
   val l_l_rectangle = ref<jl>(0LL)
   val l_l_formType = ref<jl>(0LL)
   val l_l_formTypeFactory = ref<jl>(0LL)
@@ -328,7 +328,7 @@ in
     (
     !l_l_rectangle := p_p_rectangle;
     !l_l_formType := p_p_formType;
-    jr_discard(PaintableForm__m_init_2__hOO(p_this, !l_l_rectangle, !l_l_formType));
+    jr_discard(PaintableForm__m_init_2__hOO__xRectangle_FormType(p_this, !l_l_rectangle, !l_l_formType));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -391,7 +391,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ScrollSelectionForm__m_paintItemHorizontal_5__pOIOII (p_this: jl, p_p_graphics: jl, p_p_index: jl, p_p_item: jl, p_p_x: jl, p_p_y: jl): jl = let
+implement ScrollSelectionForm__m_paintItemHorizontal_5__pOIOII__xGraphics_int_ABCustomItem_int_int (p_this: jl, p_p_graphics: jl, p_p_index: jl, p_p_item: jl, p_p_x: jl, p_p_y: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
   val l_l_item = ref<jl>(0LL)
@@ -417,7 +417,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ScrollSelectionForm__m_paintItemVertical_5__pOIOII (p_this: jl, p_p_graphics: jl, p_p_index: jl, p_p_item: jl, p_p_x: jl, p_p_y: jl): jl = let
+implement ScrollSelectionForm__m_paintItemVertical_5__pOIOII__xGraphics_int_ABCustomItem_int_int (p_this: jl, p_p_graphics: jl, p_p_index: jl, p_p_item: jl, p_p_x: jl, p_p_y: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
   val l_l_item = ref<jl>(0LL)
@@ -443,7 +443,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ScrollSelectionForm__m_paintItemTempHorizontal_5__pOIOII (p_this: jl, p_p_graphics: jl, p_p_index: jl, p_p_item: jl, p_p_x: jl, p_p_y: jl): jl = let
+implement ScrollSelectionForm__m_paintItemTempHorizontal_5__pOIOII__xGraphics_int_ABCustomItem_int_int (p_this: jl, p_p_graphics: jl, p_p_index: jl, p_p_item: jl, p_p_x: jl, p_p_y: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
   val l_l_item = ref<jl>(0LL)
@@ -463,7 +463,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ScrollSelectionForm__m_getSelectedIndexForPointHorizontalDx_4__pIOII (p_this: jl, p_p_index: jl, p_p_item: jl, p_p_dx: jl, p_p_dy: jl): jl = let
+implement ScrollSelectionForm__m_getSelectedIndexForPointHorizontalDx_4__pIOII__xint_ABCustomItem_int_int (p_this: jl, p_p_index: jl, p_p_item: jl, p_p_dx: jl, p_p_dy: jl): jl = let
   val l_l_index = ref<jl>(0LL)
   val l_l_item = ref<jl>(0LL)
   val l_l_dx = ref<jl>(0LL)
@@ -481,7 +481,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ScrollSelectionForm__m_getSelectedIndexForPointVerticalDx_4__pIOII (p_this: jl, p_p_index: jl, p_p_item: jl, p_p_dx: jl, p_p_dy: jl): jl = let
+implement ScrollSelectionForm__m_getSelectedIndexForPointVerticalDx_4__pIOII__xint_ABCustomItem_int_int (p_this: jl, p_p_index: jl, p_p_item: jl, p_p_dx: jl, p_p_dy: jl): jl = let
   val l_l_index = ref<jl>(0LL)
   val l_l_item = ref<jl>(0LL)
   val l_l_dx = ref<jl>(0LL)
@@ -494,12 +494,12 @@ in
     !l_l_item := p_p_item;
     !l_l_dx := p_p_dx;
     !l_l_dy := p_p_dy;
-    (!jret := ji((!l_l_dx + jm_getDiffX_1__hO(p_this, !l_l_item))); $raise JRet());
+    (!jret := ji((!l_l_dx + jm_getDiffX_1__hO__xABCustomItem(p_this, !l_l_item))); $raise JRet());
     0LL
     )
   with ~JRet() => !jret
 end
-implement ScrollSelectionForm__m_getSelectedIndexForPointTempHorizontalDx_4__pIOII (p_this: jl, p_p_index: jl, p_p_item: jl, p_p_dx: jl, p_p_dy: jl): jl = let
+implement ScrollSelectionForm__m_getSelectedIndexForPointTempHorizontalDx_4__pIOII__xint_ABCustomItem_int_int (p_this: jl, p_p_index: jl, p_p_item: jl, p_p_dx: jl, p_p_dy: jl): jl = let
   val l_l_index = ref<jl>(0LL)
   val l_l_item = ref<jl>(0LL)
   val l_l_dx = ref<jl>(0LL)
@@ -512,24 +512,24 @@ in
     !l_l_item := p_p_item;
     !l_l_dx := p_p_dx;
     !l_l_dy := p_p_dy;
-    (!jret := ji((!l_l_dx + jm_getDiffX_1__hO(p_this, !l_l_item))); $raise JRet());
+    (!jret := ji((!l_l_dx + jm_getDiffX_1__hO__xABCustomItem(p_this, !l_l_item))); $raise JRet());
     0LL
     )
   with ~JRet() => !jret
 end
-implement ScrollSelectionForm__m_append_1__pO (p_this: jl, p_p_item: jl): jl = let
+implement ScrollSelectionForm__m_append_1__pO__xABCustomItem (p_this: jl, p_p_item: jl): jl = let
   val l_l_item = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_item := p_p_item;
-    (!jret := PaintableForm__m_append_1__hO(p_this, !l_l_item); $raise JRet());
+    (!jret := PaintableForm__m_append_1__hO__xABCustomItem(p_this, !l_l_item); $raise JRet());
     0LL
     )
   with ~JRet() => !jret
 end
-implement ScrollSelectionForm__m_getSelectedItem_1__pO (p_this: jl, p_p_point: jl): jl = let
+implement ScrollSelectionForm__m_getSelectedItem_1__pO__xGPoint (p_this: jl, p_p_point: jl): jl = let
   val l_l_point = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -537,7 +537,7 @@ in
   try
     (
     !l_l_point := p_p_point;
-    !l_l_index := jm_getSelectedIndexForPoint_1__hO(p_this, !l_l_point);
+    !l_l_index := jm_getSelectedIndexForPoint_1__hO__xGPoint(p_this, !l_l_point);
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -554,12 +554,12 @@ in
     )
   with ~JRet() => !jret
 end
-implement ScrollSelectionForm__m_getItemIndex_1__pO (p_this: jl, p_p_item: jl): jl = let
+implement ScrollSelectionForm__m_getItemIndex_1__pO__xABCustomItem (p_this: jl, p_p_item: jl): jl = let
   val l_l_item = ref<jl>(0LL)
   val l_l_nextItem = ref<jl>(0LL)
   val l_l_size = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N84409 = ref<bool>(false)
+  val l_jfirst_N84507 = ref<bool>(false)
   val jret = ref<jl>(0LL)
 in
   try
@@ -573,14 +573,14 @@ in
       );
     (
       !l_l_index := 0LL;
-      !l_jfirst_N84409 := true;
+      !l_jfirst_N84507 := true;
       while (true)
         (
-          if not(!l_jfirst_N84409) then
+          if not(!l_jfirst_N84507) then
             (
               !l_l_index := ji((!l_l_index + 1LL))
             );
-          !l_jfirst_N84409 := false;
+          !l_jfirst_N84507 := false;
           if not(jt(jb((!l_l_index < !l_l_size)))) then
             (
               $break
@@ -615,7 +615,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ScrollSelectionForm__m_getSelectedIndexForPoint_1__pO (p_this: jl, p_p_point: jl): jl = let
+implement ScrollSelectionForm__m_getSelectedIndexForPoint_1__pO__xGPoint (p_this: jl, p_p_point: jl): jl = let
   val l_l_point = ref<jl>(0LL)
   val l_l_start = ref<jl>(0LL)
   val l_l_size = ref<jl>(0LL)
@@ -629,7 +629,7 @@ implement ScrollSelectionForm__m_getSelectedIndexForPoint_1__pO (p_this: jl, p_p
   val l_l_height = ref<jl>(0LL)
   val l_l_diffX = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N85371 = ref<bool>(false)
+  val l_jfirst_N85469 = ref<bool>(false)
   val jret = ref<jl>(0LL)
 in
   try
@@ -706,14 +706,14 @@ in
     !l_l_diffX := 0LL;
     (
       !l_l_index := !l_l_start;
-      !l_jfirst_N85371 := true;
+      !l_jfirst_N85469 := true;
       while (true)
         (
-          if not(!l_jfirst_N85371) then
+          if not(!l_jfirst_N85469) then
             (
               !l_l_index := ji((!l_l_index + 1LL))
             );
-          !l_jfirst_N85371 := false;
+          !l_jfirst_N85469 := false;
           if not(jt(jb((!l_l_index < !l_l_size)))) then
             (
               $break
@@ -733,7 +733,7 @@ in
             (
               $break
             );
-          !l_l_diffX := jm_getDx_4__hIOII(ScrollSelectionForm__uget_formTypeItemIndexDx(p_this), !l_l_index, !l_l_item, !l_l_dx, !l_l_dy);
+          !l_l_diffX := jm_getDx_4__hIOII__xint_ABCustomItem_int_int(ScrollSelectionForm__uget_formTypeItemIndexDx(p_this), !l_l_index, !l_l_item, !l_l_dx, !l_l_dy);
           if (!jexc != 0LL) then
             (
               $break
@@ -904,7 +904,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ScrollSelectionForm__m_isInForm_1__pO (p_this: jl, p_p_point: jl): jl = let
+implement ScrollSelectionForm__m_isInForm_1__pO__xGPoint (p_this: jl, p_p_point: jl): jl = let
   val l_l_point = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -913,7 +913,7 @@ in
     !l_l_point := p_p_point;
     if jt(jm_isInside_6__hUUIIII(ScrollSelectionForm__uget_rectangleCollisionUtil(p_this), ScrollSelectionForm__uget_x(p_this), ji((ScrollSelectionForm__uget_y(p_this) - ScrollSelectionForm__uget_halfBorder(p_this))), ji((jm_getMaxX_0(ScrollSelectionForm__uget_rectangle(p_this)) + ScrollSelectionForm__uget_border(p_this))), ji((jm_getMaxY_0(ScrollSelectionForm__uget_rectangle(p_this)) + ScrollSelectionForm__uget_border(p_this))), jm_getX_0(!l_l_point), jm_getY_0(!l_l_point))) then
       (
-        jr_discard(jm_putF_3__hSOS(ScrollSelectionForm__uget_logUtil(p_this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_toString_1__hO(StringUtil__s_getInstance_0(), !l_l_point)), ScrollSelectionForm__sget_INSIDE_FORM())), p_this, ScrollSelectionForm__sget_IS_IN_FORM()));
+        jr_discard(jm_putF_3__hSOS(ScrollSelectionForm__uget_logUtil(p_this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_toString_1__hO__xGPoint(StringUtil__s_getInstance_0(), !l_l_point)), ScrollSelectionForm__sget_INSIDE_FORM())), p_this, ScrollSelectionForm__sget_IS_IN_FORM()));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
@@ -925,7 +925,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ScrollSelectionForm__m_paintItem_5__pOIOII (p_this: jl, p_p_graphics: jl, p_p_index: jl, p_p_item: jl, p_p_x: jl, p_p_y: jl): jl = let
+implement ScrollSelectionForm__m_paintItem_5__pOIOII__xGraphics_int_ABCustomItem_int_int (p_this: jl, p_p_graphics: jl, p_p_index: jl, p_p_item: jl, p_p_x: jl, p_p_y: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
   val l_l_item = ref<jl>(0LL)
@@ -943,7 +943,7 @@ in
     !l_l_item := p_p_item;
     !l_l_x := p_p_x;
     !l_l_y := p_p_y;
-    jr_discard(jm_paintXY_3__hOII(!l_l_item, !l_l_graphics, !l_l_x, !l_l_y));
+    jr_discard(jm_paintXY_3__hOII__xGraphics_int_int(!l_l_item, !l_l_graphics, !l_l_x, !l_l_y));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -969,12 +969,12 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    (!jret := jm_paint_5__hOIOII(ScrollSelectionForm__uget_scrollSelectionFormFormTypeItemIndexPaintable(p_this), !l_l_graphics, !l_l_index, !l_l_item, !l_l_x, !l_l_y); $raise JRet());
+    (!jret := jm_paint_5__hOIOII__xGraphics_int_ABCustomItem_int_int(ScrollSelectionForm__uget_scrollSelectionFormFormTypeItemIndexPaintable(p_this), !l_l_graphics, !l_l_index, !l_l_item, !l_l_x, !l_l_y); $raise JRet());
     0LL
     )
   with ~JRet() => !jret
 end
-implement ScrollSelectionForm__m_paintUnselectedItem_5__pOIOII (p_this: jl, p_p_graphics: jl, p_p_index: jl, p_p_item: jl, p_p_x: jl, p_p_y: jl): jl = let
+implement ScrollSelectionForm__m_paintUnselectedItem_5__pOIOII__xGraphics_int_ABCustomItem_int_int (p_this: jl, p_p_graphics: jl, p_p_index: jl, p_p_item: jl, p_p_x: jl, p_p_y: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
   val l_l_item = ref<jl>(0LL)
@@ -994,17 +994,17 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_paintUnselected_3__hOII(!l_l_item, !l_l_graphics, !l_l_x, !l_l_y));
+    jr_discard(jm_paintUnselected_3__hOII__xGraphics_int_int(!l_l_item, !l_l_graphics, !l_l_x, !l_l_y));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    (!jret := jm_paint_5__hOIOII(ScrollSelectionForm__uget_scrollSelectionFormFormTypeItemIndexPaintable(p_this), !l_l_graphics, !l_l_index, !l_l_item, !l_l_x, !l_l_y); $raise JRet());
+    (!jret := jm_paint_5__hOIOII__xGraphics_int_ABCustomItem_int_int(ScrollSelectionForm__uget_scrollSelectionFormFormTypeItemIndexPaintable(p_this), !l_l_graphics, !l_l_index, !l_l_item, !l_l_x, !l_l_y); $raise JRet());
     0LL
     )
   with ~JRet() => !jret
 end
-implement ScrollSelectionForm__m_getDiffX_1__pO (p_this: jl, p_p_item: jl): jl = let
+implement ScrollSelectionForm__m_getDiffX_1__pO__xABCustomItem (p_this: jl, p_p_item: jl): jl = let
   val l_l_item = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -1036,7 +1036,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ScrollSelectionForm__m_setButtonBasicColor_1__pO (p_this: jl, p_p_buttonBasicColor: jl): jl = let
+implement ScrollSelectionForm__m_setButtonBasicColor_1__pO__xBasicColor (p_this: jl, p_p_buttonBasicColor: jl): jl = let
   val l_l_buttonBasicColor = ref<jl>(0LL)
 in
   (

@@ -97,7 +97,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement AdConfiguration__m_process_1__pO (p_this: jl, p_p_gameState: jl): jl = let
+implement AdConfiguration__m_process_1__pO__xGameState (p_this: jl, p_p_gameState: jl): jl = let
   val l_l_gameState = ref<jl>(0LL)
 in
   (

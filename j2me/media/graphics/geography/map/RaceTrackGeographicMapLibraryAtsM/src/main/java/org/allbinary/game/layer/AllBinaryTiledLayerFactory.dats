@@ -68,7 +68,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement AllBinaryTiledLayerFactory__m_getInstance_2__pOO (p_this: jl, p_p_raceTrackInfo: jl, p_p_raceTrackData: jl): jl = let
+implement AllBinaryTiledLayerFactory__m_getInstance_2__pOO__xRaceTrackInfo_RaceTrackData (p_this: jl, p_p_raceTrackInfo: jl, p_p_raceTrackData: jl): jl = let
   val l_l_raceTrackInfo = ref<jl>(0LL)
   val l_l_raceTrackData = ref<jl>(0LL)
   val l_l_allbinaryTiledLayer = ref<jl>(0LL)
@@ -80,7 +80,7 @@ in
     !l_l_raceTrackInfo := p_p_raceTrackInfo;
     !l_l_raceTrackData := p_p_raceTrackData;
     !l_l_allbinaryTiledLayer := 0LL;
-    !l_l_tiledLayer := jm_getInstance_1__hO(TiledLayerFactory__new_0(), !l_l_raceTrackData);
+    !l_l_tiledLayer := jm_getInstance_1__hO__xRaceTrackData(TiledLayerFactory__new_0(), !l_l_raceTrackData);
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -100,7 +100,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement AllBinaryTiledLayerFactory__m_getMiniInstance_1__pO (p_this: jl, p_p_raceTrackData: jl): jl = let
+implement AllBinaryTiledLayerFactory__m_getMiniInstance_1__pO__xRaceTrackData (p_this: jl, p_p_raceTrackData: jl): jl = let
   val l_l_raceTrackData = ref<jl>(0LL)
   val l_l_smallIntegerSingletonFactory = ref<jl>(0LL)
   val l_l_tiledLayer = ref<jl>(0LL)
@@ -115,7 +115,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    !l_l_tiledLayer := jm_getMiniInstance_1__hO(TiledLayerFactory__new_0(), !l_l_raceTrackData);
+    !l_l_tiledLayer := jm_getMiniInstance_1__hO__xRaceTrackData(TiledLayerFactory__new_0(), !l_l_raceTrackData);
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

@@ -85,7 +85,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement PathFindingNodeCostInfoFactoryBase__m_create_5__pOOOLL (p_this: jl, p_p_geographicMapInterface: jl, p_p_comingFromGeographicMapCellPosition: jl, p_p_geographicMapCellPosition: jl, p_p_costFromStart: jl, p_p_costToEnd: jl): jl = let
+implement PathFindingNodeCostInfoFactoryBase__m_create_5__pOOOLL__xBasicGeographicMap_GeographicMapCellPosition_GeographicMapCellPosition_long_long (p_this: jl, p_p_geographicMapInterface: jl, p_p_comingFromGeographicMapCellPosition: jl, p_p_geographicMapCellPosition: jl, p_p_costFromStart: jl, p_p_costToEnd: jl): jl = let
   val l_l_geographicMapInterface = ref<jl>(0LL)
   val l_l_comingFromGeographicMapCellPosition = ref<jl>(0LL)
   val l_l_geographicMapCellPosition = ref<jl>(0LL)
@@ -109,7 +109,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement PathFindingNodeCostInfoFactoryBase__m_getTotalCost_3__pOOO (p_this: jl, p_p_geographicMapInterface: jl, p_p_comingFromGeographicMapCellPosition: jl, p_p_geographicMapCellPosition: jl): jl = let
+implement PathFindingNodeCostInfoFactoryBase__m_getTotalCost_3__pOOO__xBasicGeographicMap_GeographicMapCellPosition_GeographicMapCellPosition (p_this: jl, p_p_geographicMapInterface: jl, p_p_comingFromGeographicMapCellPosition: jl, p_p_geographicMapCellPosition: jl): jl = let
   val l_l_geographicMapInterface = ref<jl>(0LL)
   val l_l_comingFromGeographicMapCellPosition = ref<jl>(0LL)
   val l_l_geographicMapCellPosition = ref<jl>(0LL)

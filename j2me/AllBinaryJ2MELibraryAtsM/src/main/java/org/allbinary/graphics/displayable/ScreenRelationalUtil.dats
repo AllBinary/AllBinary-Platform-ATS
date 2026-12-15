@@ -82,7 +82,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ScreenRelationalUtil__m_getScaleImage_1__pO (p_this: jl, p_p_image: jl): jl = let
+implement ScreenRelationalUtil__m_getScaleImage_1__pO__xImage (p_this: jl, p_p_image: jl): jl = let
   val l_l_image = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in

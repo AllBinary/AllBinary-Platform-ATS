@@ -194,12 +194,12 @@ in
       (
         !l_l_graphicsFeature := jgetf_IMAGE_ROTATION_ON_THE_FLY(!l_l_graphicsFeatureFactory)
       ))));
-    (!jret := jm_getStringForFeature_1__hO(p_this, !l_l_graphicsFeature); $raise JRet());
+    (!jret := jm_getStringForFeature_1__hO__xGraphicsFeature(p_this, !l_l_graphicsFeature); $raise JRet());
     0LL
     )
   with ~JRet() => !jret
 end
-implement GameGraphicsResourceUtil__m_getStringForFeature_1__pO (p_this: jl, p_p_graphicsFeature: jl): jl = let
+implement GameGraphicsResourceUtil__m_getStringForFeature_1__pO__xGraphicsFeature (p_this: jl, p_p_graphicsFeature: jl): jl = let
   val l_l_graphicsFeature = ref<jl>(0LL)
   val l_l_stringBuffer = ref<jl>(0LL)
   val l_l_graphicsFeatureFactory = ref<jl>(0LL)

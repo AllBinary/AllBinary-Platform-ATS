@@ -92,14 +92,14 @@ in
     )
   with ~JRet() => !jret
 end
-implement RTSLayerInfoPaintable__m_paint_1__pO (p_this: jl, p_p_graphics: jl): jl = let
+implement RTSLayerInfoPaintable__m_paint_1__pO__xGraphics (p_this: jl, p_p_graphics: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_graphics := p_p_graphics;
-    jr_discard(jm_paint_1__hO(RTSLayerInfoPaintable__uget_initUpdatePaintable(p_this), !l_l_graphics));
+    jr_discard(jm_paint_1__hO__xGraphics(RTSLayerInfoPaintable__uget_initUpdatePaintable(p_this), !l_l_graphics));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -108,7 +108,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement RTSLayerInfoPaintable__m_updateRTSLayerInfoInit_1__pO (p_this: jl, p_p_hudPaintable: jl): jl = let
+implement RTSLayerInfoPaintable__m_updateRTSLayerInfoInit_1__pO__xInitUpdatePaintable (p_this: jl, p_p_hudPaintable: jl): jl = let
   val l_l_hudPaintable = ref<jl>(0LL)
 in
   (
@@ -117,7 +117,7 @@ in
     0LL
   )
 end
-implement RTSLayerInfoPaintable__m_updateRTSLayerInfoSelection_1__pO (p_this: jl, p_p_hudPaintable: jl): jl = let
+implement RTSLayerInfoPaintable__m_updateRTSLayerInfoSelection_1__pO__xSelectionHudPaintable (p_this: jl, p_p_hudPaintable: jl): jl = let
   val l_l_hudPaintable = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in

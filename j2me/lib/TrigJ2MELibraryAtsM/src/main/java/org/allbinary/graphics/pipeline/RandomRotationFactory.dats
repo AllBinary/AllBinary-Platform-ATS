@@ -110,7 +110,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement RandomRotationFactory__m_getInstanceList_2__pOI (p_this: jl, p_p_vector: jl, p_p_howMuch: jl): jl = let
+implement RandomRotationFactory__m_getInstanceList_2__pOI__xBasicArrayList_int (p_this: jl, p_p_vector: jl, p_p_howMuch: jl): jl = let
   val l_l_vector = ref<jl>(0LL)
   val l_l_howMuch = ref<jl>(0LL)
   val l_l_graphicsPipe = ref<jl>(0LL)

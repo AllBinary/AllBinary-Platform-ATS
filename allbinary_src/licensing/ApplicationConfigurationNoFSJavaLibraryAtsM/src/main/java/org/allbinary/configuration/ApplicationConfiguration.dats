@@ -180,7 +180,7 @@ in
     0LL
   )
 end
-implement ApplicationConfiguration__m_update_1__pO (p_this: jl, p_p_gameFeature: jl): jl = let
+implement ApplicationConfiguration__m_update_1__pO__xFeature (p_this: jl, p_p_gameFeature: jl): jl = let
   val l_l_gameFeature = ref<jl>(0LL)
   val l_l_features = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -195,7 +195,7 @@ in
           (
             (!jret := 0LL; $raise JRet())
           );
-        if jt(jm_isFeature_1__hO(!l_l_features, !l_l_gameFeature)) then
+        if jt(jm_isFeature_1__hO__xFeature(!l_l_features, !l_l_gameFeature)) then
           (
             if jt(jnot(jm_isFullscreen_0(p_this))) then
               (

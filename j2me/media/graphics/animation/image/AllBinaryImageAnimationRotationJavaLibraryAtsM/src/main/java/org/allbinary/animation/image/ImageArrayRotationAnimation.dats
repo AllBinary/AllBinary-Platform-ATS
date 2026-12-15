@@ -100,7 +100,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ImageArrayRotationAnimation__m_initImageArray_3__pAOI (p_this: jl, p_p_imageArray: jl, p_p_angleInfo: jl, p_p_totalAngle: jl): jl = let
+implement ImageArrayRotationAnimation__m_initImageArray_3__pAOI__xImageA_AngleInfo_int (p_this: jl, p_p_imageArray: jl, p_p_angleInfo: jl, p_p_totalAngle: jl): jl = let
   val l_l_imageArray = ref<jl>(0LL)
   val l_l_angleInfo = ref<jl>(0LL)
   val l_l_totalAngle = ref<jl>(0LL)
@@ -133,7 +133,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ImageArrayRotationAnimation__m_setImageArray_1__pA (p_this: jl, p_p_imageArray: jl): jl = let
+implement ImageArrayRotationAnimation__m_setImageArray_1__pA__xImageA (p_this: jl, p_p_imageArray: jl): jl = let
   val l_l_imageArray = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in

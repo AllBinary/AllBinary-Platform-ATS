@@ -96,14 +96,14 @@ in
     )
   with ~JRet() => !jret
 end
-implement MidletExitProcessorFactory__m_getExitInstance_1__pO (p_this: jl, p_p_midlet: jl): jl = let
+implement MidletExitProcessorFactory__m_getExitInstance_1__pO__xMIDlet (p_this: jl, p_p_midlet: jl): jl = let
   val l_l_midlet = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_midlet := p_p_midlet;
-    if jt(jb((jt(AppletUtil__s_isAppletLoader_1__hO(!l_l_midlet)) || jt(J2MEUtil__s_isJ2ME_0())))) then
+    if jt(jb((jt(AppletUtil__s_isAppletLoader_1__hO__xMIDlet(!l_l_midlet)) || jt(J2MEUtil__s_isJ2ME_0())))) then
       (
         (!jret := Processor__s_getInstance_0(); $raise JRet())
       )

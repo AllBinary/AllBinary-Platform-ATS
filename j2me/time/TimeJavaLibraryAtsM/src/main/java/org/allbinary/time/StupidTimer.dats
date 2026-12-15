@@ -78,7 +78,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement StupidTimer__m_visitBool_1__pO (p_this: jl, p_p_visitorInterface: jl): jl = let
+implement StupidTimer__m_visitBool_1__pO__xVisitor (p_this: jl, p_p_visitorInterface: jl): jl = let
   val l_l_visitorInterface = ref<jl>(0LL)
   val l_l_result = ref<jl>(0LL)
   val l_l_result2 = ref<jl>(0LL)
@@ -102,7 +102,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement StupidTimer__m_visit_2__pOO (p_this: jl, p_p_visitorInterface: jl, p_p_timeDelayHelper: jl): jl = let
+implement StupidTimer__m_visit_2__pOO__xVisitor_TimeDelayHelper (p_this: jl, p_p_visitorInterface: jl, p_p_timeDelayHelper: jl): jl = let
   val l_l_visitorInterface = ref<jl>(0LL)
   val l_l_timeDelayHelper = ref<jl>(0LL)
   val l_l_tookTooLong = ref<jl>(0LL)
@@ -116,13 +116,13 @@ in
     !l_l_timeDelayHelper := p_p_timeDelayHelper;
     !l_l_tookTooLong := 0LL;
     !l_l_WAITING_FOR := jr_str("Waiting for: ");
-    jr_discard(PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), !l_l_WAITING_FOR), jm_toString_1__hO(StringUtil__s_getInstance_0(), !l_l_visitorInterface))), p_this, jgetf_VISIT(StupidTimer__uget_commonStrings(p_this))));
+    jr_discard(PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), !l_l_WAITING_FOR), jm_toString_1__hO__xVisitor(StringUtil__s_getInstance_0(), !l_l_visitorInterface))), p_this, jgetf_VISIT(StupidTimer__uget_commonStrings(p_this))));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
     !l_l_index := 0LL;
-    while (jt(jm_visitBool_1__hO(p_this, !l_l_visitorInterface)))
+    while (jt(jm_visitBool_1__hO__xVisitor(p_this, !l_l_visitorInterface)))
       (
         if jt(jb((jirem(!l_l_index, 10LL) = 0LL))) then
           (
@@ -152,7 +152,7 @@ in
       );
     if jt(!l_l_tookTooLong) then
       (
-        jr_discard(jm_put_4__hSOSO(StupidTimer__uget_logUtil(p_this), jgetf_EXCEPTION(StupidTimer__uget_commonStrings(p_this)), p_this, jgetf_VISIT(StupidTimer__uget_commonStrings(p_this)), Exception__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("Took Too Long: ")), jm_toString_1__hO(StringUtil__s_getInstance_0(), !l_l_visitorInterface))))));
+        jr_discard(jm_put_4__hSOSO(StupidTimer__uget_logUtil(p_this), jgetf_EXCEPTION(StupidTimer__uget_commonStrings(p_this)), p_this, jgetf_VISIT(StupidTimer__uget_commonStrings(p_this)), Exception__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("Took Too Long: ")), jm_toString_1__hO__xVisitor(StringUtil__s_getInstance_0(), !l_l_visitorInterface))))));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())

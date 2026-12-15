@@ -112,11 +112,11 @@ in
   try
     (
     !l_l_key := p_p_key;
-    if jt(jnot(jm_containsKey_1__hO(KeyValueFactory__uget_MAP(p_this), !l_l_key))) then
+    if jt(jnot(jm_containsKey_1__hO__xAny(KeyValueFactory__uget_MAP(p_this), !l_l_key))) then
       (
         (!jret := !l_l_key; $raise JRet())
       );
-    (!jret := jm_get_1__hO(KeyValueFactory__uget_MAP(p_this), !l_l_key); $raise JRet());
+    (!jret := jm_get_1__hO__xAny(KeyValueFactory__uget_MAP(p_this), !l_l_key); $raise JRet());
     0LL
     )
   with ~JRet() => !jret

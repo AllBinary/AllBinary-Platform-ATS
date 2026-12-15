@@ -88,7 +88,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement BoundBounceAI__m_paint_1__pO (p_this: jl, p_p_graphics: jl): jl = let
+implement BoundBounceAI__m_paint_1__pO__xGraphics (p_this: jl, p_p_graphics: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
   val l_l_rectange = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -110,7 +110,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement BoundBounceAI__m_processAI_1__pO (p_this: jl, p_p_allBinaryLayerManager: jl): jl = let
+implement BoundBounceAI__m_processAI_1__pO__xAllBinaryLayerManager (p_this: jl, p_p_allBinaryLayerManager: jl): jl = let
   val l_l_allBinaryLayerManager = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in

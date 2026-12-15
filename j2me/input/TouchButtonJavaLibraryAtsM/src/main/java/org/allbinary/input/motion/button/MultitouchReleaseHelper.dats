@@ -71,7 +71,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement MultitouchReleaseHelper__m_release_2__pOI (p_this: jl, p_p_touchButtonInput: jl, p_p_deviceId: jl): jl = let
+implement MultitouchReleaseHelper__m_release_2__pOI__xTouchButtonInput_int (p_this: jl, p_p_touchButtonInput: jl, p_p_deviceId: jl): jl = let
   val l_l_touchButtonInput = ref<jl>(0LL)
   val l_l_deviceId = ref<jl>(0LL)
   val l_l_cancelTouchButtonInput = ref<jl>(0LL)
@@ -85,7 +85,7 @@ in
     (
     !l_l_touchButtonInput := p_p_touchButtonInput;
     !l_l_deviceId := p_p_deviceId;
-    !l_l_cancelTouchButtonInput := jm_getCancel_1__hO(CancelTouchButtonInputFactory__s_getInstance_0(), !l_l_touchButtonInput);
+    !l_l_cancelTouchButtonInput := jm_getCancel_1__hO__xTouchButtonInput(CancelTouchButtonInputFactory__s_getInstance_0(), !l_l_touchButtonInput);
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -118,12 +118,12 @@ in
                 (
                   $break
                 );
-              jr_discard(jm_fireEvent_1__hO(jgetf_upGameKeyEventHandler(MultitouchReleaseHelper__uget_touchButtonRecognizer(p_this)), !l_l_gameKeyEvent));
+              jr_discard(jm_fireEvent_1__hO__xGameKeyEvent(jgetf_upGameKeyEventHandler(MultitouchReleaseHelper__uget_touchButtonRecognizer(p_this)), !l_l_gameKeyEvent));
               if (!jexc != 0LL) then
                 (
                   $break
                 );
-              jr_discard(jm_fireEvent_1__hO(jm_getInstanceForDevice_1__hI(jgetf_upGameKeyEventHandler(MultitouchReleaseHelper__uget_touchButtonRecognizer(p_this)), !l_l_deviceId), !l_l_gameKeyEvent));
+              jr_discard(jm_fireEvent_1__hO__xGameKeyEvent(jm_getInstanceForDevice_1__hI(jgetf_upGameKeyEventHandler(MultitouchReleaseHelper__uget_touchButtonRecognizer(p_this)), !l_l_deviceId), !l_l_gameKeyEvent));
               if (!jexc != 0LL) then
                 (
                   $break

@@ -68,7 +68,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ArtificialIntelligenceFactory__m_getInstance_1__pO (p_this: jl, p_p_anyType: jl): jl = let
+implement ArtificialIntelligenceFactory__m_getInstance_1__pO__xAny (p_this: jl, p_p_anyType: jl): jl = let
   val l_l_anyType = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in

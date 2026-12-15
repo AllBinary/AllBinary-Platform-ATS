@@ -160,7 +160,7 @@ in
     !l_l_heading := p_p_heading;
     !l_l_columnTwoHeading := p_p_columnTwoHeading;
     !l_l_recordComparatorInterface := p_p_recordComparatorInterface;
-    !l_l_highScoresCanBeNull := jm_get_1__hO(RecordStoreHighScores__sget_hashTable(), !l_l_highScoreName);
+    !l_l_highScoresCanBeNull := jm_get_1__hO__xAny(RecordStoreHighScores__sget_hashTable(), !l_l_highScoreName);
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -172,7 +172,7 @@ in
           (
             (!jret := 0LL; $raise JRet())
           );
-        jr_discard(jm_put_2__hSO(RecordStoreHighScores__sget_hashTable(), jm_getName_0(!l_l_highScores), !l_l_highScores));
+        jr_discard(jm_put_2__hSO__xString_HighScores(RecordStoreHighScores__sget_hashTable(), jm_getName_0(!l_l_highScores), !l_l_highScores));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
@@ -184,19 +184,19 @@ in
     )
   with ~JRet() => !jret
 end
-implement RecordStoreHighScores__m_getRecordId_1__pO (p_this: jl, p_p_abeClientInformation: jl): jl = let
+implement RecordStoreHighScores__m_getRecordId_1__pO__xAbeClientInformationInterface (p_this: jl, p_p_abeClientInformation: jl): jl = let
   val l_l_abeClientInformation = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_abeClientInformation := p_p_abeClientInformation;
-    (!jret := jm_getRecordId_2__hOS(RecordStoreHighScores__uget_platformRecordIdUtil(p_this), !l_l_abeClientInformation, jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_UNDERSCORE(CommonSeps__s_getInstance_0())), jm_getName_0(p_this)), RecordStoreHighScores__uget_RECORD_ID(p_this)))); $raise JRet());
+    (!jret := jm_getRecordId_2__hOS__xAbeClientInformationInterface_String(RecordStoreHighScores__uget_platformRecordIdUtil(p_this), !l_l_abeClientInformation, jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_UNDERSCORE(CommonSeps__s_getInstance_0())), jm_getName_0(p_this)), RecordStoreHighScores__uget_RECORD_ID(p_this)))); $raise JRet());
     0LL
     )
   with ~JRet() => !jret
 end
-implement RecordStoreHighScores__m_addHighScore_1__pO (p_this: jl, p_p_newHighScore: jl): jl = let
+implement RecordStoreHighScores__m_addHighScore_1__pO__xHighScore (p_this: jl, p_p_newHighScore: jl): jl = let
   val l_l_newHighScore = ref<jl>(0LL)
   val l_l_recordStore = ref<jl>(0LL)
   val l_l_highScoreBytes = ref<jl>(0LL)
@@ -204,7 +204,7 @@ implement RecordStoreHighScores__m_addHighScore_1__pO (p_this: jl, p_p_newHighSc
   val l_l_e = ref<jl>(0LL)
   val l_l_e_2 = ref<jl>(0LL)
   val l_l_e_3 = ref<jl>(0LL)
-  val l_jsave_N74206 = ref<jl>(0LL)
+  val l_jsave_N74249 = ref<jl>(0LL)
   val l_l_e_4 = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -285,7 +285,7 @@ in
           )
       )));
     (
-      !l_jsave_N74206 := !jexc;
+      !l_jsave_N74249 := !jexc;
       !jexc := 0LL;
       while (true)
         (
@@ -320,7 +320,7 @@ in
         );
       if (!jexc = 0LL) then
         (
-          !jexc := !l_jsave_N74206
+          !jexc := !l_jsave_N74249
         )
     );
     if (!jexc != 0LL) then
@@ -345,7 +345,7 @@ implement RecordStoreHighScores__m_removeLowestHighScore_0 (p_this: jl): jl = le
   val l_l_nextCurrentHighScore = ref<jl>(0LL)
   val l_l_e = ref<jl>(0LL)
   val l_l_e_2 = ref<jl>(0LL)
-  val l_jsave_N75288 = ref<jl>(0LL)
+  val l_jsave_N75331 = ref<jl>(0LL)
   val l_l_e_3 = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -380,7 +380,7 @@ in
               (
                 $break
               );
-            !l_l_recordAsBytes := jm_getRecord_2__hOI(RecordStoreHighScores__uget_tsUtil(p_this), !l_l_recordStore, !l_l_id);
+            !l_l_recordAsBytes := jm_getRecord_2__hOI__xRecordStore_int(RecordStoreHighScores__uget_tsUtil(p_this), !l_l_recordStore, !l_l_id);
             if (!jexc != 0LL) then
               (
                 $break
@@ -458,7 +458,7 @@ in
           )
       ));
     (
-      !l_jsave_N75288 := !jexc;
+      !l_jsave_N75331 := !jexc;
       !jexc := 0LL;
       while (true)
         (
@@ -493,7 +493,7 @@ in
         );
       if (!jexc = 0LL) then
         (
-          !jexc := !l_jsave_N75288
+          !jexc := !l_jsave_N75331
         )
     );
     if (!jexc != 0LL) then
@@ -518,14 +518,14 @@ implement RecordStoreHighScores__m_load_0 (p_this: jl): jl = let
   val l_l_size = ref<jl>(0LL)
   val l_l_lastIndex = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N77882 = ref<bool>(false)
+  val l_jfirst_N77925 = ref<bool>(false)
   val l_l_highScore = ref<jl>(0LL)
   val l_l_e = ref<jl>(0LL)
   val l_l_e_2 = ref<jl>(0LL)
   val l_l_e_3 = ref<jl>(0LL)
   val l_l_e_4 = ref<jl>(0LL)
   val l_l_e_5 = ref<jl>(0LL)
-  val l_jsave_N76851 = ref<jl>(0LL)
+  val l_jsave_N76894 = ref<jl>(0LL)
   val l_l_e_6 = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -539,7 +539,7 @@ in
           (
             $break
           );
-        jr_discard(jm_setList_1__hO(p_this, BasicArrayListD__new_0()));
+        jr_discard(jm_setList_1__hO__xBasicArrayListD(p_this, BasicArrayListD__new_0()));
         if (!jexc != 0LL) then
           (
             $break
@@ -559,7 +559,7 @@ in
               (
                 $break
               );
-            !l_l_recordAsBytes := jm_getRecord_2__hOI(RecordStoreHighScores__uget_tsUtil(p_this), !l_l_recordStore, !l_l_id);
+            !l_l_recordAsBytes := jm_getRecord_2__hOI__xRecordStore_int(RecordStoreHighScores__uget_tsUtil(p_this), !l_l_recordStore, !l_l_id);
             if (!jexc != 0LL) then
               (
                 $break
@@ -606,14 +606,14 @@ in
                     !l_l_lastIndex := !l_l_size;
                     (
                       !l_l_index := 0LL;
-                      !l_jfirst_N77882 := true;
+                      !l_jfirst_N77925 := true;
                       while (true)
                         (
-                          if not(!l_jfirst_N77882) then
+                          if not(!l_jfirst_N77925) then
                             (
                               !l_l_index := ji((!l_l_index + 1LL))
                             );
-                          !l_jfirst_N77882 := false;
+                          !l_jfirst_N77925 := false;
                           if not(jt(jb((!l_l_index < !l_l_size)))) then
                             (
                               $break
@@ -634,7 +634,7 @@ in
                       (
                         $break
                       );
-                    jr_discard(jm_addAt_2__hIO(!l_l_list, !l_l_lastIndex, !l_l_newHighScore));
+                    jr_discard(jm_addAt_2__hIO__xint_HighScore(!l_l_list, !l_l_lastIndex, !l_l_newHighScore));
                     if (!jexc != 0LL) then
                       (
                         $break
@@ -709,7 +709,7 @@ in
           )
       ))));
     (
-      !l_jsave_N76851 := !jexc;
+      !l_jsave_N76894 := !jexc;
       !jexc := 0LL;
       while (true)
         (
@@ -744,7 +744,7 @@ in
         );
       if (!jexc = 0LL) then
         (
-          !jexc := !l_jsave_N76851
+          !jexc := !l_jsave_N76894
         )
     );
     if (!jexc != 0LL) then
@@ -777,12 +777,12 @@ in
     )
   with ~JRet() => !jret
 end
-implement RecordStoreHighScores__m_isBestScore_1__pO (p_this: jl, p_p_newHighScore: jl): jl = let
+implement RecordStoreHighScores__m_isBestScore_1__pO__xHighScore (p_this: jl, p_p_newHighScore: jl): jl = let
   val l_l_newHighScore = ref<jl>(0LL)
   val l_l_list = ref<jl>(0LL)
   val l_l_size = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N79105 = ref<bool>(false)
+  val l_jfirst_N79148 = ref<bool>(false)
   val l_l_highScore = ref<jl>(0LL)
   val l_l_e = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -815,14 +815,14 @@ in
               );
             (
               !l_l_index := 0LL;
-              !l_jfirst_N79105 := true;
+              !l_jfirst_N79148 := true;
               while (true)
                 (
-                  if not(!l_jfirst_N79105) then
+                  if not(!l_jfirst_N79148) then
                     (
                       !l_l_index := ji((!l_l_index + 1LL))
                     );
-                  !l_jfirst_N79105 := false;
+                  !l_jfirst_N79148 := false;
                   if not(jt(jb((!l_l_index < !l_l_size)))) then
                     (
                       $break
@@ -884,7 +884,7 @@ implement RecordStoreHighScores__m_toString_0 (p_this: jl): jl = let
   val l_l_list = ref<jl>(0LL)
   val l_l_size = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N79856 = ref<bool>(false)
+  val l_jfirst_N79899 = ref<bool>(false)
   val l_l_highScore = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -912,14 +912,14 @@ in
       );
     (
       !l_l_index := 0LL;
-      !l_jfirst_N79856 := true;
+      !l_jfirst_N79899 := true;
       while (true)
         (
-          if not(!l_jfirst_N79856) then
+          if not(!l_jfirst_N79899) then
             (
               !l_l_index := ji((!l_l_index + 1LL))
             );
-          !l_jfirst_N79856 := false;
+          !l_jfirst_N79899 := false;
           if not(jt(jb((!l_l_index < !l_l_size)))) then
             (
               $break

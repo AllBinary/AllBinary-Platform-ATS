@@ -113,7 +113,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    !l_l_scaledImage := jm_addImage_1__hO(!l_l_openGLUtil, !l_l_scaledImage);
+    !l_l_scaledImage := jm_addImage_1__hO__xImage(!l_l_openGLUtil, !l_l_scaledImage);
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

@@ -69,7 +69,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement FrictionProperties__m_friction_2__pOI (p_this: jl, p_p_velocityProperties: jl, p_p_nominator: jl): jl = let
+implement FrictionProperties__m_friction_2__pOI__xVelocityProperties_int (p_this: jl, p_p_velocityProperties: jl, p_p_nominator: jl): jl = let
   val l_l_velocityProperties = ref<jl>(0LL)
   val l_l_nominator = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -78,7 +78,7 @@ in
     (
     !l_l_velocityProperties := p_p_velocityProperties;
     !l_l_nominator := p_p_nominator;
-    jr_discard(jm_reduce_3__hOII(DragVelocityBehavior__sget_instance(), !l_l_velocityProperties, !l_l_nominator, FrictionData__s_getFrictionDenominator_0()));
+    jr_discard(jm_reduce_3__hOII__xVelocityProperties_int_int(DragVelocityBehavior__sget_instance(), !l_l_velocityProperties, !l_l_nominator, FrictionData__s_getFrictionDenominator_0()));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

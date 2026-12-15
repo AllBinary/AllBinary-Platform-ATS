@@ -96,7 +96,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement PointsUtil__m_adjustXY_3__pAII (p_this: jl, p_p_points: jl, p_p_x: jl, p_p_y: jl): jl = let
+implement PointsUtil__m_adjustXY_3__pAII__xintAAA_int_int (p_this: jl, p_p_points: jl, p_p_x: jl, p_p_y: jl): jl = let
   val l_l_points = ref<jl>(0LL)
   val l_l_x = ref<jl>(0LL)
   val l_l_y = ref<jl>(0LL)
@@ -201,7 +201,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement PointsUtil__m_adjust_2__pAI (p_this: jl, p_p_points: jl, p_p_both: jl): jl = let
+implement PointsUtil__m_adjust_2__pAI__xintAA_int (p_this: jl, p_p_points: jl, p_p_both: jl): jl = let
   val l_l_points = ref<jl>(0LL)
   val l_l_both = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -215,7 +215,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement PointsUtil__m_adjust_3__pAII (p_this: jl, p_p_points: jl, p_p_x: jl, p_p_y: jl): jl = let
+implement PointsUtil__m_adjust_3__pAII__xintAA_int_int (p_this: jl, p_p_points: jl, p_p_x: jl, p_p_y: jl): jl = let
   val l_l_points = ref<jl>(0LL)
   val l_l_x = ref<jl>(0LL)
   val l_l_y = ref<jl>(0LL)

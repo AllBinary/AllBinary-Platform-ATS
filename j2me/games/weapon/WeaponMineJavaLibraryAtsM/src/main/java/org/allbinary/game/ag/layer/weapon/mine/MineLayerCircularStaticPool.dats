@@ -98,7 +98,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_initAllBinaryLayerCircularPool_2__hOI(MineLayerCircularStaticPool__sget_WEAPON_LAYER_CIRCULAR_STATIC_POOL(), MineLayerFactory__new_1(!l_l_viewPositionFactoryInterface), 20LL));
+    jr_discard(jm_initAllBinaryLayerCircularPool_2__hOI__xMineLayerFactory_int(MineLayerCircularStaticPool__sget_WEAPON_LAYER_CIRCULAR_STATIC_POOL(), MineLayerFactory__new_1(!l_l_viewPositionFactoryInterface), 20LL));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

@@ -135,7 +135,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement PathFindingInfoFactory__m_getInstancePathFindingInfo_2__pOA (p_this: jl, p_p_geographicMapInterface: jl, p_p_mapArray: jl): jl = let
+implement PathFindingInfoFactory__m_getInstancePathFindingInfo_2__pOA__xBasicGeographicMap_intAA (p_this: jl, p_p_geographicMapInterface: jl, p_p_mapArray: jl): jl = let
   val l_l_geographicMapInterface = ref<jl>(0LL)
   val l_l_mapArray = ref<jl>(0LL)
   val l_l_pathFindingInfo = ref<jl>(0LL)
@@ -160,7 +160,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_init_1__hO(PathFindingInfoFactory__uget_pathFinder(p_this), !l_l_geographicMapInterface));
+    jr_discard(jm_init_1__hO__xBasicGeographicMap(PathFindingInfoFactory__uget_pathFinder(p_this), !l_l_geographicMapInterface));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -175,7 +175,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement PathFindingInfoFactory__m_init_3__pOOA (p_this: jl, p_p_geographicMapInterface: jl, p_p_pathFindingInfo: jl, p_p_mapArray: jl): jl = let
+implement PathFindingInfoFactory__m_init_3__pOOA__xBasicGeographicMap_PathFindingInfo_intAA (p_this: jl, p_p_geographicMapInterface: jl, p_p_pathFindingInfo: jl, p_p_mapArray: jl): jl = let
   val l_l_geographicMapInterface = ref<jl>(0LL)
   val l_l_pathFindingInfo = ref<jl>(0LL)
   val l_l_mapArray = ref<jl>(0LL)
@@ -200,7 +200,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement PathFindingInfoFactory__m_buildPathFindingNodesForCellPosition_4__pOOAO (p_this: jl, p_p_geographicMapInterface: jl, p_p_pathFindingInfo: jl, p_p_mapArray: jl, p_p_cellPosition: jl): jl = let
+implement PathFindingInfoFactory__m_buildPathFindingNodesForCellPosition_4__pOOAO__xBasicGeographicMap_PathFindingInfo_intAA_GeographicMapCellPosition (p_this: jl, p_p_geographicMapInterface: jl, p_p_pathFindingInfo: jl, p_p_mapArray: jl, p_p_cellPosition: jl): jl = let
   val l_l_geographicMapInterface = ref<jl>(0LL)
   val l_l_pathFindingInfo = ref<jl>(0LL)
   val l_l_mapArray = ref<jl>(0LL)
@@ -214,7 +214,7 @@ in
     0LL
   )
 end
-implement PathFindingInfoFactory__m_buildPathFindingNodes_3__pOOA (p_this: jl, p_p_geographicMapInterface: jl, p_p_pathFindingInfo: jl, p_p_mapArray: jl): jl = let
+implement PathFindingInfoFactory__m_buildPathFindingNodes_3__pOOA__xBasicGeographicMap_PathFindingInfo_intAA (p_this: jl, p_p_geographicMapInterface: jl, p_p_pathFindingInfo: jl, p_p_mapArray: jl): jl = let
   val l_l_geographicMapInterface = ref<jl>(0LL)
   val l_l_pathFindingInfo = ref<jl>(0LL)
   val l_l_mapArray = ref<jl>(0LL)

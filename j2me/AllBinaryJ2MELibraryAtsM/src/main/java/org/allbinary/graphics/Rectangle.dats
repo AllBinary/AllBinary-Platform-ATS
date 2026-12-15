@@ -89,7 +89,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement Rectangle__m_setPoint_1__pO (p_this: jl, p_p_point: jl): jl = let
+implement Rectangle__m_setPoint_1__pO__xGPoint (p_this: jl, p_p_point: jl): jl = let
   val l_l_point = ref<jl>(0LL)
 in
   (

@@ -85,7 +85,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement NullClip__m_open_4__pOAII (p_this: jl, p_p_format: jl, p_p_data: jl, p_p_offset: jl, p_p_bufferSize: jl): jl = let
+implement NullClip__m_open_4__pOAII__xAudioFormat_byteA_int_int (p_this: jl, p_p_format: jl, p_p_data: jl, p_p_offset: jl, p_p_bufferSize: jl): jl = let
   val l_l_format = ref<jl>(0LL)
   val l_l_data = ref<jl>(0LL)
   val l_l_offset = ref<jl>(0LL)
@@ -99,7 +99,7 @@ in
     0LL
   )
 end
-implement NullClip__m_open_1__pO (p_this: jl, p_p_stream: jl): jl = let
+implement NullClip__m_open_1__pO__xAudioInputStream (p_this: jl, p_p_stream: jl): jl = let
   val l_l_stream = ref<jl>(0LL)
 in
   (
@@ -317,7 +317,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement NullClip__m_isControlSupported_1__pO (p_this: jl, p_p_control: jl): jl = let
+implement NullClip__m_isControlSupported_1__pO__xType (p_this: jl, p_p_control: jl): jl = let
   val l_l_control = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -329,7 +329,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement NullClip__m_getControl_1__pO (p_this: jl, p_p_control: jl): jl = let
+implement NullClip__m_getControl_1__pO__xType (p_this: jl, p_p_control: jl): jl = let
   val l_l_control = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -341,7 +341,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement NullClip__m_addLineListener_1__pO (p_this: jl, p_p_listener: jl): jl = let
+implement NullClip__m_addLineListener_1__pO__xLineListener (p_this: jl, p_p_listener: jl): jl = let
   val l_l_listener = ref<jl>(0LL)
 in
   (
@@ -349,7 +349,7 @@ in
     0LL
   )
 end
-implement NullClip__m_removeLineListener_1__pO (p_this: jl, p_p_listener: jl): jl = let
+implement NullClip__m_removeLineListener_1__pO__xLineListener (p_this: jl, p_p_listener: jl): jl = let
   val l_l_listener = ref<jl>(0LL)
 in
   (

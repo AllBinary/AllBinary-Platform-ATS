@@ -170,7 +170,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement NullGameCanvasRunnable__m_initCommands_1__pO (p_this: jl, p_p_cmdListener: jl): jl = let
+implement NullGameCanvasRunnable__m_initCommands_1__pO__xCommandListener (p_this: jl, p_p_cmdListener: jl): jl = let
   val l_l_cmdListener = ref<jl>(0LL)
 in
   (
@@ -198,7 +198,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement NullGameCanvasRunnable__m_setLoadStateHashtable_1__pO (p_this: jl, p_p_hashtable: jl): jl = let
+implement NullGameCanvasRunnable__m_setLoadStateHashtable_1__pO__xABHashtable (p_this: jl, p_p_hashtable: jl): jl = let
   val l_l_hashtable = ref<jl>(0LL)
 in
   (
@@ -216,7 +216,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement NullGameCanvasRunnable__m_setGameState_1__pO (p_this: jl, p_p_gameState: jl): jl = let
+implement NullGameCanvasRunnable__m_setGameState_1__pO__xGameState (p_this: jl, p_p_gameState: jl): jl = let
   val l_l_gameState = ref<jl>(0LL)
 in
   (
@@ -234,7 +234,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement NullGameCanvasRunnable__m_itemStateChanged_1__pO (p_this: jl, p_p_item: jl): jl = let
+implement NullGameCanvasRunnable__m_itemStateChanged_1__pO__xLcduiItem (p_this: jl, p_p_item: jl): jl = let
   val l_l_item = ref<jl>(0LL)
 in
   (
@@ -242,7 +242,7 @@ in
     0LL
   )
 end
-implement NullGameCanvasRunnable__m_paint_1__pO (p_this: jl, p_p_graphics: jl): jl = let
+implement NullGameCanvasRunnable__m_paint_1__pO__xGraphics (p_this: jl, p_p_graphics: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
 in
   (
@@ -250,7 +250,7 @@ in
     0LL
   )
 end
-implement NullGameCanvasRunnable__m_paintThreed_1__pO (p_this: jl, p_p_graphics: jl): jl = let
+implement NullGameCanvasRunnable__m_paintThreed_1__pO__xGraphics (p_this: jl, p_p_graphics: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
 in
   (
@@ -276,7 +276,7 @@ in
     0LL
   )
 end
-implement NullGameCanvasRunnable__m_setThread_1__pO (p_this: jl, p_p_thread: jl): jl = let
+implement NullGameCanvasRunnable__m_setThread_1__pO__xThread (p_this: jl, p_p_thread: jl): jl = let
   val l_l_thread = ref<jl>(0LL)
 in
   (

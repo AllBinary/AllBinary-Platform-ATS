@@ -96,7 +96,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement LinePathAnimation__m_paint_4__pOOOO (p_this: jl, p_p_graphics: jl, p_p_point: jl, p_p_nextPoint: jl, p_p_tiledLayer: jl): jl = let
+implement LinePathAnimation__m_paint_4__pOOOO__xGraphics_GPoint_GPoint_Layer (p_this: jl, p_p_graphics: jl, p_p_point: jl, p_p_nextPoint: jl, p_p_tiledLayer: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
   val l_l_point = ref<jl>(0LL)
   val l_l_nextPoint = ref<jl>(0LL)

@@ -86,7 +86,7 @@ in
     jr_discard(AllBinarySpriteRotationAnimationFactory__clinit());
     !l_l_image := p_p_image;
     !l_l_animationBehaviorFactory := p_p_animationBehaviorFactory;
-    (!jret := AllBinarySpriteRotationAnimationFactory__s_createWHDY_4__hOIIO(!l_l_image, 0LL, 0LL, !l_l_animationBehaviorFactory); $raise JRet());
+    (!jret := AllBinarySpriteRotationAnimationFactory__s_createWHDY_4__hOIIO__xImage_int_int_AnimationBehaviorFactory(!l_l_image, 0LL, 0LL, !l_l_animationBehaviorFactory); $raise JRet());
     0LL
     )
   with ~JRet() => !jret
@@ -292,7 +292,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement AllBinarySpriteRotationAnimationFactory__m_getInstanceAnimation_1__pO (p_this: jl, p_p_animationInterface: jl): jl = let
+implement AllBinarySpriteRotationAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation (p_this: jl, p_p_animationInterface: jl): jl = let
   val l_l_animationInterface = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in

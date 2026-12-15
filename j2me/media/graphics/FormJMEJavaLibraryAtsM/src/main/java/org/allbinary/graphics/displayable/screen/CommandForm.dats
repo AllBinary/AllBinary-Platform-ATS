@@ -161,7 +161,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement CommandForm__m_initCommands_1__pO (p_this: jl, p_p_cmdListener: jl): jl = let
+implement CommandForm__m_initCommands_1__pO__xCommandListener (p_this: jl, p_p_cmdListener: jl): jl = let
   val l_l_cmdListener = ref<jl>(0LL)
 in
   (
@@ -221,19 +221,19 @@ in
     )
   with ~JRet() => !jret
 end
-implement CommandForm__m_addCommand_1__pO (p_this: jl, p_p_command: jl): jl = let
+implement CommandForm__m_addCommand_1__pO__xCommand (p_this: jl, p_p_command: jl): jl = let
   val l_l_command = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_command := p_p_command;
-    jr_discard(jm_push_1__hO(CommandForm__uget_commandStack(p_this), !l_l_command));
+    jr_discard(jm_push_1__hO__xCommand(CommandForm__uget_commandStack(p_this), !l_l_command));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(Form__m_addCommand_1__hO(p_this, !l_l_command));
+    jr_discard(Form__m_addCommand_1__hO__xCommand(p_this, !l_l_command));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -245,7 +245,7 @@ end
 implement CommandForm__m_removeAllCommands_0 (p_this: jl): jl = let
   val l_l_size = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N77903 = ref<bool>(false)
+  val l_jfirst_N78666 = ref<bool>(false)
   val jret = ref<jl>(0LL)
 in
   try
@@ -257,19 +257,19 @@ in
       );
     (
       !l_l_index := 0LL;
-      !l_jfirst_N77903 := true;
+      !l_jfirst_N78666 := true;
       while (true)
         (
-          if not(!l_jfirst_N77903) then
+          if not(!l_jfirst_N78666) then
             (
               !l_l_index := ji((!l_l_index + 1LL))
             );
-          !l_jfirst_N77903 := false;
+          !l_jfirst_N78666 := false;
           if not(jt(jb((!l_l_index < !l_l_size)))) then
             (
               $break
             );
-          jr_discard(Form__m_removeCommand_1__hO(p_this, jm_pop_0(CommandForm__uget_commandStack(p_this))));
+          jr_discard(Form__m_removeCommand_1__hO__xCommand(p_this, jm_pop_0(CommandForm__uget_commandStack(p_this))));
           if (!jexc != 0LL) then
             (
               $break

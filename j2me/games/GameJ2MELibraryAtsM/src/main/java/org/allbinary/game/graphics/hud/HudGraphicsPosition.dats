@@ -83,7 +83,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_setPoint_1__hO(p_this, !l_l_point));
+    jr_discard(jm_setPoint_1__hO__xGPoint(p_this, !l_l_point));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -138,7 +138,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement HudGraphicsPosition__m_setPoint_1__pO (p_this: jl, p_p_point: jl): jl = let
+implement HudGraphicsPosition__m_setPoint_1__pO__xGPoint (p_this: jl, p_p_point: jl): jl = let
   val l_l_point = ref<jl>(0LL)
 in
   (

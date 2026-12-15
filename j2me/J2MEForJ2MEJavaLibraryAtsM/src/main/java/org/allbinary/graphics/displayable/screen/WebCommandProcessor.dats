@@ -115,7 +115,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement WebCommandProcessor__m_process_3__pOOO (p_this: jl, p_p_midletCommandListener: jl, p_p_command: jl, p_p_canvas: jl): jl = let
+implement WebCommandProcessor__m_process_3__pOOO__xCommandListener_Command_Canvas (p_this: jl, p_p_midletCommandListener: jl, p_p_command: jl, p_p_canvas: jl): jl = let
   val l_l_midletCommandListener = ref<jl>(0LL)
   val l_l_command = ref<jl>(0LL)
   val l_l_canvas = ref<jl>(0LL)

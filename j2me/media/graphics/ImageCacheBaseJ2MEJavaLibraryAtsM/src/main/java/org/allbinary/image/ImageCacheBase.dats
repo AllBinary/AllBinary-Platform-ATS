@@ -93,9 +93,9 @@ in
 end
 implement ImageCacheBase__init_0 (p_this: jl): jl = let
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N74824 = ref<bool>(false)
+  val l_jfirst_N74894 = ref<bool>(false)
   val l_l_index_2 = ref<jl>(0LL)
-  val l_jfirst_N74966 = ref<bool>(false)
+  val l_jfirst_N75036 = ref<bool>(false)
   val jret = ref<jl>(0LL)
 in
   try
@@ -108,14 +108,14 @@ in
     jr_discard(ImageCacheBase__initFields(p_this));
     (
       !l_l_index := ji((jr_alen(ImageCacheBase__uget_listOfList(p_this)) - 1LL));
-      !l_jfirst_N74824 := true;
+      !l_jfirst_N74894 := true;
       while (true)
         (
-          if not(!l_jfirst_N74824) then
+          if not(!l_jfirst_N74894) then
             (
               !l_l_index := ji((!l_l_index - 1LL))
             );
-          !l_jfirst_N74824 := false;
+          !l_jfirst_N74894 := false;
           if not(jt(jb((!l_l_index >= 0LL)))) then
             (
               $break
@@ -133,14 +133,14 @@ in
       );
     (
       !l_l_index_2 := ji((jr_alen(ImageCacheBase__uget_availableListOfList(p_this)) - 1LL));
-      !l_jfirst_N74966 := true;
+      !l_jfirst_N75036 := true;
       while (true)
         (
-          if not(!l_jfirst_N74966) then
+          if not(!l_jfirst_N75036) then
             (
               !l_l_index_2 := ji((!l_l_index_2 - 1LL))
             );
-          !l_jfirst_N74966 := false;
+          !l_jfirst_N75036 := false;
           if not(jt(jb((!l_l_index_2 >= 0LL)))) then
             (
               $break
@@ -177,7 +177,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ImageCacheBase__m_getImage_1__pO (p_this: jl, p_p_resourceId: jl): jl = let
+implement ImageCacheBase__m_getImage_1__pO__xAny (p_this: jl, p_p_resourceId: jl): jl = let
   val l_l_resourceId = ref<jl>(0LL)
   val l_l_imageCanBeNull = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -185,7 +185,7 @@ in
   try
     (
     !l_l_resourceId := p_p_resourceId;
-    !l_l_imageCanBeNull := jm_get_1__hO(ImageCacheBase__uget_hashtable(p_this), !l_l_resourceId);
+    !l_l_imageCanBeNull := jm_get_1__hO__xAny(ImageCacheBase__uget_hashtable(p_this), !l_l_resourceId);
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -201,21 +201,21 @@ in
 end
 implement ImageCacheBase__m_releaseAll_0 (p_this: jl): jl = let
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N75322 = ref<bool>(false)
+  val l_jfirst_N75392 = ref<bool>(false)
   val jret = ref<jl>(0LL)
 in
   try
     (
     (
       !l_l_index := ji((jr_alen(ImageCacheBase__uget_listOfList(p_this)) - 1LL));
-      !l_jfirst_N75322 := true;
+      !l_jfirst_N75392 := true;
       while (true)
         (
-          if not(!l_jfirst_N75322) then
+          if not(!l_jfirst_N75392) then
             (
               !l_l_index := ji((!l_l_index - 1LL))
             );
-          !l_jfirst_N75322 := false;
+          !l_jfirst_N75392 := false;
           if not(jt(jb((!l_l_index >= 0LL)))) then
             (
               $break
@@ -251,7 +251,7 @@ implement ImageCacheBase__m_getIndexWH_2__pII (p_this: jl, p_p_width: jl, p_p_he
   val l_l_foundIndex = ref<jl>(0LL)
   val l_l_size = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N75701 = ref<bool>(false)
+  val l_jfirst_N75771 = ref<bool>(false)
   val jret = ref<jl>(0LL)
 in
   try
@@ -262,14 +262,14 @@ in
     !l_l_size := jr_alen(ImageCacheBase__uget_widths(p_this));
     (
       !l_l_index := 0LL;
-      !l_jfirst_N75701 := true;
+      !l_jfirst_N75771 := true;
       while (true)
         (
-          if not(!l_jfirst_N75701) then
+          if not(!l_jfirst_N75771) then
             (
               !l_l_index := ji((!l_l_index + 1LL))
             );
-          !l_jfirst_N75701 := false;
+          !l_jfirst_N75771 := false;
           if not(jt(jb((!l_l_index < !l_l_size)))) then
             (
               $break
@@ -339,7 +339,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ImageCacheBase__m_getWithKey_1__pO (p_this: jl, p_p_key: jl): jl = let
+implement ImageCacheBase__m_getWithKey_1__pO__xAny (p_this: jl, p_p_key: jl): jl = let
   val l_l_key = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -371,7 +371,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ImageCacheBase__m_createImageFromInputStream_2__pOO (p_this: jl, p_p_key: jl, p_p_inputStream: jl): jl = let
+implement ImageCacheBase__m_createImageFromInputStream_2__pOO__xAny_InputStream (p_this: jl, p_p_key: jl, p_p_inputStream: jl): jl = let
   val l_l_key = ref<jl>(0LL)
   val l_l_inputStream = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -380,7 +380,7 @@ in
     (
     !l_l_key := p_p_key;
     !l_l_inputStream := p_p_inputStream;
-    (!jret := jm_createImageFromInputStream_2__hOO(ImageCacheBase__uget_imageFactory(p_this), !l_l_key, !l_l_inputStream); $raise JRet());
+    (!jret := jm_createImageFromInputStream_2__hOO__xAny_InputStream(ImageCacheBase__uget_imageFactory(p_this), !l_l_key, !l_l_inputStream); $raise JRet());
     0LL
     )
   with ~JRet() => !jret
@@ -388,7 +388,7 @@ end
 implement ImageCacheBase__m_toString_0 (p_this: jl): jl = let
   val l_l_stringBuffer = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N76842 = ref<bool>(false)
+  val l_jfirst_N76912 = ref<bool>(false)
   val l_l_width = ref<jl>(0LL)
   val l_l_height = ref<jl>(0LL)
   val l_l_total = ref<jl>(0LL)
@@ -404,14 +404,14 @@ in
       );
     (
       !l_l_index := ji((ImageCacheBase__uget_nextIndex(p_this) - 1LL));
-      !l_jfirst_N76842 := true;
+      !l_jfirst_N76912 := true;
       while (true)
         (
-          if not(!l_jfirst_N76842) then
+          if not(!l_jfirst_N76912) then
             (
               !l_l_index := ji((!l_l_index - 1LL))
             );
-          !l_jfirst_N76842 := false;
+          !l_jfirst_N76912 := false;
           if not(jt(jb((!l_l_index >= 0LL)))) then
             (
               $break
@@ -502,7 +502,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ImageCacheBase__m_init_1__pO (p_this: jl, p_p_image: jl): jl = let
+implement ImageCacheBase__m_init_1__pO__xImage (p_this: jl, p_p_image: jl): jl = let
   val l_l_image = ref<jl>(0LL)
 in
   (

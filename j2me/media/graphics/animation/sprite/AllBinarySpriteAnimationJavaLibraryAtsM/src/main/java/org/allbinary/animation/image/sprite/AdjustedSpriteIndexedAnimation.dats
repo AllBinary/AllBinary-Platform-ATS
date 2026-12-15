@@ -84,7 +84,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement AdjustedSpriteIndexedAnimation__m_paintFrame_4__pOIII (p_this: jl, p_p_graphics: jl, p_p_frame: jl, p_p_x: jl, p_p_y: jl): jl = let
+implement AdjustedSpriteIndexedAnimation__m_paintFrame_4__pOIII__xGraphics_int_int_int (p_this: jl, p_p_graphics: jl, p_p_frame: jl, p_p_x: jl, p_p_y: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
   val l_l_frame = ref<jl>(0LL)
   val l_l_x = ref<jl>(0LL)
@@ -107,7 +107,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(SpriteIndexedAnimation__m_paint_1__hO(p_this, !l_l_graphics));
+    jr_discard(SpriteIndexedAnimation__m_paint_1__hO__xGraphics(p_this, !l_l_graphics));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -116,7 +116,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement AdjustedSpriteIndexedAnimation__m_paintXY_3__pOII (p_this: jl, p_p_g: jl, p_p_x: jl, p_p_y: jl): jl = let
+implement AdjustedSpriteIndexedAnimation__m_paintXY_3__pOII__xGraphics_int_int (p_this: jl, p_p_g: jl, p_p_x: jl, p_p_y: jl): jl = let
   val l_l_g = ref<jl>(0LL)
   val l_l_x = ref<jl>(0LL)
   val l_l_y = ref<jl>(0LL)
@@ -132,7 +132,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(SpriteIndexedAnimation__m_paint_1__hO(p_this, !l_l_g));
+    jr_discard(SpriteIndexedAnimation__m_paint_1__hO__xGraphics(p_this, !l_l_g));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -141,7 +141,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement AdjustedSpriteIndexedAnimation__m_paint_1__pO (p_this: jl, p_p_g: jl): jl = let
+implement AdjustedSpriteIndexedAnimation__m_paint_1__pO__xGraphics (p_this: jl, p_p_g: jl): jl = let
   val l_l_g = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -153,7 +153,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(SpriteIndexedAnimation__m_paint_1__hO(p_this, !l_l_g));
+    jr_discard(SpriteIndexedAnimation__m_paint_1__hO__xGraphics(p_this, !l_l_g));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

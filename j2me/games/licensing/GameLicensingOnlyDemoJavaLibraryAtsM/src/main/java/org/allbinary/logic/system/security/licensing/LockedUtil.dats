@@ -106,7 +106,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement LockedUtil__m_isLockedFeature_1__pO (p_this: jl, p_p_lockableFeatrue: jl): jl = let
+implement LockedUtil__m_isLockedFeature_1__pO__xLockableFeature (p_this: jl, p_p_lockableFeatrue: jl): jl = let
   val l_l_lockableFeatrue = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in

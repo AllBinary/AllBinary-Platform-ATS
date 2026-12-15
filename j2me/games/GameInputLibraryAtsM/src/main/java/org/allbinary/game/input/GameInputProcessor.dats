@@ -97,7 +97,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement GameInputProcessor__m_processEvent_2__pOO (p_this: jl, p_p_allbinaryLayerManager: jl, p_p_gameKeyEvent: jl): jl = let
+implement GameInputProcessor__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent (p_this: jl, p_p_allbinaryLayerManager: jl, p_p_gameKeyEvent: jl): jl = let
   val l_l_allbinaryLayerManager = ref<jl>(0LL)
   val l_l_gameKeyEvent = ref<jl>(0LL)
 in
@@ -107,7 +107,7 @@ in
     0LL
   )
 end
-implement GameInputProcessor__m_processReleasedEvent_2__pOO (p_this: jl, p_p_allbinaryLayerManager: jl, p_p_gameKeyEvent: jl): jl = let
+implement GameInputProcessor__m_processReleasedEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent (p_this: jl, p_p_allbinaryLayerManager: jl, p_p_gameKeyEvent: jl): jl = let
   val l_l_allbinaryLayerManager = ref<jl>(0LL)
   val l_l_gameKeyEvent = ref<jl>(0LL)
 in
@@ -117,7 +117,7 @@ in
     0LL
   )
 end
-implement GameInputProcessor__m_processAnalog_3__pOOI (p_this: jl, p_p_allbinaryLayerManager: jl, p_p_gameKeyEvent: jl, p_p_analogValue: jl): jl = let
+implement GameInputProcessor__m_processAnalog_3__pOOI__xAllBinaryLayerManager_GameKeyEvent_int (p_this: jl, p_p_allbinaryLayerManager: jl, p_p_gameKeyEvent: jl, p_p_analogValue: jl): jl = let
   val l_l_allbinaryLayerManager = ref<jl>(0LL)
   val l_l_gameKeyEvent = ref<jl>(0LL)
   val l_l_analogValue = ref<jl>(0LL)
@@ -129,7 +129,7 @@ in
     0LL
   )
 end
-implement GameInputProcessor__m_process_2__pOO (p_this: jl, p_p_allbinaryLayerManager: jl, p_p_keyAsInteger: jl): jl = let
+implement GameInputProcessor__m_process_2__pOO__xAllBinaryLayerManager_Integer (p_this: jl, p_p_allbinaryLayerManager: jl, p_p_keyAsInteger: jl): jl = let
   val l_l_allbinaryLayerManager = ref<jl>(0LL)
   val l_l_keyAsInteger = ref<jl>(0LL)
 in
@@ -139,7 +139,7 @@ in
     0LL
   )
 end
-implement GameInputProcessor__m_processReleased_2__pOO (p_this: jl, p_p_allbinaryLayerManager: jl, p_p_keyAsInteger: jl): jl = let
+implement GameInputProcessor__m_processReleased_2__pOO__xAllBinaryLayerManager_Integer (p_this: jl, p_p_allbinaryLayerManager: jl, p_p_keyAsInteger: jl): jl = let
   val l_l_allbinaryLayerManager = ref<jl>(0LL)
   val l_l_keyAsInteger = ref<jl>(0LL)
 in

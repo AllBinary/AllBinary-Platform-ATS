@@ -129,7 +129,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement LayerInterfaceFactory__m_getNexInstance_4__pOIII (p_this: jl, p_p_hashtable: jl, p_p_x: jl, p_p_y: jl, p_p_z: jl): jl = let
+implement LayerInterfaceFactory__m_getNexInstance_4__pOIII__xABHashtable_int_int_int (p_this: jl, p_p_hashtable: jl, p_p_x: jl, p_p_y: jl, p_p_z: jl): jl = let
   val l_l_hashtable = ref<jl>(0LL)
   val l_l_x = ref<jl>(0LL)
   val l_l_y = ref<jl>(0LL)
@@ -150,12 +150,12 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_putF_3__hSOS(LayerInterfaceFactory__uget_logUtil(p_this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), LayerInterfaceFactory__uget_HASHTABLE_LABEL(p_this)), jm_toString_1__hO(StringUtil__s_getInstance_0(), !l_l_hashtable))), p_this, jgetf_GET_INSTANCE(!l_l_commonStrings)));
+    jr_discard(jm_putF_3__hSOS(LayerInterfaceFactory__uget_logUtil(p_this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), LayerInterfaceFactory__uget_HASHTABLE_LABEL(p_this)), jm_toString_1__hO__xABHashtable(StringUtil__s_getInstance_0(), !l_l_hashtable))), p_this, jgetf_GET_INSTANCE(!l_l_commonStrings)));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    !l_l_typeInteger := jm_get_1__hO(!l_l_hashtable, Layer__sget_ID());
+    !l_l_typeInteger := jm_get_1__hO__xAny(!l_l_hashtable, Layer__sget_ID());
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -165,19 +165,19 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    (!jret := jm_getNextInstance_4__hOIII(!l_l_layerInterfaceFactoryInterface, !l_l_hashtable, !l_l_x, !l_l_y, !l_l_z); $raise JRet());
+    (!jret := jm_getNextInstance_4__hOIII__xABHashtable_int_int_int(!l_l_layerInterfaceFactoryInterface, !l_l_hashtable, !l_l_x, !l_l_y, !l_l_z); $raise JRet());
     0LL
     )
   with ~JRet() => !jret
 end
-implement LayerInterfaceFactory__m_add_1__pO (p_this: jl, p_p_layerInterfaceFactoryInterface: jl): jl = let
+implement LayerInterfaceFactory__m_add_1__pO__xLayerInterfaceFactoryInterface (p_this: jl, p_p_layerInterfaceFactoryInterface: jl): jl = let
   val l_l_layerInterfaceFactoryInterface = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_layerInterfaceFactoryInterface := p_p_layerInterfaceFactoryInterface;
-    jr_discard(jm_add_1__hO(LayerInterfaceFactory__uget_list(p_this), !l_l_layerInterfaceFactoryInterface));
+    jr_discard(jm_add_1__hO__xLayerInterfaceFactoryInterface(LayerInterfaceFactory__uget_list(p_this), !l_l_layerInterfaceFactoryInterface));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

@@ -77,7 +77,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement PathFindingNodeCostInfoFactory__m_create_5__pOOOLL (p_this: jl, p_p_geographicMapInterface: jl, p_p_goingToGeographicMapCellPosition: jl, p_p_geographicMapCellPosition: jl, p_p_costFromStart: jl, p_p_costToEnd: jl): jl = let
+implement PathFindingNodeCostInfoFactory__m_create_5__pOOOLL__xBasicGeographicMap_GeographicMapCellPosition_GeographicMapCellPosition_long_long (p_this: jl, p_p_geographicMapInterface: jl, p_p_goingToGeographicMapCellPosition: jl, p_p_geographicMapCellPosition: jl, p_p_costFromStart: jl, p_p_costToEnd: jl): jl = let
   val l_l_geographicMapInterface = ref<jl>(0LL)
   val l_l_goingToGeographicMapCellPosition = ref<jl>(0LL)
   val l_l_geographicMapCellPosition = ref<jl>(0LL)
@@ -92,7 +92,7 @@ in
     !l_l_geographicMapCellPosition := p_p_geographicMapCellPosition;
     !l_l_costFromStart := p_p_costFromStart;
     !l_l_costToEnd := p_p_costToEnd;
-    jr_discard(jm_getInstance_4__hOOLL(p_this, !l_l_goingToGeographicMapCellPosition, !l_l_geographicMapCellPosition, !l_l_costFromStart, !l_l_costToEnd));
+    jr_discard(jm_getInstance_4__hOOLL__xGeographicMapCellPosition_GeographicMapCellPosition_long_long(p_this, !l_l_goingToGeographicMapCellPosition, !l_l_geographicMapCellPosition, !l_l_costFromStart, !l_l_costToEnd));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -101,7 +101,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement PathFindingNodeCostInfoFactory__m_getInstance_4__pOOLL (p_this: jl, p_p_goingToGeographicMapCellPosition: jl, p_p_geographicMapCellPosition: jl, p_p_costFromStart: jl, p_p_costToEnd: jl): jl = let
+implement PathFindingNodeCostInfoFactory__m_getInstance_4__pOOLL__xGeographicMapCellPosition_GeographicMapCellPosition_long_long (p_this: jl, p_p_goingToGeographicMapCellPosition: jl, p_p_geographicMapCellPosition: jl, p_p_costFromStart: jl, p_p_costToEnd: jl): jl = let
   val l_l_goingToGeographicMapCellPosition = ref<jl>(0LL)
   val l_l_geographicMapCellPosition = ref<jl>(0LL)
   val l_l_costFromStart = ref<jl>(0LL)
@@ -115,7 +115,7 @@ in
     !l_l_geographicMapCellPosition := p_p_geographicMapCellPosition;
     !l_l_costFromStart := p_p_costFromStart;
     !l_l_costToEnd := p_p_costToEnd;
-    !l_l_pathFindingNodeCostInfo := jm_getInstance_2__hOO(p_this, !l_l_goingToGeographicMapCellPosition, !l_l_geographicMapCellPosition);
+    !l_l_pathFindingNodeCostInfo := jm_getInstance_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition(p_this, !l_l_goingToGeographicMapCellPosition, !l_l_geographicMapCellPosition);
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -161,7 +161,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement PathFindingNodeCostInfoFactory__m_getInstance_2__pOO (p_this: jl, p_p_goingToFromGeographicMapCellPosition: jl, p_p_geographicMapCellPosition: jl): jl = let
+implement PathFindingNodeCostInfoFactory__m_getInstance_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition (p_this: jl, p_p_goingToFromGeographicMapCellPosition: jl, p_p_geographicMapCellPosition: jl): jl = let
   val l_l_goingToFromGeographicMapCellPosition = ref<jl>(0LL)
   val l_l_geographicMapCellPosition = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -175,7 +175,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement PathFindingNodeCostInfoFactory__m_getTotalCost_3__pOOO (p_this: jl, p_p_geographicMapInterface: jl, p_p_comingFromGeographicMapCellPosition: jl, p_p_geographicMapCellPosition: jl): jl = let
+implement PathFindingNodeCostInfoFactory__m_getTotalCost_3__pOOO__xBasicGeographicMap_GeographicMapCellPosition_GeographicMapCellPosition (p_this: jl, p_p_geographicMapInterface: jl, p_p_comingFromGeographicMapCellPosition: jl, p_p_geographicMapCellPosition: jl): jl = let
   val l_l_geographicMapInterface = ref<jl>(0LL)
   val l_l_comingFromGeographicMapCellPosition = ref<jl>(0LL)
   val l_l_geographicMapCellPosition = ref<jl>(0LL)
@@ -186,7 +186,7 @@ in
     !l_l_geographicMapInterface := p_p_geographicMapInterface;
     !l_l_comingFromGeographicMapCellPosition := p_p_comingFromGeographicMapCellPosition;
     !l_l_geographicMapCellPosition := p_p_geographicMapCellPosition;
-    (!jret := jgetf_totalCostP(jm_getInstance_2__hOO(p_this, !l_l_comingFromGeographicMapCellPosition, !l_l_geographicMapCellPosition)); $raise JRet());
+    (!jret := jgetf_totalCostP(jm_getInstance_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition(p_this, !l_l_comingFromGeographicMapCellPosition, !l_l_geographicMapCellPosition)); $raise JRet());
     0LL
     )
   with ~JRet() => !jret

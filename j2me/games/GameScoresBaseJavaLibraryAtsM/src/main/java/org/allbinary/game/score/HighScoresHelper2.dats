@@ -82,7 +82,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement HighScoresHelper2__m_setSelectedHighScores_1__pO (p_this: jl, p_p_selectedHighScores: jl): jl = let
+implement HighScoresHelper2__m_setSelectedHighScores_1__pO__xHighScores (p_this: jl, p_p_selectedHighScores: jl): jl = let
   val l_l_selectedHighScores = ref<jl>(0LL)
 in
   (
@@ -101,7 +101,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement HighScoresHelper2__m_setHighScoresArray_1__pA (p_this: jl, p_p_highScoresArrayP: jl): jl = let
+implement HighScoresHelper2__m_setHighScoresArray_1__pA__xHighScoresA (p_this: jl, p_p_highScoresArrayP: jl): jl = let
   val l_l_highScoresArrayP = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -167,7 +167,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_setSelectedHighScores_1__hO(p_this, !l_l_highScores));
+    jr_discard(jm_setSelectedHighScores_1__hO__xHighScores(p_this, !l_l_highScores));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

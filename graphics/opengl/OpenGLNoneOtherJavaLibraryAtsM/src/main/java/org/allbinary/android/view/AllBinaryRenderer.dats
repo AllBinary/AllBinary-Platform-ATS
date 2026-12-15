@@ -96,7 +96,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement AllBinaryRenderer__m_setRunnable_1__pO (p_this: jl, p_p_runnable: jl): jl = let
+implement AllBinaryRenderer__m_setRunnable_1__pO__xRunnable (p_this: jl, p_p_runnable: jl): jl = let
   val l_l_runnable = ref<jl>(0LL)
 in
   (

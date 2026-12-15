@@ -157,7 +157,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement BaseRaceTrackGeographicMap__m_setRaceTrackInfo_1__pO (p_this: jl, p_p_aRaceTrackInfo: jl): jl = let
+implement BaseRaceTrackGeographicMap__m_setRaceTrackInfo_1__pO__xRaceTrackInfo (p_this: jl, p_p_aRaceTrackInfo: jl): jl = let
   val l_l_aRaceTrackInfo = ref<jl>(0LL)
 in
   (
@@ -166,7 +166,7 @@ in
     0LL
   )
 end
-implement BaseRaceTrackGeographicMap__m_setMiniBasicGeographicMap_1__pO (p_this: jl, p_p_miniBasicGeographicMap: jl): jl = let
+implement BaseRaceTrackGeographicMap__m_setMiniBasicGeographicMap_1__pO__xBasicGeographicMap (p_this: jl, p_p_miniBasicGeographicMap: jl): jl = let
   val l_l_miniBasicGeographicMap = ref<jl>(0LL)
 in
   (
@@ -195,7 +195,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement BaseRaceTrackGeographicMap__m_setRaceTrackData_1__pO (p_this: jl, p_p_raceTrackData: jl): jl = let
+implement BaseRaceTrackGeographicMap__m_setRaceTrackData_1__pO__xRaceTrackData (p_this: jl, p_p_raceTrackData: jl): jl = let
   val l_l_raceTrackData = ref<jl>(0LL)
 in
   (
@@ -260,14 +260,14 @@ in
     )
   with ~JRet() => !jret
 end
-implement BaseRaceTrackGeographicMap__m_getCellTypeAt_1__pO (p_this: jl, p_p_cellPosition: jl): jl = let
+implement BaseRaceTrackGeographicMap__m_getCellTypeAt_1__pO__xGeographicMapCellPosition (p_this: jl, p_p_cellPosition: jl): jl = let
   val l_l_cellPosition = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_cellPosition := p_p_cellPosition;
-    (!jret := BasicGeographicMap__m_getCellTypeAt_1__hO(p_this, !l_l_cellPosition); $raise JRet());
+    (!jret := BasicGeographicMap__m_getCellTypeAt_1__hO__xGeographicMapCellPosition(p_this, !l_l_cellPosition); $raise JRet());
     0LL
     )
   with ~JRet() => !jret

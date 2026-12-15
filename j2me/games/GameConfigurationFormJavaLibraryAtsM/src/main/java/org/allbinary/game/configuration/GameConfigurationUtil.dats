@@ -130,7 +130,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement GameConfigurationUtil__m_change_2__pOO (p_this: jl, p_p_gameOptionsForm: jl, p_p_gauge: jl): jl = let
+implement GameConfigurationUtil__m_change_2__pOO__xGameOptionsForm_GameConfigurationGauge (p_this: jl, p_p_gameOptionsForm: jl, p_p_gauge: jl): jl = let
   val l_l_gameOptionsForm = ref<jl>(0LL)
   val l_l_gauge = ref<jl>(0LL)
   val l_l_gameConfigurationSingleton = ref<jl>(0LL)
@@ -141,7 +141,7 @@ in
     (
     !l_l_gameOptionsForm := p_p_gameOptionsForm;
     !l_l_gauge := p_p_gauge;
-    jr_discard(jm_update_1__hO(p_this, !l_l_gauge));
+    jr_discard(jm_update_1__hO__xGameConfigurationGauge(p_this, !l_l_gauge));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -156,7 +156,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_updateChallange_2__hOO(p_this, !l_l_gameOptionsForm, !l_l_gameConfiguration));
+    jr_discard(jm_updateChallange_2__hOO__xGameOptionsForm_GameConfiguration(p_this, !l_l_gameOptionsForm, !l_l_gameConfiguration));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -165,7 +165,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement GameConfigurationUtil__m_update_1__pO (p_this: jl, p_p_gauge: jl): jl = let
+implement GameConfigurationUtil__m_update_1__pO__xGameConfigurationGauge (p_this: jl, p_p_gauge: jl): jl = let
   val l_l_gauge = ref<jl>(0LL)
   val l_l_gameConfigurationSingleton = ref<jl>(0LL)
   val l_l_gameConfiguration = ref<jl>(0LL)
@@ -237,7 +237,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_setValue_1__hO(!l_l_gameConfiguration, !l_l_value));
+    jr_discard(jm_setValue_1__hO__xInteger(!l_l_gameConfiguration, !l_l_value));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -246,7 +246,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement GameConfigurationUtil__m_setDefault_1__pO (p_this: jl, p_p_gauge: jl): jl = let
+implement GameConfigurationUtil__m_setDefault_1__pO__xGameConfigurationGauge (p_this: jl, p_p_gauge: jl): jl = let
   val l_l_gauge = ref<jl>(0LL)
   val l_l_gameConfigurationSingleton = ref<jl>(0LL)
   val l_l_gameConfiguration = ref<jl>(0LL)
@@ -310,14 +310,14 @@ in
     )
   with ~JRet() => !jret
 end
-implement GameConfigurationUtil__m_updateChallange_2__pOO (p_this: jl, p_p_gameOptionsForm: jl, p_p_gameConfiguration: jl): jl = let
+implement GameConfigurationUtil__m_updateChallange_2__pOO__xGameOptionsForm_GameConfiguration (p_this: jl, p_p_gameOptionsForm: jl, p_p_gameConfiguration: jl): jl = let
   val l_l_gameOptionsForm = ref<jl>(0LL)
   val l_l_gameConfiguration = ref<jl>(0LL)
   val l_l_gameConfigurationSingleton = ref<jl>(0LL)
   val l_l_gameConfigurationCentral = ref<jl>(0LL)
   val l_l_size = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N79827 = ref<bool>(false)
+  val l_jfirst_N81035 = ref<bool>(false)
   val l_l_item = ref<jl>(0LL)
   val l_l_gauge = ref<jl>(0LL)
   val l_l_name = ref<jl>(0LL)
@@ -372,14 +372,14 @@ in
           );
         (
           !l_l_index := 0LL;
-          !l_jfirst_N79827 := true;
+          !l_jfirst_N81035 := true;
           while (true)
             (
-              if not(!l_jfirst_N79827) then
+              if not(!l_jfirst_N81035) then
                 (
                   !l_l_index := ji((!l_l_index + 1LL))
                 );
-              !l_jfirst_N79827 := false;
+              !l_jfirst_N81035 := false;
               if not(jt(jb((!l_l_index < !l_l_size)))) then
                 (
                   $break

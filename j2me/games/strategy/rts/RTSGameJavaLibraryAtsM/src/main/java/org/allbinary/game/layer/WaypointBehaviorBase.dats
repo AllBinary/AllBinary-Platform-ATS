@@ -113,7 +113,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement WaypointBehaviorBase__m_processTick_1__pO (p_this: jl, p_p_allBinaryLayerManager: jl): jl = let
+implement WaypointBehaviorBase__m_processTick_1__pO__xAllBinaryLayerManager (p_this: jl, p_p_allBinaryLayerManager: jl): jl = let
   val l_l_allBinaryLayerManager = ref<jl>(0LL)
 in
   (
@@ -141,7 +141,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement WaypointBehaviorBase__m_setWaypoint_1__pO (p_this: jl, p_p_waypoint: jl): jl = let
+implement WaypointBehaviorBase__m_setWaypoint_1__pO__xWaypointBase (p_this: jl, p_p_waypoint: jl): jl = let
   val l_l_waypoint = ref<jl>(0LL)
 in
   (
@@ -188,7 +188,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement WaypointBehaviorBase__m_isInSensorRange_2__pOI (p_this: jl, p_p_layerInterface: jl, p_p_targetDistance: jl): jl = let
+implement WaypointBehaviorBase__m_isInSensorRange_2__pOI__xCollidableDestroyableDamageableLayer_int (p_this: jl, p_p_layerInterface: jl, p_p_targetDistance: jl): jl = let
   val l_l_layerInterface = ref<jl>(0LL)
   val l_l_targetDistance = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -314,7 +314,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement WaypointBehaviorBase__m_setWaypointPathsList_1__pO (p_this: jl, p_p_waypointPathsList: jl): jl = let
+implement WaypointBehaviorBase__m_setWaypointPathsList_1__pO__xBasicArrayList (p_this: jl, p_p_waypointPathsList: jl): jl = let
   val l_l_waypointPathsList = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -344,7 +344,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement WaypointBehaviorBase__m_setTarget_1__pO (p_this: jl, p_p_layerInterface: jl): jl = let
+implement WaypointBehaviorBase__m_setTarget_1__pO__xPathFindingLayerInterface (p_this: jl, p_p_layerInterface: jl): jl = let
   val l_l_layerInterface = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -360,7 +360,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement WaypointBehaviorBase__m_setTargetWithDistance_2__pOI (p_this: jl, p_p_layerInterface: jl, p_p_anotherTargetDistance: jl): jl = let
+implement WaypointBehaviorBase__m_setTargetWithDistance_2__pOI__xPathFindingLayerInterface_int (p_this: jl, p_p_layerInterface: jl, p_p_anotherTargetDistance: jl): jl = let
   val l_l_layerInterface = ref<jl>(0LL)
   val l_l_anotherTargetDistance = ref<jl>(0LL)
   val jret = ref<jl>(0LL)

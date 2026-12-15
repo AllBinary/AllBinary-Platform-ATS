@@ -120,7 +120,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement TsUtil__m_hashCode_1__pO (p_this: jl, p_p_anyType: jl): jl = let
+implement TsUtil__m_hashCode_1__pO__xAny (p_this: jl, p_p_anyType: jl): jl = let
   val l_l_anyType = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -132,7 +132,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement TsUtil__m_waitFor_2__pOL (p_this: jl, p_p_any: jl, p_p_timeoutMillis: jl): jl = let
+implement TsUtil__m_waitFor_2__pOL__xAny_long (p_this: jl, p_p_any: jl, p_p_timeoutMillis: jl): jl = let
   val l_l_any = ref<jl>(0LL)
   val l_l_timeoutMillis = ref<jl>(0LL)
   val l_l_anyType = ref<jl>(0LL)

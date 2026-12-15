@@ -111,7 +111,7 @@ in
     0LL
   )
 end
-implement WaypointPathRunnableBase__m_setThread_1__pO (p_this: jl, p_p_thread: jl): jl = let
+implement WaypointPathRunnableBase__m_setThread_1__pO__xThread (p_this: jl, p_p_thread: jl): jl = let
   val l_l_thread = ref<jl>(0LL)
 in
   (
@@ -119,7 +119,7 @@ in
     0LL
   )
 end
-implement WaypointPathRunnableBase__m_setTargetLayer_1__pO (p_this: jl, p_p_waypointLayer: jl): jl = let
+implement WaypointPathRunnableBase__m_setTargetLayer_1__pO__xPathFindingLayerInterface (p_this: jl, p_p_waypointLayer: jl): jl = let
   val l_l_waypointLayer = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -149,7 +149,7 @@ in
     !l_l_targetLayer := WaypointPathRunnableBase__uget_targetPathFindingLayer(p_this);
     if jt(jb((!l_l_targetLayer != 0LL))) then
       (
-        !l_l_distance := jm_getDistance_2__hOO(WaypointPathRunnableBase__uget_layerDistanceUtil(p_this), !l_l_targetLayer, !l_l_pathFindingLayer);
+        !l_l_distance := jm_getDistance_2__hOO__xAllBinaryLayer_AllBinaryLayer(WaypointPathRunnableBase__uget_layerDistanceUtil(p_this), !l_l_targetLayer, !l_l_pathFindingLayer);
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
@@ -171,7 +171,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement WaypointPathRunnableBase__m_setUnitLayer_1__pO (p_this: jl, p_p_unitLayer: jl): jl = let
+implement WaypointPathRunnableBase__m_setUnitLayer_1__pO__xPathFindingLayerInterface (p_this: jl, p_p_unitLayer: jl): jl = let
   val l_l_unitLayer = ref<jl>(0LL)
 in
   (

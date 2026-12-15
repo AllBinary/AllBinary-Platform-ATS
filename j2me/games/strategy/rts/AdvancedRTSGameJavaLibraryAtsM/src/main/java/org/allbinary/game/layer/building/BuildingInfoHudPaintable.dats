@@ -200,7 +200,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement BuildingInfoHudPaintable__m_updateMeasurement_1__pO (p_this: jl, p_p_graphics: jl): jl = let
+implement BuildingInfoHudPaintable__m_updateMeasurement_1__pO__xGraphics (p_this: jl, p_p_graphics: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
   val l_l_font = ref<jl>(0LL)
   val l_l_totalLength = ref<jl>(0LL)
@@ -219,7 +219,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_setX_1__hU(BuildingInfoHudPaintable__uget_maxHealthHud(p_this), ji((BuildingInfoHudPaintable__uget_textX(p_this) + MyFontProcessor__s_defaultStringWidth_2__hOI(!l_l_font, !l_l_totalLength)))));
+    jr_discard(jm_setX_1__hU(BuildingInfoHudPaintable__uget_maxHealthHud(p_this), ji((BuildingInfoHudPaintable__uget_textX(p_this) + MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int(!l_l_font, !l_l_totalLength)))));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -233,34 +233,34 @@ in
     )
   with ~JRet() => !jret
 end
-implement BuildingInfoHudPaintable__m_setBasicColorP_1__pO (p_this: jl, p_p_basicColor: jl): jl = let
+implement BuildingInfoHudPaintable__m_setBasicColorP_1__pO__xBasicColor (p_this: jl, p_p_basicColor: jl): jl = let
   val l_l_basicColor = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_basicColor := p_p_basicColor;
-    jr_discard(SelectionHudPaintable__m_setBasicColorP_1__hO(p_this, !l_l_basicColor));
+    jr_discard(SelectionHudPaintable__m_setBasicColorP_1__hO__xBasicColor(p_this, !l_l_basicColor));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_setBasicColorP_1__hO(BuildingInfoHudPaintable__uget_productivityHud(p_this), !l_l_basicColor));
+    jr_discard(jm_setBasicColorP_1__hO__xBasicColor(BuildingInfoHudPaintable__uget_productivityHud(p_this), !l_l_basicColor));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_setBasicColorP_1__hO(BuildingInfoHudPaintable__uget_efficiencyHud(p_this), !l_l_basicColor));
+    jr_discard(jm_setBasicColorP_1__hO__xBasicColor(BuildingInfoHudPaintable__uget_efficiencyHud(p_this), !l_l_basicColor));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_setBasicColorP_1__hO(BuildingInfoHudPaintable__uget_healthHud(p_this), !l_l_basicColor));
+    jr_discard(jm_setBasicColorP_1__hO__xBasicColor(BuildingInfoHudPaintable__uget_healthHud(p_this), !l_l_basicColor));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_setBasicColorP_1__hO(BuildingInfoHudPaintable__uget_maxHealthHud(p_this), !l_l_basicColor));
+    jr_discard(jm_setBasicColorP_1__hO__xBasicColor(BuildingInfoHudPaintable__uget_maxHealthHud(p_this), !l_l_basicColor));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -269,39 +269,39 @@ in
     )
   with ~JRet() => !jret
 end
-implement BuildingInfoHudPaintable__m_paint_1__pO (p_this: jl, p_p_graphics: jl): jl = let
+implement BuildingInfoHudPaintable__m_paint_1__pO__xGraphics (p_this: jl, p_p_graphics: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_graphics := p_p_graphics;
-    jr_discard(SelectionHudPaintable__m_paint_1__hO(p_this, !l_l_graphics));
+    jr_discard(SelectionHudPaintable__m_paint_1__hO__xGraphics(p_this, !l_l_graphics));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_process_1__hO(BuildingInfoHudPaintable__uget_myFontProcessor(p_this), !l_l_graphics));
+    jr_discard(jm_process_1__hO__xGraphics(BuildingInfoHudPaintable__uget_myFontProcessor(p_this), !l_l_graphics));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_paint_1__hO(BuildingInfoHudPaintable__uget_productivityHud(p_this), !l_l_graphics));
+    jr_discard(jm_paint_1__hO__xGraphics(BuildingInfoHudPaintable__uget_productivityHud(p_this), !l_l_graphics));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_paint_1__hO(BuildingInfoHudPaintable__uget_efficiencyHud(p_this), !l_l_graphics));
+    jr_discard(jm_paint_1__hO__xGraphics(BuildingInfoHudPaintable__uget_efficiencyHud(p_this), !l_l_graphics));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_paint_1__hO(BuildingInfoHudPaintable__uget_healthHud(p_this), !l_l_graphics));
+    jr_discard(jm_paint_1__hO__xGraphics(BuildingInfoHudPaintable__uget_healthHud(p_this), !l_l_graphics));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_paint_1__hO(BuildingInfoHudPaintable__uget_maxHealthHud(p_this), !l_l_graphics));
+    jr_discard(jm_paint_1__hO__xGraphics(BuildingInfoHudPaintable__uget_maxHealthHud(p_this), !l_l_graphics));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -362,7 +362,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement BuildingInfoHudPaintable__m_setRtsLayer_1__pO (p_this: jl, p_p_rtsLayer: jl): jl = let
+implement BuildingInfoHudPaintable__m_setRtsLayer_1__pO__xPathFindingLayerInterface (p_this: jl, p_p_rtsLayer: jl): jl = let
   val l_l_rtsLayer = ref<jl>(0LL)
 in
   (
@@ -371,7 +371,7 @@ in
     0LL
   )
 end
-// jclass BuildingNumberHud extends SelectionHudPaintable
+// jclass BuildingNumberHud extends NumberStringHud
 // jfield BuildingNumberHud baseTextX baseY row prefixLength positionBeforeMeasurement
 // jouter BuildingNumberHud BuildingInfoHudPaintable
 val BuildingNumberHud__sinit = ref<jl>(0LL)
@@ -385,7 +385,7 @@ in
         (!jret := 0LL; $raise JRet())
       );
     !BuildingNumberHud__sinit := 1LL;
-    jr_discard(SelectionHudPaintable__clinit());
+    jr_discard(NumberStringHud__clinit());
     0LL
     )
   with ~JRet() => !jret
@@ -396,7 +396,7 @@ in
     0LL
   )
 end
-implement BuildingInfoHudPaintable__init_9 (p_this: jl, p_p_label: jl, p_p_maximum: jl, p_p_basicHudFactory: jl, p_p_basicColor: jl, p_p_baseTextX: jl, p_p_baseY: jl, p_p_row: jl, p_p_prefixLength: jl, p_p_positionBeforeMeasurement: jl): jl = let
+implement BuildingNumberHud__init_9 (p_this: jl, p_p_label: jl, p_p_maximum: jl, p_p_basicHudFactory: jl, p_p_basicColor: jl, p_p_baseTextX: jl, p_p_baseY: jl, p_p_row: jl, p_p_prefixLength: jl, p_p_positionBeforeMeasurement: jl): jl = let
   val l_l_label = ref<jl>(0LL)
   val l_l_maximum = ref<jl>(0LL)
   val l_l_basicHudFactory = ref<jl>(0LL)
@@ -419,30 +419,30 @@ in
     !l_l_row := p_p_row;
     !l_l_prefixLength := p_p_prefixLength;
     !l_l_positionBeforeMeasurement := p_p_positionBeforeMeasurement;
-    jr_discard(SelectionHudPaintable__init_6(p_this, !l_l_label, !l_l_maximum, jgetf_ABSOLUTE(!l_l_basicHudFactory), jgetf_HORIZONTAL(!l_l_basicHudFactory), 0LL, !l_l_basicColor));
+    jr_discard(NumberStringHud__init_6(p_this, !l_l_label, !l_l_maximum, jgetf_ABSOLUTE(!l_l_basicHudFactory), jgetf_HORIZONTAL(!l_l_basicHudFactory), 0LL, !l_l_basicColor));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(BuildingInfoHudPaintable__initFields(p_this));
-    jr_discard(BuildingInfoHudPaintable__uset_baseTextX(p_this, !l_l_baseTextX));
-    jr_discard(BuildingInfoHudPaintable__uset_baseY(p_this, !l_l_baseY));
-    jr_discard(BuildingInfoHudPaintable__uset_row(p_this, !l_l_row));
-    jr_discard(BuildingInfoHudPaintable__uset_prefixLength(p_this, !l_l_prefixLength));
-    jr_discard(BuildingInfoHudPaintable__uset_positionBeforeMeasurement(p_this, !l_l_positionBeforeMeasurement));
+    jr_discard(BuildingNumberHud__initFields(p_this));
+    jr_discard(BuildingNumberHud__uset_baseTextX(p_this, !l_l_baseTextX));
+    jr_discard(BuildingNumberHud__uset_baseY(p_this, !l_l_baseY));
+    jr_discard(BuildingNumberHud__uset_row(p_this, !l_l_row));
+    jr_discard(BuildingNumberHud__uset_prefixLength(p_this, !l_l_prefixLength));
+    jr_discard(BuildingNumberHud__uset_positionBeforeMeasurement(p_this, !l_l_positionBeforeMeasurement));
     0LL
     )
   with ~JRet() => !jret
 end
-implement BuildingInfoHudPaintable__new_9 (p_p_label: jl, p_p_maximum: jl, p_p_basicHudFactory: jl, p_p_basicColor: jl, p_p_baseTextX: jl, p_p_baseY: jl, p_p_row: jl, p_p_prefixLength: jl, p_p_positionBeforeMeasurement: jl): jl = let
+implement BuildingNumberHud__new_9 (p_p_label: jl, p_p_maximum: jl, p_p_basicHudFactory: jl, p_p_basicColor: jl, p_p_baseTextX: jl, p_p_baseY: jl, p_p_row: jl, p_p_prefixLength: jl, p_p_positionBeforeMeasurement: jl): jl = let
   val l_this = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
-    jr_discard(BuildingInfoHudPaintable__clinit());
-    !l_this := jnew(jcid_BuildingInfoHudPaintable, jsize_BuildingInfoHudPaintable);
-    jr_discard(BuildingInfoHudPaintable__init_9(!l_this, p_p_label, p_p_maximum, p_p_basicHudFactory, p_p_basicColor, p_p_baseTextX, p_p_baseY, p_p_row, p_p_prefixLength, p_p_positionBeforeMeasurement));
+    jr_discard(BuildingNumberHud__clinit());
+    !l_this := jnew(jcid_BuildingNumberHud, jsize_BuildingNumberHud);
+    jr_discard(BuildingNumberHud__init_9(!l_this, p_p_label, p_p_maximum, p_p_basicHudFactory, p_p_basicColor, p_p_baseTextX, p_p_baseY, p_p_row, p_p_prefixLength, p_p_positionBeforeMeasurement));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -451,7 +451,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement BuildingInfoHudPaintable__m_updateMeasurement_1__pO (p_this: jl, p_p_graphics: jl): jl = let
+implement BuildingNumberHud__m_updateMeasurement_1__pO__xGraphics (p_this: jl, p_p_graphics: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
   val l_l_font = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -459,9 +459,9 @@ in
   try
     (
     !l_l_graphics := p_p_graphics;
-    if jt(jnot(BuildingInfoHudPaintable__uget_positionBeforeMeasurement(p_this))) then
+    if jt(jnot(BuildingNumberHud__uget_positionBeforeMeasurement(p_this))) then
       (
-        jr_discard(SelectionHudPaintable__m_updateMeasurement_1__hO(p_this, !l_l_graphics));
+        jr_discard(NumberStringHud__m_updateMeasurement_1__hO__xGraphics(p_this, !l_l_graphics));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
@@ -472,19 +472,19 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(BuildingInfoHudPaintable__uset_updateMaxWidth(p_this, ji((BuildingInfoHudPaintable__uget_baseTextX(p_this) + ji((BuildingInfoHudPaintable__uget_prefixLength(p_this) * jm_getHeight_0(!l_l_font)))))));
+    jr_discard(BuildingNumberHud__uset_updateMaxWidth(p_this, ji((BuildingNumberHud__uget_baseTextX(p_this) + ji((BuildingNumberHud__uget_prefixLength(p_this) * jm_getHeight_0(!l_l_font)))))));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(BuildingInfoHudPaintable__uset_updateMaxHeight(p_this, ji((BuildingInfoHudPaintable__uget_baseY(p_this) + ji((BuildingInfoHudPaintable__uget_row(p_this) * jm_getHeight_0(!l_l_font)))))));
+    jr_discard(BuildingNumberHud__uset_updateMaxHeight(p_this, ji((BuildingNumberHud__uget_baseY(p_this) + ji((BuildingNumberHud__uget_row(p_this) * jm_getHeight_0(!l_l_font)))))));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    if jt(BuildingInfoHudPaintable__uget_positionBeforeMeasurement(p_this)) then
+    if jt(BuildingNumberHud__uget_positionBeforeMeasurement(p_this)) then
       (
-        jr_discard(SelectionHudPaintable__m_updateMeasurement_1__hO(p_this, !l_l_graphics));
+        jr_discard(NumberStringHud__m_updateMeasurement_1__hO__xGraphics(p_this, !l_l_graphics));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())

@@ -111,7 +111,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement PathUtil__m_getExtensionWithAbFilePath_1__pO (p_this: jl, p_p_abFilePath: jl): jl = let
+implement PathUtil__m_getExtensionWithAbFilePath_1__pO__xAbFilePath (p_this: jl, p_p_abFilePath: jl): jl = let
   val l_l_abFilePath = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -123,7 +123,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement PathUtil__m_getExtensionWithAbPath_1__pO (p_this: jl, p_p_abPath: jl): jl = let
+implement PathUtil__m_getExtensionWithAbPath_1__pO__xAbPath (p_this: jl, p_p_abPath: jl): jl = let
   val l_l_abPath = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -135,7 +135,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement PathUtil__m_getWithoutExtensionWithAbFilePath_1__pO (p_this: jl, p_p_abFilePath: jl): jl = let
+implement PathUtil__m_getWithoutExtensionWithAbFilePath_1__pO__xAbFilePath (p_this: jl, p_p_abFilePath: jl): jl = let
   val l_l_abFilePath = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -147,7 +147,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement PathUtil__m_getWithoutExtensionWithAbPath_1__pO (p_this: jl, p_p_abPath: jl): jl = let
+implement PathUtil__m_getWithoutExtensionWithAbPath_1__pO__xAbPath (p_this: jl, p_p_abPath: jl): jl = let
   val l_l_abPath = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in

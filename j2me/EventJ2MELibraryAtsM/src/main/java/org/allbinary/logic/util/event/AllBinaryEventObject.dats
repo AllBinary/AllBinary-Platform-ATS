@@ -100,7 +100,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement AllBinaryEventObject__m_setSource_1__pO (p_this: jl, p_p_source: jl): jl = let
+implement AllBinaryEventObject__m_setSource_1__pO__xAny (p_this: jl, p_p_source: jl): jl = let
   val l_l_source = ref<jl>(0LL)
 in
   (

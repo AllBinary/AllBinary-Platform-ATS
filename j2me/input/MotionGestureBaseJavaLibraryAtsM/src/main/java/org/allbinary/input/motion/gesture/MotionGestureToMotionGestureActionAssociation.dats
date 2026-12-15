@@ -86,7 +86,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement MotionGestureToMotionGestureActionAssociation__m_setMotionGestures_1__pO (p_this: jl, p_p_list: jl): jl = let
+implement MotionGestureToMotionGestureActionAssociation__m_setMotionGestures_1__pO__xBasicArrayList (p_this: jl, p_p_list: jl): jl = let
   val l_l_list = ref<jl>(0LL)
 in
   (
@@ -105,7 +105,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement MotionGestureToMotionGestureActionAssociation__m_setMotionGestureAction_1__pO (p_this: jl, p_p_commandAction: jl): jl = let
+implement MotionGestureToMotionGestureActionAssociation__m_setMotionGestureAction_1__pO__xCompleteMotionGestureInputEvent (p_this: jl, p_p_commandAction: jl): jl = let
   val l_l_commandAction = ref<jl>(0LL)
 in
   (
@@ -114,7 +114,7 @@ in
     0LL
   )
 end
-implement MotionGestureToMotionGestureActionAssociation__m_isMotionGestureArrayEquals_1__pO (p_this: jl, p_p_aList: jl): jl = let
+implement MotionGestureToMotionGestureActionAssociation__m_isMotionGestureArrayEquals_1__pO__xBasicArrayList (p_this: jl, p_p_aList: jl): jl = let
   val l_l_aList = ref<jl>(0LL)
   val l_l_size = ref<jl>(0LL)
   val l_l_i = ref<jl>(0LL)

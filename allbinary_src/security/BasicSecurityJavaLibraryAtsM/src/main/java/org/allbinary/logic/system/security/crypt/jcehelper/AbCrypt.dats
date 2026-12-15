@@ -110,7 +110,7 @@ in
       (
         while (true)
           (
-            jr_discard(Security__s_addProvider_1__hO(BouncyCastleProvider__new_0()));
+            jr_discard(Security__s_addProvider_1__hO__xBouncyCastleProvider(BouncyCastleProvider__new_0()));
             if (!jexc != 0LL) then
               (
                 $break
@@ -146,7 +146,7 @@ in
           (
             $break
           );
-        !l_l_secretKey := jm_generateSecret_1__hO(!l_l_keyFactory, !l_l_keySpec);
+        !l_l_secretKey := jm_generateSecret_1__hO__xKeySpec(!l_l_keyFactory, !l_l_keySpec);
         if (!jexc != 0LL) then
           (
             $break
@@ -181,7 +181,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement AbCrypt__m_encrypt_1__pA (p_this: jl, p_p_array: jl): jl = let
+implement AbCrypt__m_encrypt_1__pA__xbyteA (p_this: jl, p_p_array: jl): jl = let
   val l_l_array = ref<jl>(0LL)
   val l_l_e = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -213,7 +213,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement AbCrypt__m_decrypt_1__pA (p_this: jl, p_p_array: jl): jl = let
+implement AbCrypt__m_decrypt_1__pA__xbyteA (p_this: jl, p_p_array: jl): jl = let
   val l_l_array = ref<jl>(0LL)
   val l_l_e = ref<jl>(0LL)
   val jret = ref<jl>(0LL)

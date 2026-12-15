@@ -105,7 +105,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement HashtableUtil__m_putAll_2__pOO (p_this: jl, p_p_fromHashtable: jl, p_p_hashtable: jl): jl = let
+implement HashtableUtil__m_putAll_2__pOO__xABHashtable_ABHashtable (p_this: jl, p_p_fromHashtable: jl, p_p_hashtable: jl): jl = let
   val l_l_fromHashtable = ref<jl>(0LL)
   val l_l_hashtable = ref<jl>(0LL)
   val l_l_enumeration = ref<jl>(0LL)
@@ -124,14 +124,14 @@ in
       );
     !l_l_keyCanBeNull := 0LL;
     !l_l_valueCanBeNull := 0LL;
-    while (jt(jm_hasMoreElements_1__hO(HashtableUtil__uget_enumerationUtil(p_this), !l_l_enumeration)))
+    while (jt(jm_hasMoreElements_1__hO__xEnumeration(HashtableUtil__uget_enumerationUtil(p_this), !l_l_enumeration)))
       (
-        !l_l_keyCanBeNull := jm_nextElement_1__hO(HashtableUtil__uget_enumerationUtil(p_this), !l_l_enumeration);
+        !l_l_keyCanBeNull := jm_nextElement_1__hO__xEnumeration(HashtableUtil__uget_enumerationUtil(p_this), !l_l_enumeration);
         if (!jexc != 0LL) then
           (
             $break
           );
-        !l_l_valueCanBeNull := jm_get_1__hO(!l_l_hashtable, !l_l_keyCanBeNull);
+        !l_l_valueCanBeNull := jm_get_1__hO__xAny(!l_l_hashtable, !l_l_keyCanBeNull);
         if (!jexc != 0LL) then
           (
             $break
@@ -140,7 +140,7 @@ in
           ()
         else
           (
-            jr_discard(jm_put_2__hOO(!l_l_hashtable, !l_l_keyCanBeNull, !l_l_valueCanBeNull));
+            jr_discard(jm_put_2__hOO__xAny_Any(!l_l_hashtable, !l_l_keyCanBeNull, !l_l_valueCanBeNull));
             if (!jexc != 0LL) then
               (
                 $break
@@ -155,7 +155,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement HashtableUtil__m_getKeysAsArray_1__pO (p_this: jl, p_p_hashtable: jl): jl = let
+implement HashtableUtil__m_getKeysAsArray_1__pO__xABHashtable (p_this: jl, p_p_hashtable: jl): jl = let
   val l_l_hashtable = ref<jl>(0LL)
   val l_l_objectArray = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
@@ -176,9 +176,9 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    while (jt(jm_hasMoreElements_1__hO(HashtableUtil__uget_enumerationUtil(p_this), !l_l_enumeration)))
+    while (jt(jm_hasMoreElements_1__hO__xEnumeration(HashtableUtil__uget_enumerationUtil(p_this), !l_l_enumeration)))
       (
-        jr_discard(jr_aset(!l_l_objectArray, jr_postinc(l_l_index), jm_nextElement_1__hO(HashtableUtil__uget_enumerationUtil(p_this), !l_l_enumeration)));
+        jr_discard(jr_aset(!l_l_objectArray, jr_postinc(l_l_index), jm_nextElement_1__hO__xEnumeration(HashtableUtil__uget_enumerationUtil(p_this), !l_l_enumeration)));
         if (!jexc != 0LL) then
           (
             $break
@@ -193,7 +193,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement HashtableUtil__m_getKeysAsList_1__pO (p_this: jl, p_p_hashtable: jl): jl = let
+implement HashtableUtil__m_getKeysAsList_1__pO__xABHashtable (p_this: jl, p_p_hashtable: jl): jl = let
   val l_l_hashtable = ref<jl>(0LL)
   val l_l_list = ref<jl>(0LL)
   val l_l_enumeration = ref<jl>(0LL)
@@ -212,9 +212,9 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    while (jt(jm_hasMoreElements_1__hO(HashtableUtil__uget_enumerationUtil(p_this), !l_l_enumeration)))
+    while (jt(jm_hasMoreElements_1__hO__xEnumeration(HashtableUtil__uget_enumerationUtil(p_this), !l_l_enumeration)))
       (
-        jr_discard(jm_add_1__hU(!l_l_list, jm_nextElement_1__hO(HashtableUtil__uget_enumerationUtil(p_this), !l_l_enumeration)));
+        jr_discard(jm_add_1__hU(!l_l_list, jm_nextElement_1__hO__xEnumeration(HashtableUtil__uget_enumerationUtil(p_this), !l_l_enumeration)));
         if (!jexc != 0LL) then
           (
             $break

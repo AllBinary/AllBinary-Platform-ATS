@@ -115,7 +115,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement RTSLayerUtil__m_createWeaponProperties_3__pOII (p_this: jl, p_p_weaponProperties: jl, p_p_currentLevel: jl, p_p_lastLevel: jl): jl = let
+implement RTSLayerUtil__m_createWeaponProperties_3__pOII__xWeaponProperties_int_int (p_this: jl, p_p_weaponProperties: jl, p_p_currentLevel: jl, p_p_lastLevel: jl): jl = let
   val l_l_weaponProperties = ref<jl>(0LL)
   val l_l_currentLevel = ref<jl>(0LL)
   val l_l_lastLevel = ref<jl>(0LL)
@@ -151,13 +151,13 @@ in
     )
   with ~JRet() => !jret
 end
-implement RTSLayerUtil__m_downgrade_1__pO (p_this: jl, p_p_rtsLayer: jl): jl = let
+implement RTSLayerUtil__m_downgrade_1__pO__xRTSLayer (p_this: jl, p_p_rtsLayer: jl): jl = let
   val l_l_rtsLayer = ref<jl>(0LL)
   val l_l_partInterfaceArray = ref<jl>(0LL)
   val l_l_size = ref<jl>(0LL)
   val l_l_partInterface = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N80758 = ref<bool>(false)
+  val l_jfirst_N80816 = ref<bool>(false)
   val jret = ref<jl>(0LL)
 in
   try
@@ -177,10 +177,10 @@ in
     !l_l_partInterface := 0LL;
     (
       !l_l_index := !l_l_size;
-      !l_jfirst_N80758 := true;
+      !l_jfirst_N80816 := true;
       while (true)
         (
-          !l_jfirst_N80758 := false;
+          !l_jfirst_N80816 := false;
           if not(jt(jb((jr_predec(l_l_index) >= 0LL)))) then
             (
               $break
@@ -210,13 +210,13 @@ in
     )
   with ~JRet() => !jret
 end
-implement RTSLayerUtil__m_upgrade_1__pO (p_this: jl, p_p_rtsLayer: jl): jl = let
+implement RTSLayerUtil__m_upgrade_1__pO__xRTSLayer (p_this: jl, p_p_rtsLayer: jl): jl = let
   val l_l_rtsLayer = ref<jl>(0LL)
   val l_l_partInterfaceArray = ref<jl>(0LL)
   val l_l_size = ref<jl>(0LL)
   val l_l_partInterface = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N81212 = ref<bool>(false)
+  val l_jfirst_N81270 = ref<bool>(false)
   val jret = ref<jl>(0LL)
 in
   try
@@ -236,10 +236,10 @@ in
     !l_l_partInterface := 0LL;
     (
       !l_l_index := !l_l_size;
-      !l_jfirst_N81212 := true;
+      !l_jfirst_N81270 := true;
       while (true)
         (
-          !l_jfirst_N81212 := false;
+          !l_jfirst_N81270 := false;
           if not(jt(jb((jr_predec(l_l_index) >= 0LL)))) then
             (
               $break
@@ -281,7 +281,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement RTSLayerUtil__m_getWeaponPropertiesCost_1__pO (p_this: jl, p_p_weaponProperties: jl): jl = let
+implement RTSLayerUtil__m_getWeaponPropertiesCost_1__pO__xWeaponProperties (p_this: jl, p_p_weaponProperties: jl): jl = let
   val l_l_weaponProperties = ref<jl>(0LL)
   val l_l_cost = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -304,7 +304,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement RTSLayerUtil__m_getCost_1__pO (p_this: jl, p_p_rtsLayer: jl): jl = let
+implement RTSLayerUtil__m_getCost_1__pO__xRTSLayer (p_this: jl, p_p_rtsLayer: jl): jl = let
   val l_l_rtsLayer = ref<jl>(0LL)
   val l_l_total = ref<jl>(0LL)
   val l_l_partInterfaceArray = ref<jl>(0LL)
@@ -312,7 +312,7 @@ implement RTSLayerUtil__m_getCost_1__pO (p_this: jl, p_p_rtsLayer: jl): jl = let
   val l_l_partInterface = ref<jl>(0LL)
   val l_l_weaponProperties = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N82102 = ref<bool>(false)
+  val l_jfirst_N82160 = ref<bool>(false)
   val jret = ref<jl>(0LL)
 in
   try
@@ -329,14 +329,14 @@ in
     !l_l_weaponProperties := 0LL;
     (
       !l_l_index := ji((!l_l_size - 1LL));
-      !l_jfirst_N82102 := true;
+      !l_jfirst_N82160 := true;
       while (true)
         (
-          if not(!l_jfirst_N82102) then
+          if not(!l_jfirst_N82160) then
             (
               !l_l_index := ji((!l_l_index - 1LL))
             );
-          !l_jfirst_N82102 := false;
+          !l_jfirst_N82160 := false;
           if not(jt(jb((!l_l_index >= 0LL)))) then
             (
               $break
@@ -351,7 +351,7 @@ in
             (
               $break
             );
-          !l_l_total := ji((!l_l_total + jm_getWeaponPropertiesCost_1__hO(p_this, !l_l_weaponProperties)));
+          !l_l_total := ji((!l_l_total + jm_getWeaponPropertiesCost_1__hO__xWeaponProperties(p_this, !l_l_weaponProperties)));
           if (!jexc != 0LL) then
             (
               $break
@@ -367,7 +367,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement RTSLayerUtil__m_getDowngradeCost_1__pO (p_this: jl, p_p_rtsLayer: jl): jl = let
+implement RTSLayerUtil__m_getDowngradeCost_1__pO__xRTSLayer (p_this: jl, p_p_rtsLayer: jl): jl = let
   val l_l_rtsLayer = ref<jl>(0LL)
   val l_l_partInterfaceArray = ref<jl>(0LL)
   val l_l_size = ref<jl>(0LL)
@@ -377,7 +377,7 @@ implement RTSLayerUtil__m_getDowngradeCost_1__pO (p_this: jl, p_p_rtsLayer: jl):
   val l_l_downgradeWeaponCost = ref<jl>(0LL)
   val l_l_currentWeaponCost = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N82592 = ref<bool>(false)
+  val l_jfirst_N82650 = ref<bool>(false)
   val jret = ref<jl>(0LL)
 in
   try
@@ -396,14 +396,14 @@ in
     !l_l_currentWeaponCost := 0LL;
     (
       !l_l_index := ji((!l_l_size - 1LL));
-      !l_jfirst_N82592 := true;
+      !l_jfirst_N82650 := true;
       while (true)
         (
-          if not(!l_jfirst_N82592) then
+          if not(!l_jfirst_N82650) then
             (
               !l_l_index := ji((!l_l_index - 1LL))
             );
-          !l_jfirst_N82592 := false;
+          !l_jfirst_N82650 := false;
           if not(jt(jb((!l_l_index >= 0LL)))) then
             (
               $break
@@ -418,12 +418,12 @@ in
             (
               $break
             );
-          !l_l_downgradeWeaponCost := jm_getWeaponPropertiesCost_1__hO(p_this, jm_createWeaponProperties_3__hOII(p_this, !l_l_weaponProperties, ji((jm_getLevel_0(!l_l_rtsLayer) - 1LL)), jm_getLevel_0(!l_l_rtsLayer)));
+          !l_l_downgradeWeaponCost := jm_getWeaponPropertiesCost_1__hO(p_this, jm_createWeaponProperties_3__hOII__xWeaponProperties_int_int(p_this, !l_l_weaponProperties, ji((jm_getLevel_0(!l_l_rtsLayer) - 1LL)), jm_getLevel_0(!l_l_rtsLayer)));
           if (!jexc != 0LL) then
             (
               $break
             );
-          !l_l_currentWeaponCost := jm_getWeaponPropertiesCost_1__hO(p_this, !l_l_weaponProperties);
+          !l_l_currentWeaponCost := jm_getWeaponPropertiesCost_1__hO__xWeaponProperties(p_this, !l_l_weaponProperties);
           if (!jexc != 0LL) then
             (
               $break
@@ -446,7 +446,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement RTSLayerUtil__m_getUpgradeCost_1__pO (p_this: jl, p_p_rtsLayer: jl): jl = let
+implement RTSLayerUtil__m_getUpgradeCost_1__pO__xRTSLayer (p_this: jl, p_p_rtsLayer: jl): jl = let
   val l_l_rtsLayer = ref<jl>(0LL)
   val l_l_upgradeCost = ref<jl>(0LL)
   val l_l_partInterfaceArray = ref<jl>(0LL)
@@ -456,7 +456,7 @@ implement RTSLayerUtil__m_getUpgradeCost_1__pO (p_this: jl, p_p_rtsLayer: jl): j
   val l_l_upgradedWeaponCost = ref<jl>(0LL)
   val l_l_currentWeaponCost = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N83355 = ref<bool>(false)
+  val l_jfirst_N83413 = ref<bool>(false)
   val jret = ref<jl>(0LL)
 in
   try
@@ -475,14 +475,14 @@ in
     !l_l_currentWeaponCost := 0LL;
     (
       !l_l_index := ji((!l_l_size - 1LL));
-      !l_jfirst_N83355 := true;
+      !l_jfirst_N83413 := true;
       while (true)
         (
-          if not(!l_jfirst_N83355) then
+          if not(!l_jfirst_N83413) then
             (
               !l_l_index := ji((!l_l_index - 1LL))
             );
-          !l_jfirst_N83355 := false;
+          !l_jfirst_N83413 := false;
           if not(jt(jb((!l_l_index >= 0LL)))) then
             (
               $break
@@ -497,12 +497,12 @@ in
             (
               $break
             );
-          !l_l_upgradedWeaponCost := jm_getWeaponPropertiesCost_1__hO(p_this, jm_createWeaponProperties_3__hOII(p_this, !l_l_weaponProperties, ji((jm_getLevel_0(!l_l_rtsLayer) + 1LL)), jm_getLevel_0(!l_l_rtsLayer)));
+          !l_l_upgradedWeaponCost := jm_getWeaponPropertiesCost_1__hO(p_this, jm_createWeaponProperties_3__hOII__xWeaponProperties_int_int(p_this, !l_l_weaponProperties, ji((jm_getLevel_0(!l_l_rtsLayer) + 1LL)), jm_getLevel_0(!l_l_rtsLayer)));
           if (!jexc != 0LL) then
             (
               $break
             );
-          !l_l_currentWeaponCost := jm_getWeaponPropertiesCost_1__hO(p_this, !l_l_weaponProperties);
+          !l_l_currentWeaponCost := jm_getWeaponPropertiesCost_1__hO__xWeaponProperties(p_this, !l_l_weaponProperties);
           if (!jexc != 0LL) then
             (
               $break
@@ -524,11 +524,11 @@ in
     )
   with ~JRet() => !jret
 end
-implement RTSLayerUtil__m_destroyAndClear_1__pO (p_this: jl, p_p_list: jl): jl = let
+implement RTSLayerUtil__m_destroyAndClear_1__pO__xBasicArrayList (p_this: jl, p_p_list: jl): jl = let
   val l_l_list = ref<jl>(0LL)
   val l_l_rtsLayer = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N83874 = ref<bool>(false)
+  val l_jfirst_N83932 = ref<bool>(false)
   val jret = ref<jl>(0LL)
 in
   try
@@ -537,14 +537,14 @@ in
     !l_l_rtsLayer := 0LL;
     (
       !l_l_index := ji((jm_size_0(!l_l_list) - 1LL));
-      !l_jfirst_N83874 := true;
+      !l_jfirst_N83932 := true;
       while (true)
         (
-          if not(!l_jfirst_N83874) then
+          if not(!l_jfirst_N83932) then
             (
               !l_l_index := ji((!l_l_index - 1LL))
             );
-          !l_jfirst_N83874 := false;
+          !l_jfirst_N83932 := false;
           if not(jt(jb((!l_l_index >= 0LL)))) then
             (
               $break
@@ -574,7 +574,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement RTSLayerUtil__m_createFakeRTSLayerHashtable_1__pO (p_this: jl, p_p_baseRaceTrackGeographicMap: jl): jl = let
+implement RTSLayerUtil__m_createFakeRTSLayerHashtable_1__pO__xBaseRaceTrackGeographicMap (p_this: jl, p_p_baseRaceTrackGeographicMap: jl): jl = let
   val l_l_baseRaceTrackGeographicMap = ref<jl>(0LL)
   val l_l_hashtable = ref<jl>(0LL)
   val l_l_layerManager = ref<jl>(0LL)
@@ -593,7 +593,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_setGeographicMapInterface_1__hA(!l_l_layerManager, jr_aput(jr_newArray(1LL), 0LL, !l_l_baseRaceTrackGeographicMap)));
+    jr_discard(jm_setGeographicMapInterface_1__hA__xBasicGeographicMapA(!l_l_layerManager, jr_aput(jr_newArray(1LL), 0LL, !l_l_baseRaceTrackGeographicMap)));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

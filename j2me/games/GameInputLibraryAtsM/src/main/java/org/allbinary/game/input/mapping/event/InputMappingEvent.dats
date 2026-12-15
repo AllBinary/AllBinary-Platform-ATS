@@ -80,7 +80,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement InputMappingEvent__m_setInputToGameKeyMapping_1__pO (p_this: jl, p_p_inputToGameKeyMapping: jl): jl = let
+implement InputMappingEvent__m_setInputToGameKeyMapping_1__pO__xInputToGameKeyMapping (p_this: jl, p_p_inputToGameKeyMapping: jl): jl = let
   val l_l_inputToGameKeyMapping = ref<jl>(0LL)
 in
   (

@@ -106,7 +106,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ReleaseControlledMotionGestureListener__m_onEvent_1__pO (p_this: jl, p_p_eventObject: jl): jl = let
+implement ReleaseControlledMotionGestureListener__m_onEvent_1__pO__xAllBinaryEventObject (p_this: jl, p_p_eventObject: jl): jl = let
   val l_l_eventObject = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -122,14 +122,14 @@ in
     )
   with ~JRet() => !jret
 end
-implement ReleaseControlledMotionGestureListener__m_onUpMotionGestureEvent_1__pO (p_this: jl, p_p_ev: jl): jl = let
+implement ReleaseControlledMotionGestureListener__m_onUpMotionGestureEvent_1__pO__xMotionGestureEvent (p_this: jl, p_p_ev: jl): jl = let
   val l_l_ev = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_ev := p_p_ev;
-    jr_discard(jm_onMotionGestureEvent_1__hO(p_this, !l_l_ev));
+    jr_discard(jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(p_this, !l_l_ev));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -138,14 +138,14 @@ in
     )
   with ~JRet() => !jret
 end
-implement ReleaseControlledMotionGestureListener__m_onDownMotionGestureEvent_1__pO (p_this: jl, p_p_ev: jl): jl = let
+implement ReleaseControlledMotionGestureListener__m_onDownMotionGestureEvent_1__pO__xMotionGestureEvent (p_this: jl, p_p_ev: jl): jl = let
   val l_l_ev = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_ev := p_p_ev;
-    jr_discard(jm_onMotionGestureEvent_1__hO(p_this, !l_l_ev));
+    jr_discard(jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(p_this, !l_l_ev));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -154,14 +154,14 @@ in
     )
   with ~JRet() => !jret
 end
-implement ReleaseControlledMotionGestureListener__m_onLeftMotionGestureEvent_1__pO (p_this: jl, p_p_ev: jl): jl = let
+implement ReleaseControlledMotionGestureListener__m_onLeftMotionGestureEvent_1__pO__xMotionGestureEvent (p_this: jl, p_p_ev: jl): jl = let
   val l_l_ev = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_ev := p_p_ev;
-    jr_discard(jm_onMotionGestureEvent_1__hO(p_this, !l_l_ev));
+    jr_discard(jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(p_this, !l_l_ev));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -170,14 +170,14 @@ in
     )
   with ~JRet() => !jret
 end
-implement ReleaseControlledMotionGestureListener__m_onRightMotionGestureEvent_1__pO (p_this: jl, p_p_ev: jl): jl = let
+implement ReleaseControlledMotionGestureListener__m_onRightMotionGestureEvent_1__pO__xMotionGestureEvent (p_this: jl, p_p_ev: jl): jl = let
   val l_l_ev = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_ev := p_p_ev;
-    jr_discard(jm_onMotionGestureEvent_1__hO(p_this, !l_l_ev));
+    jr_discard(jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(p_this, !l_l_ev));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -186,14 +186,14 @@ in
     )
   with ~JRet() => !jret
 end
-implement ReleaseControlledMotionGestureListener__m_onDiagonalDownRightMotionGestureEvent_1__pO (p_this: jl, p_p_ev: jl): jl = let
+implement ReleaseControlledMotionGestureListener__m_onDiagonalDownRightMotionGestureEvent_1__pO__xMotionGestureEvent (p_this: jl, p_p_ev: jl): jl = let
   val l_l_ev = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_ev := p_p_ev;
-    jr_discard(jm_onMotionGestureEvent_1__hO(p_this, !l_l_ev));
+    jr_discard(jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(p_this, !l_l_ev));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -202,14 +202,14 @@ in
     )
   with ~JRet() => !jret
 end
-implement ReleaseControlledMotionGestureListener__m_onDiagonalDownLeftMotionGestureEvent_1__pO (p_this: jl, p_p_ev: jl): jl = let
+implement ReleaseControlledMotionGestureListener__m_onDiagonalDownLeftMotionGestureEvent_1__pO__xMotionGestureEvent (p_this: jl, p_p_ev: jl): jl = let
   val l_l_ev = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_ev := p_p_ev;
-    jr_discard(jm_onMotionGestureEvent_1__hO(p_this, !l_l_ev));
+    jr_discard(jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(p_this, !l_l_ev));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -218,14 +218,14 @@ in
     )
   with ~JRet() => !jret
 end
-implement ReleaseControlledMotionGestureListener__m_onDiagonalUpRightMotionGestureEvent_1__pO (p_this: jl, p_p_ev: jl): jl = let
+implement ReleaseControlledMotionGestureListener__m_onDiagonalUpRightMotionGestureEvent_1__pO__xMotionGestureEvent (p_this: jl, p_p_ev: jl): jl = let
   val l_l_ev = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_ev := p_p_ev;
-    jr_discard(jm_onMotionGestureEvent_1__hO(p_this, !l_l_ev));
+    jr_discard(jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(p_this, !l_l_ev));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -234,14 +234,14 @@ in
     )
   with ~JRet() => !jret
 end
-implement ReleaseControlledMotionGestureListener__m_onDiagonalUpLeftMotionGestureEvent_1__pO (p_this: jl, p_p_ev: jl): jl = let
+implement ReleaseControlledMotionGestureListener__m_onDiagonalUpLeftMotionGestureEvent_1__pO__xMotionGestureEvent (p_this: jl, p_p_ev: jl): jl = let
   val l_l_ev = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_ev := p_p_ev;
-    jr_discard(jm_onMotionGestureEvent_1__hO(p_this, !l_l_ev));
+    jr_discard(jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(p_this, !l_l_ev));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -250,7 +250,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ReleaseControlledMotionGestureListener__m_onPressedMotionGestureEvent_1__pO (p_this: jl, p_p_ev: jl): jl = let
+implement ReleaseControlledMotionGestureListener__m_onPressedMotionGestureEvent_1__pO__xMotionGestureEvent (p_this: jl, p_p_ev: jl): jl = let
   val l_l_ev = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -263,7 +263,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_onMotionGestureEvent_1__hO(p_this, !l_l_ev));
+    jr_discard(jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(p_this, !l_l_ev));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -272,7 +272,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ReleaseControlledMotionGestureListener__m_onScrolledMotionGestureEvent_1__pO (p_this: jl, p_p_motionGestureEvent: jl): jl = let
+implement ReleaseControlledMotionGestureListener__m_onScrolledMotionGestureEvent_1__pO__xMotionGestureEvent (p_this: jl, p_p_motionGestureEvent: jl): jl = let
   val l_l_motionGestureEvent = ref<jl>(0LL)
 in
   (
@@ -280,7 +280,7 @@ in
     0LL
   )
 end
-implement ReleaseControlledMotionGestureListener__m_released_1__pO (p_this: jl, p_p_ev: jl): jl = let
+implement ReleaseControlledMotionGestureListener__m_released_1__pO__xMotionGestureEvent (p_this: jl, p_p_ev: jl): jl = let
   val l_l_ev = ref<jl>(0LL)
   val l_l_e = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -325,7 +325,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ReleaseControlledMotionGestureListener__m_onMotionGestureEvent_1__pO (p_this: jl, p_p_ev: jl): jl = let
+implement ReleaseControlledMotionGestureListener__m_onMotionGestureEvent_1__pO__xMotionGestureEvent (p_this: jl, p_p_ev: jl): jl = let
   val l_l_ev = ref<jl>(0LL)
   val l_l_motionGestureInput = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -344,7 +344,7 @@ in
       );
     if jt(jb((!l_l_motionGestureInput = jgetf_PRESSED(TouchMotionGestureFactory__s_getInstance_0())))) then
       (
-        jr_discard(jm_onPressedMotionGestureEvent_1__hO(p_this, !l_l_ev));
+        jr_discard(jm_onPressedMotionGestureEvent_1__hO__xMotionGestureEvent(p_this, !l_l_ev));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
@@ -352,7 +352,7 @@ in
       )
     else (if jt(jb((!l_l_motionGestureInput = jgetf_RELEASED(TouchMotionGestureFactory__s_getInstance_0())))) then
       (
-        jr_discard(jm_released_1__hO(p_this, !l_l_ev));
+        jr_discard(jm_released_1__hO__xMotionGestureEvent(p_this, !l_l_ev));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())

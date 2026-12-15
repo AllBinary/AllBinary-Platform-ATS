@@ -79,7 +79,7 @@ in
           (
             (!jret := 0LL; $raise JRet())
           );
-        jr_discard(jm_put_4__hSOSO(!l_l_logUtil, jgetf_EXCEPTION(!l_l_commonStrings), !l_l_primitiveLongUtil, jgetf_CONSTRUCTOR(!l_l_commonStrings), Exception__new_1(jr_str("Max must be power of 10"))));
+        jr_discard(jm_put_4__hSOSO__xString_PrimitiveLongUtil_String_Exception(!l_l_logUtil, jgetf_EXCEPTION(!l_l_commonStrings), !l_l_primitiveLongUtil, jgetf_CONSTRUCTOR(!l_l_commonStrings), Exception__new_1(jr_str("Max must be power of 10"))));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())

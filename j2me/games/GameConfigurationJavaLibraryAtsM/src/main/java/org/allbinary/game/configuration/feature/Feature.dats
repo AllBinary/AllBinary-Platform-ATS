@@ -123,7 +123,7 @@ in
     jr_discard(Feature__clinit());
     !l_l_name := p_p_name;
     !l_l_gameFeature := p_p_gameFeature;
-    jr_discard(jm_put_2__hSO(Feature__sget_hashtable(), !l_l_name, !l_l_gameFeature));
+    jr_discard(jm_put_2__hSO__xString_Feature(Feature__sget_hashtable(), !l_l_name, !l_l_gameFeature));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

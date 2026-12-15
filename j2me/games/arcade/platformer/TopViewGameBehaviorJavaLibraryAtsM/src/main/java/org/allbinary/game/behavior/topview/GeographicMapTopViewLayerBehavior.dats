@@ -71,7 +71,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement GeographicMapTopViewLayerBehavior__m_getGeographicMapCellPositionIfNotSolidBlockOrOffMapLocation_6__pAAOOII (p_this: jl, p_p_geographicMapInterfaceArray: jl, p_p_geographicMapCellTypeArray: jl, p_p_velocityProperties: jl, p_p_layer: jl, p_p_x: jl, p_p_y: jl): jl = let
+implement GeographicMapTopViewLayerBehavior__m_getGeographicMapCellPositionIfNotSolidBlockOrOffMapLocation_6__pAAOOII__xBasicGeographicMapA_GeographicMapCellTypeA_VelocityProperties_AllBinaryLayer_int_int (p_this: jl, p_p_geographicMapInterfaceArray: jl, p_p_geographicMapCellTypeArray: jl, p_p_velocityProperties: jl, p_p_layer: jl, p_p_x: jl, p_p_y: jl): jl = let
   val l_l_geographicMapInterfaceArray = ref<jl>(0LL)
   val l_l_geographicMapCellTypeArray = ref<jl>(0LL)
   val l_l_velocityProperties = ref<jl>(0LL)
@@ -93,7 +93,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement GeographicMapTopViewLayerBehavior__m_getGeographicMapCellPositionIfNotSolidBlockOrOffMap_5__pAAOOO (p_this: jl, p_p_geographicMapInterfaceArray: jl, p_p_geographicMapCellTypeArray: jl, p_p_geographicMapCellPosition: jl, p_p_velocityProperties: jl, p_p_layer: jl): jl = let
+implement GeographicMapTopViewLayerBehavior__m_getGeographicMapCellPositionIfNotSolidBlockOrOffMap_5__pAAOOO__xBasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition_VelocityProperties_AllBinaryLayer (p_this: jl, p_p_geographicMapInterfaceArray: jl, p_p_geographicMapCellTypeArray: jl, p_p_geographicMapCellPosition: jl, p_p_velocityProperties: jl, p_p_layer: jl): jl = let
   val l_l_geographicMapInterfaceArray = ref<jl>(0LL)
   val l_l_geographicMapCellTypeArray = ref<jl>(0LL)
   val l_l_geographicMapCellPosition = ref<jl>(0LL)
@@ -113,7 +113,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement GeographicMapTopViewLayerBehavior__m_getGeographicMapCellPositionFromListIfNotSolidBlockOrOffMap_5__pAAOOO (p_this: jl, p_p_geographicMapInterfaceArray: jl, p_p_geographicMapCellTypeArray: jl, p_p_geographicMapCellPositionList: jl, p_p_velocityProperties: jl, p_p_layer: jl): jl = let
+implement GeographicMapTopViewLayerBehavior__m_getGeographicMapCellPositionFromListIfNotSolidBlockOrOffMap_5__pAAOOO__xBasicGeographicMapA_GeographicMapCellTypeA_BasicArrayList_VelocityProperties_AllBinaryLayer (p_this: jl, p_p_geographicMapInterfaceArray: jl, p_p_geographicMapCellTypeArray: jl, p_p_geographicMapCellPositionList: jl, p_p_velocityProperties: jl, p_p_layer: jl): jl = let
   val l_l_geographicMapInterfaceArray = ref<jl>(0LL)
   val l_l_geographicMapCellTypeArray = ref<jl>(0LL)
   val l_l_geographicMapCellPositionList = ref<jl>(0LL)
@@ -133,7 +133,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement GeographicMapTopViewLayerBehavior__m_gravity_4__pOAAO (p_this: jl, p_p_velocityProperties: jl, p_p_geographicMapInterfaceArray: jl, p_p_geographicMapCellTypeArray: jl, p_p_geographicMapCellPosition: jl): jl = let
+implement GeographicMapTopViewLayerBehavior__m_gravity_4__pOAAO__xVelocityProperties_BasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition (p_this: jl, p_p_velocityProperties: jl, p_p_geographicMapInterfaceArray: jl, p_p_geographicMapCellTypeArray: jl, p_p_geographicMapCellPosition: jl): jl = let
   val l_l_velocityProperties = ref<jl>(0LL)
   val l_l_geographicMapInterfaceArray = ref<jl>(0LL)
   val l_l_geographicMapCellTypeArray = ref<jl>(0LL)
@@ -147,7 +147,7 @@ in
     0LL
   )
 end
-implement GeographicMapTopViewLayerBehavior__m_left_4__pAAOO (p_this: jl, p_p_geographicMapInterfaceArray: jl, p_p_geographicMapCellTypeArray: jl, p_p_velocityProperties: jl, p_p_layer: jl): jl = let
+implement GeographicMapTopViewLayerBehavior__m_left_4__pAAOO__xBasicGeographicMapA_GeographicMapCellTypeA_VelocityProperties_AllBinaryLayer (p_this: jl, p_p_geographicMapInterfaceArray: jl, p_p_geographicMapCellTypeArray: jl, p_p_velocityProperties: jl, p_p_layer: jl): jl = let
   val l_l_geographicMapInterfaceArray = ref<jl>(0LL)
   val l_l_geographicMapCellTypeArray = ref<jl>(0LL)
   val l_l_velocityProperties = ref<jl>(0LL)
@@ -161,7 +161,7 @@ in
     0LL
   )
 end
-implement GeographicMapTopViewLayerBehavior__m_move_6__pAAOOII (p_this: jl, p_p_geographicMapInterfaceArray: jl, p_p_geographicMapCellTypeArray: jl, p_p_velocityProperties: jl, p_p_layer: jl, p_p_x: jl, p_p_y: jl): jl = let
+implement GeographicMapTopViewLayerBehavior__m_move_6__pAAOOII__xBasicGeographicMapA_GeographicMapCellTypeA_VelocityProperties_AllBinaryLayer_int_int (p_this: jl, p_p_geographicMapInterfaceArray: jl, p_p_geographicMapCellTypeArray: jl, p_p_velocityProperties: jl, p_p_layer: jl, p_p_x: jl, p_p_y: jl): jl = let
   val l_l_geographicMapInterfaceArray = ref<jl>(0LL)
   val l_l_geographicMapCellTypeArray = ref<jl>(0LL)
   val l_l_velocityProperties = ref<jl>(0LL)
@@ -183,7 +183,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement GeographicMapTopViewLayerBehavior__m_moveAndLand_7__pAAOOOII (p_this: jl, p_p_geographicMapInterfaceArray: jl, p_p_geographicMapCellTypeArray: jl, p_p_geographicMapCellPosition: jl, p_p_velocityProperties: jl, p_p_layer: jl, p_p_x: jl, p_p_y: jl): jl = let
+implement GeographicMapTopViewLayerBehavior__m_moveAndLand_7__pAAOOOII__xBasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition_VelocityProperties_AllBinaryLayer_int_int (p_this: jl, p_p_geographicMapInterfaceArray: jl, p_p_geographicMapCellTypeArray: jl, p_p_geographicMapCellPosition: jl, p_p_velocityProperties: jl, p_p_layer: jl, p_p_x: jl, p_p_y: jl): jl = let
   val l_l_geographicMapInterfaceArray = ref<jl>(0LL)
   val l_l_geographicMapCellTypeArray = ref<jl>(0LL)
   val l_l_geographicMapCellPosition = ref<jl>(0LL)
@@ -203,7 +203,7 @@ in
     0LL
   )
 end
-implement GeographicMapTopViewLayerBehavior__m_right_4__pAAOO (p_this: jl, p_p_geographicMapInterfaceArray: jl, p_p_geographicMapCellTypeArray: jl, p_p_velocityProperties: jl, p_p_layer: jl): jl = let
+implement GeographicMapTopViewLayerBehavior__m_right_4__pAAOO__xBasicGeographicMapA_GeographicMapCellTypeA_VelocityProperties_AllBinaryLayer (p_this: jl, p_p_geographicMapInterfaceArray: jl, p_p_geographicMapCellTypeArray: jl, p_p_velocityProperties: jl, p_p_layer: jl): jl = let
   val l_l_geographicMapInterfaceArray = ref<jl>(0LL)
   val l_l_geographicMapCellTypeArray = ref<jl>(0LL)
   val l_l_velocityProperties = ref<jl>(0LL)
@@ -217,13 +217,13 @@ in
     0LL
   )
 end
-implement GeographicMapTopViewLayerBehavior__m_hasSolidBlock_2__pAA (p_this: jl, p_p_geographicMapInterfaceArray: jl, p_p_geographicMapCellTypeArray: jl): jl = let
+implement GeographicMapTopViewLayerBehavior__m_hasSolidBlock_2__pAA__xBasicGeographicMapA_GeographicMapCellTypeA (p_this: jl, p_p_geographicMapInterfaceArray: jl, p_p_geographicMapCellTypeArray: jl): jl = let
   val l_l_geographicMapInterfaceArray = ref<jl>(0LL)
   val l_l_geographicMapCellTypeArray = ref<jl>(0LL)
   val l_l_size = ref<jl>(0LL)
   val l_l_basicTopViewGeographicMapCellTypeFactory = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N72557 = ref<bool>(false)
+  val l_jfirst_N72572 = ref<bool>(false)
   val jret = ref<jl>(0LL)
 in
   try
@@ -234,14 +234,14 @@ in
     !l_l_basicTopViewGeographicMapCellTypeFactory := 0LL;
     (
       !l_l_index := 0LL;
-      !l_jfirst_N72557 := true;
+      !l_jfirst_N72572 := true;
       while (true)
         (
-          if not(!l_jfirst_N72557) then
+          if not(!l_jfirst_N72572) then
             (
               !l_l_index := ji((!l_l_index + 1LL))
             );
-          !l_jfirst_N72557 := false;
+          !l_jfirst_N72572 := false;
           if not(jt(jb((!l_l_index < !l_l_size)))) then
             (
               $break
@@ -266,13 +266,13 @@ in
     )
   with ~JRet() => !jret
 end
-implement GeographicMapTopViewLayerBehavior__m_isOffMap_2__pAA (p_this: jl, p_p_geographicMapInterfaceArray: jl, p_p_geographicMapCellTypeArray: jl): jl = let
+implement GeographicMapTopViewLayerBehavior__m_isOffMap_2__pAA__xBasicGeographicMapA_GeographicMapCellTypeA (p_this: jl, p_p_geographicMapInterfaceArray: jl, p_p_geographicMapCellTypeArray: jl): jl = let
   val l_l_geographicMapInterfaceArray = ref<jl>(0LL)
   val l_l_geographicMapCellTypeArray = ref<jl>(0LL)
   val l_l_size = ref<jl>(0LL)
   val l_l_basicTopViewGeographicMapCellTypeFactory = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N72922 = ref<bool>(false)
+  val l_jfirst_N72937 = ref<bool>(false)
   val jret = ref<jl>(0LL)
 in
   try
@@ -283,14 +283,14 @@ in
     !l_l_basicTopViewGeographicMapCellTypeFactory := 0LL;
     (
       !l_l_index := 0LL;
-      !l_jfirst_N72922 := true;
+      !l_jfirst_N72937 := true;
       while (true)
         (
-          if not(!l_jfirst_N72922) then
+          if not(!l_jfirst_N72937) then
             (
               !l_l_index := ji((!l_l_index + 1LL))
             );
-          !l_jfirst_N72922 := false;
+          !l_jfirst_N72937 := false;
           if not(jt(jb((!l_l_index < !l_l_size)))) then
             (
               $break

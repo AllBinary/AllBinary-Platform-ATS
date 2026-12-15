@@ -85,7 +85,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement LayerPartialCellPositionsUtil__m_getAll_3__pOOO (p_this: jl, p_p_geographicMapInterface: jl, p_p_layerInterface: jl, p_p_reusableList: jl): jl = let
+implement LayerPartialCellPositionsUtil__m_getAll_3__pOOO__xBasicGeographicMap_AllBinaryLayer_BasicArrayList (p_this: jl, p_p_geographicMapInterface: jl, p_p_layerInterface: jl, p_p_reusableList: jl): jl = let
   val l_l_geographicMapInterface = ref<jl>(0LL)
   val l_l_layerInterface = ref<jl>(0LL)
   val l_l_reusableList = ref<jl>(0LL)
@@ -127,7 +127,7 @@ in
       );
     if jt(jb((!l_l_topLeftGeographicMapCellPosition != SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION()))) then
       (
-        jr_discard(jm_add_1__hO(!l_l_reusableList, !l_l_topLeftGeographicMapCellPosition));
+        jr_discard(jm_add_1__hO__xGeographicMapCellPosition(!l_l_reusableList, !l_l_topLeftGeographicMapCellPosition));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
@@ -135,23 +135,23 @@ in
       );
     if jt(jb((jt(jb((!l_l_topRightGeographicMapCellPosition != SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION()))) && jt(jb((!l_l_topLeftGeographicMapCellPosition != !l_l_topRightGeographicMapCellPosition)))))) then
       (
-        jr_discard(jm_add_1__hO(!l_l_reusableList, !l_l_topRightGeographicMapCellPosition));
+        jr_discard(jm_add_1__hO__xGeographicMapCellPosition(!l_l_reusableList, !l_l_topRightGeographicMapCellPosition));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
           )
       );
-    if jt(jb((jt(jb((!l_l_bottomLeftGeographicMapCellPosition != SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION()))) && jt(jnot(jm_contains_1__hO(!l_l_reusableList, !l_l_bottomLeftGeographicMapCellPosition)))))) then
+    if jt(jb((jt(jb((!l_l_bottomLeftGeographicMapCellPosition != SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION()))) && jt(jnot(jm_contains_1__hO__xGeographicMapCellPosition(!l_l_reusableList, !l_l_bottomLeftGeographicMapCellPosition)))))) then
       (
-        jr_discard(jm_add_1__hO(!l_l_reusableList, !l_l_bottomLeftGeographicMapCellPosition));
+        jr_discard(jm_add_1__hO__xGeographicMapCellPosition(!l_l_reusableList, !l_l_bottomLeftGeographicMapCellPosition));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
           )
       );
-    if jt(jb((jt(jb((!l_l_bottomRightGeographicMapCellPosition != SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION()))) && jt(jnot(jm_contains_1__hO(!l_l_reusableList, !l_l_bottomRightGeographicMapCellPosition)))))) then
+    if jt(jb((jt(jb((!l_l_bottomRightGeographicMapCellPosition != SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION()))) && jt(jnot(jm_contains_1__hO__xGeographicMapCellPosition(!l_l_reusableList, !l_l_bottomRightGeographicMapCellPosition)))))) then
       (
-        jr_discard(jm_add_1__hO(!l_l_reusableList, !l_l_bottomRightGeographicMapCellPosition));
+        jr_discard(jm_add_1__hO__xGeographicMapCellPosition(!l_l_reusableList, !l_l_bottomRightGeographicMapCellPosition));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
@@ -162,7 +162,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement LayerPartialCellPositionsUtil__m_getAllDXY_5__pOOIIO (p_this: jl, p_p_geographicMapInterface: jl, p_p_layerInterface: jl, p_p_dx: jl, p_p_dy: jl, p_p_reusableList: jl): jl = let
+implement LayerPartialCellPositionsUtil__m_getAllDXY_5__pOOIIO__xBasicGeographicMap_AllBinaryLayer_int_int_BasicArrayList (p_this: jl, p_p_geographicMapInterface: jl, p_p_layerInterface: jl, p_p_dx: jl, p_p_dy: jl, p_p_reusableList: jl): jl = let
   val l_l_geographicMapInterface = ref<jl>(0LL)
   val l_l_layerInterface = ref<jl>(0LL)
   val l_l_dx = ref<jl>(0LL)
@@ -208,7 +208,7 @@ in
       );
     if jt(jb((!l_l_topLeftGeographicMapCellPosition != SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION()))) then
       (
-        jr_discard(jm_add_1__hO(!l_l_reusableList, !l_l_topLeftGeographicMapCellPosition));
+        jr_discard(jm_add_1__hO__xGeographicMapCellPosition(!l_l_reusableList, !l_l_topLeftGeographicMapCellPosition));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
@@ -216,23 +216,23 @@ in
       );
     if jt(jb((jt(jb((!l_l_topRightGeographicMapCellPosition != SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION()))) && jt(jb((!l_l_topLeftGeographicMapCellPosition != !l_l_topRightGeographicMapCellPosition)))))) then
       (
-        jr_discard(jm_add_1__hO(!l_l_reusableList, !l_l_topRightGeographicMapCellPosition));
+        jr_discard(jm_add_1__hO__xGeographicMapCellPosition(!l_l_reusableList, !l_l_topRightGeographicMapCellPosition));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
           )
       );
-    if jt(jb((jt(jb((!l_l_bottomLeftGeographicMapCellPosition != SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION()))) && jt(jnot(jm_contains_1__hO(!l_l_reusableList, !l_l_bottomLeftGeographicMapCellPosition)))))) then
+    if jt(jb((jt(jb((!l_l_bottomLeftGeographicMapCellPosition != SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION()))) && jt(jnot(jm_contains_1__hO__xGeographicMapCellPosition(!l_l_reusableList, !l_l_bottomLeftGeographicMapCellPosition)))))) then
       (
-        jr_discard(jm_add_1__hO(!l_l_reusableList, !l_l_bottomLeftGeographicMapCellPosition));
+        jr_discard(jm_add_1__hO__xGeographicMapCellPosition(!l_l_reusableList, !l_l_bottomLeftGeographicMapCellPosition));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
           )
       );
-    if jt(jb((jt(jb((!l_l_bottomRightGeographicMapCellPosition != SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION()))) && jt(jnot(jm_contains_1__hO(!l_l_reusableList, !l_l_bottomRightGeographicMapCellPosition)))))) then
+    if jt(jb((jt(jb((!l_l_bottomRightGeographicMapCellPosition != SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION()))) && jt(jnot(jm_contains_1__hO__xGeographicMapCellPosition(!l_l_reusableList, !l_l_bottomRightGeographicMapCellPosition)))))) then
       (
-        jr_discard(jm_add_1__hO(!l_l_reusableList, !l_l_bottomRightGeographicMapCellPosition));
+        jr_discard(jm_add_1__hO__xGeographicMapCellPosition(!l_l_reusableList, !l_l_bottomRightGeographicMapCellPosition));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())

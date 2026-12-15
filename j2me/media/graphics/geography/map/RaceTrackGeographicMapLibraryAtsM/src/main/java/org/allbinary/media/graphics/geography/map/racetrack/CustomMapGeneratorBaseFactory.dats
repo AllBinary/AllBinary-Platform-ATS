@@ -97,7 +97,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement CustomMapGeneratorBaseFactory__m_create_1__pO (p_this: jl, p_p_raceTrackGeographicMap: jl): jl = let
+implement CustomMapGeneratorBaseFactory__m_create_1__pO__xRaceTrackGeographicMap (p_this: jl, p_p_raceTrackGeographicMap: jl): jl = let
   val l_l_raceTrackGeographicMap = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in

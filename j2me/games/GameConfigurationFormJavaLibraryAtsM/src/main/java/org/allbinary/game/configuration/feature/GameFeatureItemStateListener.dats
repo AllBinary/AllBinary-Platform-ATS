@@ -152,9 +152,9 @@ in
     (
     jr_discard(GameFeatureItemStateListener__clinit());
     !l_l_gameFeature := p_p_gameFeature;
-    if jt(jnot(jm_contains_1__hO(GameFeatureItemStateListener__sget_toggleList(), !l_l_gameFeature))) then
+    if jt(jnot(jm_contains_1__hO__xGameFeature(GameFeatureItemStateListener__sget_toggleList(), !l_l_gameFeature))) then
       (
-        jr_discard(jm_add_1__hO(GameFeatureItemStateListener__sget_toggleList(), !l_l_gameFeature));
+        jr_discard(jm_add_1__hO__xGameFeature(GameFeatureItemStateListener__sget_toggleList(), !l_l_gameFeature));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
@@ -164,7 +164,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement GameFeatureItemStateListener__m_itemStateChanged_1__pO (p_this: jl, p_p_item: jl): jl = let
+implement GameFeatureItemStateListener__m_itemStateChanged_1__pO__xLcduiItem (p_this: jl, p_p_item: jl): jl = let
   val l_l_item = ref<jl>(0LL)
   val l_l_itemLabel = ref<jl>(0LL)
   val l_l_gameFeatureUtil = ref<jl>(0LL)
@@ -204,7 +204,7 @@ in
               );
             if jt(jm_isExclusive_1__hS(!l_l_gameFeatureUtil, !l_l_itemLabel)) then
               (
-                jr_discard(jm_updateExclusiveForChoiceGroup_1__hO(!l_l_gameFeatureUtil, !l_l_item));
+                jr_discard(jm_updateExclusiveForChoiceGroup_1__hO__xChoiceGroup(!l_l_gameFeatureUtil, !l_l_item));
                 if (!jexc != 0LL) then
                   (
                     $break
@@ -212,7 +212,7 @@ in
               )
             else
               (
-                jr_discard(jm_updateMultiple_1__hO(!l_l_gameFeatureUtil, !l_l_item));
+                jr_discard(jm_updateMultiple_1__hO__xChoiceGroup(!l_l_gameFeatureUtil, !l_l_item));
                 if (!jexc != 0LL) then
                   (
                     $break

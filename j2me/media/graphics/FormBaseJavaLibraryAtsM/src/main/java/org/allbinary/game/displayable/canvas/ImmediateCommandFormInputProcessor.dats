@@ -87,7 +87,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ImmediateCommandFormInputProcessor__m_onPressGameKeyEvent_1__pO (p_this: jl, p_p_gameKeyEvent: jl): jl = let
+implement ImmediateCommandFormInputProcessor__m_onPressGameKeyEvent_1__pO__xGameKeyEvent (p_this: jl, p_p_gameKeyEvent: jl): jl = let
   val l_l_gameKeyEvent = ref<jl>(0LL)
   val l_l_e = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -97,7 +97,7 @@ in
     !l_l_gameKeyEvent := p_p_gameKeyEvent;
     while (true)
       (
-        jr_discard(CommandFormInputProcessor__m_onPressGameKeyEvent_1__hO(p_this, !l_l_gameKeyEvent));
+        jr_discard(CommandFormInputProcessor__m_onPressGameKeyEvent_1__hO__xGameKeyEvent(p_this, !l_l_gameKeyEvent));
         if (!jexc != 0LL) then
           (
             $break
@@ -135,7 +135,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ImmediateCommandFormInputProcessor__m_onDownGameKeyEvent_1__pO (p_this: jl, p_p_gameKeyEvent: jl): jl = let
+implement ImmediateCommandFormInputProcessor__m_onDownGameKeyEvent_1__pO__xGameKeyEvent (p_this: jl, p_p_gameKeyEvent: jl): jl = let
   val l_l_gameKeyEvent = ref<jl>(0LL)
   val l_l_e = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -145,7 +145,7 @@ in
     !l_l_gameKeyEvent := p_p_gameKeyEvent;
     while (true)
       (
-        jr_discard(CommandFormInputProcessor__m_onDownGameKeyEvent_1__hO(p_this, !l_l_gameKeyEvent));
+        jr_discard(CommandFormInputProcessor__m_onDownGameKeyEvent_1__hO__xGameKeyEvent(p_this, !l_l_gameKeyEvent));
         if (!jexc != 0LL) then
           (
             $break
@@ -183,7 +183,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ImmediateCommandFormInputProcessor__m_onUpGameKeyEvent_1__pO (p_this: jl, p_p_gameKeyEvent: jl): jl = let
+implement ImmediateCommandFormInputProcessor__m_onUpGameKeyEvent_1__pO__xGameKeyEvent (p_this: jl, p_p_gameKeyEvent: jl): jl = let
   val l_l_gameKeyEvent = ref<jl>(0LL)
   val l_l_e = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -193,7 +193,7 @@ in
     !l_l_gameKeyEvent := p_p_gameKeyEvent;
     while (true)
       (
-        jr_discard(CommandFormInputProcessor__m_onUpGameKeyEvent_1__hO(p_this, !l_l_gameKeyEvent));
+        jr_discard(CommandFormInputProcessor__m_onUpGameKeyEvent_1__hO__xGameKeyEvent(p_this, !l_l_gameKeyEvent));
         if (!jexc != 0LL) then
           (
             $break
@@ -231,7 +231,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ImmediateCommandFormInputProcessor__m_onMotionGestureEvent_1__pO (p_this: jl, p_p_motionGestureEvent: jl): jl = let
+implement ImmediateCommandFormInputProcessor__m_onMotionGestureEvent_1__pO__xMotionGestureEvent (p_this: jl, p_p_motionGestureEvent: jl): jl = let
   val l_l_motionGestureEvent = ref<jl>(0LL)
   val l_l_e = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -241,7 +241,7 @@ in
     !l_l_motionGestureEvent := p_p_motionGestureEvent;
     while (true)
       (
-        jr_discard(CommandFormInputProcessor__m_onMotionGestureEvent_1__hO(p_this, !l_l_motionGestureEvent));
+        jr_discard(CommandFormInputProcessor__m_onMotionGestureEvent_1__hO__xMotionGestureEvent(p_this, !l_l_motionGestureEvent));
         if (!jexc != 0LL) then
           (
             $break

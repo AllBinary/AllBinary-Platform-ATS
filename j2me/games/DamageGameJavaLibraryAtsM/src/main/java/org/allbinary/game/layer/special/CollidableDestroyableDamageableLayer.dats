@@ -204,14 +204,14 @@ in
     0LL
   )
 end
-implement CollidableDestroyableDamageableLayer__m_paint_1__pO (p_this: jl, p_p_graphics: jl): jl = let
+implement CollidableDestroyableDamageableLayer__m_paint_1__pO__xGraphics (p_this: jl, p_p_graphics: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_graphics := p_p_graphics;
-    jr_discard(CollidableCompositeLayer__m_paint_1__hO(p_this, !l_l_graphics));
+    jr_discard(CollidableCompositeLayer__m_paint_1__hO__xGraphics(p_this, !l_l_graphics));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -278,7 +278,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement CollidableDestroyableDamageableLayer__m_setGroupInterface_1__pA (p_this: jl, p_p_teamInterface: jl): jl = let
+implement CollidableDestroyableDamageableLayer__m_setGroupInterface_1__pA__xGroupA (p_this: jl, p_p_teamInterface: jl): jl = let
   val l_l_teamInterface = ref<jl>(0LL)
 in
   (
@@ -287,7 +287,7 @@ in
     0LL
   )
 end
-implement CollidableDestroyableDamageableLayer__m_setAllBinaryGameLayerManager_1__pO (p_this: jl, p_p_allBinaryGameLayerManager: jl): jl = let
+implement CollidableDestroyableDamageableLayer__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager (p_this: jl, p_p_allBinaryGameLayerManager: jl): jl = let
   val l_l_allBinaryGameLayerManager = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -402,7 +402,7 @@ in
     0LL
   )
 end
-implement CollidableDestroyableDamageableLayer__m_fire_2__pOO (p_this: jl, p_p_layerManager: jl, p_p_gameKeyEvent: jl): jl = let
+implement CollidableDestroyableDamageableLayer__m_fire_2__pOO__xAllBinaryLayerManager_GameKeyEvent (p_this: jl, p_p_layerManager: jl, p_p_gameKeyEvent: jl): jl = let
   val l_l_layerManager = ref<jl>(0LL)
   val l_l_gameKeyEvent = ref<jl>(0LL)
 in
@@ -412,7 +412,7 @@ in
     0LL
   )
 end
-implement CollidableDestroyableDamageableLayer__m_special1_2__pOO (p_this: jl, p_p_layerManager: jl, p_p_gameKeyEvent: jl): jl = let
+implement CollidableDestroyableDamageableLayer__m_special1_2__pOO__xAllBinaryLayerManager_GameKeyEvent (p_this: jl, p_p_layerManager: jl, p_p_gameKeyEvent: jl): jl = let
   val l_l_layerManager = ref<jl>(0LL)
   val l_l_gameKeyEvent = ref<jl>(0LL)
 in
@@ -422,7 +422,7 @@ in
     0LL
   )
 end
-implement CollidableDestroyableDamageableLayer__m_special2_2__pOO (p_this: jl, p_p_layerManager: jl, p_p_gameKeyEvent: jl): jl = let
+implement CollidableDestroyableDamageableLayer__m_special2_2__pOO__xAllBinaryLayerManager_GameKeyEvent (p_this: jl, p_p_layerManager: jl, p_p_gameKeyEvent: jl): jl = let
   val l_l_layerManager = ref<jl>(0LL)
   val l_l_gameKeyEvent = ref<jl>(0LL)
 in
@@ -432,7 +432,7 @@ in
     0LL
   )
 end
-implement CollidableDestroyableDamageableLayer__m_special3_2__pOO (p_this: jl, p_p_layerManager: jl, p_p_gameKeyEvent: jl): jl = let
+implement CollidableDestroyableDamageableLayer__m_special3_2__pOO__xAllBinaryLayerManager_GameKeyEvent (p_this: jl, p_p_layerManager: jl, p_p_gameKeyEvent: jl): jl = let
   val l_l_layerManager = ref<jl>(0LL)
   val l_l_gameKeyEvent = ref<jl>(0LL)
 in
@@ -442,7 +442,7 @@ in
     0LL
   )
 end
-implement CollidableDestroyableDamageableLayer__m_special4_2__pOO (p_this: jl, p_p_layerManager: jl, p_p_gameKeyEvent: jl): jl = let
+implement CollidableDestroyableDamageableLayer__m_special4_2__pOO__xAllBinaryLayerManager_GameKeyEvent (p_this: jl, p_p_layerManager: jl, p_p_gameKeyEvent: jl): jl = let
   val l_l_layerManager = ref<jl>(0LL)
   val l_l_gameKeyEvent = ref<jl>(0LL)
 in
@@ -452,7 +452,7 @@ in
     0LL
   )
 end
-implement CollidableDestroyableDamageableLayer__m_special5_2__pOO (p_this: jl, p_p_layerManager: jl, p_p_gameKeyEvent: jl): jl = let
+implement CollidableDestroyableDamageableLayer__m_special5_2__pOO__xAllBinaryLayerManager_GameKeyEvent (p_this: jl, p_p_layerManager: jl, p_p_gameKeyEvent: jl): jl = let
   val l_l_layerManager = ref<jl>(0LL)
   val l_l_gameKeyEvent = ref<jl>(0LL)
 in
@@ -494,7 +494,7 @@ in
     0LL
   )
 end
-implement CollidableDestroyableDamageableLayer__m_rightTrigger_3__pOOI (p_this: jl, p_p_layerManager: jl, p_p_gameKeyEvent: jl, p_p_xAnalogValue: jl): jl = let
+implement CollidableDestroyableDamageableLayer__m_rightTrigger_3__pOOI__xAllBinaryLayerManager_GameKeyEvent_int (p_this: jl, p_p_layerManager: jl, p_p_gameKeyEvent: jl, p_p_xAnalogValue: jl): jl = let
   val l_l_layerManager = ref<jl>(0LL)
   val l_l_gameKeyEvent = ref<jl>(0LL)
   val l_l_xAnalogValue = ref<jl>(0LL)
@@ -506,7 +506,7 @@ in
     0LL
   )
 end
-implement CollidableDestroyableDamageableLayer__m_leftTrigger_3__pOOI (p_this: jl, p_p_layerManager: jl, p_p_gameKeyEvent: jl, p_p_xAnalogValue: jl): jl = let
+implement CollidableDestroyableDamageableLayer__m_leftTrigger_3__pOOI__xAllBinaryLayerManager_GameKeyEvent_int (p_this: jl, p_p_layerManager: jl, p_p_gameKeyEvent: jl, p_p_xAnalogValue: jl): jl = let
   val l_l_layerManager = ref<jl>(0LL)
   val l_l_gameKeyEvent = ref<jl>(0LL)
   val l_l_xAnalogValue = ref<jl>(0LL)
@@ -518,7 +518,7 @@ in
     0LL
   )
 end
-implement CollidableDestroyableDamageableLayer__m_onDestroyed_1__pO (p_this: jl, p_p_destroyedEvent: jl): jl = let
+implement CollidableDestroyableDamageableLayer__m_onDestroyed_1__pO__xDestroyedEvent (p_this: jl, p_p_destroyedEvent: jl): jl = let
   val l_l_destroyedEvent = ref<jl>(0LL)
 in
   (
@@ -536,7 +536,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement CollidableDestroyableDamageableLayer__m_setPickupBehavior_1__pO (p_this: jl, p_p_pickupBehavior: jl): jl = let
+implement CollidableDestroyableDamageableLayer__m_setPickupBehavior_1__pO__xPickupBehavior (p_this: jl, p_p_pickupBehavior: jl): jl = let
   val l_l_pickupBehavior = ref<jl>(0LL)
 in
   (
@@ -545,7 +545,7 @@ in
     0LL
   )
 end
-implement CollidableDestroyableDamageableLayer__m_addPart_1__pO (p_this: jl, p_p_pickedUpLayerInterfaceFactoryInterface: jl): jl = let
+implement CollidableDestroyableDamageableLayer__m_addPart_1__pO__xPickedUpLayerInterfaceFactoryInterface (p_this: jl, p_p_pickedUpLayerInterfaceFactoryInterface: jl): jl = let
   val l_l_pickedUpLayerInterfaceFactoryInterface = ref<jl>(0LL)
 in
   (
@@ -553,7 +553,7 @@ in
     0LL
   )
 end
-implement CollidableDestroyableDamageableLayer__m_setPartInterfaceArray_1__pA (p_this: jl, p_p_partInterfaceArray: jl): jl = let
+implement CollidableDestroyableDamageableLayer__m_setPartInterfaceArray_1__pA__xPartInterfaceA (p_this: jl, p_p_partInterfaceArray: jl): jl = let
   val l_l_partInterfaceArray = ref<jl>(0LL)
 in
   (
@@ -572,14 +572,14 @@ in
     )
   with ~JRet() => !jret
 end
-implement CollidableDestroyableDamageableLayer__m_toStringAppend_1__pO (p_this: jl, p_p_stringBuffer: jl): jl = let
+implement CollidableDestroyableDamageableLayer__m_toStringAppend_1__pO__xStringMaker (p_this: jl, p_p_stringBuffer: jl): jl = let
   val l_l_stringBuffer = ref<jl>(0LL)
   val l_l_commonSeps = ref<jl>(0LL)
   val l_l_positionStrings = ref<jl>(0LL)
   val l_l_groupInterfaceArray = ref<jl>(0LL)
   val l_l_size = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N81261 = ref<bool>(false)
+  val l_jfirst_N82082 = ref<bool>(false)
   val l_l_pickupBehavior = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -596,7 +596,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(CollidableCompositeLayer__m_toStringAppend_1__hO(p_this, !l_l_stringBuffer));
+    jr_discard(CollidableCompositeLayer__m_toStringAppend_1__hO__xStringMaker(p_this, !l_l_stringBuffer));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -614,14 +614,14 @@ in
     !l_l_size := jr_alen(!l_l_groupInterfaceArray);
     (
       !l_l_index := 0LL;
-      !l_jfirst_N81261 := true;
+      !l_jfirst_N82082 := true;
       while (true)
         (
-          if not(!l_jfirst_N81261) then
+          if not(!l_jfirst_N82082) then
             (
               !l_l_index := ji((!l_l_index + 1LL))
             );
-          !l_jfirst_N81261 := false;
+          !l_jfirst_N82082 := false;
           if not(jt(jb((!l_l_index < !l_l_size)))) then
             (
               $break
@@ -735,7 +735,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_toStringAppend_1__hO(p_this, !l_l_stringBuffer));
+    jr_discard(jm_toStringAppend_1__hO__xStringMaker(p_this, !l_l_stringBuffer));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

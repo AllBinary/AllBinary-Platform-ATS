@@ -85,7 +85,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement NullXmlRpcHandler__m_execute_2__pSO (p_this: jl, p_p_method: jl, p_p_params: jl): jl = let
+implement NullXmlRpcHandler__m_execute_2__pSO__xString_BasicArrayList (p_this: jl, p_p_method: jl, p_p_params: jl): jl = let
   val l_l_method = ref<jl>(0LL)
   val l_l_params = ref<jl>(0LL)
   val jret = ref<jl>(0LL)

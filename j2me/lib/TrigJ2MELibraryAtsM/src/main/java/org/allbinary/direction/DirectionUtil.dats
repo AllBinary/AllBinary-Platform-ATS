@@ -163,7 +163,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement DirectionUtil__m_getAngle_1__pO (p_this: jl, p_p_direction: jl): jl = let
+implement DirectionUtil__m_getAngle_1__pO__xDirection (p_this: jl, p_p_direction: jl): jl = let
   val l_l_direction = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -175,7 +175,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement DirectionUtil__m_getFrameAngle_1__pO (p_this: jl, p_p_direction: jl): jl = let
+implement DirectionUtil__m_getFrameAngle_1__pO__xDirection (p_this: jl, p_p_direction: jl): jl = let
   val l_l_direction = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in

@@ -86,7 +86,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement VehicleProperties__m_setVehicleFrictionProperties_1__pO (p_this: jl, p_p_vehicleFrictionProperties: jl): jl = let
+implement VehicleProperties__m_setVehicleFrictionProperties_1__pO__xVehicleFrictionProperties (p_this: jl, p_p_vehicleFrictionProperties: jl): jl = let
   val l_l_vehicleFrictionProperties = ref<jl>(0LL)
 in
   (

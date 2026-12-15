@@ -106,7 +106,7 @@ in
 end
 implement WaypointEventHandlerFactory__s_removeAll_0 (): jl = let
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N67895 = ref<bool>(false)
+  val l_jfirst_N69105 = ref<bool>(false)
   val jret = ref<jl>(0LL)
 in
   try
@@ -114,14 +114,14 @@ in
     jr_discard(WaypointEventHandlerFactory__clinit());
     (
       !l_l_index := ji((jr_alen(WaypointEventHandlerFactory__sget_eventHandlerArray()) - 1LL));
-      !l_jfirst_N67895 := true;
+      !l_jfirst_N69105 := true;
       while (true)
         (
-          if not(!l_jfirst_N67895) then
+          if not(!l_jfirst_N69105) then
             (
               !l_l_index := ji((!l_l_index - 1LL))
             );
-          !l_jfirst_N67895 := false;
+          !l_jfirst_N69105 := false;
           if not(jt(jb((!l_l_index >= 0LL)))) then
             (
               $break

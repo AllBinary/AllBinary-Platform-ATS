@@ -96,7 +96,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement TsUtil__m_hashCode_1__pO (p_this: jl, p_p_anyType: jl): jl = let
+implement TsUtil__m_hashCode_1__pO__xAny (p_this: jl, p_p_anyType: jl): jl = let
   val l_l_anyType = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -108,7 +108,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement TsUtil__m_waitFor_2__pOL (p_this: jl, p_p_any: jl, p_p_timeoutMillis: jl): jl = let
+implement TsUtil__m_waitFor_2__pOL__xAny_long (p_this: jl, p_p_any: jl, p_p_timeoutMillis: jl): jl = let
   val l_l_any = ref<jl>(0LL)
   val l_l_timeoutMillis = ref<jl>(0LL)
   val l_l_anyType = ref<jl>(0LL)
@@ -128,7 +128,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement TsUtil__m_getRecord_2__pOI (p_this: jl, p_p_anyType: jl, p_p_recordId: jl): jl = let
+implement TsUtil__m_getRecord_2__pOI__xAny_int (p_this: jl, p_p_anyType: jl, p_p_recordId: jl): jl = let
   val l_l_anyType = ref<jl>(0LL)
   val l_l_recordId = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -170,7 +170,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement TsUtil__m_equalsNotstring_2__pOO (p_this: jl, p_p_anyType: jl, p_p_object2: jl): jl = let
+implement TsUtil__m_equalsNotstring_2__pOO__xAny_Any (p_this: jl, p_p_anyType: jl, p_p_object2: jl): jl = let
   val l_l_anyType = ref<jl>(0LL)
   val l_l_object2 = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -179,7 +179,7 @@ in
     (
     !l_l_anyType := p_p_anyType;
     !l_l_object2 := p_p_object2;
-    (!jret := jm_equals_1__hO(!l_l_anyType, !l_l_object2); $raise JRet());
+    (!jret := jm_equals_1__hO__xAny(!l_l_anyType, !l_l_object2); $raise JRet());
     0LL
     )
   with ~JRet() => !jret
@@ -220,7 +220,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement TsUtil__m_isItemListener_1__pO (p_this: jl, p_p_owner: jl): jl = let
+implement TsUtil__m_isItemListener_1__pO__xAny (p_this: jl, p_p_owner: jl): jl = let
   val l_l_owner = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -232,7 +232,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement TsUtil__m_printAvailableMethods_1__pO (p_this: jl, p_p_anyType: jl): jl = let
+implement TsUtil__m_printAvailableMethods_1__pO__xAny (p_this: jl, p_p_anyType: jl): jl = let
   val l_l_anyType = ref<jl>(0LL)
 in
   (

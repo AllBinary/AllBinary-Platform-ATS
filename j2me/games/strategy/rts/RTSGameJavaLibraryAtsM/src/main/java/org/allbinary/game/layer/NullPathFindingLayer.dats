@@ -155,7 +155,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement NullPathFindingLayer__m_handleCost_1__pO (p_this: jl, p_p_ownerLayer: jl): jl = let
+implement NullPathFindingLayer__m_handleCost_1__pO__xPathFindingLayerInterface (p_this: jl, p_p_ownerLayer: jl): jl = let
   val l_l_ownerLayer = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -199,7 +199,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement NullPathFindingLayer__m_setTarget_1__pO (p_this: jl, p_p_targetGameLayer: jl): jl = let
+implement NullPathFindingLayer__m_setTarget_1__pO__xPathFindingLayerInterface (p_this: jl, p_p_targetGameLayer: jl): jl = let
   val l_l_targetGameLayer = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -215,7 +215,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement NullPathFindingLayer__m_init_2__pOO (p_this: jl, p_p_geographicMapCellHistory: jl, p_p_geographicMapCellPositionBasicArrayList: jl): jl = let
+implement NullPathFindingLayer__m_init_2__pOO__xGeographicMapCellHistory_BasicArrayList (p_this: jl, p_p_geographicMapCellHistory: jl, p_p_geographicMapCellPositionBasicArrayList: jl): jl = let
   val l_l_geographicMapCellHistory = ref<jl>(0LL)
   val l_l_geographicMapCellPositionBasicArrayList = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -233,7 +233,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement NullPathFindingLayer__m_getMoveOutOfBuildAreaPath_1__pO (p_this: jl, p_p_geographicMapCellPosition: jl): jl = let
+implement NullPathFindingLayer__m_getMoveOutOfBuildAreaPath_1__pO__xGeographicMapCellPosition (p_this: jl, p_p_geographicMapCellPosition: jl): jl = let
   val l_l_geographicMapCellPosition = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -249,7 +249,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement NullPathFindingLayer__m_setClosestGeographicMapCellHistory_1__pO (p_this: jl, p_p_pathsList: jl): jl = let
+implement NullPathFindingLayer__m_setClosestGeographicMapCellHistory_1__pO__xBasicArrayList (p_this: jl, p_p_pathsList: jl): jl = let
   val l_l_pathsList = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -265,7 +265,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement NullPathFindingLayer__m_teleportTo_1__pO (p_this: jl, p_p_geographicMapCellPosition: jl): jl = let
+implement NullPathFindingLayer__m_teleportTo_1__pO__xGeographicMapCellPosition (p_this: jl, p_p_geographicMapCellPosition: jl): jl = let
   val l_l_geographicMapCellPosition = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -387,7 +387,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement NullPathFindingLayer__m_buildingChase_2__pOO (p_this: jl, p_p_allbinaryLayer: jl, p_p_cellPosition: jl): jl = let
+implement NullPathFindingLayer__m_buildingChase_2__pOO__xAllBinaryLayer_GeographicMapCellPosition (p_this: jl, p_p_allbinaryLayer: jl, p_p_cellPosition: jl): jl = let
   val l_l_allbinaryLayer = ref<jl>(0LL)
   val l_l_cellPosition = ref<jl>(0LL)
   val jret = ref<jl>(0LL)

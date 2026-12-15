@@ -131,7 +131,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ImageSwtRotationUtil__m_getRotatedImage_2__pOI (p_this: jl, p_p_bufferedImage: jl, p_p_totalAngle: jl): jl = let
+implement ImageSwtRotationUtil__m_getRotatedImage_2__pOI__xSwtGraphicsImage_int (p_this: jl, p_p_bufferedImage: jl, p_p_totalAngle: jl): jl = let
   val l_l_bufferedImage = ref<jl>(0LL)
   val l_l_totalAngle = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -154,7 +154,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ImageSwtRotationUtil__m_getRotatedImage2_4__pOOOD (p_this: jl, p_p_bufferedImage: jl, p_p_newBufferedImage: jl, p_p_gc: jl, p_p_angle: jl): jl = let
+implement ImageSwtRotationUtil__m_getRotatedImage2_4__pOOOD__xSwtGraphicsImage_SwtGraphicsImage_GC_float (p_this: jl, p_p_bufferedImage: jl, p_p_newBufferedImage: jl, p_p_gc: jl, p_p_angle: jl): jl = let
   val l_l_bufferedImage = ref<jl>(0LL)
   val l_l_newBufferedImage = ref<jl>(0LL)
   val l_l_gc = ref<jl>(0LL)
@@ -181,7 +181,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ImageSwtRotationUtil__m_rotateImage_4__pOOOI (p_this: jl, p_p_originalSwtImage: jl, p_p_newSwtImage: jl, p_p_gc: jl, p_p_totalAngle: jl): jl = let
+implement ImageSwtRotationUtil__m_rotateImage_4__pOOOI__xSwtGraphicsImage_SwtGraphicsImage_GC_int (p_this: jl, p_p_originalSwtImage: jl, p_p_newSwtImage: jl, p_p_gc: jl, p_p_totalAngle: jl): jl = let
   val l_l_originalSwtImage = ref<jl>(0LL)
   val l_l_newSwtImage = ref<jl>(0LL)
   val l_l_gc = ref<jl>(0LL)
@@ -194,12 +194,12 @@ in
     !l_l_newSwtImage := p_p_newSwtImage;
     !l_l_gc := p_p_gc;
     !l_l_totalAngle := p_p_totalAngle;
-    (!jret := jm_getRotatedImage2_4__hOOOI(p_this, !l_l_originalSwtImage, !l_l_newSwtImage, !l_l_gc, !l_l_totalAngle); $raise JRet());
+    (!jret := jm_getRotatedImage2_4__hOOOI__xSwtGraphicsImage_SwtGraphicsImage_GC_int(p_this, !l_l_originalSwtImage, !l_l_newSwtImage, !l_l_gc, !l_l_totalAngle); $raise JRet());
     0LL
     )
   with ~JRet() => !jret
 end
-implement ImageSwtRotationUtil__m_getRotatedImageSWT_4__pOOOI (p_this: jl, p_p_bufferedImage: jl, p_p_newSwtImage: jl, p_p_gc: jl, p_p_totalAngle: jl): jl = let
+implement ImageSwtRotationUtil__m_getRotatedImageSWT_4__pOOOI__xSwtGraphicsImage_SwtGraphicsImage_GC_int (p_this: jl, p_p_bufferedImage: jl, p_p_newSwtImage: jl, p_p_gc: jl, p_p_totalAngle: jl): jl = let
   val l_l_bufferedImage = ref<jl>(0LL)
   val l_l_newSwtImage = ref<jl>(0LL)
   val l_l_gc = ref<jl>(0LL)
@@ -212,12 +212,12 @@ in
     !l_l_newSwtImage := p_p_newSwtImage;
     !l_l_gc := p_p_gc;
     !l_l_totalAngle := p_p_totalAngle;
-    (!jret := jm_getRotatedImage2_4__hOOOI(p_this, !l_l_bufferedImage, !l_l_newSwtImage, !l_l_gc, !l_l_totalAngle); $raise JRet());
+    (!jret := jm_getRotatedImage2_4__hOOOI__xSwtGraphicsImage_SwtGraphicsImage_GC_int(p_this, !l_l_bufferedImage, !l_l_newSwtImage, !l_l_gc, !l_l_totalAngle); $raise JRet());
     0LL
     )
   with ~JRet() => !jret
 end
-implement ImageSwtRotationUtil__m_getRotatedImages_3__pOII (p_this: jl, p_p_bufferedImage: jl, p_p_numberOfFrames: jl, p_p_totalAngle: jl): jl = let
+implement ImageSwtRotationUtil__m_getRotatedImages_3__pOII__xSwtGraphicsImage_int_int (p_this: jl, p_p_bufferedImage: jl, p_p_numberOfFrames: jl, p_p_totalAngle: jl): jl = let
   val l_l_bufferedImage = ref<jl>(0LL)
   val l_l_numberOfFrames = ref<jl>(0LL)
   val l_l_totalAngle = ref<jl>(0LL)
@@ -225,7 +225,7 @@ implement ImageSwtRotationUtil__m_getRotatedImages_3__pOII (p_this: jl, p_p_buff
   val l_l_angle = ref<jl>(0LL)
   val l_l_size = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N76485 = ref<bool>(false)
+  val l_jfirst_N76648 = ref<bool>(false)
   val jret = ref<jl>(0LL)
 in
   try
@@ -242,20 +242,20 @@ in
     !l_l_size := jr_alen(!l_l_bufferedImageArray);
     (
       !l_l_index := 0LL;
-      !l_jfirst_N76485 := true;
+      !l_jfirst_N76648 := true;
       while (true)
         (
-          if not(!l_jfirst_N76485) then
+          if not(!l_jfirst_N76648) then
             (
               !l_l_index := ji((!l_l_index + 1LL))
             );
-          !l_jfirst_N76485 := false;
+          !l_jfirst_N76648 := false;
           if not(jt(jb((!l_l_index < !l_l_size)))) then
             (
               $break
             );
           !l_l_angle := ji(((jidiv(!l_l_totalAngle, !l_l_size)) * !l_l_index));
-          jr_discard(jr_aset(!l_l_bufferedImageArray, !l_l_index, jm_getRotatedImage_2__hOI(p_this, !l_l_bufferedImage, !l_l_angle)));
+          jr_discard(jr_aset(!l_l_bufferedImageArray, !l_l_index, jm_getRotatedImage_2__hOI__xSwtGraphicsImage_int(p_this, !l_l_bufferedImage, !l_l_angle)));
           if (!jexc != 0LL) then
             (
               $break
@@ -271,7 +271,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ImageSwtRotationUtil__m_createSpriteImage_1__pA (p_this: jl, p_p_bufferedImageArray: jl): jl = let
+implement ImageSwtRotationUtil__m_createSpriteImage_1__pA__xSwtGraphicsImageA (p_this: jl, p_p_bufferedImageArray: jl): jl = let
   val l_l_bufferedImageArray = ref<jl>(0LL)
   val l_l_columns = ref<jl>(0LL)
   val l_l_rows = ref<jl>(0LL)
@@ -284,7 +284,7 @@ implement ImageSwtRotationUtil__m_createSpriteImage_1__pA (p_this: jl, p_p_buffe
   val l_l_rowIndex = ref<jl>(0LL)
   val l_l_nextBufferedImage = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N77475 = ref<bool>(false)
+  val l_jfirst_N77638 = ref<bool>(false)
   val jret = ref<jl>(0LL)
 in
   try
@@ -337,14 +337,14 @@ in
     !l_l_nextBufferedImage := 0LL;
     (
       !l_l_index := 0LL;
-      !l_jfirst_N77475 := true;
+      !l_jfirst_N77638 := true;
       while (true)
         (
-          if not(!l_jfirst_N77475) then
+          if not(!l_jfirst_N77638) then
             (
               !l_l_index := ji((!l_l_index + 1LL))
             );
-          !l_jfirst_N77475 := false;
+          !l_jfirst_N77638 := false;
           if not(jt(jb((!l_l_index < !l_l_size)))) then
             (
               $break

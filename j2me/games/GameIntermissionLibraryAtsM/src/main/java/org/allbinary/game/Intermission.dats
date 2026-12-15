@@ -83,7 +83,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement Intermission__m_setListener_1__pO (p_this: jl, p_p_enableListener: jl): jl = let
+implement Intermission__m_setListener_1__pO__xIntermissionEnableListenerInterface (p_this: jl, p_p_enableListener: jl): jl = let
   val l_l_enableListener = ref<jl>(0LL)
 in
   (

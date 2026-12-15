@@ -76,7 +76,7 @@ in
     (
     jr_discard(DemoCanvasProgressUtil__clinit());
     !l_l_demoCanvas := p_p_demoCanvas;
-    jr_discard(DemoCanvasProgressUtil__s_showProgressOptionallyInTheBackground_2__hOZ(!l_l_demoCanvas, 0LL));
+    jr_discard(DemoCanvasProgressUtil__s_showProgressOptionallyInTheBackground_2__hOZ__xDemoCanvas_boolean(!l_l_demoCanvas, 0LL));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -122,7 +122,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_setDefaultPaintableInterface_1__hO(!l_l_demoCanvas, PaintableComposite__new_1(!l_l_paintableArray)));
+    jr_discard(jm_setDefaultPaintableInterface_1__hO__xPaintableComposite(!l_l_demoCanvas, PaintableComposite__new_1(!l_l_paintableArray)));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

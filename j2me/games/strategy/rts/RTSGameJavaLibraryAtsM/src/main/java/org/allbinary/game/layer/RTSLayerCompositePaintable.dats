@@ -96,7 +96,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement RTSLayerCompositePaintable__m_update_1__pO (p_this: jl, p_p_rtsLayer: jl): jl = let
+implement RTSLayerCompositePaintable__m_update_1__pO__xRTSLayer (p_this: jl, p_p_rtsLayer: jl): jl = let
   val l_l_rtsLayer = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -139,7 +139,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement RTSLayerCompositePaintable__m_paint_1__pO (p_this: jl, p_p_graphics: jl): jl = let
+implement RTSLayerCompositePaintable__m_paint_1__pO__xGraphics (p_this: jl, p_p_graphics: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in

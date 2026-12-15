@@ -106,9 +106,9 @@ in
     !l_l_idsWithTypeList := 0LL;
     !l_l_key := 0LL;
     !l_l_basicPlatormGeographicMapCellType := 0LL;
-    while (jt(jm_hasMoreElements_1__hO(BasicPlatormGeographicMapCellTypeFactory__uget_enumerationUtil(p_this), !l_l_enumeration)))
+    while (jt(jm_hasMoreElements_1__hO__xEnumeration(BasicPlatormGeographicMapCellTypeFactory__uget_enumerationUtil(p_this), !l_l_enumeration)))
       (
-        !l_l_key := jm_nextElement_1__hO(BasicPlatormGeographicMapCellTypeFactory__uget_enumerationUtil(p_this), !l_l_enumeration);
+        !l_l_key := jm_nextElement_1__hO__xEnumeration(BasicPlatormGeographicMapCellTypeFactory__uget_enumerationUtil(p_this), !l_l_enumeration);
         if (!jexc != 0LL) then
           (
             $break
@@ -209,7 +209,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement BasicPlatormGeographicMapCellTypeFactory__m_isPath_1__pO (p_this: jl, p_p_cellType: jl): jl = let
+implement BasicPlatormGeographicMapCellTypeFactory__m_isPath_1__pO__xGeographicMapCellType (p_this: jl, p_p_cellType: jl): jl = let
   val l_l_cellType = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in

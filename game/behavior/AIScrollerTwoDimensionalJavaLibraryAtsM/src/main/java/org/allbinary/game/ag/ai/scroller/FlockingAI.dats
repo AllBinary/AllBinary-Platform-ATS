@@ -87,7 +87,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement FlockingAI__m_processAI_1__pO (p_this: jl, p_p_allBinaryLayerManager: jl): jl = let
+implement FlockingAI__m_processAI_1__pO__xAllBinaryLayerManager (p_this: jl, p_p_allBinaryLayerManager: jl): jl = let
   val l_l_allBinaryLayerManager = ref<jl>(0LL)
   val l_l_maxDistance = ref<jl>(0LL)
   val l_l_farAllbinaryLayer = ref<jl>(0LL)
@@ -97,7 +97,7 @@ implement FlockingAI__m_processAI_1__pO (p_this: jl, p_p_allBinaryLayerManager: 
   val l_l_allBinaryLayer = ref<jl>(0LL)
   val l_l_ownerLayerInterface = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N80771 = ref<bool>(false)
+  val l_jfirst_N80907 = ref<bool>(false)
   val l_l_distance = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -125,14 +125,14 @@ in
     !l_l_ownerLayerInterface := 0LL;
     (
       !l_l_index := 0LL;
-      !l_jfirst_N80771 := true;
+      !l_jfirst_N80907 := true;
       while (true)
         (
-          if not(!l_jfirst_N80771) then
+          if not(!l_jfirst_N80907) then
             (
               !l_l_index := ji((!l_l_index + 1LL))
             );
-          !l_jfirst_N80771 := false;
+          !l_jfirst_N80907 := false;
           if not(jt(jb((!l_l_index < !l_l_size)))) then
             (
               $break
@@ -144,7 +144,7 @@ in
             );
           if jt(jb((jm_getType_0(!l_l_allBinaryLayer) != WeaponLayer__s_getStaticType_0()))) then
             (
-              !l_l_distance := jm_getXYDistance_1__hO(p_this, !l_l_allBinaryLayer);
+              !l_l_distance := jm_getXYDistance_1__hO__xAllBinaryLayer(p_this, !l_l_allBinaryLayer);
               if (!jexc != 0LL) then
                 (
                   $break
@@ -212,7 +212,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement FlockingAI__m_getXYDistance_1__pO (p_this: jl, p_p_allBinaryLayer: jl): jl = let
+implement FlockingAI__m_getXYDistance_1__pO__xAllBinaryLayer (p_this: jl, p_p_allBinaryLayer: jl): jl = let
   val l_l_allBinaryLayer = ref<jl>(0LL)
   val l_l_ownerLayerInterface = ref<jl>(0LL)
   val l_l_xTotalDistance = ref<jl>(0LL)

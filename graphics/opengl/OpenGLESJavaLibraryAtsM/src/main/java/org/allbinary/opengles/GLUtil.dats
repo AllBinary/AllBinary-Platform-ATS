@@ -153,7 +153,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_position_2__hOI(p_this, !l_l_buffer, 0LL));
+    jr_discard(jm_position_2__hOI__xFloatBuffer_int(p_this, !l_l_buffer, 0LL));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -213,7 +213,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_position_2__hOI(p_this, !l_l_buffer, 0LL));
+    jr_discard(jm_position_2__hOI__xFloatBuffer_int(p_this, !l_l_buffer, 0LL));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -223,7 +223,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement GLUtil__m_makeFloatBuffer_1__pO (p_this: jl, p_p_byteBuffer: jl): jl = let
+implement GLUtil__m_makeFloatBuffer_1__pO__xByteBuffer (p_this: jl, p_p_byteBuffer: jl): jl = let
   val l_l_byteBuffer = ref<jl>(0LL)
   val l_l_b = ref<jl>(0LL)
   val l_l_buffer = ref<jl>(0LL)
@@ -269,7 +269,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_position_2__hOI(p_this, !l_l_buffer, 0LL));
+    jr_discard(jm_position_2__hOI__xFloatBuffer_int(p_this, !l_l_buffer, 0LL));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -279,7 +279,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement GLUtil__m_position_2__pOI (p_this: jl, p_p_buffer: jl, p_p_newPosition: jl): jl = let
+implement GLUtil__m_position_2__pOI__xBuffer_int (p_this: jl, p_p_buffer: jl, p_p_newPosition: jl): jl = let
   val l_l_buffer = ref<jl>(0LL)
   val l_l_newPosition = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -293,7 +293,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement GLUtil__m_rotateUVs_4__pADDD (p_this: jl, p_p_uvs: jl, p_p_angleDegrees: jl, p_p_pivotU: jl, p_p_pivotV: jl): jl = let
+implement GLUtil__m_rotateUVs_4__pADDD__xfloatA_float_float_float (p_this: jl, p_p_uvs: jl, p_p_angleDegrees: jl, p_p_pivotU: jl, p_p_pivotV: jl): jl = let
   val l_l_uvs = ref<jl>(0LL)
   val l_l_angleDegrees = ref<jl>(0LL)
   val l_l_pivotU = ref<jl>(0LL)

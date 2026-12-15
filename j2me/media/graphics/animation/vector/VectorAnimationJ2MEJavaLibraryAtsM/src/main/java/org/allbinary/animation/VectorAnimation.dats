@@ -130,7 +130,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_setBasicColorP_1__hO(p_this, !l_l_basicColor));
+    jr_discard(jm_setBasicColorP_1__hO__xBasicColor(p_this, !l_l_basicColor));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -156,7 +156,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement VectorAnimation__m_setBasicColorP_1__pO (p_this: jl, p_p_basicColor: jl): jl = let
+implement VectorAnimation__m_setBasicColorP_1__pO__xBasicColor (p_this: jl, p_p_basicColor: jl): jl = let
   val l_l_basicColor = ref<jl>(0LL)
   val l_l_changed = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -169,7 +169,7 @@ in
       (
         !l_l_changed := 1LL
       );
-    jr_discard(IndexedAnimation__m_setBasicColorP_1__hO(p_this, !l_l_basicColor));
+    jr_discard(IndexedAnimation__m_setBasicColorP_1__hO__xBasicColor(p_this, !l_l_basicColor));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -186,7 +186,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement VectorAnimation__m_changeBasicColor_1__pO (p_this: jl, p_p_basicColor: jl): jl = let
+implement VectorAnimation__m_changeBasicColor_1__pO__xBasicColor (p_this: jl, p_p_basicColor: jl): jl = let
   val l_l_basicColor = ref<jl>(0LL)
   val l_l_changed = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -199,7 +199,7 @@ in
       (
         !l_l_changed := 1LL
       );
-    jr_discard(IndexedAnimation__m_changeBasicColor_1__hO(p_this, !l_l_basicColor));
+    jr_discard(IndexedAnimation__m_changeBasicColor_1__hO__xBasicColor(p_this, !l_l_basicColor));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -292,7 +292,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement VectorAnimation__m_setSequence_1__pA (p_this: jl, p_p_sequence: jl): jl = let
+implement VectorAnimation__m_setSequence_1__pA__xintA (p_this: jl, p_p_sequence: jl): jl = let
   val l_l_sequence = ref<jl>(0LL)
 in
   (
@@ -338,7 +338,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement VectorAnimation__m_paintVectors_3__pOII (p_this: jl, p_p_graphics: jl, p_p_x: jl, p_p_y: jl): jl = let
+implement VectorAnimation__m_paintVectors_3__pOII__xGraphics_int_int (p_this: jl, p_p_graphics: jl, p_p_x: jl, p_p_y: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
   val l_l_x = ref<jl>(0LL)
   val l_l_y = ref<jl>(0LL)
@@ -429,7 +429,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement VectorAnimation__m_paintXY_3__pOII (p_this: jl, p_p_graphics: jl, p_p_x: jl, p_p_y: jl): jl = let
+implement VectorAnimation__m_paintXY_3__pOII__xGraphics_int_int (p_this: jl, p_p_graphics: jl, p_p_x: jl, p_p_y: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
   val l_l_x = ref<jl>(0LL)
   val l_l_y = ref<jl>(0LL)
@@ -445,7 +445,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_paintVectors_3__hOII(p_this, !l_l_graphics, !l_l_x, !l_l_y));
+    jr_discard(jm_paintVectors_3__hOII__xGraphics_int_int(p_this, !l_l_graphics, !l_l_x, !l_l_y));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -492,7 +492,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement VectorAnimation__m_setPoints_1__pA (p_this: jl, p_p_currentPoints: jl): jl = let
+implement VectorAnimation__m_setPoints_1__pA__xintAAA (p_this: jl, p_p_currentPoints: jl): jl = let
   val l_l_currentPoints = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in

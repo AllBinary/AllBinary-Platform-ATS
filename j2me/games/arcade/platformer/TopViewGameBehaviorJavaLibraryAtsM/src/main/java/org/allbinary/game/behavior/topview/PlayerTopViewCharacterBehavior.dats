@@ -77,7 +77,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement PlayerTopViewCharacterBehavior__m_terrainEvent_6__pOOIIAO (p_this: jl, p_p_layer: jl, p_p_direction: jl, p_p_x: jl, p_p_y: jl, p_p_geographicMapInterfaceArray: jl, p_p_geographicMapCellPosition: jl): jl = let
+implement PlayerTopViewCharacterBehavior__m_terrainEvent_6__pOOIIAO__xAllBinaryLayer_Direction_int_int_BasicGeographicMapA_GeographicMapCellPosition (p_this: jl, p_p_layer: jl, p_p_direction: jl, p_p_x: jl, p_p_y: jl, p_p_geographicMapInterfaceArray: jl, p_p_geographicMapCellPosition: jl): jl = let
   val l_l_layer = ref<jl>(0LL)
   val l_l_direction = ref<jl>(0LL)
   val l_l_x = ref<jl>(0LL)
@@ -94,7 +94,7 @@ in
     !l_l_y := p_p_y;
     !l_l_geographicMapInterfaceArray := p_p_geographicMapInterfaceArray;
     !l_l_geographicMapCellPosition := p_p_geographicMapCellPosition;
-    jr_discard(jm_fireEvent_1__hU(TrackingEventHandler__s_getInstance_0(), jm_getNextInstance_1__hO(TrackingEventCircularStaticPool__s_getInstance_0(), !l_l_layer)));
+    jr_discard(jm_fireEvent_1__hU(TrackingEventHandler__s_getInstance_0(), jm_getNextInstance_1__hO__xAllBinaryLayer(TrackingEventCircularStaticPool__s_getInstance_0(), !l_l_layer)));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -103,7 +103,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement PlayerTopViewCharacterBehavior__m_terrainMove_4__pOAII (p_this: jl, p_p_layer: jl, p_p_geographicMapInterfaceArray: jl, p_p_x: jl, p_p_y: jl): jl = let
+implement PlayerTopViewCharacterBehavior__m_terrainMove_4__pOAII__xAllBinaryLayer_BasicGeographicMapA_int_int (p_this: jl, p_p_layer: jl, p_p_geographicMapInterfaceArray: jl, p_p_x: jl, p_p_y: jl): jl = let
   val l_l_layer = ref<jl>(0LL)
   val l_l_geographicMapInterfaceArray = ref<jl>(0LL)
   val l_l_x = ref<jl>(0LL)
@@ -131,7 +131,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement PlayerTopViewCharacterBehavior__m_moveIfOnScreen_3__pOII (p_this: jl, p_p_layer: jl, p_p_ax: jl, p_p_ay: jl): jl = let
+implement PlayerTopViewCharacterBehavior__m_moveIfOnScreen_3__pOII__xAllBinaryLayer_int_int (p_this: jl, p_p_layer: jl, p_p_ax: jl, p_p_ay: jl): jl = let
   val l_l_layer = ref<jl>(0LL)
   val l_l_ax = ref<jl>(0LL)
   val l_l_ay = ref<jl>(0LL)
@@ -143,7 +143,7 @@ in
     0LL
   )
 end
-implement PlayerTopViewCharacterBehavior__m_isTiledLayerMoveable_3__pOII (p_this: jl, p_p_terrainTiledLayer: jl, p_p_x: jl, p_p_y: jl): jl = let
+implement PlayerTopViewCharacterBehavior__m_isTiledLayerMoveable_3__pOII__xAllBinaryTiledLayer_int_int (p_this: jl, p_p_terrainTiledLayer: jl, p_p_x: jl, p_p_y: jl): jl = let
   val l_l_terrainTiledLayer = ref<jl>(0LL)
   val l_l_x = ref<jl>(0LL)
   val l_l_y = ref<jl>(0LL)

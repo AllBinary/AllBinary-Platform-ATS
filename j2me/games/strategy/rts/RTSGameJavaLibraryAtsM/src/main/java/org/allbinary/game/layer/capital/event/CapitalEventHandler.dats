@@ -68,7 +68,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement CapitalEventHandler__m_process_2__pOO (p_this: jl, p_p_eventObject: jl, p_p_eventListenerInterface: jl): jl = let
+implement CapitalEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface (p_this: jl, p_p_eventObject: jl, p_p_eventListenerInterface: jl): jl = let
   val l_l_eventObject = ref<jl>(0LL)
   val l_l_eventListenerInterface = ref<jl>(0LL)
   val l_l_capitalEventListenerInterface = ref<jl>(0LL)
@@ -79,7 +79,7 @@ in
     !l_l_eventObject := p_p_eventObject;
     !l_l_eventListenerInterface := p_p_eventListenerInterface;
     !l_l_capitalEventListenerInterface := (!l_l_eventListenerInterface);
-    jr_discard(jm_onCapitalChangeEvent_1__hO(!l_l_capitalEventListenerInterface, !l_l_eventObject));
+    jr_discard(jm_onCapitalChangeEvent_1__hO__xCapitalEvent(!l_l_capitalEventListenerInterface, !l_l_eventObject));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

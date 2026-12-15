@@ -92,7 +92,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement OpenGLESDeviceImageTranslate__m_translate_4__pOODD (p_this: jl, p_p_gl: jl, p_p_openGLESImage: jl, p_p_x: jl, p_p_y: jl): jl = let
+implement OpenGLESDeviceImageTranslate__m_translate_4__pOODD__xGL10_OpenGLESImage_float_float (p_this: jl, p_p_gl: jl, p_p_openGLESImage: jl, p_p_x: jl, p_p_y: jl): jl = let
   val l_l_gl = ref<jl>(0LL)
   val l_l_openGLESImage = ref<jl>(0LL)
   val l_l_x = ref<jl>(0LL)
@@ -105,7 +105,7 @@ in
     !l_l_openGLESImage := p_p_openGLESImage;
     !l_l_x := p_p_x;
     !l_l_y := p_p_y;
-    jr_discard(jm_translate_3__hODD(jgetf_imageProcessor(!l_l_openGLESImage), !l_l_gl, jd2f(jd((jf(OpenGLESDeviceImageTranslate__uget_translateX(p_this)) + jf((jd2f(jd((jf(jgetf_scaleX(jgetf_openGLESImageProperties(!l_l_openGLESImage))) * jf(!l_l_x))))))))), jd2f(jd((jf(OpenGLESDeviceImageTranslate__uget_translateY(p_this)) + jf((jd2f(jd((jf(jgetf_scaleY(jgetf_openGLESImageProperties(!l_l_openGLESImage))) * jf(!l_l_y)))))))))));
+    jr_discard(jm_translate_3__hODD__xGL10_float_float(jgetf_imageProcessor(!l_l_openGLESImage), !l_l_gl, jd2f(jd((jf(OpenGLESDeviceImageTranslate__uget_translateX(p_this)) + jf((jd2f(jd((jf(jgetf_scaleX(jgetf_openGLESImageProperties(!l_l_openGLESImage))) * jf(!l_l_x))))))))), jd2f(jd((jf(OpenGLESDeviceImageTranslate__uget_translateY(p_this)) + jf((jd2f(jd((jf(jgetf_scaleY(jgetf_openGLESImageProperties(!l_l_openGLESImage))) * jf(!l_l_y)))))))))));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -114,7 +114,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement OpenGLESDeviceImageTranslate__m_translate2_2__pOO (p_this: jl, p_p_gl: jl, p_p_openGLESImage: jl): jl = let
+implement OpenGLESDeviceImageTranslate__m_translate2_2__pOO__xGL10_OpenGLESImage (p_this: jl, p_p_gl: jl, p_p_openGLESImage: jl): jl = let
   val l_l_gl = ref<jl>(0LL)
   val l_l_openGLESImage = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -123,7 +123,7 @@ in
     (
     !l_l_gl := p_p_gl;
     !l_l_openGLESImage := p_p_openGLESImage;
-    jr_discard(jm_translate_3__hODD(jgetf_imageProcessor(!l_l_openGLESImage), !l_l_gl, OpenGLESDeviceImageTranslate__uget_translateX2(p_this), OpenGLESDeviceImageTranslate__uget_translateY2(p_this)));
+    jr_discard(jm_translate_3__hODD__xGL10_float_float(jgetf_imageProcessor(!l_l_openGLESImage), !l_l_gl, OpenGLESDeviceImageTranslate__uget_translateX2(p_this), OpenGLESDeviceImageTranslate__uget_translateY2(p_this)));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

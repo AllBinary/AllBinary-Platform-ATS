@@ -77,7 +77,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement AllBinaryRendererBase3__m_update_1__pO (p_this: jl, p_p_gl: jl): jl = let
+implement AllBinaryRendererBase3__m_update_1__pO__xGL10 (p_this: jl, p_p_gl: jl): jl = let
   val l_l_gl = ref<jl>(0LL)
   val l_l_openGLESImage = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -94,7 +94,7 @@ in
           );
         if jt(jb((!l_l_openGLESImage != 0LL))) then
           (
-            jr_discard(jm_set_1__hO(!l_l_openGLESImage, !l_l_gl));
+            jr_discard(jm_set_1__hO__xGL10(!l_l_openGLESImage, !l_l_gl));
             if (!jexc != 0LL) then
               (
                 $break
@@ -109,14 +109,14 @@ in
     )
   with ~JRet() => !jret
 end
-implement AllBinaryRendererBase3__m_add_1__pO (p_this: jl, p_p_image: jl): jl = let
+implement AllBinaryRendererBase3__m_add_1__pO__xImage (p_this: jl, p_p_image: jl): jl = let
   val l_l_image = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_image := p_p_image;
-    jr_discard(jm_add_1__hO(AllBinaryRendererBase3__uget_list(p_this), !l_l_image));
+    jr_discard(jm_add_1__hO__xImage(AllBinaryRendererBase3__uget_list(p_this), !l_l_image));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

@@ -122,7 +122,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ShaderManager__m_load_4__pOSAI (p_this: jl, p_p_gl: jl, p_p_resource: jl, p_p_shaderAsStringArray: jl, p_p_shaderType: jl): jl = let
+implement ShaderManager__m_load_4__pOSAI__xGL10_String_StringA_int (p_this: jl, p_p_gl: jl, p_p_resource: jl, p_p_shaderAsStringArray: jl, p_p_shaderType: jl): jl = let
   val l_l_gl = ref<jl>(0LL)
   val l_l_resource = ref<jl>(0LL)
   val l_l_shaderAsStringArray = ref<jl>(0LL)
@@ -140,7 +140,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ShaderManager__m_loadShader_4__pOSOI (p_this: jl, p_p_gl: jl, p_p_resource: jl, p_p_stringList: jl, p_p_shaderType: jl): jl = let
+implement ShaderManager__m_loadShader_4__pOSOI__xGL10_String_BasicArrayList_int (p_this: jl, p_p_gl: jl, p_p_resource: jl, p_p_stringList: jl, p_p_shaderType: jl): jl = let
   val l_l_gl = ref<jl>(0LL)
   val l_l_resource = ref<jl>(0LL)
   val l_l_stringList = ref<jl>(0LL)

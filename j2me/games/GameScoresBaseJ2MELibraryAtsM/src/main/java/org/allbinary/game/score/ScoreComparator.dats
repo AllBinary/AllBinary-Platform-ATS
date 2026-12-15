@@ -86,12 +86,12 @@ implement ScoreComparator__m_getBestScore_0 (p_this: jl): jl = let
 in
   try
     (
-    (!jret := (if jt(ScoreComparator__uget_isHighestBest(p_this)) then Long__sget_MAX_VALUE() else 0LL); $raise JRet());
+    (!jret := ((if jt(ScoreComparator__uget_isHighestBest(p_this)) then Long__sget_MAX_VALUE() else 0LL) : jl); $raise JRet());
     0LL
     )
   with ~JRet() => !jret
 end
-implement ScoreComparator__m_compare_2__pAA (p_this: jl, p_p_recordOne: jl, p_p_recordTwo: jl): jl = let
+implement ScoreComparator__m_compare_2__pAA__xbyteA_byteA (p_this: jl, p_p_recordOne: jl, p_p_recordTwo: jl): jl = let
   val l_l_recordOne = ref<jl>(0LL)
   val l_l_recordTwo = ref<jl>(0LL)
   val l_l_byteArrayInputStreamOne = ref<jl>(0LL)

@@ -116,7 +116,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement GeographicMapCellPositionArea__m_update_1__pO (p_this: jl, p_p_geographicMapInterface: jl): jl = let
+implement GeographicMapCellPositionArea__m_update_1__pO__xBasicGeographicMap (p_this: jl, p_p_geographicMapInterface: jl): jl = let
   val l_l_geographicMapInterface = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in

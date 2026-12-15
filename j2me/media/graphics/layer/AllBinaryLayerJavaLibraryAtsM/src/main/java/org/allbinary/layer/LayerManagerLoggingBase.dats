@@ -68,7 +68,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement LayerManagerLoggingBase__m_append_1__pO (p_this: jl, p_p_layerInterface: jl): jl = let
+implement LayerManagerLoggingBase__m_append_1__pO__xAllBinaryLayer (p_this: jl, p_p_layerInterface: jl): jl = let
   val l_l_layerInterface = ref<jl>(0LL)
 in
   (
@@ -76,7 +76,7 @@ in
     0LL
   )
 end
-implement LayerManagerLoggingBase__m_appendAt_2__pOI (p_this: jl, p_p_layerInterface: jl, p_p_index: jl): jl = let
+implement LayerManagerLoggingBase__m_appendAt_2__pOI__xAllBinaryLayer_int (p_this: jl, p_p_layerInterface: jl, p_p_index: jl): jl = let
   val l_l_layerInterface = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
 in
@@ -86,7 +86,7 @@ in
     0LL
   )
 end
-implement LayerManagerLoggingBase__m_remove_1__pO (p_this: jl, p_p_layerInterface: jl): jl = let
+implement LayerManagerLoggingBase__m_remove_1__pO__xAllBinaryLayer (p_this: jl, p_p_layerInterface: jl): jl = let
   val l_l_layerInterface = ref<jl>(0LL)
 in
   (
@@ -94,7 +94,7 @@ in
     0LL
   )
 end
-implement LayerManagerLoggingBase__m_removeResult_3__pOOZ (p_this: jl, p_p_layerManager: jl, p_p_layerInterface: jl, p_p_result: jl): jl = let
+implement LayerManagerLoggingBase__m_removeResult_3__pOOZ__xLayerManager_AllBinaryLayer_boolean (p_this: jl, p_p_layerManager: jl, p_p_layerInterface: jl, p_p_result: jl): jl = let
   val l_l_layerManager = ref<jl>(0LL)
   val l_l_layerInterface = ref<jl>(0LL)
   val l_l_result = ref<jl>(0LL)

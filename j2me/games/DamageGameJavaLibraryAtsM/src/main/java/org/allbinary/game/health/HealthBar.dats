@@ -105,14 +105,14 @@ in
     )
   with ~JRet() => !jret
 end
-implement HealthBar__m_paint_1__pO (p_this: jl, p_p_graphics: jl): jl = let
+implement HealthBar__m_paint_1__pO__xGraphics (p_this: jl, p_p_graphics: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_graphics := p_p_graphics;
-    jr_discard(jm_paintXY_3__hOII(HealthBar__uget_animationInterface(p_this), !l_l_graphics, 0LL, 0LL));
+    jr_discard(jm_paintXY_3__hOII__xGraphics_int_int(HealthBar__uget_animationInterface(p_this), !l_l_graphics, 0LL, 0LL));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -121,14 +121,14 @@ in
     )
   with ~JRet() => !jret
 end
-implement HealthBar__m_paintThreed_1__pO (p_this: jl, p_p_graphics: jl): jl = let
+implement HealthBar__m_paintThreed_1__pO__xGraphics (p_this: jl, p_p_graphics: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_graphics := p_p_graphics;
-    jr_discard(jm_paintThreedXYZ_4__hOIII(HealthBar__uget_animationInterface(p_this), !l_l_graphics, 0LL, 0LL, 0LL));
+    jr_discard(jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(HealthBar__uget_animationInterface(p_this), !l_l_graphics, 0LL, 0LL, 0LL));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

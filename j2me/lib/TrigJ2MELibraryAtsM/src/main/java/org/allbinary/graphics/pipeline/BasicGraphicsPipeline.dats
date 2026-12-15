@@ -81,7 +81,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement BasicGraphicsPipeline__m_setInitMatrix_1__pO (p_this: jl, p_p_points: jl): jl = let
+implement BasicGraphicsPipeline__m_setInitMatrix_1__pO__xBasicArrayList (p_this: jl, p_p_points: jl): jl = let
   val l_l_points = ref<jl>(0LL)
 in
   (
@@ -156,7 +156,7 @@ in
             )
           else
             (
-              jr_discard(jm_add_1__hO(!l_l_newBasicArrayList, !l_l_secondPoint));
+              jr_discard(jm_add_1__hO__xGPoint(!l_l_newBasicArrayList, !l_l_secondPoint));
               if (!jexc != 0LL) then
                 (
                   $break
@@ -173,7 +173,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement BasicGraphicsPipeline__m_rotateToAngle_1__pO (p_this: jl, p_p_angle: jl): jl = let
+implement BasicGraphicsPipeline__m_rotateToAngle_1__pO__xAngle (p_this: jl, p_p_angle: jl): jl = let
   val l_l_angle = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -281,7 +281,7 @@ in
                 (
                   $break
                 );
-              jr_discard(jm_add_1__hO(!l_l_newBasicArrayList, !l_l_point));
+              jr_discard(jm_add_1__hO__xGPoint(!l_l_newBasicArrayList, !l_l_point));
               if (!jexc != 0LL) then
                 (
                   $break
@@ -289,7 +289,7 @@ in
             )
           else
             (
-              jr_discard(jm_add_1__hO(!l_l_newBasicArrayList, !l_l_secondPoint));
+              jr_discard(jm_add_1__hO__xGPoint(!l_l_newBasicArrayList, !l_l_secondPoint));
               if (!jexc != 0LL) then
                 (
                   $break
@@ -384,7 +384,7 @@ in
                 (
                   $break
                 );
-              jr_discard(jm_add_1__hO(!l_l_newBasicArrayList, !l_l_point));
+              jr_discard(jm_add_1__hO__xGPoint(!l_l_newBasicArrayList, !l_l_point));
               if (!jexc != 0LL) then
                 (
                   $break
@@ -392,7 +392,7 @@ in
             )
           else
             (
-              jr_discard(jm_add_1__hO(!l_l_newBasicArrayList, !l_l_secondPoint));
+              jr_discard(jm_add_1__hO__xGPoint(!l_l_newBasicArrayList, !l_l_secondPoint));
               if (!jexc != 0LL) then
                 (
                   $break

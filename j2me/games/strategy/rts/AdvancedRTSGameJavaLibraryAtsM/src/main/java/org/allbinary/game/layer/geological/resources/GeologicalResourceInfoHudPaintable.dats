@@ -100,7 +100,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement GeologicalResourceInfoHudPaintable__m_updateMeasurement_1__pO (p_this: jl, p_p_graphics: jl): jl = let
+implement GeologicalResourceInfoHudPaintable__m_updateMeasurement_1__pO__xGraphics (p_this: jl, p_p_graphics: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
   val l_l_font = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -108,7 +108,7 @@ in
   try
     (
     !l_l_graphics := p_p_graphics;
-    jr_discard(WaypointInfoHudPaintable__m_updateMeasurement_1__hO(p_this, !l_l_graphics));
+    jr_discard(WaypointInfoHudPaintable__m_updateMeasurement_1__hO__xGraphics(p_this, !l_l_graphics));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -132,7 +132,7 @@ implement GeologicalResourceInfoHudPaintable__m_updateSelectionInfo_0 (p_this: j
   val l_l_list = ref<jl>(0LL)
   val l_l_total = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N77123 = ref<bool>(false)
+  val l_jfirst_N77138 = ref<bool>(false)
   val l_l_geographicMapCellPosition = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -152,10 +152,10 @@ in
     !l_l_total := 0LL;
     (
       !l_l_index := jm_size_0(!l_l_list);
-      !l_jfirst_N77123 := true;
+      !l_jfirst_N77138 := true;
       while (true)
         (
-          !l_jfirst_N77123 := false;
+          !l_jfirst_N77138 := false;
           if not(jt(jb((jr_predec(l_l_index) >= 0LL)))) then
             (
               $break
@@ -185,14 +185,14 @@ in
     )
   with ~JRet() => !jret
 end
-implement GeologicalResourceInfoHudPaintable__m_paint_1__pO (p_this: jl, p_p_graphics: jl): jl = let
+implement GeologicalResourceInfoHudPaintable__m_paint_1__pO__xGraphics (p_this: jl, p_p_graphics: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_graphics := p_p_graphics;
-    jr_discard(WaypointInfoHudPaintable__m_paint_1__hO(p_this, !l_l_graphics));
+    jr_discard(WaypointInfoHudPaintable__m_paint_1__hO__xGraphics(p_this, !l_l_graphics));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

@@ -96,7 +96,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement NotificationUtil__m_notify_3__pOSS (p_this: jl, p_p_command: jl, p_p_resource: jl, p_p_message: jl): jl = let
+implement NotificationUtil__m_notify_3__pOSS__xCommand_String_String (p_this: jl, p_p_command: jl, p_p_resource: jl, p_p_message: jl): jl = let
   val l_l_command = ref<jl>(0LL)
   val l_l_resource = ref<jl>(0LL)
   val l_l_message = ref<jl>(0LL)

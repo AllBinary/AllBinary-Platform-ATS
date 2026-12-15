@@ -182,7 +182,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement LicenseInitInfo__m_setServerList_1__pO (p_this: jl, p_p_servers: jl): jl = let
+implement LicenseInitInfo__m_setServerList_1__pO__xBasicArrayList (p_this: jl, p_p_servers: jl): jl = let
   val l_l_servers = ref<jl>(0LL)
 in
   (

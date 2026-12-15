@@ -222,7 +222,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ThreadPool__m_runTaskWithPriority_1__pO (p_this: jl, p_p_task: jl): jl = let
+implement ThreadPool__m_runTaskWithPriority_1__pO__xPriorityRunnable (p_this: jl, p_p_task: jl): jl = let
   val l_l_task = ref<jl>(0LL)
   val l_l_size = ref<jl>(0LL)
   val l_l_runnable = ref<jl>(0LL)
@@ -285,7 +285,7 @@ in
             );
           if jt(jb((!l_l_lowerPriorityRunnable = jgetf_NULL_PRIORITY_RUNNABLE(ThreadPool__uget_threadObjectUtil(p_this))))) then
             (
-              jr_discard(jm_add_1__hO(ThreadPool__uget_taskQueue(p_this), !l_l_task));
+              jr_discard(jm_add_1__hO__xPriorityRunnable(ThreadPool__uget_taskQueue(p_this), !l_l_task));
               if (!jexc != 0LL) then
                 (
                   (!jret := 0LL; $raise JRet())
@@ -293,12 +293,12 @@ in
             )
           else
             (
-              !l_l_index_2 := jm_indexOf_1__hO(ThreadPool__uget_taskQueue(p_this), !l_l_lowerPriorityRunnable);
+              !l_l_index_2 := jm_indexOf_1__hO__xPriorityRunnable(ThreadPool__uget_taskQueue(p_this), !l_l_lowerPriorityRunnable);
               if (!jexc != 0LL) then
                 (
                   (!jret := 0LL; $raise JRet())
                 );
-              jr_discard(jm_addAt_2__hIO(ThreadPool__uget_taskQueue(p_this), !l_l_index_2, !l_l_task));
+              jr_discard(jm_addAt_2__hIO__xint_PriorityRunnable(ThreadPool__uget_taskQueue(p_this), !l_l_index_2, !l_l_task));
               if (!jexc != 0LL) then
                 (
                   (!jret := 0LL; $raise JRet())
@@ -315,7 +315,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ThreadPool__m_runTask_1__pO (p_this: jl, p_p_task: jl): jl = let
+implement ThreadPool__m_runTask_1__pO__xRunnable (p_this: jl, p_p_task: jl): jl = let
   val l_l_task = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -333,7 +333,7 @@ in
         );
       if jt(jb((!l_l_task != 0LL))) then
         (
-          jr_discard(jm_add_1__hO(ThreadPool__uget_taskQueue(p_this), !l_l_task));
+          jr_discard(jm_add_1__hO__xRunnable(ThreadPool__uget_taskQueue(p_this), !l_l_task));
           if (!jexc != 0LL) then
             (
               (!jret := 0LL; $raise JRet())
@@ -490,7 +490,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ThreadPool__m_startTask_1__pO (p_this: jl, p_p_task: jl): jl = let
+implement ThreadPool__m_startTask_1__pO__xRunnable (p_this: jl, p_p_task: jl): jl = let
   val l_l_task = ref<jl>(0LL)
 in
   (
@@ -498,7 +498,7 @@ in
     0LL
   )
 end
-implement ThreadPool__m_completedTask_1__pO (p_this: jl, p_p_task: jl): jl = let
+implement ThreadPool__m_completedTask_1__pO__xRunnable (p_this: jl, p_p_task: jl): jl = let
   val l_l_task = ref<jl>(0LL)
 in
   (

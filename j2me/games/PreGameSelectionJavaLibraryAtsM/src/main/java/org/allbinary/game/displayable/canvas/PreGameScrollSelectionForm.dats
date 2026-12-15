@@ -79,7 +79,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement PreGameScrollSelectionForm__m_init_1__pO (p_this: jl, p_p_rectangle: jl): jl = let
+implement PreGameScrollSelectionForm__m_init_1__pO__xRectangle (p_this: jl, p_p_rectangle: jl): jl = let
   val l_l_rectangle = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in

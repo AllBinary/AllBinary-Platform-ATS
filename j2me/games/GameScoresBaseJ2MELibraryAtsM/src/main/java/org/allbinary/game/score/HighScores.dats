@@ -92,7 +92,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement HighScores__m_setList_1__pO (p_this: jl, p_p_orderedHighScoresList: jl): jl = let
+implement HighScores__m_setList_1__pO__xBasicArrayList (p_this: jl, p_p_orderedHighScoresList: jl): jl = let
   val l_l_orderedHighScoresList = ref<jl>(0LL)
 in
   (
@@ -131,14 +131,14 @@ in
     )
   with ~JRet() => !jret
 end
-implement HighScores__m_addHighScore_1__pO (p_this: jl, p_p_newHighScore: jl): jl = let
+implement HighScores__m_addHighScore_1__pO__xHighScore (p_this: jl, p_p_newHighScore: jl): jl = let
   val l_l_newHighScore = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_newHighScore := p_p_newHighScore;
-    jr_discard(jm_add_1__hO(HighScores__uget_orderedHighScoresList(p_this), !l_l_newHighScore));
+    jr_discard(jm_add_1__hO__xHighScore(HighScores__uget_orderedHighScoresList(p_this), !l_l_newHighScore));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -177,7 +177,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement HighScores__m_isBestScore_1__pO (p_this: jl, p_p_newHighScore: jl): jl = let
+implement HighScores__m_isBestScore_1__pO__xHighScore (p_this: jl, p_p_newHighScore: jl): jl = let
   val l_l_newHighScore = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in

@@ -149,7 +149,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement GameKeyEventHandler__m_addListenerForPlayer_2__pOI (p_this: jl, p_p_eventListenerInterface: jl, p_p_playerInputId: jl): jl = let
+implement GameKeyEventHandler__m_addListenerForPlayer_2__pOI__xEventListenerInterface_int (p_this: jl, p_p_eventListenerInterface: jl, p_p_playerInputId: jl): jl = let
   val l_l_eventListenerInterface = ref<jl>(0LL)
   val l_l_playerInputId = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -163,17 +163,17 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_addListenerSingleThreaded_1__hO(GameKeyEventHandler__uget_pressGameKeyEventHandler(p_this), !l_l_eventListenerInterface));
+    jr_discard(jm_addListenerSingleThreaded_1__hO__xEventListenerInterface(GameKeyEventHandler__uget_pressGameKeyEventHandler(p_this), !l_l_eventListenerInterface));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_addListenerSingleThreaded_1__hO(jm_getInstanceForPlayer_1__hI(GameKeyEventHandler__uget_upGameKeyEventHandler(p_this), !l_l_playerInputId), !l_l_eventListenerInterface));
+    jr_discard(jm_addListenerSingleThreaded_1__hO__xEventListenerInterface(jm_getInstanceForPlayer_1__hI(GameKeyEventHandler__uget_upGameKeyEventHandler(p_this), !l_l_playerInputId), !l_l_eventListenerInterface));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_addListenerSingleThreaded_1__hO(jm_getInstanceForPlayer_1__hI(GameKeyEventHandler__uget_downGameKeyEventHandler(p_this), !l_l_playerInputId), !l_l_eventListenerInterface));
+    jr_discard(jm_addListenerSingleThreaded_1__hO__xEventListenerInterface(jm_getInstanceForPlayer_1__hI(GameKeyEventHandler__uget_downGameKeyEventHandler(p_this), !l_l_playerInputId), !l_l_eventListenerInterface));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -182,7 +182,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement GameKeyEventHandler__m_addListener_1__pO (p_this: jl, p_p_eventListenerInterface: jl): jl = let
+implement GameKeyEventHandler__m_addListener_1__pO__xEventListenerInterface (p_this: jl, p_p_eventListenerInterface: jl): jl = let
   val l_l_eventListenerInterface = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -194,17 +194,17 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_addListenerSingleThreaded_1__hO(GameKeyEventHandler__uget_pressGameKeyEventHandler(p_this), !l_l_eventListenerInterface));
+    jr_discard(jm_addListenerSingleThreaded_1__hO__xEventListenerInterface(GameKeyEventHandler__uget_pressGameKeyEventHandler(p_this), !l_l_eventListenerInterface));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_addListenerSingleThreaded_1__hO(GameKeyEventHandler__uget_upGameKeyEventHandler(p_this), !l_l_eventListenerInterface));
+    jr_discard(jm_addListenerSingleThreaded_1__hO__xEventListenerInterface(GameKeyEventHandler__uget_upGameKeyEventHandler(p_this), !l_l_eventListenerInterface));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_addListenerSingleThreaded_1__hO(GameKeyEventHandler__uget_downGameKeyEventHandler(p_this), !l_l_eventListenerInterface));
+    jr_discard(jm_addListenerSingleThreaded_1__hO__xEventListenerInterface(GameKeyEventHandler__uget_downGameKeyEventHandler(p_this), !l_l_eventListenerInterface));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -213,7 +213,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement GameKeyEventHandler__m_removeListener_1__pO (p_this: jl, p_p_eventListenerInterface: jl): jl = let
+implement GameKeyEventHandler__m_removeListener_1__pO__xEventListenerInterface (p_this: jl, p_p_eventListenerInterface: jl): jl = let
   val l_l_eventListenerInterface = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -225,17 +225,17 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_removeListenerSingleThreaded_1__hO(GameKeyEventHandler__uget_pressGameKeyEventHandler(p_this), !l_l_eventListenerInterface));
+    jr_discard(jm_removeListenerSingleThreaded_1__hO__xEventListenerInterface(GameKeyEventHandler__uget_pressGameKeyEventHandler(p_this), !l_l_eventListenerInterface));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_removeListenerSingleThreaded_1__hO(GameKeyEventHandler__uget_upGameKeyEventHandler(p_this), !l_l_eventListenerInterface));
+    jr_discard(jm_removeListenerSingleThreaded_1__hO__xEventListenerInterface(GameKeyEventHandler__uget_upGameKeyEventHandler(p_this), !l_l_eventListenerInterface));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_removeListenerSingleThreaded_1__hO(GameKeyEventHandler__uget_downGameKeyEventHandler(p_this), !l_l_eventListenerInterface));
+    jr_discard(jm_removeListenerSingleThreaded_1__hO__xEventListenerInterface(GameKeyEventHandler__uget_downGameKeyEventHandler(p_this), !l_l_eventListenerInterface));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

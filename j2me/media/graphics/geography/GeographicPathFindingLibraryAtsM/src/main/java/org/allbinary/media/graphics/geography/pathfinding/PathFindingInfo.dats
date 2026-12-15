@@ -134,14 +134,14 @@ in
     )
   with ~JRet() => !jret
 end
-implement PathFindingInfo__m_addStartPathFindingNode_1__pO (p_this: jl, p_p_startPathFindingNode: jl): jl = let
+implement PathFindingInfo__m_addStartPathFindingNode_1__pO__xPathFindingNode (p_this: jl, p_p_startPathFindingNode: jl): jl = let
   val l_l_startPathFindingNode = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_startPathFindingNode := p_p_startPathFindingNode;
-    jr_discard(jm_add_1__hO(PathFindingInfo__uget_startPathFindingNodeList(p_this), !l_l_startPathFindingNode));
+    jr_discard(jm_add_1__hO__xPathFindingNode(PathFindingInfo__uget_startPathFindingNodeList(p_this), !l_l_startPathFindingNode));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -150,14 +150,14 @@ in
     )
   with ~JRet() => !jret
 end
-implement PathFindingInfo__m_addEndPathFindingNode_1__pO (p_this: jl, p_p_endPathFindingNode: jl): jl = let
+implement PathFindingInfo__m_addEndPathFindingNode_1__pO__xPathFindingNode (p_this: jl, p_p_endPathFindingNode: jl): jl = let
   val l_l_endPathFindingNode = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_endPathFindingNode := p_p_endPathFindingNode;
-    jr_discard(jm_add_1__hO(PathFindingInfo__uget_endPathFindingNodeList(p_this), !l_l_endPathFindingNode));
+    jr_discard(jm_add_1__hO__xPathFindingNode(PathFindingInfo__uget_endPathFindingNodeList(p_this), !l_l_endPathFindingNode));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -166,7 +166,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement PathFindingInfo__m_setPathFinder_1__pO (p_this: jl, p_p_pathFinder: jl): jl = let
+implement PathFindingInfo__m_setPathFinder_1__pO__xGeographicPathFinderBase (p_this: jl, p_p_pathFinder: jl): jl = let
   val l_l_pathFinder = ref<jl>(0LL)
 in
   (

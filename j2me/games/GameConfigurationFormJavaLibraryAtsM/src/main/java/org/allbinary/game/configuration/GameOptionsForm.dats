@@ -91,12 +91,12 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_initCommands_1__hO(p_this, !l_l_commandListener));
+    jr_discard(jm_initCommands_1__hO__xCommandListener(p_this, !l_l_commandListener));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_setItemStateListener_1__hO(p_this, GameFeatureItemStateListener__new_1(p_this)));
+    jr_discard(jm_setItemStateListener_1__hO__xGameFeatureItemStateListener(p_this, GameFeatureItemStateListener__new_1(p_this)));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -127,7 +127,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement GameOptionsForm__m_closeClientInformation_1__pO (p_this: jl, p_p_abeClientInformation: jl): jl = let
+implement GameOptionsForm__m_closeClientInformation_1__pO__xAbeClientInformationInterface (p_this: jl, p_p_abeClientInformation: jl): jl = let
   val l_l_abeClientInformation = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -139,7 +139,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_save_1__hO(p_this, !l_l_abeClientInformation));
+    jr_discard(jm_save_1__hO__xAbeClientInformationInterface(p_this, !l_l_abeClientInformation));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -198,7 +198,7 @@ implement GameOptionsForm__m_addTextFields_0 (p_this: jl): jl = let
   val l_l_gameConfigurationTextInput = ref<jl>(0LL)
   val l_l_textField = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N82421 = ref<bool>(false)
+  val l_jfirst_N83527 = ref<bool>(false)
   val jret = ref<jl>(0LL)
 in
   try
@@ -213,7 +213,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    !l_l_objectArray := jm_getKeysAsArray_1__hO(HashtableUtil__s_getInstance_0(), !l_l_hashtable);
+    !l_l_objectArray := jm_getKeysAsArray_1__hO__xABHashtable(HashtableUtil__s_getInstance_0(), !l_l_hashtable);
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -222,19 +222,19 @@ in
     !l_l_textField := 0LL;
     (
       !l_l_index := 0LL;
-      !l_jfirst_N82421 := true;
+      !l_jfirst_N83527 := true;
       while (true)
         (
-          if not(!l_jfirst_N82421) then
+          if not(!l_jfirst_N83527) then
             (
               !l_l_index := ji((!l_l_index + 1LL))
             );
-          !l_jfirst_N82421 := false;
+          !l_jfirst_N83527 := false;
           if not(jt(jb((!l_l_index < !l_l_size)))) then
             (
               $break
             );
-          !l_l_gameConfigurationTextInput := jm_get_1__hO(!l_l_hashtable, jr_aget(!l_l_objectArray, !l_l_index));
+          !l_l_gameConfigurationTextInput := jm_get_1__hO__xAny(!l_l_hashtable, jr_aget(!l_l_objectArray, !l_l_index));
           if (!jexc != 0LL) then
             (
               $break
@@ -269,7 +269,7 @@ implement GameOptionsForm__m_addConfiguration_0 (p_this: jl): jl = let
   val l_l_gameConfiguration = ref<jl>(0LL)
   val l_l_gauge = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N83059 = ref<bool>(false)
+  val l_jfirst_N84165 = ref<bool>(false)
   val jret = ref<jl>(0LL)
 in
   try
@@ -300,14 +300,14 @@ in
     !l_l_gauge := 0LL;
     (
       !l_l_index := 0LL;
-      !l_jfirst_N83059 := true;
+      !l_jfirst_N84165 := true;
       while (true)
         (
-          if not(!l_jfirst_N83059) then
+          if not(!l_jfirst_N84165) then
             (
               !l_l_index := ji((!l_l_index + 1LL))
             );
-          !l_jfirst_N83059 := false;
+          !l_jfirst_N84165 := false;
           if not(jt(jb((!l_l_index < !l_l_size)))) then
             (
               $break
@@ -332,12 +332,12 @@ in
             (
               $break
             );
-          jr_discard(jm_setDefaultCommand_1__hO(!l_l_gauge, !l_l_GAUGE_CHANGE));
+          jr_discard(jm_setDefaultCommand_1__hO__xCommand(!l_l_gauge, !l_l_GAUGE_CHANGE));
           if (!jexc != 0LL) then
             (
               $break
             );
-          jr_discard(jm_setItemCommandListener_1__hO(!l_l_gauge, GameFeatureItemCommandListener__new_1(p_this)));
+          jr_discard(jm_setItemCommandListener_1__hO__xGameFeatureItemCommandListener(!l_l_gauge, GameFeatureItemCommandListener__new_1(p_this)));
           if (!jexc != 0LL) then
             (
               $break
@@ -357,7 +357,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement GameOptionsForm__m_initCommands_1__pO (p_this: jl, p_p_cmdListener: jl): jl = let
+implement GameOptionsForm__m_initCommands_1__pO__xCommandListener (p_this: jl, p_p_cmdListener: jl): jl = let
   val l_l_cmdListener = ref<jl>(0LL)
   val l_l_gameCommandsFactory = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -385,7 +385,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_setCommandListener_1__hO(p_this, !l_l_cmdListener));
+    jr_discard(jm_setCommandListener_1__hO__xCommandListener(p_this, !l_l_cmdListener));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -394,12 +394,12 @@ in
     )
   with ~JRet() => !jret
 end
-implement GameOptionsForm__m_save_1__pO (p_this: jl, p_p_abeClientInformation: jl): jl = let
+implement GameOptionsForm__m_save_1__pO__xAbeClientInformationInterface (p_this: jl, p_p_abeClientInformation: jl): jl = let
   val l_l_abeClientInformation = ref<jl>(0LL)
   val l_l_size = ref<jl>(0LL)
   val l_l_item = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N83800 = ref<bool>(false)
+  val l_jfirst_N84906 = ref<bool>(false)
   val l_l_hashtable = ref<jl>(0LL)
   val l_l_SCALE = ref<jl>(0LL)
   val l_l_keyValuePersistance = ref<jl>(0LL)
@@ -407,7 +407,7 @@ implement GameOptionsForm__m_save_1__pO (p_this: jl, p_p_abeClientInformation: j
   val l_l_size2 = ref<jl>(0LL)
   val l_l_integer = ref<jl>(0LL)
   val l_l_index_2 = ref<jl>(0LL)
-  val l_jfirst_N84577 = ref<bool>(false)
+  val l_jfirst_N85683 = ref<bool>(false)
   val jret = ref<jl>(0LL)
 in
   try
@@ -421,14 +421,14 @@ in
     !l_l_item := 0LL;
     (
       !l_l_index := 0LL;
-      !l_jfirst_N83800 := true;
+      !l_jfirst_N84906 := true;
       while (true)
         (
-          if not(!l_jfirst_N83800) then
+          if not(!l_jfirst_N84906) then
             (
               !l_l_index := ji((!l_l_index + 1LL))
             );
-          !l_jfirst_N83800 := false;
+          !l_jfirst_N84906 := false;
           if not(jt(jb((!l_l_index < !l_l_size)))) then
             (
               $break
@@ -440,7 +440,7 @@ in
             );
           if jt(jb(jisa(jclass(!l_l_item), jcid_GameConfigurationGauge))) then
             (
-              jr_discard(jm_update_1__hO(GameConfigurationUtil__s_getInstance_0(), !l_l_item));
+              jr_discard(jm_update_1__hO__xGameConfigurationGauge(GameConfigurationUtil__s_getInstance_0(), !l_l_item));
               if (!jexc != 0LL) then
                 (
                   $break
@@ -448,7 +448,7 @@ in
             )
           else (if jt(jb(jisa(jclass(!l_l_item), jcid_TextField))) then
             (
-              jr_discard(GameConfigurationTextInput__s_update_1__hO(!l_l_item));
+              jr_discard(GameConfigurationTextInput__s_update_1__hO__xTextField(!l_l_item));
               if (!jexc != 0LL) then
                 (
                   $break
@@ -490,7 +490,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_loadAll_1__hO(!l_l_keyValuePersistance, !l_l_abeClientInformation));
+    jr_discard(jm_loadAll_1__hO__xAbeClientInformationInterface(!l_l_keyValuePersistance, !l_l_abeClientInformation));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -500,7 +500,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_save_2__hOO(!l_l_keyValuePersistance, !l_l_abeClientInformation, !l_l_hashtable));
+    jr_discard(jm_save_2__hOO__xAbeClientInformationInterface_ABHashtable(!l_l_keyValuePersistance, !l_l_abeClientInformation, !l_l_hashtable));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -513,14 +513,14 @@ in
     !l_l_integer := 0LL;
     (
       !l_l_index_2 := 0LL;
-      !l_jfirst_N84577 := true;
+      !l_jfirst_N85683 := true;
       while (true)
         (
-          if not(!l_jfirst_N84577) then
+          if not(!l_jfirst_N85683) then
             (
               !l_l_index_2 := ji((!l_l_index_2 + 1LL))
             );
-          !l_jfirst_N84577 := false;
+          !l_jfirst_N85683 := false;
           if not(jt(jb((!l_l_index_2 < !l_l_size2)))) then
             (
               $break
@@ -530,7 +530,7 @@ in
             (
               $break
             );
-          jr_discard(jm_delete_2__hOI(!l_l_keyValuePersistance, !l_l_abeClientInformation, jm_intValue_0(!l_l_integer)));
+          jr_discard(jm_delete_2__hOI__xAbeClientInformationInterface_int(!l_l_keyValuePersistance, !l_l_abeClientInformation, jm_intValue_0(!l_l_integer)));
           if (!jexc != 0LL) then
             (
               $break

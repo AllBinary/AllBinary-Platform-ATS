@@ -96,7 +96,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ImageModifierUtil__m_setColor_4__pOOIO (p_this: jl, p_p_unusedOriginalImage: jl, p_p_image: jl, p_p_imageIndex: jl, p_p_basicColor: jl): jl = let
+implement ImageModifierUtil__m_setColor_4__pOOIO__xImage_Image_int_BasicColor (p_this: jl, p_p_unusedOriginalImage: jl, p_p_image: jl, p_p_imageIndex: jl, p_p_basicColor: jl): jl = let
   val l_l_unusedOriginalImage = ref<jl>(0LL)
   val l_l_image = ref<jl>(0LL)
   val l_l_imageIndex = ref<jl>(0LL)
@@ -110,7 +110,7 @@ in
     0LL
   )
 end
-implement ImageModifierUtil__m_changeColor_4__pOOIO (p_this: jl, p_p_unusedOriginalImage: jl, p_p_image: jl, p_p_imageIndex: jl, p_p_basicColor: jl): jl = let
+implement ImageModifierUtil__m_changeColor_4__pOOIO__xImage_Image_int_BasicColor (p_this: jl, p_p_unusedOriginalImage: jl, p_p_image: jl, p_p_imageIndex: jl, p_p_basicColor: jl): jl = let
   val l_l_unusedOriginalImage = ref<jl>(0LL)
   val l_l_image = ref<jl>(0LL)
   val l_l_imageIndex = ref<jl>(0LL)
@@ -124,7 +124,7 @@ in
     0LL
   )
 end
-implement ImageModifierUtil__m_setAlpha_4__pOOII (p_this: jl, p_p_originalImage: jl, p_p_image: jl, p_p_imageIndex: jl, p_p_alphaInt: jl): jl = let
+implement ImageModifierUtil__m_setAlpha_4__pOOII__xImage_Image_int_int (p_this: jl, p_p_originalImage: jl, p_p_image: jl, p_p_imageIndex: jl, p_p_alphaInt: jl): jl = let
   val l_l_originalImage = ref<jl>(0LL)
   val l_l_image = ref<jl>(0LL)
   val l_l_imageIndex = ref<jl>(0LL)
@@ -138,7 +138,7 @@ in
     0LL
   )
 end
-implement ImageModifierUtil__m_getImageArray_1__pA (p_this: jl, p_p_originalImageArray: jl): jl = let
+implement ImageModifierUtil__m_getImageArray_1__pA__xImageA (p_this: jl, p_p_originalImageArray: jl): jl = let
   val l_l_originalImageArray = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -150,7 +150,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ImageModifierUtil__m_handleImage_3__pAIO (p_this: jl, p_p_imageArray: jl, p_p_index: jl, p_p_image: jl): jl = let
+implement ImageModifierUtil__m_handleImage_3__pAIO__xImageA_int_Image (p_this: jl, p_p_imageArray: jl, p_p_index: jl, p_p_image: jl): jl = let
   val l_l_imageArray = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
   val l_l_image = ref<jl>(0LL)

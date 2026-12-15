@@ -89,7 +89,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement NullCompleteMotionGestureReceiver__m_onMotionGestureCompleted_1__pO (p_this: jl, p_p_list: jl): jl = let
+implement NullCompleteMotionGestureReceiver__m_onMotionGestureCompleted_1__pO__xBasicArrayList (p_this: jl, p_p_list: jl): jl = let
   val l_l_list = ref<jl>(0LL)
 in
   (

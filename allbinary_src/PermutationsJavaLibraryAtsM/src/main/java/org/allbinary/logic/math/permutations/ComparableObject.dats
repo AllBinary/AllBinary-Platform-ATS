@@ -68,18 +68,18 @@ in
     )
   with ~JRet() => !jret
 end
-implement ComparableObject__m_compareTo_1__pO (p_this: jl, p_p_anyType: jl): jl = let
+implement ComparableObject__m_compareTo_1__pO__xAny (p_this: jl, p_p_anyType: jl): jl = let
   val l_l_anyType = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_anyType := p_p_anyType;
-    if jt(jb((jm_hashCode_1__hO(TsUtil__s_getInstance_0(), p_this) < jm_hashCode_1__hO(TsUtil__s_getInstance_0(), !l_l_anyType)))) then
+    if jt(jb((jm_hashCode_1__hO(TsUtil__s_getInstance_0(), p_this) < jm_hashCode_1__hO__xAny(TsUtil__s_getInstance_0(), !l_l_anyType)))) then
       (
         (!jret := (~1LL); $raise JRet())
       )
-    else (if jt(jb((jm_hashCode_1__hO(TsUtil__s_getInstance_0(), p_this) > jm_hashCode_1__hO(TsUtil__s_getInstance_0(), !l_l_anyType)))) then
+    else (if jt(jb((jm_hashCode_1__hO(TsUtil__s_getInstance_0(), p_this) > jm_hashCode_1__hO__xAny(TsUtil__s_getInstance_0(), !l_l_anyType)))) then
       (
         (!jret := 1LL; $raise JRet())
       ));

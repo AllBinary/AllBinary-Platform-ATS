@@ -100,7 +100,7 @@ implement Sounds__m_init_0 (p_this: jl): jl = let
   val l_l_indexString = ref<jl>(0LL)
   val l_l_stringBuffer = ref<jl>(0LL)
   val l_l_i = ref<jl>(0LL)
-  val l_jfirst_N82500 = ref<bool>(false)
+  val l_jfirst_N82586 = ref<bool>(false)
   val l_l_soundInterface = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -145,14 +145,14 @@ in
       );
     (
       !l_l_i := 0LL;
-      !l_jfirst_N82500 := true;
+      !l_jfirst_N82586 := true;
       while (true)
         (
-          if not(!l_jfirst_N82500) then
+          if not(!l_jfirst_N82586) then
             (
               !l_l_i := ji((!l_l_i + 1LL))
             );
-          !l_jfirst_N82500 := false;
+          !l_jfirst_N82586 := false;
           if not(jt(jb((!l_l_i < jr_alen(!l_l_soundInterfaceArray))))) then
             (
               $break
@@ -240,7 +240,7 @@ implement Sounds__m_stopAll_0 (p_this: jl): jl = let
   val l_l_progressCanvas = ref<jl>(0LL)
   val l_l_player = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N83457 = ref<bool>(false)
+  val l_jfirst_N83543 = ref<bool>(false)
   val jret = ref<jl>(0LL)
 in
   try
@@ -263,14 +263,14 @@ in
     !l_l_player := 0LL;
     (
       !l_l_index := 0LL;
-      !l_jfirst_N83457 := true;
+      !l_jfirst_N83543 := true;
       while (true)
         (
-          if not(!l_jfirst_N83457) then
+          if not(!l_jfirst_N83543) then
             (
               !l_l_index := ji((!l_l_index + 1LL))
             );
-          !l_jfirst_N83457 := false;
+          !l_jfirst_N83543 := false;
           if not(jt(jb((!l_l_index < jr_alen(!l_l_soundInterfaceArray))))) then
             (
               $break
@@ -311,7 +311,7 @@ implement Sounds__m_closeAll_0 (p_this: jl): jl = let
   val l_l_progressCanvas = ref<jl>(0LL)
   val l_l_player = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N83962 = ref<bool>(false)
+  val l_jfirst_N84048 = ref<bool>(false)
   val jret = ref<jl>(0LL)
 in
   try
@@ -334,14 +334,14 @@ in
     !l_l_player := 0LL;
     (
       !l_l_index := 0LL;
-      !l_jfirst_N83962 := true;
+      !l_jfirst_N84048 := true;
       while (true)
         (
-          if not(!l_jfirst_N83962) then
+          if not(!l_jfirst_N84048) then
             (
               !l_l_index := ji((!l_l_index + 1LL))
             );
-          !l_jfirst_N83962 := false;
+          !l_jfirst_N84048 := false;
           if not(jt(jb((!l_l_index < jr_alen(!l_l_soundInterfaceArray))))) then
             (
               $break

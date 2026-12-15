@@ -104,7 +104,7 @@ in
     0LL
   )
 end
-implement SpecialGameInput__m_fire_2__pOO (p_this: jl, p_p_layerManager: jl, p_p_gameKeyEvent: jl): jl = let
+implement SpecialGameInput__m_fire_2__pOO__xAllBinaryLayerManager_GameKeyEvent (p_this: jl, p_p_layerManager: jl, p_p_gameKeyEvent: jl): jl = let
   val l_l_layerManager = ref<jl>(0LL)
   val l_l_gameKeyEvent = ref<jl>(0LL)
 in
@@ -114,7 +114,7 @@ in
     0LL
   )
 end
-implement SpecialGameInput__m_special1_2__pOO (p_this: jl, p_p_layerManager: jl, p_p_gameKeyEvent: jl): jl = let
+implement SpecialGameInput__m_special1_2__pOO__xAllBinaryLayerManager_GameKeyEvent (p_this: jl, p_p_layerManager: jl, p_p_gameKeyEvent: jl): jl = let
   val l_l_layerManager = ref<jl>(0LL)
   val l_l_gameKeyEvent = ref<jl>(0LL)
 in
@@ -124,7 +124,7 @@ in
     0LL
   )
 end
-implement SpecialGameInput__m_special2_2__pOO (p_this: jl, p_p_layerManager: jl, p_p_gameKeyEvent: jl): jl = let
+implement SpecialGameInput__m_special2_2__pOO__xAllBinaryLayerManager_GameKeyEvent (p_this: jl, p_p_layerManager: jl, p_p_gameKeyEvent: jl): jl = let
   val l_l_layerManager = ref<jl>(0LL)
   val l_l_gameKeyEvent = ref<jl>(0LL)
 in
@@ -134,7 +134,7 @@ in
     0LL
   )
 end
-implement SpecialGameInput__m_special3_2__pOO (p_this: jl, p_p_layerManager: jl, p_p_gameKeyEvent: jl): jl = let
+implement SpecialGameInput__m_special3_2__pOO__xAllBinaryLayerManager_GameKeyEvent (p_this: jl, p_p_layerManager: jl, p_p_gameKeyEvent: jl): jl = let
   val l_l_layerManager = ref<jl>(0LL)
   val l_l_gameKeyEvent = ref<jl>(0LL)
 in
@@ -144,7 +144,7 @@ in
     0LL
   )
 end
-implement SpecialGameInput__m_special4_2__pOO (p_this: jl, p_p_layerManager: jl, p_p_gameKeyEvent: jl): jl = let
+implement SpecialGameInput__m_special4_2__pOO__xAllBinaryLayerManager_GameKeyEvent (p_this: jl, p_p_layerManager: jl, p_p_gameKeyEvent: jl): jl = let
   val l_l_layerManager = ref<jl>(0LL)
   val l_l_gameKeyEvent = ref<jl>(0LL)
 in
@@ -154,7 +154,7 @@ in
     0LL
   )
 end
-implement SpecialGameInput__m_special5_2__pOO (p_this: jl, p_p_layerManager: jl, p_p_gameKeyEvent: jl): jl = let
+implement SpecialGameInput__m_special5_2__pOO__xAllBinaryLayerManager_GameKeyEvent (p_this: jl, p_p_layerManager: jl, p_p_gameKeyEvent: jl): jl = let
   val l_l_layerManager = ref<jl>(0LL)
   val l_l_gameKeyEvent = ref<jl>(0LL)
 in
@@ -164,7 +164,7 @@ in
     0LL
   )
 end
-implement SpecialGameInput__m_paint_1__pO (p_this: jl, p_p_graphics: jl): jl = let
+implement SpecialGameInput__m_paint_1__pO__xGraphics (p_this: jl, p_p_graphics: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
 in
   (
@@ -172,7 +172,7 @@ in
     0LL
   )
 end
-implement SpecialGameInput__m_paintThreed_1__pO (p_this: jl, p_p_graphics: jl): jl = let
+implement SpecialGameInput__m_paintThreed_1__pO__xGraphics (p_this: jl, p_p_graphics: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
 in
   (

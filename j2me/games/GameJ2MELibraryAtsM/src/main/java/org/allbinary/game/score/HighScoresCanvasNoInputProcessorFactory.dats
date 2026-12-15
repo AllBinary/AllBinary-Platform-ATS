@@ -68,7 +68,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement HighScoresCanvasNoInputProcessorFactory__m_getInstance_1__pO (p_this: jl, p_p_highScoresCanvas: jl): jl = let
+implement HighScoresCanvasNoInputProcessorFactory__m_getInstance_1__pO__xHighScoresCanvas (p_this: jl, p_p_highScoresCanvas: jl): jl = let
   val l_l_highScoresCanvas = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in

@@ -116,7 +116,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement SystemHardwareFactory__m_getInstance_1__pO (p_this: jl, p_p_operatingSystemInterface: jl): jl = let
+implement SystemHardwareFactory__m_getInstance_1__pO__xGenericOperatingSystem (p_this: jl, p_p_operatingSystemInterface: jl): jl = let
   val l_l_operatingSystemInterface = ref<jl>(0LL)
   val l_l_e = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -128,7 +128,7 @@ in
       (
         if jt(jb((SystemHardwareFactory__uget_hardwareInterface(p_this) = NoHardware__s_getInstance_0()))) then
           (
-            jr_discard(SystemHardwareFactory__uset_hardwareInterface(p_this, jm_getInstance_1__hO(HardwareFactory__s_getInstance_0(), !l_l_operatingSystemInterface)));
+            jr_discard(SystemHardwareFactory__uset_hardwareInterface(p_this, jm_getInstance_1__hO__xGenericOperatingSystem(HardwareFactory__s_getInstance_0(), !l_l_operatingSystemInterface)));
             if (!jexc != 0LL) then
               (
                 $break

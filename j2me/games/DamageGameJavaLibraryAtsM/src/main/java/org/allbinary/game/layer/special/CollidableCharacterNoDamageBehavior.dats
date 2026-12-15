@@ -71,7 +71,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement CollidableCharacterNoDamageBehavior__m_collide_2__pOO (p_this: jl, p_p_ownerLayer: jl, p_p_collidableInterfaceCompositeInterface: jl): jl = let
+implement CollidableCharacterNoDamageBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer (p_this: jl, p_p_ownerLayer: jl, p_p_collidableInterfaceCompositeInterface: jl): jl = let
   val l_l_ownerLayer = ref<jl>(0LL)
   val l_l_collidableInterfaceCompositeInterface = ref<jl>(0LL)
   val l_l_collisionTypeFactory = ref<jl>(0LL)
@@ -88,7 +88,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    !l_l_collisionType := jm_getCollisionTypeWith_1__hO(jm_getCollidableInferface_0(!l_l_collidableInterfaceCompositeInterface), !l_l_ownerLayer);
+    !l_l_collisionType := jm_getCollisionTypeWith_1__hO__xCollidableCompositeLayer(jm_getCollidableInferface_0(!l_l_collidableInterfaceCompositeInterface), !l_l_ownerLayer);
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -96,7 +96,7 @@ in
     if jt(jb((!l_l_collisionType = jgetf_PICKUP(!l_l_collisionTypeFactory)))) then
       (
         !l_l_collidableDestroyableDamageableLayer := !l_l_ownerLayer;
-        jr_discard(jm_doPickupLayer_1__hO(jm_getPickupBehavior_0(!l_l_collidableDestroyableDamageableLayer), !l_l_collidableInterfaceCompositeInterface));
+        jr_discard(jm_doPickupLayer_1__hO__xPickedUpLayerInterface(jm_getPickupBehavior_0(!l_l_collidableDestroyableDamageableLayer), !l_l_collidableInterfaceCompositeInterface));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
@@ -108,7 +108,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement CollidableCharacterNoDamageBehavior__m_collideInterface_2__pOO (p_this: jl, p_p_ownerLayer: jl, p_p_collidableInterfaceCompositeInterface: jl): jl = let
+implement CollidableCharacterNoDamageBehavior__m_collideInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface (p_this: jl, p_p_ownerLayer: jl, p_p_collidableInterfaceCompositeInterface: jl): jl = let
   val l_l_ownerLayer = ref<jl>(0LL)
   val l_l_collidableInterfaceCompositeInterface = ref<jl>(0LL)
   val jret = ref<jl>(0LL)

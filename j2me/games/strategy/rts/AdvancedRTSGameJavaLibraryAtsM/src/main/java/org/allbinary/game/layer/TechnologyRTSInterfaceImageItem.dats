@@ -126,7 +126,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement TechnologyRTSInterfaceImageItem__m_updateMeasurement_1__pO (p_this: jl, p_p_graphics: jl): jl = let
+implement TechnologyRTSInterfaceImageItem__m_updateMeasurement_1__pO__xGraphics (p_this: jl, p_p_graphics: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
   val l_l_font = ref<jl>(0LL)
   val l_l_fontHeight = ref<jl>(0LL)
@@ -212,7 +212,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement TechnologyRTSInterfaceImageItem__m_paintXY_3__pOII (p_this: jl, p_p_graphics: jl, p_p_x: jl, p_p_y: jl): jl = let
+implement TechnologyRTSInterfaceImageItem__m_paintXY_3__pOII__xGraphics_int_int (p_this: jl, p_p_graphics: jl, p_p_x: jl, p_p_y: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
   val l_l_x = ref<jl>(0LL)
   val l_l_y = ref<jl>(0LL)
@@ -224,12 +224,12 @@ in
     !l_l_graphics := p_p_graphics;
     !l_l_x := p_p_x;
     !l_l_y := p_p_y;
-    jr_discard(jm_process_1__hO(TechnologyRTSInterfaceImageItem__uget_myFontProcessor(p_this), !l_l_graphics));
+    jr_discard(jm_process_1__hO__xGraphics(TechnologyRTSInterfaceImageItem__uget_myFontProcessor(p_this), !l_l_graphics));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(ABCustomImageItem__m_paintXY_3__hOII(p_this, !l_l_graphics, !l_l_x, !l_l_y));
+    jr_discard(ABCustomImageItem__m_paintXY_3__hOII__xGraphics_int_int(p_this, !l_l_graphics, !l_l_x, !l_l_y));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

@@ -252,7 +252,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement GameKeyMappingFactory__m_setGameKey_1__pO (p_this: jl, p_p_gameKey: jl): jl = let
+implement GameKeyMappingFactory__m_setGameKey_1__pO__xGameKey (p_this: jl, p_p_gameKey: jl): jl = let
   val l_l_gameKey = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in

@@ -137,7 +137,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement CaptionAnimationHelper__m_update_2__pSO (p_this: jl, p_p_message: jl, p_p_basicColor: jl): jl = let
+implement CaptionAnimationHelper__m_update_2__pSO__xString_BasicColor (p_this: jl, p_p_message: jl, p_p_basicColor: jl): jl = let
   val l_l_message = ref<jl>(0LL)
   val l_l_basicColor = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -146,7 +146,7 @@ in
     (
     !l_l_message := p_p_message;
     !l_l_basicColor := p_p_basicColor;
-    jr_discard(jm_setBasicColorP_1__hO(CaptionAnimationHelper__uget_textAnimation(p_this), !l_l_basicColor));
+    jr_discard(jm_setBasicColorP_1__hO__xBasicColor(CaptionAnimationHelper__uget_textAnimation(p_this), !l_l_basicColor));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -166,7 +166,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement CaptionAnimationHelper__m_paintXY_3__pOII (p_this: jl, p_p_graphics: jl, p_p_x: jl, p_p_y: jl): jl = let
+implement CaptionAnimationHelper__m_paintXY_3__pOII__xGraphics_int_int (p_this: jl, p_p_graphics: jl, p_p_x: jl, p_p_y: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
   val l_l_x = ref<jl>(0LL)
   val l_l_y = ref<jl>(0LL)
@@ -177,7 +177,7 @@ in
     !l_l_graphics := p_p_graphics;
     !l_l_x := p_p_x;
     !l_l_y := p_p_y;
-    jr_discard(jm_paintXY_3__hOII(CaptionAnimationHelper__uget_animation(p_this), !l_l_graphics, !l_l_x, !l_l_y));
+    jr_discard(jm_paintXY_3__hOII__xGraphics_int_int(CaptionAnimationHelper__uget_animation(p_this), !l_l_graphics, !l_l_x, !l_l_y));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

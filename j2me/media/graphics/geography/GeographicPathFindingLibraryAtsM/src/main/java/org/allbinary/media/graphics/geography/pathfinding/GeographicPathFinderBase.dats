@@ -94,7 +94,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement GeographicPathFinderBase__m_searchTotalPath_3__pOOI (p_this: jl, p_p_startPathFindingNodeList: jl, p_p_endPathFindingNodeList: jl, p_p_totalPaths: jl): jl = let
+implement GeographicPathFinderBase__m_searchTotalPath_3__pOOI__xBasicArrayList_BasicArrayList_int (p_this: jl, p_p_startPathFindingNodeList: jl, p_p_endPathFindingNodeList: jl, p_p_totalPaths: jl): jl = let
   val l_l_startPathFindingNodeList = ref<jl>(0LL)
   val l_l_endPathFindingNodeList = ref<jl>(0LL)
   val l_l_totalPaths = ref<jl>(0LL)
@@ -114,7 +114,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement GeographicPathFinderBase__m_searchTotalPathN_4__pOOIO (p_this: jl, p_p_startPathFindingNodeList: jl, p_p_endPathFindingNodeList: jl, p_p_totalPaths: jl, p_p_multipassState: jl): jl = let
+implement GeographicPathFinderBase__m_searchTotalPathN_4__pOOIO__xBasicArrayList_BasicArrayList_int_MultipassState (p_this: jl, p_p_startPathFindingNodeList: jl, p_p_endPathFindingNodeList: jl, p_p_totalPaths: jl, p_p_multipassState: jl): jl = let
   val l_l_startPathFindingNodeList = ref<jl>(0LL)
   val l_l_endPathFindingNodeList = ref<jl>(0LL)
   val l_l_totalPaths = ref<jl>(0LL)

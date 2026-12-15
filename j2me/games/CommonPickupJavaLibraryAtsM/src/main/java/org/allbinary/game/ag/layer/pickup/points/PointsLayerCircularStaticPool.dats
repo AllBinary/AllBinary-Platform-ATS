@@ -52,7 +52,7 @@ in
         (!jret := 0LL; $raise JRet())
       );
     jr_discard(PointsLayerCircularStaticPool__initFields(p_this));
-    jr_discard(AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__hOI(p_this, !l_l_allbinaryLayerFactoryInterface, !l_l_total));
+    jr_discard(AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__hOI__xAllBinaryLayerFactoryInterface_int(p_this, !l_l_allbinaryLayerFactoryInterface, !l_l_total));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -78,7 +78,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement PointsLayerCircularStaticPool__m_visit_1__pO (p_this: jl, p_p_sourceLayerInterface: jl): jl = let
+implement PointsLayerCircularStaticPool__m_visit_1__pO__xAllBinaryLayer (p_this: jl, p_p_sourceLayerInterface: jl): jl = let
   val l_l_sourceLayerInterface = ref<jl>(0LL)
   val l_l_pointsLayer = ref<jl>(0LL)
   val l_l_scoreableInterface = ref<jl>(0LL)
@@ -93,7 +93,7 @@ in
         (!jret := 0LL; $raise JRet())
       );
     !l_l_scoreableInterface := !l_l_sourceLayerInterface;
-    jr_discard(jm_visit_1__hO(!l_l_pointsLayer, !l_l_scoreableInterface));
+    jr_discard(jm_visit_1__hO__xScoreableInterface(!l_l_pointsLayer, !l_l_scoreableInterface));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

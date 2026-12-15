@@ -137,7 +137,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    !l_l_imageArray := jm_generate_3__hOII(ImageToRotationImageArrayUtil__s_getInstance_0(), !l_l_image, !l_l_angleIncrement, !l_l_totalAngle);
+    !l_l_imageArray := jm_generate_3__hOII__xImage_int_int(ImageToRotationImageArrayUtil__s_getInstance_0(), !l_l_image, !l_l_angleIncrement, !l_l_totalAngle);
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -180,7 +180,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement PooledImageArrayRotationAnimationFactory__m_setInitialScale_1__pO (p_this: jl, p_p_scaleProperties: jl): jl = let
+implement PooledImageArrayRotationAnimationFactory__m_setInitialScale_1__pO__xScaleProperties (p_this: jl, p_p_scaleProperties: jl): jl = let
   val l_l_scaleProperties = ref<jl>(0LL)
 in
   (

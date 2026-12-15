@@ -68,15 +68,15 @@ in
     )
   with ~JRet() => !jret
 end
-implement AllAnimationsEverywhereTileMapPlacementVisitor__m_visit_2__pOA (p_this: jl, p_p_lastMap: jl, p_p_mapData: jl): jl = let
+implement AllAnimationsEverywhereTileMapPlacementVisitor__m_visit_2__pOA__xTiledMap_intAA (p_this: jl, p_p_lastMap: jl, p_p_mapData: jl): jl = let
   val l_l_lastMap = ref<jl>(0LL)
   val l_l_mapData = ref<jl>(0LL)
   val l_l_size = ref<jl>(0LL)
   val l_l_size2 = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N67621 = ref<bool>(false)
+  val l_jfirst_N67648 = ref<bool>(false)
   val l_l_index2 = ref<jl>(0LL)
-  val l_jfirst_N67629 = ref<bool>(false)
+  val l_jfirst_N67656 = ref<bool>(false)
   val jret = ref<jl>(0LL)
 in
   try
@@ -91,28 +91,28 @@ in
       );
     (
       !l_l_index := 0LL;
-      !l_jfirst_N67621 := true;
+      !l_jfirst_N67648 := true;
       while (true)
         (
-          if not(!l_jfirst_N67621) then
+          if not(!l_jfirst_N67648) then
             (
               !l_l_index := ji((!l_l_index + 1LL))
             );
-          !l_jfirst_N67621 := false;
+          !l_jfirst_N67648 := false;
           if not(jt(jb((!l_l_index < !l_l_size)))) then
             (
               $break
             );
           (
             !l_l_index2 := 0LL;
-            !l_jfirst_N67629 := true;
+            !l_jfirst_N67656 := true;
             while (true)
               (
-                if not(!l_jfirst_N67629) then
+                if not(!l_jfirst_N67656) then
                   (
                     !l_l_index2 := ji((!l_l_index2 + 7LL))
                   );
-                !l_jfirst_N67629 := false;
+                !l_jfirst_N67656 := false;
                 if not(jt(jb((!l_l_index2 < !l_l_size2)))) then
                   (
                     $break

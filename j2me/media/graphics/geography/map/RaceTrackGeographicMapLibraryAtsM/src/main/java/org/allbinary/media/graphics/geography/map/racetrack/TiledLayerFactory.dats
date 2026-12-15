@@ -68,7 +68,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement TiledLayerFactory__m_getInstance_1__pO (p_this: jl, p_p_raceTrackData: jl): jl = let
+implement TiledLayerFactory__m_getInstance_1__pO__xRaceTrackData (p_this: jl, p_p_raceTrackData: jl): jl = let
   val l_l_raceTrackData = ref<jl>(0LL)
   val l_l_mapArray = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -86,7 +86,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement TiledLayerFactory__m_getMiniInstance_1__pO (p_this: jl, p_p_raceTrackData: jl): jl = let
+implement TiledLayerFactory__m_getMiniInstance_1__pO__xRaceTrackData (p_this: jl, p_p_raceTrackData: jl): jl = let
   val l_l_raceTrackData = ref<jl>(0LL)
   val l_l_mapArray = ref<jl>(0LL)
   val jret = ref<jl>(0LL)

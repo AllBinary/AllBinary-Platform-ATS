@@ -111,7 +111,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement OrderedObjectArrayPermutationUtil__m_getNext_1__pA (p_this: jl, p_p_data: jl): jl = let
+implement OrderedObjectArrayPermutationUtil__m_getNext_1__pA__xAnyA (p_this: jl, p_p_data: jl): jl = let
   val l_l_data = ref<jl>(0LL)
   val l_l_length = ref<jl>(0LL)
   val l_l_i = ref<jl>(0LL)
@@ -171,7 +171,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement OrderedObjectArrayPermutationUtil__m_swap_3__pAII (p_this: jl, p_p_data: jl, p_p_a: jl, p_p_b: jl): jl = let
+implement OrderedObjectArrayPermutationUtil__m_swap_3__pAII__xAnyA_int_int (p_this: jl, p_p_data: jl, p_p_a: jl, p_p_b: jl): jl = let
   val l_l_data = ref<jl>(0LL)
   val l_l_a = ref<jl>(0LL)
   val l_l_b = ref<jl>(0LL)
@@ -238,7 +238,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement OrderedObjectArrayPermutationUtil__m_generate_2__pAO (p_this: jl, p_p_data: jl, p_p_visitor: jl): jl = let
+implement OrderedObjectArrayPermutationUtil__m_generate_2__pAO__xAnyA_Visitor (p_this: jl, p_p_data: jl, p_p_visitor: jl): jl = let
   val l_l_data = ref<jl>(0LL)
   val l_l_visitor = ref<jl>(0LL)
   val l_l_iterations = ref<jl>(0LL)

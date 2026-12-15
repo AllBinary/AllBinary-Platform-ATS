@@ -125,7 +125,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement AnimationFactorySpriteScaleUtil__m_createImage_5__pOIIII (p_this: jl, p_p_image: jl, p_p_width: jl, p_p_height: jl, p_p_scaleWidth: jl, p_p_scaleHeight: jl): jl = let
+implement AnimationFactorySpriteScaleUtil__m_createImage_5__pOIIII__xImage_int_int_int_int (p_this: jl, p_p_image: jl, p_p_width: jl, p_p_height: jl, p_p_scaleWidth: jl, p_p_scaleHeight: jl): jl = let
   val l_l_image = ref<jl>(0LL)
   val l_l_width = ref<jl>(0LL)
   val l_l_height = ref<jl>(0LL)
@@ -164,12 +164,12 @@ in
         !l_l_scaleY := jd2f(jd((jf((jd2f(jl2d(!l_l_scaleHeight)))) / jf((jd2f(jl2d(!l_l_height)))))));
         if jt(jb((jt((jb((jt(jb((jf(!l_l_scaleX) = jf(jd(1.0))))) && jt(jb((jf(!l_l_scaleY) = jf(jd(1.0))))))))) || jt((jb((jt(jb((jf(!l_l_scaleX) = jf(jd(0.0))))) || jt(jb((jf(!l_l_scaleY) = jf(jd(0.0)))))))))))) then
           (
-            !l_l_scaledImage := jm_addImage_1__hO(AnimationFactorySpriteScaleUtil__uget_openGLUtil(p_this), !l_l_image);
+            !l_l_scaledImage := jm_addImage_1__hO__xImage(AnimationFactorySpriteScaleUtil__uget_openGLUtil(p_this), !l_l_image);
             if (!jexc != 0LL) then
               (
                 (!jret := 0LL; $raise JRet())
               );
-            !l_l_sprite := jm_createSprite_3__hOII(!l_l_spriteFactory, !l_l_scaledImage, !l_l_width, !l_l_height);
+            !l_l_sprite := jm_createSprite_3__hOII__xImage_int_int(!l_l_spriteFactory, !l_l_scaledImage, !l_l_width, !l_l_height);
             if (!jexc != 0LL) then
               (
                 (!jret := 0LL; $raise JRet())
@@ -177,7 +177,7 @@ in
           )
         else
           (
-            if jt(jm_isCustomScaling_1__hO(AnimationFactorySpriteScaleUtil__uget_openGLESImageExclusionUtil(p_this), !l_l_image)) then
+            if jt(jm_isCustomScaling_1__hO__xImage(AnimationFactorySpriteScaleUtil__uget_openGLESImageExclusionUtil(p_this), !l_l_image)) then
               (
                 !l_l_width2 := jm_round_1__hD(AnimationFactorySpriteScaleUtil__uget_j2seMath(p_this), jd2f(jd((jf(jd2f(jl2d((!l_l_scaleWidth)))) - jf(jd(0.5))))));
                 if (!jexc != 0LL) then
@@ -209,7 +209,7 @@ in
               (
                 (!jret := 0LL; $raise JRet())
               );
-            !l_l_sprite := jm_createSprite_3__hOII(!l_l_spriteFactory, !l_l_scaledImage, jr_d2i((jd2f(jd((jf(jd2f(jl2d(!l_l_width))) * jf(!l_l_scaleX)))))), jr_d2i((jd2f(jd((jf(jd2f(jl2d(!l_l_height))) * jf(!l_l_scaleY)))))));
+            !l_l_sprite := jm_createSprite_3__hOII__xImage_int_int(!l_l_spriteFactory, !l_l_scaledImage, jr_d2i((jd2f(jd((jf(jd2f(jl2d(!l_l_width))) * jf(!l_l_scaleX)))))), jr_d2i((jd2f(jd((jf(jd2f(jl2d(!l_l_height))) * jf(!l_l_scaleY)))))));
             if (!jexc != 0LL) then
               (
                 (!jret := 0LL; $raise JRet())
@@ -218,12 +218,12 @@ in
       )
     else
       (
-        !l_l_scaledImage := jm_addImage_1__hO(AnimationFactorySpriteScaleUtil__uget_openGLUtil(p_this), !l_l_image);
+        !l_l_scaledImage := jm_addImage_1__hO__xImage(AnimationFactorySpriteScaleUtil__uget_openGLUtil(p_this), !l_l_image);
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
           );
-        !l_l_sprite := jm_createSprite_3__hOII(!l_l_spriteFactory, !l_l_scaledImage, !l_l_width, !l_l_height);
+        !l_l_sprite := jm_createSprite_3__hOII__xImage_int_int(!l_l_spriteFactory, !l_l_scaledImage, !l_l_width, !l_l_height);
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())

@@ -146,9 +146,9 @@ implement TouchButtonsMappingPaintable__m_createPaintableTable_0 (p_this: jl): j
   val l_l_cellPositionFactory = ref<jl>(0LL)
   val l_l_commonButtons = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N70377 = ref<bool>(false)
+  val l_jfirst_N70404 = ref<bool>(false)
   val l_l_rowIndex = ref<jl>(0LL)
-  val l_jfirst_N70385 = ref<bool>(false)
+  val l_jfirst_N70412 = ref<bool>(false)
   val jret = ref<jl>(0LL)
 in
   try
@@ -180,28 +180,28 @@ in
       );
     (
       !l_l_index := ji((!l_l_totalColumns - 1LL));
-      !l_jfirst_N70377 := true;
+      !l_jfirst_N70404 := true;
       while (true)
         (
-          if not(!l_jfirst_N70377) then
+          if not(!l_jfirst_N70404) then
             (
               !l_l_index := ji((!l_l_index - 1LL))
             );
-          !l_jfirst_N70377 := false;
+          !l_jfirst_N70404 := false;
           if not(jt(jb((!l_l_index >= 0LL)))) then
             (
               $break
             );
           (
             !l_l_rowIndex := ji((!l_l_totalRows - 1LL));
-            !l_jfirst_N70385 := true;
+            !l_jfirst_N70412 := true;
             while (true)
               (
-                if not(!l_jfirst_N70385) then
+                if not(!l_jfirst_N70412) then
                   (
                     !l_l_rowIndex := ji((!l_l_rowIndex - 1LL))
                   );
-                !l_jfirst_N70385 := false;
+                !l_jfirst_N70412 := false;
                 if not(jt(jb((!l_l_rowIndex >= 0LL)))) then
                   (
                     $break
@@ -228,14 +228,14 @@ in
     )
   with ~JRet() => !jret
 end
-implement TouchButtonsMappingPaintable__m_paint_1__pO (p_this: jl, p_p_graphics: jl): jl = let
+implement TouchButtonsMappingPaintable__m_paint_1__pO__xGraphics (p_this: jl, p_p_graphics: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
   val l_l_totalColumns = ref<jl>(0LL)
   val l_l_totalRows = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N70882 = ref<bool>(false)
+  val l_jfirst_N70909 = ref<bool>(false)
   val l_l_rowIndex = ref<jl>(0LL)
-  val l_jfirst_N70890 = ref<bool>(false)
+  val l_jfirst_N70917 = ref<bool>(false)
   val jret = ref<jl>(0LL)
 in
   try
@@ -253,33 +253,33 @@ in
       );
     (
       !l_l_index := ji((!l_l_totalColumns - 1LL));
-      !l_jfirst_N70882 := true;
+      !l_jfirst_N70909 := true;
       while (true)
         (
-          if not(!l_jfirst_N70882) then
+          if not(!l_jfirst_N70909) then
             (
               !l_l_index := ji((!l_l_index - 1LL))
             );
-          !l_jfirst_N70882 := false;
+          !l_jfirst_N70909 := false;
           if not(jt(jb((!l_l_index >= 0LL)))) then
             (
               $break
             );
           (
             !l_l_rowIndex := ji((!l_l_totalRows - 1LL));
-            !l_jfirst_N70890 := true;
+            !l_jfirst_N70917 := true;
             while (true)
               (
-                if not(!l_jfirst_N70890) then
+                if not(!l_jfirst_N70917) then
                   (
                     !l_l_rowIndex := ji((!l_l_rowIndex - 1LL))
                   );
-                !l_jfirst_N70890 := false;
+                !l_jfirst_N70917 := false;
                 if not(jt(jb((!l_l_rowIndex >= 0LL)))) then
                   (
                     $break
                   );
-                jr_discard(jm_paint_1__hO(jr_aget(jr_aget(TouchButtonsMappingPaintable__uget_paintableTable(p_this), !l_l_index), !l_l_rowIndex), !l_l_graphics));
+                jr_discard(jm_paint_1__hO__xGraphics(jr_aget(jr_aget(TouchButtonsMappingPaintable__uget_paintableTable(p_this), !l_l_index), !l_l_rowIndex), !l_l_graphics));
                 if (!jexc != 0LL) then
                   (
                     $break

@@ -100,7 +100,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ImageCache__m_addListener_1__pO (p_this: jl, p_p_renderer: jl): jl = let
+implement ImageCache__m_addListener_1__pO__xAny (p_this: jl, p_p_renderer: jl): jl = let
   val l_l_renderer = ref<jl>(0LL)
 in
   (
@@ -108,13 +108,13 @@ in
     0LL
   )
 end
-implement ImageCache__m_getIndex_1__pO (p_this: jl, p_p_key: jl): jl = let
+implement ImageCache__m_getIndex_1__pO__xAny (p_this: jl, p_p_key: jl): jl = let
   val l_l_key = ref<jl>(0LL)
   val l_l_gdResources = ref<jl>(0LL)
   val l_l_resourceStringArray = ref<jl>(0LL)
   val l_l_size = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N75331 = ref<bool>(false)
+  val l_jfirst_N75556 = ref<bool>(false)
   val jret = ref<jl>(0LL)
 in
   try
@@ -129,14 +129,14 @@ in
     !l_l_size := jr_alen(!l_l_resourceStringArray);
     (
       !l_l_index := 0LL;
-      !l_jfirst_N75331 := true;
+      !l_jfirst_N75556 := true;
       while (true)
         (
-          if not(!l_jfirst_N75331) then
+          if not(!l_jfirst_N75556) then
             (
               !l_l_index := ji((!l_l_index + 1LL))
             );
-          !l_jfirst_N75331 := false;
+          !l_jfirst_N75556 := false;
           if not(jt(jb((!l_l_index < !l_l_size)))) then
             (
               $break
@@ -151,7 +151,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_putF_3__hSOS(ImageCache__uget_logUtil(p_this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("unable to find key: ")), jm_toString_1__hO(StringUtil__s_getInstance_0(), !l_l_key))), p_this, jgetf_RUN(ImageCache__uget_commonStrings(p_this))));
+    jr_discard(jm_putF_3__hSOS(ImageCache__uget_logUtil(p_this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("unable to find key: ")), jm_toString_1__hO__xAny(StringUtil__s_getInstance_0(), !l_l_key))), p_this, jgetf_RUN(ImageCache__uget_commonStrings(p_this))));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -224,7 +224,7 @@ in
                   );
                 jr_discard(ImageCache__uset_nextIndex(p_this, ji((ImageCache__uget_nextIndex(p_this) + 1LL))))
               );
-            jr_discard(jm_add_1__hO(jr_aget(ImageCache__uget_listOfList(p_this), !l_l_foundIndex), !l_l_image));
+            jr_discard(jm_add_1__hO__xImage(jr_aget(ImageCache__uget_listOfList(p_this), !l_l_foundIndex), !l_l_image));
             if (!jexc != 0LL) then
               (
                 (!jret := 0LL; $raise JRet())
@@ -236,7 +236,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ImageCache__m_getWithKey_1__pO (p_this: jl, p_p_key: jl): jl = let
+implement ImageCache__m_getWithKey_1__pO__xAny (p_this: jl, p_p_key: jl): jl = let
   val l_l_key = ref<jl>(0LL)
   val l_l_image = ref<jl>(0LL)
   val l_l_resourceUtil = ref<jl>(0LL)
@@ -247,7 +247,7 @@ in
   try
     (
     !l_l_key := p_p_key;
-    !l_l_image := jm_getImage_1__hO(p_this, !l_l_key);
+    !l_l_image := jm_getImage_1__hO__xAny(p_this, !l_l_key);
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -259,14 +259,14 @@ in
           (
             (!jret := 0LL; $raise JRet())
           );
-        !l_l_resourceInputStream := jm_getResourceAsStream_1__hO(!l_l_resourceUtil, !l_l_key);
+        !l_l_resourceInputStream := jm_getResourceAsStream_1__hO__xString(!l_l_resourceUtil, !l_l_key);
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
           );
         if jt(jb((!l_l_resourceInputStream = 0LL))) then
           (
-            jr_discard(jthrow(RuntimeException__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("Image resource is not available for key: ")), jm_toString_1__hO(StringUtil__s_getInstance_0(), !l_l_key))))));
+            jr_discard(jthrow(RuntimeException__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("Image resource is not available for key: ")), jm_toString_1__hO__xAny(StringUtil__s_getInstance_0(), !l_l_key))))));
             if (!jexc != 0LL) then
               (
                 (!jret := 0LL; $raise JRet())
@@ -274,7 +274,7 @@ in
           );
         while (true)
           (
-            !l_l_image := jm_createImageFromInputStream_2__hOO(p_this, !l_l_key, !l_l_resourceInputStream);
+            !l_l_image := jm_createImageFromInputStream_2__hOO__xAny_InputStream(p_this, !l_l_key, !l_l_resourceInputStream);
             if (!jexc != 0LL) then
               (
                 $break
@@ -290,7 +290,7 @@ in
               (
                 (!jret := 0LL; $raise JRet())
               );
-            jr_discard(jm_putF_3__hSOS(ImageCache__uget_logUtil(p_this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("InputStream: ")), jm_toString_1__hO(StringUtil__s_getInstance_0(), !l_l_resourceInputStream))), p_this, jgetf_GET(ImageCache__uget_commonStrings(p_this))));
+            jr_discard(jm_putF_3__hSOS(ImageCache__uget_logUtil(p_this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("InputStream: ")), jm_toString_1__hO__xInputStream(StringUtil__s_getInstance_0(), !l_l_resourceInputStream))), p_this, jgetf_GET(ImageCache__uget_commonStrings(p_this))));
             if (!jexc != 0LL) then
               (
                 (!jret := 0LL; $raise JRet())
@@ -315,7 +315,7 @@ in
               (
                 (!jret := 0LL; $raise JRet())
               );
-            !l_l_image := jm_createImageFromInputStream_2__hOO(p_this, !l_l_key, !l_l_resourceInputStream);
+            !l_l_image := jm_createImageFromInputStream_2__hOO__xAny_InputStream(p_this, !l_l_key, !l_l_resourceInputStream);
             if (!jexc != 0LL) then
               (
                 (!jret := 0LL; $raise JRet())
@@ -335,7 +335,7 @@ in
                 (!jret := 0LL; $raise JRet())
               )
           );
-        jr_discard(jm_put_2__hOO(ImageCache__uget_hashtable(p_this), !l_l_key, !l_l_image));
+        jr_discard(jm_put_2__hOO__xAny_Image(ImageCache__uget_hashtable(p_this), !l_l_key, !l_l_image));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())

@@ -126,7 +126,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement RaceTrackRandomDropCellPositionGenerator__m_update_2__pOO (p_this: jl, p_p_allBinaryGameLayerManager: jl, p_p_geographicMapInterface: jl): jl = let
+implement RaceTrackRandomDropCellPositionGenerator__m_update_2__pOO__xAllBinaryGameLayerManager_BasicGeographicMap (p_this: jl, p_p_allBinaryGameLayerManager: jl, p_p_geographicMapInterface: jl): jl = let
   val l_l_allBinaryGameLayerManager = ref<jl>(0LL)
   val l_l_geographicMapInterface = ref<jl>(0LL)
   val l_l_tiledLayer = ref<jl>(0LL)
@@ -136,7 +136,7 @@ in
     (
     !l_l_allBinaryGameLayerManager := p_p_allBinaryGameLayerManager;
     !l_l_geographicMapInterface := p_p_geographicMapInterface;
-    jr_discard(RaceTrackDropCellPositionGenerator__m_update_2__hOO(p_this, !l_l_allBinaryGameLayerManager, !l_l_geographicMapInterface));
+    jr_discard(RaceTrackDropCellPositionGenerator__m_update_2__hOO__xAllBinaryGameLayerManager_BasicGeographicMap(p_this, !l_l_allBinaryGameLayerManager, !l_l_geographicMapInterface));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -160,7 +160,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement RaceTrackRandomDropCellPositionGenerator__m_drop_2__pOI (p_this: jl, p_p_allBinaryLayerManager: jl, p_p_index: jl): jl = let
+implement RaceTrackRandomDropCellPositionGenerator__m_drop_2__pOI__xAllBinaryLayerManager_int (p_this: jl, p_p_allBinaryLayerManager: jl, p_p_index: jl): jl = let
   val l_l_allBinaryLayerManager = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
   val l_l_geographicMapCellPosition = ref<jl>(0LL)
@@ -224,12 +224,12 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    !l_l_pickupLayer := jm_getInstanceXYZ_4__hOIII(PickupLayerCircularStaticPool__s_getInstance_0(), !l_l_pickedUpLayerInterfaceFactory, !l_l_x, !l_l_y, ji((jm_getZP_0(!l_l_tiledLayer) + 3LL)));
+    !l_l_pickupLayer := jm_getInstanceXYZ_4__hOIII__xPickedUpLayerInterfaceFactoryInterface_int_int_int(PickupLayerCircularStaticPool__s_getInstance_0(), !l_l_pickedUpLayerInterfaceFactory, !l_l_x, !l_l_y, ji((jm_getZP_0(!l_l_tiledLayer) + 3LL)));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_setTiledLayer_1__hO(!l_l_pickupLayer, !l_l_tiledLayer));
+    jr_discard(jm_setTiledLayer_1__hO__xAllBinaryTiledLayer(!l_l_pickupLayer, !l_l_tiledLayer));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

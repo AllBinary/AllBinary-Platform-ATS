@@ -97,13 +97,13 @@ in
     )
   with ~JRet() => !jret
 end
-implement AllBinaryCollisionManager__m_process_3__pOOI (p_this: jl, p_p_layerManager: jl, p_p_collidableInterfaceCompositeInterface: jl, p_p_startIndex: jl): jl = let
+implement AllBinaryCollisionManager__m_process_3__pOOI__xLayerManager_CollidableInterfaceCompositeInterface_int (p_this: jl, p_p_layerManager: jl, p_p_collidableInterfaceCompositeInterface: jl, p_p_startIndex: jl): jl = let
   val l_l_layerManager = ref<jl>(0LL)
   val l_l_collidableInterfaceCompositeInterface = ref<jl>(0LL)
   val l_l_startIndex = ref<jl>(0LL)
   val l_l_size = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N69963 = ref<bool>(false)
+  val l_jfirst_N69978 = ref<bool>(false)
   val l_l_collidableInterfaceCompositeInterface2 = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -119,14 +119,14 @@ in
       );
     (
       !l_l_index := ji((!l_l_startIndex + 1LL));
-      !l_jfirst_N69963 := true;
+      !l_jfirst_N69978 := true;
       while (true)
         (
-          if not(!l_jfirst_N69963) then
+          if not(!l_jfirst_N69978) then
             (
               !l_l_index := ji((!l_l_index + 1LL))
             );
-          !l_jfirst_N69963 := false;
+          !l_jfirst_N69978 := false;
           if not(jt(jb((!l_l_index < !l_l_size)))) then
             (
               $break
@@ -136,7 +136,7 @@ in
             (
               $break
             );
-          jr_discard(jm_collide_3__hOOO(p_this, !l_l_layerManager, !l_l_collidableInterfaceCompositeInterface, !l_l_collidableInterfaceCompositeInterface2));
+          jr_discard(jm_collide_3__hOOO__xLayerManager_CollidableInterfaceCompositeInterface_CollidableInterfaceCompositeInterface(p_this, !l_l_layerManager, !l_l_collidableInterfaceCompositeInterface, !l_l_collidableInterfaceCompositeInterface2));
           if (!jexc != 0LL) then
             (
               $break
@@ -151,7 +151,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement AllBinaryCollisionManager__m_collide_3__pOOO (p_this: jl, p_p_layerManager: jl, p_p_collidableInterfaceCompositeInterface: jl, p_p_collidableInterfaceCompositeInterface2: jl): jl = let
+implement AllBinaryCollisionManager__m_collide_3__pOOO__xLayerManager_CollidableInterfaceCompositeInterface_CollidableInterfaceCompositeInterface (p_this: jl, p_p_layerManager: jl, p_p_collidableInterfaceCompositeInterface: jl, p_p_collidableInterfaceCompositeInterface2: jl): jl = let
   val l_l_layerManager = ref<jl>(0LL)
   val l_l_collidableInterfaceCompositeInterface = ref<jl>(0LL)
   val l_l_collidableInterfaceCompositeInterface2 = ref<jl>(0LL)
@@ -174,16 +174,16 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    if jt(jm_isCollidable_1__hO(!l_l_collidableBase2, !l_l_collidableInterfaceCompositeInterface)) then
+    if jt(jm_isCollidable_1__hO__xCollidableCompositeLayer(!l_l_collidableBase2, !l_l_collidableInterfaceCompositeInterface)) then
       (
-        if jt(jm_isCollisionInterface_2__hOO(!l_l_collidableBase, !l_l_collidableInterfaceCompositeInterface, !l_l_collidableInterfaceCompositeInterface2)) then
+        if jt(jm_isCollisionInterface_2__hOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface(!l_l_collidableBase, !l_l_collidableInterfaceCompositeInterface, !l_l_collidableInterfaceCompositeInterface2)) then
           (
-            jr_discard(jm_collideInterface_2__hOO(!l_l_collidableBase, !l_l_collidableInterfaceCompositeInterface, !l_l_collidableInterfaceCompositeInterface2));
+            jr_discard(jm_collideInterface_2__hOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface(!l_l_collidableBase, !l_l_collidableInterfaceCompositeInterface, !l_l_collidableInterfaceCompositeInterface2));
             if (!jexc != 0LL) then
               (
                 (!jret := 0LL; $raise JRet())
               );
-            jr_discard(jm_collideInterface_2__hOO(!l_l_collidableBase2, !l_l_collidableInterfaceCompositeInterface, !l_l_collidableInterfaceCompositeInterface));
+            jr_discard(jm_collideInterface_2__hOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface(!l_l_collidableBase2, !l_l_collidableInterfaceCompositeInterface, !l_l_collidableInterfaceCompositeInterface));
             if (!jexc != 0LL) then
               (
                 (!jret := 0LL; $raise JRet())

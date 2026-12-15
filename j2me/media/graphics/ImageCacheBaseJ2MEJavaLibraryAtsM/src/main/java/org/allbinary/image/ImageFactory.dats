@@ -124,7 +124,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ImageFactory__m_createImageFromInputStream_2__pOO (p_this: jl, p_p_key: jl, p_p_inputStream: jl): jl = let
+implement ImageFactory__m_createImageFromInputStream_2__pOO__xAny_InputStream (p_this: jl, p_p_key: jl, p_p_inputStream: jl): jl = let
   val l_l_key = ref<jl>(0LL)
   val l_l_inputStream = ref<jl>(0LL)
   val l_l_image = ref<jl>(0LL)
@@ -134,7 +134,7 @@ in
     (
     !l_l_key := p_p_key;
     !l_l_inputStream := p_p_inputStream;
-    !l_l_image := jm_createImageFromInputStream_1__hO(MIDPUtil__s_getInstance_0(), !l_l_inputStream);
+    !l_l_image := jm_createImageFromInputStream_1__hO__xInputStream(MIDPUtil__s_getInstance_0(), !l_l_inputStream);
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -144,14 +144,14 @@ in
     )
   with ~JRet() => !jret
 end
-implement ImageFactory__m_createImageFromInputStream_1__pO (p_this: jl, p_p_inputStream: jl): jl = let
+implement ImageFactory__m_createImageFromInputStream_1__pO__xInputStream (p_this: jl, p_p_inputStream: jl): jl = let
   val l_l_inputStream = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_inputStream := p_p_inputStream;
-    (!jret := jm_createImageFromInputStream_1__hO(MIDPUtil__s_getInstance_0(), !l_l_inputStream); $raise JRet());
+    (!jret := jm_createImageFromInputStream_1__hO__xInputStream(MIDPUtil__s_getInstance_0(), !l_l_inputStream); $raise JRet());
     0LL
     )
   with ~JRet() => !jret

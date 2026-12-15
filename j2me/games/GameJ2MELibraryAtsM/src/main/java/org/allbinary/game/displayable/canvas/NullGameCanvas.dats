@@ -276,7 +276,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement NullGameCanvas__m_initCommands_1__pO (p_this: jl, p_p_cmdListener: jl): jl = let
+implement NullGameCanvas__m_initCommands_1__pO__xCommandListener (p_this: jl, p_p_cmdListener: jl): jl = let
   val l_l_cmdListener = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -288,7 +288,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_setCommandListener_1__hO(p_this, !l_l_cmdListener));
+    jr_discard(jm_setCommandListener_1__hO__xCommandListener(p_this, !l_l_cmdListener));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -305,7 +305,7 @@ in
     0LL
   )
 end
-implement NullGameCanvas__m_draw_1__pO (p_this: jl, p_p_graphics: jl): jl = let
+implement NullGameCanvas__m_draw_1__pO__xGraphics (p_this: jl, p_p_graphics: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
 in
   (

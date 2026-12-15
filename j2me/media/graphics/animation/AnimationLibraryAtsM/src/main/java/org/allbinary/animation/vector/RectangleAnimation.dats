@@ -57,7 +57,7 @@ in
     jr_discard(RectangleAnimation__initFields(p_this));
     jr_discard(RectangleAnimation__uset_width(p_this, !l_l_width));
     jr_discard(RectangleAnimation__uset_height(p_this, !l_l_height));
-    jr_discard(jm_setBasicColorP_1__hO(p_this, !l_l_basicColor));
+    jr_discard(jm_setBasicColorP_1__hO__xBasicColor(p_this, !l_l_basicColor));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -89,7 +89,7 @@ in
     0LL
   )
 end
-implement RectangleAnimation__m_paintXY_3__pOII (p_this: jl, p_p_graphics: jl, p_p_x: jl, p_p_y: jl): jl = let
+implement RectangleAnimation__m_paintXY_3__pOII__xGraphics_int_int (p_this: jl, p_p_graphics: jl, p_p_x: jl, p_p_y: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
   val l_l_x = ref<jl>(0LL)
   val l_l_y = ref<jl>(0LL)
@@ -142,14 +142,14 @@ in
     )
   with ~JRet() => !jret
 end
-implement RectangleAnimation__m_setBasicColorP_1__pO (p_this: jl, p_p_basicColor: jl): jl = let
+implement RectangleAnimation__m_setBasicColorP_1__pO__xBasicColor (p_this: jl, p_p_basicColor: jl): jl = let
   val l_l_basicColor = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_basicColor := p_p_basicColor;
-    jr_discard(Animation__m_setBasicColorP_1__hO(p_this, !l_l_basicColor));
+    jr_discard(Animation__m_setBasicColorP_1__hO__xBasicColor(p_this, !l_l_basicColor));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

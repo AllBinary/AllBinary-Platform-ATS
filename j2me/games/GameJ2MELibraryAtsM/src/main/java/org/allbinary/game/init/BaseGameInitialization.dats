@@ -124,7 +124,7 @@ in
     0LL
   )
 end
-implement BaseGameInitialization__m_initKeyMapping_2__pOI (p_this: jl, p_p_abeClientInformation: jl, p_p_portion: jl): jl = let
+implement BaseGameInitialization__m_initKeyMapping_2__pOI__xAbeClientInformationInterface_int (p_this: jl, p_p_abeClientInformation: jl, p_p_portion: jl): jl = let
   val l_l_abeClientInformation = ref<jl>(0LL)
   val l_l_portion = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -135,7 +135,7 @@ in
     !l_l_portion := p_p_portion;
     if jt(jm_isChangedFeature_1__hU(ChangedGameFeatureListener__s_getInstance_0(), jgetf_INPUT_MAPPING(InputFeatureFactory__s_getInstance_0()))) then
       (
-        jr_discard(jm_init_1__hO(jm_getPersistentInputMappingInstance_0(PlatformInputMappingFactory__s_getInstance_0()), !l_l_abeClientInformation));
+        jr_discard(jm_init_1__hO__xAbeClientInformationInterface(jm_getPersistentInputMappingInstance_0(PlatformInputMappingFactory__s_getInstance_0()), !l_l_abeClientInformation));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
@@ -155,7 +155,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement BaseGameInitialization__m_init_3__pOOI (p_this: jl, p_p_abeClientInformation: jl, p_p_commandListener: jl, p_p_level: jl): jl = let
+implement BaseGameInitialization__m_init_3__pOOI__xAbeClientInformationInterface_CommandListener_int (p_this: jl, p_p_abeClientInformation: jl, p_p_commandListener: jl, p_p_level: jl): jl = let
   val l_l_abeClientInformation = ref<jl>(0LL)
   val l_l_commandListener = ref<jl>(0LL)
   val l_l_level = ref<jl>(0LL)
@@ -191,7 +191,7 @@ in
           (
             (!jret := 0LL; $raise JRet())
           );
-        jr_discard(jm_initKeyMapping_2__hOI(p_this, !l_l_abeClientInformation, jm_getPortion_0(p_this)));
+        jr_discard(jm_initKeyMapping_2__hOI__xAbeClientInformationInterface_int(p_this, !l_l_abeClientInformation, jm_getPortion_0(p_this)));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())

@@ -97,7 +97,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement SWTRunnableProcessor__m_process_1__pO (p_this: jl, p_p_display: jl): jl = let
+implement SWTRunnableProcessor__m_process_1__pO__xEclipseDisplay (p_this: jl, p_p_display: jl): jl = let
   val l_l_display = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in

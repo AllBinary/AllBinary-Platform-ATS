@@ -68,7 +68,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement PreciseConstantVelocityMovement__m_init_3__pOII (p_this: jl, p_p_speedBasicDecimal: jl, p_p_angle: jl, p_p_otherAngle: jl): jl = let
+implement PreciseConstantVelocityMovement__m_init_3__pOII__xBasicDecimal_int_int (p_this: jl, p_p_speedBasicDecimal: jl, p_p_angle: jl, p_p_otherAngle: jl): jl = let
   val l_l_speedBasicDecimal = ref<jl>(0LL)
   val l_l_angle = ref<jl>(0LL)
   val l_l_otherAngle = ref<jl>(0LL)
@@ -80,7 +80,7 @@ in
     0LL
   )
 end
-implement PreciseConstantVelocityMovement__m_process_1__pO (p_this: jl, p_p_layer: jl): jl = let
+implement PreciseConstantVelocityMovement__m_process_1__pO__xAllBinaryGameLayer (p_this: jl, p_p_layer: jl): jl = let
   val l_l_layer = ref<jl>(0LL)
   val l_l_mathUtil = ref<jl>(0LL)
   val l_l_velocityProperties = ref<jl>(0LL)

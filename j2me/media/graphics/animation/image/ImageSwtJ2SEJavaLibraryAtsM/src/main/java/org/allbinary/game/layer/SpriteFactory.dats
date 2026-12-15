@@ -105,7 +105,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement SpriteFactory__m_createSprite_3__pOII (p_this: jl, p_p_image: jl, p_p_frameWidth: jl, p_p_frameHeight: jl): jl = let
+implement SpriteFactory__m_createSprite_3__pOII__xImage_int_int (p_this: jl, p_p_image: jl, p_p_frameWidth: jl, p_p_frameHeight: jl): jl = let
   val l_l_image = ref<jl>(0LL)
   val l_l_frameWidth = ref<jl>(0LL)
   val l_l_frameHeight = ref<jl>(0LL)

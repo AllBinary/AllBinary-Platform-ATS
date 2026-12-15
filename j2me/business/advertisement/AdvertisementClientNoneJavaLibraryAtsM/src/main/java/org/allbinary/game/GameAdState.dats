@@ -76,7 +76,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement GameAdState__m_onVirtualKeyboardEvent_1__pO (p_this: jl, p_p_virtualKeyboardEvent: jl): jl = let
+implement GameAdState__m_onVirtualKeyboardEvent_1__pO__xVirtualKeyboardEvent (p_this: jl, p_p_virtualKeyboardEvent: jl): jl = let
   val l_l_virtualKeyboardEvent = ref<jl>(0LL)
 in
   (
@@ -84,14 +84,14 @@ in
     0LL
   )
 end
-implement GameAdState__m_onEvent_1__pO (p_this: jl, p_p_eventObject: jl): jl = let
+implement GameAdState__m_onEvent_1__pO__xAllBinaryEventObject (p_this: jl, p_p_eventObject: jl): jl = let
   val l_l_eventObject = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_eventObject := p_p_eventObject;
-    jr_discard(GameAdStateBase__m_onEvent_1__hO(p_this, !l_l_eventObject));
+    jr_discard(GameAdStateBase__m_onEvent_1__hO__xAllBinaryEventObject(p_this, !l_l_eventObject));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

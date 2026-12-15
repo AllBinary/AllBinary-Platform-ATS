@@ -86,7 +86,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement NoCompleteMotionGestureInputEventListener__m_onEvent_1__pO (p_this: jl, p_p_eventObject: jl): jl = let
+implement NoCompleteMotionGestureInputEventListener__m_onEvent_1__pO__xAllBinaryEventObject (p_this: jl, p_p_eventObject: jl): jl = let
   val l_l_eventObject = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -102,7 +102,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement NoCompleteMotionGestureInputEventListener__m_onCompleteMotionGestureInputEvent_1__pO (p_this: jl, p_p_completeMotionGestureInputEvent: jl): jl = let
+implement NoCompleteMotionGestureInputEventListener__m_onCompleteMotionGestureInputEvent_1__pO__xCompleteMotionGestureInputEvent (p_this: jl, p_p_completeMotionGestureInputEvent: jl): jl = let
   val l_l_completeMotionGestureInputEvent = ref<jl>(0LL)
 in
   (

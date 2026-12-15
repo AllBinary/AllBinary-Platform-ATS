@@ -125,7 +125,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_setBasicColorP_1__hO(p_this, !l_l_basicColor));
+    jr_discard(jm_setBasicColorP_1__hO__xBasicColor(p_this, !l_l_basicColor));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -156,7 +156,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement BasicHud__m_updateMeasurement_1__pO (p_this: jl, p_p_graphics: jl): jl = let
+implement BasicHud__m_updateMeasurement_1__pO__xGraphics (p_this: jl, p_p_graphics: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
   val l_l_e = ref<jl>(0LL)
   val l_l_commonStrings = ref<jl>(0LL)
@@ -304,7 +304,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement BasicHud__m_onEvent_1__pO (p_this: jl, p_p_eventObject: jl): jl = let
+implement BasicHud__m_onEvent_1__pO__xAllBinaryEventObject (p_this: jl, p_p_eventObject: jl): jl = let
   val l_l_eventObject = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -320,7 +320,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement BasicHud__m_onDisplayChangeEvent_1__pO (p_this: jl, p_p_displayChangeEvent: jl): jl = let
+implement BasicHud__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent (p_this: jl, p_p_displayChangeEvent: jl): jl = let
   val l_l_displayChangeEvent = ref<jl>(0LL)
 in
   (
@@ -427,7 +427,7 @@ in
     0LL
   )
 end
-implement BasicHud__m_setBasicColorP_1__pO (p_this: jl, p_p_basicColor: jl): jl = let
+implement BasicHud__m_setBasicColorP_1__pO__xBasicColor (p_this: jl, p_p_basicColor: jl): jl = let
   val l_l_basicColor = ref<jl>(0LL)
 in
   (
@@ -465,7 +465,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement BasicHud__m_paintSSO_4__pOSSI (p_this: jl, p_p_graphics: jl, p_p_string: jl, p_p_string2: jl, p_p_offset: jl): jl = let
+implement BasicHud__m_paintSSO_4__pOSSI__xGraphics_String_String_int (p_this: jl, p_p_graphics: jl, p_p_string: jl, p_p_string2: jl, p_p_offset: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
   val l_l_string = ref<jl>(0LL)
   val l_l_string2 = ref<jl>(0LL)
@@ -478,7 +478,7 @@ in
     !l_l_string := p_p_string;
     !l_l_string2 := p_p_string2;
     !l_l_offset := p_p_offset;
-    jr_discard(jm_process_1__hO(BasicHud__uget_myFontProcessor(p_this), !l_l_graphics));
+    jr_discard(jm_process_1__hO__xGraphics(BasicHud__uget_myFontProcessor(p_this), !l_l_graphics));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -502,7 +502,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement BasicHud__m_paintSSOO_5__pOSSII (p_this: jl, p_p_graphics: jl, p_p_string: jl, p_p_string2: jl, p_p_offset: jl, p_p_offset2: jl): jl = let
+implement BasicHud__m_paintSSOO_5__pOSSII__xGraphics_String_String_int_int (p_this: jl, p_p_graphics: jl, p_p_string: jl, p_p_string2: jl, p_p_offset: jl, p_p_offset2: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
   val l_l_string = ref<jl>(0LL)
   val l_l_string2 = ref<jl>(0LL)
@@ -517,7 +517,7 @@ in
     !l_l_string2 := p_p_string2;
     !l_l_offset := p_p_offset;
     !l_l_offset2 := p_p_offset2;
-    jr_discard(jm_process_1__hO(BasicHud__uget_myFontProcessor(p_this), !l_l_graphics));
+    jr_discard(jm_process_1__hO__xGraphics(BasicHud__uget_myFontProcessor(p_this), !l_l_graphics));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -541,7 +541,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement BasicHud__m_paintDXY_9__pOAIIAIIII (p_this: jl, p_p_graphics: jl, p_p_charArray: jl, p_p_offset: jl, p_p_len: jl, p_p_charArray2: jl, p_p_offset2: jl, p_p_len2: jl, p_p_xOffset: jl, p_p_xOffset2: jl): jl = let
+implement BasicHud__m_paintDXY_9__pOAIIAIIII__xGraphics_charA_int_int_charA_int_int_int_int (p_this: jl, p_p_graphics: jl, p_p_charArray: jl, p_p_offset: jl, p_p_len: jl, p_p_charArray2: jl, p_p_offset2: jl, p_p_len2: jl, p_p_xOffset: jl, p_p_xOffset2: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
   val l_l_charArray = ref<jl>(0LL)
   val l_l_offset = ref<jl>(0LL)
@@ -565,7 +565,7 @@ in
     !l_l_len2 := p_p_len2;
     !l_l_xOffset := p_p_xOffset;
     !l_l_xOffset2 := p_p_xOffset2;
-    jr_discard(jm_process_1__hO(BasicHud__uget_myFontProcessor(p_this), !l_l_graphics));
+    jr_discard(jm_process_1__hO__xGraphics(BasicHud__uget_myFontProcessor(p_this), !l_l_graphics));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -594,7 +594,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement BasicHud__m_paintDX_8__pOAIIAIII (p_this: jl, p_p_graphics: jl, p_p_charArray: jl, p_p_offset: jl, p_p_len: jl, p_p_charArray2: jl, p_p_offset2: jl, p_p_len2: jl, p_p_xOffset: jl): jl = let
+implement BasicHud__m_paintDX_8__pOAIIAIII__xGraphics_charA_int_int_charA_int_int_int (p_this: jl, p_p_graphics: jl, p_p_charArray: jl, p_p_offset: jl, p_p_len: jl, p_p_charArray2: jl, p_p_offset2: jl, p_p_len2: jl, p_p_xOffset: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
   val l_l_charArray = ref<jl>(0LL)
   val l_l_offset = ref<jl>(0LL)
@@ -616,7 +616,7 @@ in
     !l_l_offset2 := p_p_offset2;
     !l_l_len2 := p_p_len2;
     !l_l_xOffset := p_p_xOffset;
-    jr_discard(jm_process_1__hO(BasicHud__uget_myFontProcessor(p_this), !l_l_graphics));
+    jr_discard(jm_process_1__hO__xGraphics(BasicHud__uget_myFontProcessor(p_this), !l_l_graphics));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -645,7 +645,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement BasicHud__m_paintOffsetAndLength_4__pOAII (p_this: jl, p_p_graphics: jl, p_p_charArray: jl, p_p_offset: jl, p_p_len: jl): jl = let
+implement BasicHud__m_paintOffsetAndLength_4__pOAII__xGraphics_charA_int_int (p_this: jl, p_p_graphics: jl, p_p_charArray: jl, p_p_offset: jl, p_p_len: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
   val l_l_charArray = ref<jl>(0LL)
   val l_l_offset = ref<jl>(0LL)
@@ -659,7 +659,7 @@ in
     !l_l_charArray := p_p_charArray;
     !l_l_offset := p_p_offset;
     !l_l_len := p_p_len;
-    jr_discard(jm_process_1__hO(BasicHud__uget_myFontProcessor(p_this), !l_l_graphics));
+    jr_discard(jm_process_1__hO__xGraphics(BasicHud__uget_myFontProcessor(p_this), !l_l_graphics));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -683,7 +683,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement BasicHud__m_paintString_2__pOS (p_this: jl, p_p_graphics: jl, p_p_string: jl): jl = let
+implement BasicHud__m_paintString_2__pOS__xGraphics_String (p_this: jl, p_p_graphics: jl, p_p_string: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
   val l_l_string = ref<jl>(0LL)
   val l_l_y = ref<jl>(0LL)
@@ -693,7 +693,7 @@ in
     (
     !l_l_graphics := p_p_graphics;
     !l_l_string := p_p_string;
-    jr_discard(jm_process_1__hO(BasicHud__uget_myFontProcessor(p_this), !l_l_graphics));
+    jr_discard(jm_process_1__hO__xGraphics(BasicHud__uget_myFontProcessor(p_this), !l_l_graphics));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

@@ -64,7 +64,7 @@ in
         (!jret := 0LL; $raise JRet())
       );
     jr_discard(DestroyedEvent__initFields(p_this));
-    jr_discard(jm_setAllBinaryGameCanvas_1__hO(p_this, !l_l_combatGameCanvas));
+    jr_discard(jm_setAllBinaryGameCanvas_1__hO__xAllBinaryGameCanvas(p_this, !l_l_combatGameCanvas));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -110,7 +110,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement DestroyedEvent__m_setAllBinaryGameCanvas_1__pO (p_this: jl, p_p_allBinaryGameCanvas: jl): jl = let
+implement DestroyedEvent__m_setAllBinaryGameCanvas_1__pO__xAllBinaryGameCanvas (p_this: jl, p_p_allBinaryGameCanvas: jl): jl = let
   val l_l_allBinaryGameCanvas = ref<jl>(0LL)
 in
   (
@@ -119,7 +119,7 @@ in
     0LL
   )
 end
-implement DestroyedEvent__m_setLayerInterfaceForCircularStaticPool_1__pO (p_this: jl, p_p_allBinaryLayerInterface: jl): jl = let
+implement DestroyedEvent__m_setLayerInterfaceForCircularStaticPool_1__pO__xAllBinaryLayer (p_this: jl, p_p_allBinaryLayerInterface: jl): jl = let
   val l_l_allBinaryLayerInterface = ref<jl>(0LL)
 in
   (

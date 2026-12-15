@@ -96,7 +96,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement AboutCommandProcessor__m_process_3__pOOO (p_this: jl, p_p_midletCommandListener: jl, p_p_command: jl, p_p_canvas: jl): jl = let
+implement AboutCommandProcessor__m_process_3__pOOO__xCommandListener_Command_Canvas (p_this: jl, p_p_midletCommandListener: jl, p_p_command: jl, p_p_canvas: jl): jl = let
   val l_l_midletCommandListener = ref<jl>(0LL)
   val l_l_command = ref<jl>(0LL)
   val l_l_canvas = ref<jl>(0LL)
@@ -107,7 +107,7 @@ in
     !l_l_midletCommandListener := p_p_midletCommandListener;
     !l_l_command := p_p_command;
     !l_l_canvas := p_p_canvas;
-    jr_discard(jm_commandAction_2__hOO(!l_l_midletCommandListener, !l_l_command, !l_l_canvas));
+    jr_discard(jm_commandAction_2__hOO__xCommand_Canvas(!l_l_midletCommandListener, !l_l_command, !l_l_canvas));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

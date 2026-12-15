@@ -80,7 +80,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ColorChangeEvent__m_setBasicColorP_1__pO (p_this: jl, p_p_basicColor: jl): jl = let
+implement ColorChangeEvent__m_setBasicColorP_1__pO__xBasicColor (p_this: jl, p_p_basicColor: jl): jl = let
   val l_l_basicColor = ref<jl>(0LL)
 in
   (

@@ -68,7 +68,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ItemPaintable__m_paint_4__pOIII (p_this: jl, p_p_graphics: jl, p_p_currentIndex: jl, p_p_x: jl, p_p_y: jl): jl = let
+implement ItemPaintable__m_paint_4__pOIII__xGraphics_int_int_int (p_this: jl, p_p_graphics: jl, p_p_currentIndex: jl, p_p_x: jl, p_p_y: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
   val l_l_currentIndex = ref<jl>(0LL)
   val l_l_x = ref<jl>(0LL)

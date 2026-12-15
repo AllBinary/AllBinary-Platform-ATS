@@ -94,7 +94,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement OpenGLESGL11ExtImage__m_onDisplayChangeEvent_1__pO (p_this: jl, p_p_displayChangeEvent: jl): jl = let
+implement OpenGLESGL11ExtImage__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent (p_this: jl, p_p_displayChangeEvent: jl): jl = let
   val l_l_displayChangeEvent = ref<jl>(0LL)
   val l_l_e = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -134,7 +134,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement OpenGLESGL11ExtImage__m_set_1__pO (p_this: jl, p_p_gl: jl): jl = let
+implement OpenGLESGL11ExtImage__m_set_1__pO__xGL (p_this: jl, p_p_gl: jl): jl = let
   val l_l_gl = ref<jl>(0LL)
   val l_l_gl11 = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -148,7 +148,7 @@ in
         (!jret := 0LL; $raise JRet())
       );
     !l_l_gl11 := !l_l_gl;
-    if jt(OpenGLESImage__m_initTexture_1__hO(p_this, !l_l_gl11)) then
+    if jt(OpenGLESImage__m_initTexture_1__hO__xGL11(p_this, !l_l_gl11)) then
       (
         jr_discard(jm_load_6__hOIIOIZ(OpenGLESGL11ExtImage__uget_textureFactory(p_this), !l_l_gl11, GL10__sget_GL_TEXTURE_2D(), 0LL, p_this, 0LL, 1LL));
         if (!jexc != 0LL) then
@@ -175,7 +175,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement OpenGLESGL11ExtImage__m_draw_4__pOIII (p_this: jl, p_p_gl: jl, p_p_x: jl, p_p_y: jl, p_p_z: jl): jl = let
+implement OpenGLESGL11ExtImage__m_draw_4__pOIII__xGL10_int_int_int (p_this: jl, p_p_gl: jl, p_p_x: jl, p_p_y: jl, p_p_z: jl): jl = let
   val l_l_gl = ref<jl>(0LL)
   val l_l_x = ref<jl>(0LL)
   val l_l_y = ref<jl>(0LL)

@@ -110,7 +110,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement OpenGLImageSpecificFactory__m_setImageFactory_1__pO (p_this: jl, p_p_imageFactory: jl): jl = let
+implement OpenGLImageSpecificFactory__m_setImageFactory_1__pO__xOpenGLImageFactory (p_this: jl, p_p_imageFactory: jl): jl = let
   val l_l_imageFactory = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in

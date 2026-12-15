@@ -80,7 +80,7 @@ in
       );
     while (true)
       (
-        jr_discard(jm_setMotionGestureInput_1__hO(p_this, !l_l_motionGestureInput));
+        jr_discard(jm_setMotionGestureInput_1__hO__xMotionGestureInput(p_this, !l_l_motionGestureInput));
         if (!jexc != 0LL) then
           (
             $break
@@ -146,7 +146,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement CompleteMotionGestureInputEvent__m_setMotionGestureInput_1__pO (p_this: jl, p_p_motionGestureInput: jl): jl = let
+implement CompleteMotionGestureInputEvent__m_setMotionGestureInput_1__pO__xMotionGestureInput (p_this: jl, p_p_motionGestureInput: jl): jl = let
   val l_l_motionGestureInput = ref<jl>(0LL)
 in
   (

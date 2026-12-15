@@ -56,7 +56,7 @@ in
         (!jret := 0LL; $raise JRet())
       );
     jr_discard(GameScrollMenuPaintable__initFields(p_this));
-    jr_discard(jm_setColor_1__hO(p_this, !l_l_basicColor));
+    jr_discard(jm_setColor_1__hO__xBasicColor(p_this, !l_l_basicColor));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -103,7 +103,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement GameScrollMenuPaintable__m_onEvent_1__pO (p_this: jl, p_p_eventObject: jl): jl = let
+implement GameScrollMenuPaintable__m_onEvent_1__pO__xAllBinaryEventObject (p_this: jl, p_p_eventObject: jl): jl = let
   val l_l_eventObject = ref<jl>(0LL)
 in
   (
@@ -111,7 +111,7 @@ in
     0LL
   )
 end
-implement GameScrollMenuPaintable__m_setColor_1__pO (p_this: jl, p_p_basicColor: jl): jl = let
+implement GameScrollMenuPaintable__m_setColor_1__pO__xBasicColor (p_this: jl, p_p_basicColor: jl): jl = let
   val l_l_basicColor = ref<jl>(0LL)
   val l_l_mainGameDemoStatePaintable = ref<jl>(0LL)
   val l_l_formPaintable = ref<jl>(0LL)
@@ -119,7 +119,7 @@ implement GameScrollMenuPaintable__m_setColor_1__pO (p_this: jl, p_p_basicColor:
   val l_l_item = ref<jl>(0LL)
   val l_l_stringComponent = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N74560 = ref<bool>(false)
+  val l_jfirst_N74595 = ref<bool>(false)
   val jret = ref<jl>(0LL)
 in
   try
@@ -140,12 +140,12 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_setBasicColorP_1__hO(jm_getOwnershipPaintableInterface_0(!l_l_mainGameDemoStatePaintable), !l_l_basicColor));
+    jr_discard(jm_setBasicColorP_1__hO__xBasicColor(jm_getOwnershipPaintableInterface_0(!l_l_mainGameDemoStatePaintable), !l_l_basicColor));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_setButtonBasicColor_1__hO(!l_l_scrollSelectionForm, !l_l_basicColor));
+    jr_discard(jm_setButtonBasicColor_1__hO__xBasicColor(!l_l_scrollSelectionForm, !l_l_basicColor));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -154,14 +154,14 @@ in
     !l_l_stringComponent := 0LL;
     (
       !l_l_index := ji((jm_size_0(!l_l_scrollSelectionForm) - 1LL));
-      !l_jfirst_N74560 := true;
+      !l_jfirst_N74595 := true;
       while (true)
         (
-          if not(!l_jfirst_N74560) then
+          if not(!l_jfirst_N74595) then
             (
               !l_l_index := ji((!l_l_index - 1LL))
             );
-          !l_jfirst_N74560 := false;
+          !l_jfirst_N74595 := false;
           if not(jt(jb((!l_l_index >= 0LL)))) then
             (
               $break
@@ -178,7 +178,7 @@ in
             );
           if jt(jb((!l_l_stringComponent != 0LL))) then
             (
-              jr_discard(jm_setForegroundBasicColor_1__hO(!l_l_stringComponent, !l_l_basicColor));
+              jr_discard(jm_setForegroundBasicColor_1__hO__xBasicColor(!l_l_stringComponent, !l_l_basicColor));
               if (!jexc != 0LL) then
                 (
                   $break

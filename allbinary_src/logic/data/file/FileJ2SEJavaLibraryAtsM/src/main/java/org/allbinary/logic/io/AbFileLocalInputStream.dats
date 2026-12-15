@@ -44,7 +44,7 @@ in
   try
     (
     !l_l_file := p_p_file;
-    jr_discard(AbFileInputStream__init_1(p_this, jm_getPath_0(AbFileNativeUtil__s_get_1__hO(!l_l_file))));
+    jr_discard(AbFileInputStream__init_1(p_this, jm_getPath_0(AbFileNativeUtil__s_get_1__hO__xAbFile(!l_l_file))));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

@@ -112,19 +112,19 @@ in
     )
   with ~JRet() => !jret
 end
-implement AdvancedPlayerOwnedRTSLayers__m_addUnit_1__pO (p_this: jl, p_p_rtsLayer: jl): jl = let
+implement AdvancedPlayerOwnedRTSLayers__m_addUnit_1__pO__xRTSLayer (p_this: jl, p_p_rtsLayer: jl): jl = let
   val l_l_rtsLayer = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_rtsLayer := p_p_rtsLayer;
-    jr_discard(jm_add_1__hO(AdvancedPlayerOwnedRTSLayers__uget_unitsList(p_this), !l_l_rtsLayer));
+    jr_discard(jm_add_1__hO__xRTSLayer(AdvancedPlayerOwnedRTSLayers__uget_unitsList(p_this), !l_l_rtsLayer));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_add_1__hO(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(p_this), !l_l_rtsLayer));
+    jr_discard(jm_add_1__hO__xRTSLayer(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(p_this), !l_l_rtsLayer));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -133,19 +133,19 @@ in
     )
   with ~JRet() => !jret
 end
-implement AdvancedPlayerOwnedRTSLayers__m_addWaypoint_1__pO (p_this: jl, p_p_rtsLayer: jl): jl = let
+implement AdvancedPlayerOwnedRTSLayers__m_addWaypoint_1__pO__xRTSLayer (p_this: jl, p_p_rtsLayer: jl): jl = let
   val l_l_rtsLayer = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_rtsLayer := p_p_rtsLayer;
-    jr_discard(jm_add_1__hO(AdvancedPlayerOwnedRTSLayers__uget_waypointsList(p_this), !l_l_rtsLayer));
+    jr_discard(jm_add_1__hO__xRTSLayer(AdvancedPlayerOwnedRTSLayers__uget_waypointsList(p_this), !l_l_rtsLayer));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_add_1__hO(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(p_this), !l_l_rtsLayer));
+    jr_discard(jm_add_1__hO__xRTSLayer(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(p_this), !l_l_rtsLayer));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -154,24 +154,24 @@ in
     )
   with ~JRet() => !jret
 end
-implement AdvancedPlayerOwnedRTSLayers__m_addBase_1__pO (p_this: jl, p_p_rtsLayer: jl): jl = let
+implement AdvancedPlayerOwnedRTSLayers__m_addBase_1__pO__xRTSLayer (p_this: jl, p_p_rtsLayer: jl): jl = let
   val l_l_rtsLayer = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_rtsLayer := p_p_rtsLayer;
-    jr_discard(jm_add_1__hO(AdvancedPlayerOwnedRTSLayers__uget_baseList(p_this), !l_l_rtsLayer));
+    jr_discard(jm_add_1__hO__xRTSLayer(AdvancedPlayerOwnedRTSLayers__uget_baseList(p_this), !l_l_rtsLayer));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_add_1__hO(AdvancedPlayerOwnedRTSLayers__uget_buildingList(p_this), !l_l_rtsLayer));
+    jr_discard(jm_add_1__hO__xRTSLayer(AdvancedPlayerOwnedRTSLayers__uget_buildingList(p_this), !l_l_rtsLayer));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_add_1__hO(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(p_this), !l_l_rtsLayer));
+    jr_discard(jm_add_1__hO__xRTSLayer(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(p_this), !l_l_rtsLayer));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -180,24 +180,24 @@ in
     )
   with ~JRet() => !jret
 end
-implement AdvancedPlayerOwnedRTSLayers__m_addGarrison_1__pO (p_this: jl, p_p_rtsLayer: jl): jl = let
+implement AdvancedPlayerOwnedRTSLayers__m_addGarrison_1__pO__xRTSLayer (p_this: jl, p_p_rtsLayer: jl): jl = let
   val l_l_rtsLayer = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_rtsLayer := p_p_rtsLayer;
-    jr_discard(jm_add_1__hO(AdvancedPlayerOwnedRTSLayers__uget_garrisonList(p_this), !l_l_rtsLayer));
+    jr_discard(jm_add_1__hO__xRTSLayer(AdvancedPlayerOwnedRTSLayers__uget_garrisonList(p_this), !l_l_rtsLayer));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_add_1__hO(AdvancedPlayerOwnedRTSLayers__uget_buildingList(p_this), !l_l_rtsLayer));
+    jr_discard(jm_add_1__hO__xRTSLayer(AdvancedPlayerOwnedRTSLayers__uget_buildingList(p_this), !l_l_rtsLayer));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_add_1__hO(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(p_this), !l_l_rtsLayer));
+    jr_discard(jm_add_1__hO__xRTSLayer(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(p_this), !l_l_rtsLayer));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -206,24 +206,24 @@ in
     )
   with ~JRet() => !jret
 end
-implement AdvancedPlayerOwnedRTSLayers__m_addHouse_1__pO (p_this: jl, p_p_rtsLayer: jl): jl = let
+implement AdvancedPlayerOwnedRTSLayers__m_addHouse_1__pO__xRTSLayer (p_this: jl, p_p_rtsLayer: jl): jl = let
   val l_l_rtsLayer = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_rtsLayer := p_p_rtsLayer;
-    jr_discard(jm_add_1__hO(AdvancedPlayerOwnedRTSLayers__uget_houseList(p_this), !l_l_rtsLayer));
+    jr_discard(jm_add_1__hO__xRTSLayer(AdvancedPlayerOwnedRTSLayers__uget_houseList(p_this), !l_l_rtsLayer));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_add_1__hO(AdvancedPlayerOwnedRTSLayers__uget_buildingList(p_this), !l_l_rtsLayer));
+    jr_discard(jm_add_1__hO__xRTSLayer(AdvancedPlayerOwnedRTSLayers__uget_buildingList(p_this), !l_l_rtsLayer));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_add_1__hO(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(p_this), !l_l_rtsLayer));
+    jr_discard(jm_add_1__hO__xRTSLayer(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(p_this), !l_l_rtsLayer));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -232,24 +232,24 @@ in
     )
   with ~JRet() => !jret
 end
-implement AdvancedPlayerOwnedRTSLayers__m_addLab_1__pO (p_this: jl, p_p_rtsLayer: jl): jl = let
+implement AdvancedPlayerOwnedRTSLayers__m_addLab_1__pO__xRTSLayer (p_this: jl, p_p_rtsLayer: jl): jl = let
   val l_l_rtsLayer = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_rtsLayer := p_p_rtsLayer;
-    jr_discard(jm_add_1__hO(AdvancedPlayerOwnedRTSLayers__uget_labList(p_this), !l_l_rtsLayer));
+    jr_discard(jm_add_1__hO__xRTSLayer(AdvancedPlayerOwnedRTSLayers__uget_labList(p_this), !l_l_rtsLayer));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_add_1__hO(AdvancedPlayerOwnedRTSLayers__uget_buildingList(p_this), !l_l_rtsLayer));
+    jr_discard(jm_add_1__hO__xRTSLayer(AdvancedPlayerOwnedRTSLayers__uget_buildingList(p_this), !l_l_rtsLayer));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_add_1__hO(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(p_this), !l_l_rtsLayer));
+    jr_discard(jm_add_1__hO__xRTSLayer(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(p_this), !l_l_rtsLayer));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -258,24 +258,24 @@ in
     )
   with ~JRet() => !jret
 end
-implement AdvancedPlayerOwnedRTSLayers__m_addFactory_1__pO (p_this: jl, p_p_rtsLayer: jl): jl = let
+implement AdvancedPlayerOwnedRTSLayers__m_addFactory_1__pO__xRTSLayer (p_this: jl, p_p_rtsLayer: jl): jl = let
   val l_l_rtsLayer = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_rtsLayer := p_p_rtsLayer;
-    jr_discard(jm_add_1__hO(AdvancedPlayerOwnedRTSLayers__uget_factoryList(p_this), !l_l_rtsLayer));
+    jr_discard(jm_add_1__hO__xRTSLayer(AdvancedPlayerOwnedRTSLayers__uget_factoryList(p_this), !l_l_rtsLayer));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_add_1__hO(AdvancedPlayerOwnedRTSLayers__uget_buildingList(p_this), !l_l_rtsLayer));
+    jr_discard(jm_add_1__hO__xRTSLayer(AdvancedPlayerOwnedRTSLayers__uget_buildingList(p_this), !l_l_rtsLayer));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_add_1__hO(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(p_this), !l_l_rtsLayer));
+    jr_discard(jm_add_1__hO__xRTSLayer(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(p_this), !l_l_rtsLayer));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -284,19 +284,19 @@ in
     )
   with ~JRet() => !jret
 end
-implement AdvancedPlayerOwnedRTSLayers__m_removeUnit_1__pO (p_this: jl, p_p_gameLayer: jl): jl = let
+implement AdvancedPlayerOwnedRTSLayers__m_removeUnit_1__pO__xAllBinaryGameLayer (p_this: jl, p_p_gameLayer: jl): jl = let
   val l_l_gameLayer = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_gameLayer := p_p_gameLayer;
-    jr_discard(jm_remove_1__hO(AdvancedPlayerOwnedRTSLayers__uget_unitsList(p_this), !l_l_gameLayer));
+    jr_discard(jm_remove_1__hO__xAllBinaryGameLayer(AdvancedPlayerOwnedRTSLayers__uget_unitsList(p_this), !l_l_gameLayer));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_remove_1__hO(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(p_this), !l_l_gameLayer));
+    jr_discard(jm_remove_1__hO__xAllBinaryGameLayer(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(p_this), !l_l_gameLayer));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -305,19 +305,19 @@ in
     )
   with ~JRet() => !jret
 end
-implement AdvancedPlayerOwnedRTSLayers__m_removeWaypoint_1__pO (p_this: jl, p_p_gameLayer: jl): jl = let
+implement AdvancedPlayerOwnedRTSLayers__m_removeWaypoint_1__pO__xAllBinaryGameLayer (p_this: jl, p_p_gameLayer: jl): jl = let
   val l_l_gameLayer = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_gameLayer := p_p_gameLayer;
-    jr_discard(jm_remove_1__hO(AdvancedPlayerOwnedRTSLayers__uget_waypointsList(p_this), !l_l_gameLayer));
+    jr_discard(jm_remove_1__hO__xAllBinaryGameLayer(AdvancedPlayerOwnedRTSLayers__uget_waypointsList(p_this), !l_l_gameLayer));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_remove_1__hO(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(p_this), !l_l_gameLayer));
+    jr_discard(jm_remove_1__hO__xAllBinaryGameLayer(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(p_this), !l_l_gameLayer));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -406,53 +406,53 @@ in
     )
   with ~JRet() => !jret
 end
-implement AdvancedPlayerOwnedRTSLayers__m_removeBuilding_1__pO (p_this: jl, p_p_layerInterface: jl): jl = let
+implement AdvancedPlayerOwnedRTSLayers__m_removeBuilding_1__pO__xAllBinaryGameLayer (p_this: jl, p_p_layerInterface: jl): jl = let
   val l_l_layerInterface = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_layerInterface := p_p_layerInterface;
-    jr_discard(jm_add_1__hO(AdvancedPlayerOwnedRTSLayers__uget_buildingList(p_this), !l_l_layerInterface));
+    jr_discard(jm_add_1__hO__xAllBinaryGameLayer(AdvancedPlayerOwnedRTSLayers__uget_buildingList(p_this), !l_l_layerInterface));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    if jt(jm_remove_1__hO(jm_getBaseList_0(p_this), !l_l_layerInterface)) then
+    if jt(jm_remove_1__hO__xAllBinaryGameLayer(jm_getBaseList_0(p_this), !l_l_layerInterface)) then
       (
-        jr_discard(jm_remove_1__hO(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(p_this), !l_l_layerInterface));
+        jr_discard(jm_remove_1__hO__xAllBinaryGameLayer(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(p_this), !l_l_layerInterface));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
           )
       )
-    else (if jt(jm_remove_1__hO(jm_getFactoryList_0(p_this), !l_l_layerInterface)) then
+    else (if jt(jm_remove_1__hO__xAllBinaryGameLayer(jm_getFactoryList_0(p_this), !l_l_layerInterface)) then
       (
-        jr_discard(jm_remove_1__hO(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(p_this), !l_l_layerInterface));
+        jr_discard(jm_remove_1__hO__xAllBinaryGameLayer(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(p_this), !l_l_layerInterface));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
           )
       )
-    else (if jt(jm_remove_1__hO(jm_getGarrisonList_0(p_this), !l_l_layerInterface)) then
+    else (if jt(jm_remove_1__hO__xAllBinaryGameLayer(jm_getGarrisonList_0(p_this), !l_l_layerInterface)) then
       (
-        jr_discard(jm_remove_1__hO(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(p_this), !l_l_layerInterface));
+        jr_discard(jm_remove_1__hO__xAllBinaryGameLayer(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(p_this), !l_l_layerInterface));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
           )
       )
-    else (if jt(jm_remove_1__hO(jm_getLabList_0(p_this), !l_l_layerInterface)) then
+    else (if jt(jm_remove_1__hO__xAllBinaryGameLayer(jm_getLabList_0(p_this), !l_l_layerInterface)) then
       (
-        jr_discard(jm_remove_1__hO(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(p_this), !l_l_layerInterface));
+        jr_discard(jm_remove_1__hO__xAllBinaryGameLayer(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(p_this), !l_l_layerInterface));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
           )
       )
-    else (if jt(jm_remove_1__hO(jm_getHouseList_0(p_this), !l_l_layerInterface)) then
+    else (if jt(jm_remove_1__hO__xAllBinaryGameLayer(jm_getHouseList_0(p_this), !l_l_layerInterface)) then
       (
-        jr_discard(jm_remove_1__hO(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(p_this), !l_l_layerInterface));
+        jr_discard(jm_remove_1__hO__xAllBinaryGameLayer(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(p_this), !l_l_layerInterface));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())

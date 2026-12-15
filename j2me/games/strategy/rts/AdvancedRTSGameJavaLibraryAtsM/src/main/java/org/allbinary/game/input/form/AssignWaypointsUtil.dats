@@ -110,13 +110,13 @@ in
     )
   with ~JRet() => !jret
 end
-implement AssignWaypointsUtil__m_set_2__pOO (p_this: jl, p_p_unitLayer: jl, p_p_ownerAdvancedRTSGameLayer: jl): jl = let
+implement AssignWaypointsUtil__m_set_2__pOO__xUnitLayer_AdvancedRTSGameLayer (p_this: jl, p_p_unitLayer: jl, p_p_ownerAdvancedRTSGameLayer: jl): jl = let
   val l_l_unitLayer = ref<jl>(0LL)
   val l_l_ownerAdvancedRTSGameLayer = ref<jl>(0LL)
   val l_l_list = ref<jl>(0LL)
   val l_l_unitWaypointBehavior = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N79143 = ref<bool>(false)
+  val l_jfirst_N79158 = ref<bool>(false)
   val l_l_ownedWaypointLayer = ref<jl>(0LL)
   val l_l_waypointLayer = ref<jl>(0LL)
   val l_l_e = ref<jl>(0LL)
@@ -141,14 +141,14 @@ in
           );
         (
           !l_l_index := ji((jm_size_0(!l_l_list) - 1LL));
-          !l_jfirst_N79143 := true;
+          !l_jfirst_N79158 := true;
           while (true)
             (
-              if not(!l_jfirst_N79143) then
+              if not(!l_jfirst_N79158) then
                 (
                   !l_l_index := ji((!l_l_index - 1LL))
                 );
-              !l_jfirst_N79143 := false;
+              !l_jfirst_N79158 := false;
               if not(jt(jb((!l_l_index >= 0LL)))) then
                 (
                   $break
@@ -158,7 +158,7 @@ in
                 (
                   $break
                 );
-              jr_discard(jm_setRtsLayer_1__hO(AssignWaypointsUtil__uget_WAYPOINT_EVENT(p_this), !l_l_ownedWaypointLayer));
+              jr_discard(jm_setRtsLayer_1__hO__xRTSLayer(AssignWaypointsUtil__uget_WAYPOINT_EVENT(p_this), !l_l_ownedWaypointLayer));
               if (!jexc != 0LL) then
                 (
                   $break
@@ -181,7 +181,7 @@ in
           );
         if jt(jb((!l_l_waypointLayer != NullPathFindingLayer__sget_NULL_PATH_FINDING_LAYER()))) then
           (
-            jr_discard(jm_setRtsLayer_1__hO(AssignWaypointsUtil__uget_WAYPOINT_EVENT(p_this), !l_l_waypointLayer));
+            jr_discard(jm_setRtsLayer_1__hO__xPathFindingLayerInterface(AssignWaypointsUtil__uget_WAYPOINT_EVENT(p_this), !l_l_waypointLayer));
             if (!jexc != 0LL) then
               (
                 $break

@@ -106,14 +106,14 @@ in
     )
   with ~JRet() => !jret
 end
-implement DestroyEventCircularStaticPool__m_init_1__pO (p_this: jl, p_p_combatGameCanvas: jl): jl = let
+implement DestroyEventCircularStaticPool__m_init_1__pO__xAllBinaryGameCanvas (p_this: jl, p_p_combatGameCanvas: jl): jl = let
   val l_l_combatGameCanvas = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_combatGameCanvas := p_p_combatGameCanvas;
-    jr_discard(jm_initAllBinaryEventCircularPool_1__hO(DestroyEventCircularStaticPool__uget_EVENT_POOL(p_this), DestroyEventFactory__new_1(!l_l_combatGameCanvas)));
+    jr_discard(jm_initAllBinaryEventCircularPool_1__hO__xDestroyEventFactory(DestroyEventCircularStaticPool__uget_EVENT_POOL(p_this), DestroyEventFactory__new_1(!l_l_combatGameCanvas)));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -122,7 +122,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement DestroyEventCircularStaticPool__m_getInstanceForLayer_1__pO (p_this: jl, p_p_layerInterface: jl): jl = let
+implement DestroyEventCircularStaticPool__m_getInstanceForLayer_1__pO__xAllBinaryLayer (p_this: jl, p_p_layerInterface: jl): jl = let
   val l_l_layerInterface = ref<jl>(0LL)
   val l_l_destroyedEvent = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -135,7 +135,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_setLayerInterfaceForCircularStaticPool_1__hO(!l_l_destroyedEvent, !l_l_layerInterface));
+    jr_discard(jm_setLayerInterfaceForCircularStaticPool_1__hO__xAllBinaryLayer(!l_l_destroyedEvent, !l_l_layerInterface));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

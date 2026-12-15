@@ -68,7 +68,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement DiveAndDirectionalTrackingAICompositeVisitorFactory__m_getInstance_1__pO (p_this: jl, p_p_diveBombAI: jl): jl = let
+implement DiveAndDirectionalTrackingAICompositeVisitorFactory__m_getInstance_1__pO__xDiveAndDirectionalTrackingAI (p_this: jl, p_p_diveBombAI: jl): jl = let
   val l_l_diveBombAI = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in

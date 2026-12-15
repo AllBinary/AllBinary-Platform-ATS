@@ -133,7 +133,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement CompositeShaderUpdater__m_onSurfaceCreated_3__pOOI (p_this: jl, p_p_gl: jl, p_p_eglConfig: jl, p_p_programHandle: jl): jl = let
+implement CompositeShaderUpdater__m_onSurfaceCreated_3__pOOI__xGL10_EGLConfig_int (p_this: jl, p_p_gl: jl, p_p_eglConfig: jl, p_p_programHandle: jl): jl = let
   val l_l_gl = ref<jl>(0LL)
   val l_l_eglConfig = ref<jl>(0LL)
   val l_l_programHandle = ref<jl>(0LL)
@@ -145,7 +145,7 @@ in
     0LL
   )
 end
-implement CompositeShaderUpdater__m_onSurfaceDestroyed_1__pO (p_this: jl, p_p_gl: jl): jl = let
+implement CompositeShaderUpdater__m_onSurfaceDestroyed_1__pO__xGL10 (p_this: jl, p_p_gl: jl): jl = let
   val l_l_gl = ref<jl>(0LL)
 in
   (

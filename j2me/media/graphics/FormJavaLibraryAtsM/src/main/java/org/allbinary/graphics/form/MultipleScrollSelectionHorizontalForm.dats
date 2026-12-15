@@ -83,7 +83,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_init_2__hOO(!l_l_scrollSelectionForm, !l_l_rectangle, !l_l_formType));
+    jr_discard(jm_init_2__hOO__xRectangle_FormType(!l_l_scrollSelectionForm, !l_l_rectangle, !l_l_formType));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -147,7 +147,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement MultipleScrollSelectionHorizontalForm__m_fillRect_1__pO (p_this: jl, p_p_graphics: jl): jl = let
+implement MultipleScrollSelectionHorizontalForm__m_fillRect_1__pO__xGraphics (p_this: jl, p_p_graphics: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -168,7 +168,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement MultipleScrollSelectionHorizontalForm__m_init_2__pOO (p_this: jl, p_p_rectangle: jl, p_p_formType: jl): jl = let
+implement MultipleScrollSelectionHorizontalForm__m_init_2__pOO__xRectangle_FormType (p_this: jl, p_p_rectangle: jl, p_p_formType: jl): jl = let
   val l_l_rectangle = ref<jl>(0LL)
   val l_l_formType = ref<jl>(0LL)
   val l_l_formTypeFactory = ref<jl>(0LL)
@@ -178,7 +178,7 @@ in
     (
     !l_l_rectangle := p_p_rectangle;
     !l_l_formType := p_p_formType;
-    jr_discard(ScrollSelectionForm__m_init_2__hOO(p_this, !l_l_rectangle, !l_l_formType));
+    jr_discard(ScrollSelectionForm__m_init_2__hOO__xRectangle_FormType(p_this, !l_l_rectangle, !l_l_formType));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -218,7 +218,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement MultipleScrollSelectionHorizontalForm__m_updateMeasurement_1__pO (p_this: jl, p_p_graphics: jl): jl = let
+implement MultipleScrollSelectionHorizontalForm__m_updateMeasurement_1__pO__xGraphics (p_this: jl, p_p_graphics: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
   val l_l_font = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -245,7 +245,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement MultipleScrollSelectionHorizontalForm__m_paintHorizontal_5__pOIOII (p_this: jl, p_p_graphics: jl, p_p_index: jl, p_p_item: jl, p_p_dx: jl, p_p_dy: jl): jl = let
+implement MultipleScrollSelectionHorizontalForm__m_paintHorizontal_5__pOIOII__xGraphics_int_ABCustomItem_int_int (p_this: jl, p_p_graphics: jl, p_p_index: jl, p_p_item: jl, p_p_dx: jl, p_p_dy: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
   val l_l_item = ref<jl>(0LL)
@@ -261,12 +261,12 @@ in
     !l_l_item := p_p_item;
     !l_l_dx := p_p_dx;
     !l_l_dy := p_p_dy;
-    !l_l_dx2 := ji((jm_paintItem_5__hOIOII(p_this, !l_l_graphics, !l_l_index, !l_l_item, !l_l_dx, !l_l_dy) + MultipleScrollSelectionHorizontalForm__uget_border(p_this)));
+    !l_l_dx2 := ji((jm_paintItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int(p_this, !l_l_graphics, !l_l_index, !l_l_item, !l_l_dx, !l_l_dy) + MultipleScrollSelectionHorizontalForm__uget_border(p_this)));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_paint_4__hOIII(MultipleScrollSelectionHorizontalForm__uget_paintable(p_this), !l_l_graphics, !l_l_index, !l_l_dx, !l_l_dy));
+    jr_discard(jm_paint_4__hOIII__xGraphics_int_int_int(MultipleScrollSelectionHorizontalForm__uget_paintable(p_this), !l_l_graphics, !l_l_index, !l_l_dx, !l_l_dy));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -277,7 +277,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement MultipleScrollSelectionHorizontalForm__m_paintVertical_5__pOIOII (p_this: jl, p_p_graphics: jl, p_p_index: jl, p_p_item: jl, p_p_dx: jl, p_p_dy: jl): jl = let
+implement MultipleScrollSelectionHorizontalForm__m_paintVertical_5__pOIOII__xGraphics_int_ABCustomItem_int_int (p_this: jl, p_p_graphics: jl, p_p_index: jl, p_p_item: jl, p_p_dx: jl, p_p_dy: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
   val l_l_item = ref<jl>(0LL)
@@ -292,12 +292,12 @@ in
     !l_l_item := p_p_item;
     !l_l_dx := p_p_dx;
     !l_l_dy := p_p_dy;
-    jr_discard(jm_paintItem_5__hOIOII(p_this, !l_l_graphics, !l_l_index, !l_l_item, !l_l_dx, !l_l_dy));
+    jr_discard(jm_paintItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int(p_this, !l_l_graphics, !l_l_index, !l_l_item, !l_l_dx, !l_l_dy));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_paint_4__hOIII(MultipleScrollSelectionHorizontalForm__uget_paintable(p_this), !l_l_graphics, !l_l_index, !l_l_dx, !l_l_dy));
+    jr_discard(jm_paint_4__hOIII__xGraphics_int_int_int(MultipleScrollSelectionHorizontalForm__uget_paintable(p_this), !l_l_graphics, !l_l_index, !l_l_dx, !l_l_dy));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -317,7 +317,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement MultipleScrollSelectionHorizontalForm__m_paint_1__pO (p_this: jl, p_p_graphics: jl): jl = let
+implement MultipleScrollSelectionHorizontalForm__m_paint_1__pO__xGraphics (p_this: jl, p_p_graphics: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
   val l_l_start = ref<jl>(0LL)
   val l_l_size = ref<jl>(0LL)
@@ -325,7 +325,7 @@ implement MultipleScrollSelectionHorizontalForm__m_paint_1__pO (p_this: jl, p_p_
   val l_l_dy = ref<jl>(0LL)
   val l_l_item = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N77537 = ref<bool>(false)
+  val l_jfirst_N77557 = ref<bool>(false)
   val l_l_e = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -334,7 +334,7 @@ in
     !l_l_graphics := p_p_graphics;
     while (true)
       (
-        jr_discard(jm_process_1__hO(MultipleScrollSelectionHorizontalForm__uget_myFontProcessor(p_this), !l_l_graphics));
+        jr_discard(jm_process_1__hO__xGraphics(MultipleScrollSelectionHorizontalForm__uget_myFontProcessor(p_this), !l_l_graphics));
         if (!jexc != 0LL) then
           (
             $break
@@ -351,7 +351,7 @@ in
           );
         !l_l_dx := MultipleScrollSelectionHorizontalForm__uget_x(p_this);
         !l_l_dy := MultipleScrollSelectionHorizontalForm__uget_y(p_this);
-        jr_discard(jm_paint_1__hO(MultipleScrollSelectionHorizontalForm__uget_rectPaintable(p_this), !l_l_graphics));
+        jr_discard(jm_paint_1__hO__xGraphics(MultipleScrollSelectionHorizontalForm__uget_rectPaintable(p_this), !l_l_graphics));
         if (!jexc != 0LL) then
           (
             $break
@@ -364,14 +364,14 @@ in
         !l_l_item := 0LL;
         (
           !l_l_index := !l_l_start;
-          !l_jfirst_N77537 := true;
+          !l_jfirst_N77557 := true;
           while (true)
             (
-              if not(!l_jfirst_N77537) then
+              if not(!l_jfirst_N77557) then
                 (
                   !l_l_index := ji((!l_l_index + 1LL))
                 );
-              !l_jfirst_N77537 := false;
+              !l_jfirst_N77557 := false;
               if not(jt(jb((!l_l_index < !l_l_size)))) then
                 (
                   $break
@@ -395,7 +395,7 @@ in
                         )
                     )
                 );
-              !l_l_dx := jm_paint_5__hOIOII(MultipleScrollSelectionHorizontalForm__uget_multipleScrollSelectionHorizontalFormTypeItemIndexPaintable(p_this), !l_l_graphics, !l_l_index, !l_l_item, !l_l_dx, !l_l_dy);
+              !l_l_dx := jm_paint_5__hOIOII__xGraphics_int_ABCustomItem_int_int(MultipleScrollSelectionHorizontalForm__uget_multipleScrollSelectionHorizontalFormTypeItemIndexPaintable(p_this), !l_l_graphics, !l_l_index, !l_l_item, !l_l_dx, !l_l_dy);
               if (!jexc != 0LL) then
                 (
                   $break

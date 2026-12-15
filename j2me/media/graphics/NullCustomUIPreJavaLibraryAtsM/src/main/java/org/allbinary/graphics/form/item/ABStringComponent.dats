@@ -96,7 +96,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ABStringComponent__m_setForegroundBasicColor_1__pO (p_this: jl, p_p_foregroundBasicColor: jl): jl = let
+implement ABStringComponent__m_setForegroundBasicColor_1__pO__xBasicColor (p_this: jl, p_p_foregroundBasicColor: jl): jl = let
   val l_l_foregroundBasicColor = ref<jl>(0LL)
 in
   (

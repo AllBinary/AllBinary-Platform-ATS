@@ -165,7 +165,7 @@ in
             (!jret := 0LL; $raise JRet())
           )
       );
-    jr_discard(jm_runTask_1__hO(SecondaryThreadPool__s_getInstance_0(), HighScoreRunnable__new_1(p_this)));
+    jr_discard(jm_runTask_1__hO__xHighScoreRunnable(SecondaryThreadPool__s_getInstance_0(), HighScoreRunnable__new_1(p_this)));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -191,7 +191,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement HighScoresCanvas__m_initCommands_1__pO (p_this: jl, p_p_cmdListener: jl): jl = let
+implement HighScoresCanvas__m_initCommands_1__pO__xCommandListener (p_this: jl, p_p_cmdListener: jl): jl = let
   val l_l_cmdListener = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -208,7 +208,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_setCommandListener_1__hO(p_this, !l_l_cmdListener));
+    jr_discard(jm_setCommandListener_1__hO__xCommandListener(p_this, !l_l_cmdListener));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -255,32 +255,32 @@ in
     )
   with ~JRet() => !jret
 end
-implement HighScoresCanvas__m_paint_1__pO (p_this: jl, p_p_graphics: jl): jl = let
+implement HighScoresCanvas__m_paint_1__pO__xGraphics (p_this: jl, p_p_graphics: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_graphics := p_p_graphics;
-    jr_discard(jm_paint_1__hO(HighScoresCanvas__uget_colorFillPaintable(p_this), !l_l_graphics));
+    jr_discard(jm_paint_1__hO__xGraphics(HighScoresCanvas__uget_colorFillPaintable(p_this), !l_l_graphics));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_paint_1__hO(HighScoresCanvas__uget_paintable(p_this), !l_l_graphics));
+    jr_discard(jm_paint_1__hO__xGraphics(HighScoresCanvas__uget_paintable(p_this), !l_l_graphics));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
     if jt(jb((HighScoresCanvas__uget_waitPaintable(p_this) != HighScoresCanvas__uget_paintable(p_this)))) then
       (
-        jr_discard(jm_paint_1__hO(HighScoresCanvas__uget_highScoresCanvasInputProcessor(p_this), !l_l_graphics));
+        jr_discard(jm_paint_1__hO__xGraphics(HighScoresCanvas__uget_highScoresCanvasInputProcessor(p_this), !l_l_graphics));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
           )
       );
-    jr_discard(GameCommandCanvas__m_paint_1__hO(p_this, !l_l_graphics));
+    jr_discard(GameCommandCanvas__m_paint_1__hO__xGraphics(p_this, !l_l_graphics));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -333,7 +333,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement HighScoresCanvas__m_setHighScoresArray_1__pA (p_this: jl, p_p_highScoresArray: jl): jl = let
+implement HighScoresCanvas__m_setHighScoresArray_1__pA__xHighScoresA (p_this: jl, p_p_highScoresArray: jl): jl = let
   val l_l_highScoresArray = ref<jl>(0LL)
   val l_l_e = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -394,7 +394,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement HighScoresCanvas__m_updateCommand_1__pO (p_this: jl, p_p_command: jl): jl = let
+implement HighScoresCanvas__m_updateCommand_1__pO__xCommand (p_this: jl, p_p_command: jl): jl = let
   val l_l_command = ref<jl>(0LL)
   val l_l_gameCommandsFactory = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
@@ -405,7 +405,7 @@ in
   try
     (
     !l_l_command := p_p_command;
-    jr_discard(jm_putF_3__hSOS(HighScoresCanvas__uget_logUtil(p_this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START(HighScoresCanvas__uget_commonStrings(p_this))), jm_toString_1__hO(HighScoresCanvas__uget_stringUtil(p_this), !l_l_command))), p_this, jgetf_UPDATE(HighScoresCanvas__uget_commonStrings(p_this))));
+    jr_discard(jm_putF_3__hSOS(HighScoresCanvas__uget_logUtil(p_this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START(HighScoresCanvas__uget_commonStrings(p_this))), jm_toString_1__hO__xCommand(HighScoresCanvas__uget_stringUtil(p_this), !l_l_command))), p_this, jgetf_UPDATE(HighScoresCanvas__uget_commonStrings(p_this))));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -415,9 +415,9 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    if jt(jm_isHighScoreCommand_1__hO(HighScoresCanvas__uget_highScoreCommandsFactory(p_this), !l_l_command)) then
+    if jt(jm_isHighScoreCommand_1__hO__xCommand(HighScoresCanvas__uget_highScoreCommandsFactory(p_this), !l_l_command)) then
       (
-        !l_l_index := jm_getIndex_1__hO(HighScoresCanvas__uget_highScoreCommandsFactory(p_this), !l_l_command);
+        !l_l_index := jm_getIndex_1__hO__xCommand(HighScoresCanvas__uget_highScoreCommandsFactory(p_this), !l_l_command);
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
@@ -502,7 +502,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement HighScoresCanvas__m_setPaintable_1__pO (p_this: jl, p_p_paintable: jl): jl = let
+implement HighScoresCanvas__m_setPaintable_1__pO__xPaintable (p_this: jl, p_p_paintable: jl): jl = let
   val l_l_paintable = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in

@@ -160,7 +160,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement Waypoint2SelectedLogHelper__m_initRange_3__pOII (p_this: jl, p_p_associatedAdvancedRTSGameLayer: jl, p_p_closeRange: jl, p_p_sensorRange: jl): jl = let
+implement Waypoint2SelectedLogHelper__m_initRange_3__pOII__xPathFindingLayerInterface_int_int (p_this: jl, p_p_associatedAdvancedRTSGameLayer: jl, p_p_closeRange: jl, p_p_sensorRange: jl): jl = let
   val l_l_associatedAdvancedRTSGameLayer = ref<jl>(0LL)
   val l_l_closeRange = ref<jl>(0LL)
   val l_l_sensorRange = ref<jl>(0LL)
@@ -211,7 +211,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement Waypoint2SelectedLogHelper__m_processPossibleTarget_6__pOOOIZZ (p_this: jl, p_p_associatedAdvancedRTSGameLayer: jl, p_p_waypointBehaviorBase: jl, p_p_layerInterface: jl, p_p_anotherTargetDistance: jl, p_p_isShorterThanCurrentTargetDistance: jl, p_p_isCurrentTargetDestroyed: jl): jl = let
+implement Waypoint2SelectedLogHelper__m_processPossibleTarget_6__pOOOIZZ__xPathFindingLayerInterface_WaypointBehaviorBase_PathFindingLayerInterface_int_boolean_boolean (p_this: jl, p_p_associatedAdvancedRTSGameLayer: jl, p_p_waypointBehaviorBase: jl, p_p_layerInterface: jl, p_p_anotherTargetDistance: jl, p_p_isShorterThanCurrentTargetDistance: jl, p_p_isCurrentTargetDestroyed: jl): jl = let
   val l_l_associatedAdvancedRTSGameLayer = ref<jl>(0LL)
   val l_l_waypointBehaviorBase = ref<jl>(0LL)
   val l_l_layerInterface = ref<jl>(0LL)
@@ -229,7 +229,7 @@ in
     !l_l_anotherTargetDistance := p_p_anotherTargetDistance;
     !l_l_isShorterThanCurrentTargetDistance := p_p_isShorterThanCurrentTargetDistance;
     !l_l_isCurrentTargetDestroyed := p_p_isCurrentTargetDestroyed;
-    if jt(jb((jt(jm_isWaypointListEmptyOrOnlyTargets_0(!l_l_waypointBehaviorBase)) && jt(jm_isInSensorRange_2__hOI(!l_l_waypointBehaviorBase, !l_l_layerInterface, !l_l_anotherTargetDistance))))) then
+    if jt(jb((jt(jm_isWaypointListEmptyOrOnlyTargets_0(!l_l_waypointBehaviorBase)) && jt(jm_isInSensorRange_2__hOI__xCollidableDestroyableDamageableLayer_int(!l_l_waypointBehaviorBase, !l_l_layerInterface, !l_l_anotherTargetDistance))))) then
       (
         !l_l_stringBuffer := StringMaker__new_0();
         if (!jexc != 0LL) then
@@ -291,7 +291,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement Waypoint2SelectedLogHelper__m_processSetTarget_4__pOOOI (p_this: jl, p_p_associatedAdvancedRTSGameLayer: jl, p_p_waypointBehaviorBase: jl, p_p_layerInterface: jl, p_p_anotherTargetDistance: jl): jl = let
+implement Waypoint2SelectedLogHelper__m_processSetTarget_4__pOOOI__xPathFindingLayerInterface_WaypointBehaviorBase_PathFindingLayerInterface_int (p_this: jl, p_p_associatedAdvancedRTSGameLayer: jl, p_p_waypointBehaviorBase: jl, p_p_layerInterface: jl, p_p_anotherTargetDistance: jl): jl = let
   val l_l_associatedAdvancedRTSGameLayer = ref<jl>(0LL)
   val l_l_waypointBehaviorBase = ref<jl>(0LL)
   val l_l_layerInterface = ref<jl>(0LL)
@@ -354,7 +354,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement Waypoint2SelectedLogHelper__m_processPossibleTargetCloser_4__pOOOI (p_this: jl, p_p_associatedAdvancedRTSGameLayer: jl, p_p_waypointBehaviorBase: jl, p_p_layerInterface: jl, p_p_anotherTargetDistance: jl): jl = let
+implement Waypoint2SelectedLogHelper__m_processPossibleTargetCloser_4__pOOOI__xPathFindingLayerInterface_WaypointBehaviorBase_PathFindingLayerInterface_int (p_this: jl, p_p_associatedAdvancedRTSGameLayer: jl, p_p_waypointBehaviorBase: jl, p_p_layerInterface: jl, p_p_anotherTargetDistance: jl): jl = let
   val l_l_associatedAdvancedRTSGameLayer = ref<jl>(0LL)
   val l_l_waypointBehaviorBase = ref<jl>(0LL)
   val l_l_layerInterface = ref<jl>(0LL)
@@ -417,7 +417,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement Waypoint2SelectedLogHelper__m_setTarget_4__pOOOI (p_this: jl, p_p_associatedAdvancedRTSGameLayer: jl, p_p_waypointBehaviorBase: jl, p_p_layerInterface: jl, p_p_anotherTargetDistance: jl): jl = let
+implement Waypoint2SelectedLogHelper__m_setTarget_4__pOOOI__xPathFindingLayerInterface_WaypointBehaviorBase_PathFindingLayerInterface_int (p_this: jl, p_p_associatedAdvancedRTSGameLayer: jl, p_p_waypointBehaviorBase: jl, p_p_layerInterface: jl, p_p_anotherTargetDistance: jl): jl = let
   val l_l_associatedAdvancedRTSGameLayer = ref<jl>(0LL)
   val l_l_waypointBehaviorBase = ref<jl>(0LL)
   val l_l_layerInterface = ref<jl>(0LL)
@@ -490,7 +490,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement Waypoint2SelectedLogHelper__m_setTargetPath_1__pO (p_this: jl, p_p_associatedAdvancedRTSGameLayer: jl): jl = let
+implement Waypoint2SelectedLogHelper__m_setTargetPath_1__pO__xPathFindingLayerInterface (p_this: jl, p_p_associatedAdvancedRTSGameLayer: jl): jl = let
   val l_l_associatedAdvancedRTSGameLayer = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -506,7 +506,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement Waypoint2SelectedLogHelper__m_setTargetPathIgnoreNewPath_2__pOO (p_this: jl, p_p_associatedAdvancedRTSGameLayer: jl, p_p_waypointBehaviorBase: jl): jl = let
+implement Waypoint2SelectedLogHelper__m_setTargetPathIgnoreNewPath_2__pOO__xPathFindingLayerInterface_WaypointBehaviorBase (p_this: jl, p_p_associatedAdvancedRTSGameLayer: jl, p_p_waypointBehaviorBase: jl): jl = let
   val l_l_associatedAdvancedRTSGameLayer = ref<jl>(0LL)
   val l_l_waypointBehaviorBase = ref<jl>(0LL)
   val l_l_stringBuffer = ref<jl>(0LL)
@@ -555,7 +555,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement Waypoint2SelectedLogHelper__m_processWaypoint_4__pOOOI (p_this: jl, p_p_associatedAdvancedRTSGameLayer: jl, p_p_waypointBehaviorBase: jl, p_p_targetLayer: jl, p_p_size: jl): jl = let
+implement Waypoint2SelectedLogHelper__m_processWaypoint_4__pOOOI__xPathFindingLayerInterface_WaypointBehaviorBase_PathFindingLayerInterface_int (p_this: jl, p_p_associatedAdvancedRTSGameLayer: jl, p_p_waypointBehaviorBase: jl, p_p_targetLayer: jl, p_p_size: jl): jl = let
   val l_l_associatedAdvancedRTSGameLayer = ref<jl>(0LL)
   val l_l_waypointBehaviorBase = ref<jl>(0LL)
   val l_l_targetLayer = ref<jl>(0LL)
@@ -638,7 +638,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement Waypoint2SelectedLogHelper__m_processWaypointTracked_2__pOO (p_this: jl, p_p_associatedAdvancedRTSGameLayer: jl, p_p_waypointBehaviorBase: jl): jl = let
+implement Waypoint2SelectedLogHelper__m_processWaypointTracked_2__pOO__xPathFindingLayerInterface_WaypointBehaviorBase (p_this: jl, p_p_associatedAdvancedRTSGameLayer: jl, p_p_waypointBehaviorBase: jl): jl = let
   val l_l_associatedAdvancedRTSGameLayer = ref<jl>(0LL)
   val l_l_waypointBehaviorBase = ref<jl>(0LL)
   val l_l_stringBuffer = ref<jl>(0LL)
@@ -697,7 +697,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement Waypoint2SelectedLogHelper__m_processWaypointTrackedVisit_2__pOO (p_this: jl, p_p_associatedAdvancedRTSGameLayer: jl, p_p_geographicMapCellPosition: jl): jl = let
+implement Waypoint2SelectedLogHelper__m_processWaypointTrackedVisit_2__pOO__xPathFindingLayerInterface_GeographicMapCellPosition (p_this: jl, p_p_associatedAdvancedRTSGameLayer: jl, p_p_geographicMapCellPosition: jl): jl = let
   val l_l_associatedAdvancedRTSGameLayer = ref<jl>(0LL)
   val l_l_geographicMapCellPosition = ref<jl>(0LL)
   val l_l_stringBuffer = ref<jl>(0LL)
@@ -722,7 +722,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_append_1__hS(!l_l_stringBuffer, jm_toString_1__hO(Waypoint2SelectedLogHelper__uget_stringUtil(p_this), !l_l_geographicMapCellPosition)));
+    jr_discard(jm_append_1__hS(!l_l_stringBuffer, jm_toString_1__hO__xGeographicMapCellPosition(Waypoint2SelectedLogHelper__uget_stringUtil(p_this), !l_l_geographicMapCellPosition)));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -736,7 +736,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement Waypoint2SelectedLogHelper__m_processWaypointTrackedWithoutProgress_2__pOS (p_this: jl, p_p_associatedAdvancedRTSGameLayer: jl, p_p_reason: jl): jl = let
+implement Waypoint2SelectedLogHelper__m_processWaypointTrackedWithoutProgress_2__pOS__xPathFindingLayerInterface_String (p_this: jl, p_p_associatedAdvancedRTSGameLayer: jl, p_p_reason: jl): jl = let
   val l_l_associatedAdvancedRTSGameLayer = ref<jl>(0LL)
   val l_l_reason = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -754,7 +754,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement Waypoint2SelectedLogHelper__m_wander_1__pO (p_this: jl, p_p_associatedAdvancedRTSGameLayer: jl): jl = let
+implement Waypoint2SelectedLogHelper__m_wander_1__pO__xPathFindingLayerInterface (p_this: jl, p_p_associatedAdvancedRTSGameLayer: jl): jl = let
   val l_l_associatedAdvancedRTSGameLayer = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -770,7 +770,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement Waypoint2SelectedLogHelper__m_targetDestroyed_1__pO (p_this: jl, p_p_associatedAdvancedRTSGameLayer: jl): jl = let
+implement Waypoint2SelectedLogHelper__m_targetDestroyed_1__pO__xPathFindingLayerInterface (p_this: jl, p_p_associatedAdvancedRTSGameLayer: jl): jl = let
   val l_l_associatedAdvancedRTSGameLayer = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -786,7 +786,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement Waypoint2SelectedLogHelper__m_processTargeting_3__pOII (p_this: jl, p_p_associatedAdvancedRTSGameLayer: jl, p_p_dx: jl, p_p_dy: jl): jl = let
+implement Waypoint2SelectedLogHelper__m_processTargeting_3__pOII__xPathFindingLayerInterface_int_int (p_this: jl, p_p_associatedAdvancedRTSGameLayer: jl, p_p_dx: jl, p_p_dy: jl): jl = let
   val l_l_associatedAdvancedRTSGameLayer = ref<jl>(0LL)
   val l_l_dx = ref<jl>(0LL)
   val l_l_dy = ref<jl>(0LL)
@@ -847,7 +847,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement Waypoint2SelectedLogHelper__m_processTargetingNonWayPoint_3__pOII (p_this: jl, p_p_associatedAdvancedRTSGameLayer: jl, p_p_dx: jl, p_p_dy: jl): jl = let
+implement Waypoint2SelectedLogHelper__m_processTargetingNonWayPoint_3__pOII__xPathFindingLayerInterface_int_int (p_this: jl, p_p_associatedAdvancedRTSGameLayer: jl, p_p_dx: jl, p_p_dy: jl): jl = let
   val l_l_associatedAdvancedRTSGameLayer = ref<jl>(0LL)
   val l_l_dx = ref<jl>(0LL)
   val l_l_dy = ref<jl>(0LL)
@@ -908,7 +908,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement Waypoint2SelectedLogHelper__m_removeWaypoint_4__pOOOS (p_this: jl, p_p_associatedAdvancedRTSGameLayer: jl, p_p_unitWaypointBehavior2: jl, p_p_waypointLayer: jl, p_p_reason: jl): jl = let
+implement Waypoint2SelectedLogHelper__m_removeWaypoint_4__pOOOS__xPathFindingLayerInterface_WaypointBehaviorBase_PathFindingLayerInterface_String (p_this: jl, p_p_associatedAdvancedRTSGameLayer: jl, p_p_unitWaypointBehavior2: jl, p_p_waypointLayer: jl, p_p_reason: jl): jl = let
   val l_l_associatedAdvancedRTSGameLayer = ref<jl>(0LL)
   val l_l_unitWaypointBehavior2 = ref<jl>(0LL)
   val l_l_waypointLayer = ref<jl>(0LL)
@@ -971,7 +971,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement Waypoint2SelectedLogHelper__m_removeWaypointList_3__pOOO (p_this: jl, p_p_associatedAdvancedRTSGameLayer: jl, p_p_unitWaypointBehavior2: jl, p_p_list: jl): jl = let
+implement Waypoint2SelectedLogHelper__m_removeWaypointList_3__pOOO__xPathFindingLayerInterface_WaypointBehaviorBase_BasicArrayList (p_this: jl, p_p_associatedAdvancedRTSGameLayer: jl, p_p_unitWaypointBehavior2: jl, p_p_list: jl): jl = let
   val l_l_associatedAdvancedRTSGameLayer = ref<jl>(0LL)
   val l_l_unitWaypointBehavior2 = ref<jl>(0LL)
   val l_l_list = ref<jl>(0LL)
@@ -1008,7 +1008,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_append_1__hS(!l_l_stringBuffer, jm_toString_1__hO(Waypoint2SelectedLogHelper__uget_stringUtil(p_this), !l_l_list)));
+    jr_discard(jm_append_1__hS(!l_l_stringBuffer, jm_toString_1__hO__xBasicArrayList(Waypoint2SelectedLogHelper__uget_stringUtil(p_this), !l_l_list)));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -1022,7 +1022,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement Waypoint2SelectedLogHelper__m_removeWaypointClear_1__pO (p_this: jl, p_p_associatedAdvancedRTSGameLayer: jl): jl = let
+implement Waypoint2SelectedLogHelper__m_removeWaypointClear_1__pO__xPathFindingLayerInterface (p_this: jl, p_p_associatedAdvancedRTSGameLayer: jl): jl = let
   val l_l_associatedAdvancedRTSGameLayer = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -1038,7 +1038,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement Waypoint2SelectedLogHelper__m_clearTarget_1__pO (p_this: jl, p_p_associatedAdvancedRTSGameLayer: jl): jl = let
+implement Waypoint2SelectedLogHelper__m_clearTarget_1__pO__xPathFindingLayerInterface (p_this: jl, p_p_associatedAdvancedRTSGameLayer: jl): jl = let
   val l_l_associatedAdvancedRTSGameLayer = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -1054,7 +1054,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement Waypoint2SelectedLogHelper__m_addWaypointFromUser_2__pOO (p_this: jl, p_p_associatedAdvancedRTSGameLayer: jl, p_p_advancedRTSGameLayer: jl): jl = let
+implement Waypoint2SelectedLogHelper__m_addWaypointFromUser_2__pOO__xPathFindingLayerInterface_PathFindingLayerInterface (p_this: jl, p_p_associatedAdvancedRTSGameLayer: jl, p_p_advancedRTSGameLayer: jl): jl = let
   val l_l_associatedAdvancedRTSGameLayer = ref<jl>(0LL)
   val l_l_advancedRTSGameLayer = ref<jl>(0LL)
   val l_l_stringBuffer = ref<jl>(0LL)
@@ -1106,7 +1106,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement Waypoint2SelectedLogHelper__m_targetMovedSoRetarget_1__pO (p_this: jl, p_p_associatedAdvancedRTSGameLayer: jl): jl = let
+implement Waypoint2SelectedLogHelper__m_targetMovedSoRetarget_1__pO__xPathFindingLayerInterface (p_this: jl, p_p_associatedAdvancedRTSGameLayer: jl): jl = let
   val l_l_associatedAdvancedRTSGameLayer = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in

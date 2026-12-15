@@ -100,7 +100,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement CompositeGroup__m_add_1__pO (p_this: jl, p_p_groupInterface: jl): jl = let
+implement CompositeGroup__m_add_1__pO__xGroup (p_this: jl, p_p_groupInterface: jl): jl = let
   val l_l_groupInterface = ref<jl>(0LL)
   val l_l_commonStrings = ref<jl>(0LL)
   val l_l_groupCommonFactory = ref<jl>(0LL)
@@ -150,7 +150,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_add_1__hO(CompositeGroup__uget_list(p_this), !l_l_groupInterface));
+    jr_discard(jm_add_1__hO__xGroup(CompositeGroup__uget_list(p_this), !l_l_groupInterface));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -159,14 +159,14 @@ in
     )
   with ~JRet() => !jret
 end
-implement CompositeGroup__m_isInGroup_1__pO (p_this: jl, p_p_groupInterface: jl): jl = let
+implement CompositeGroup__m_isInGroup_1__pO__xGroup (p_this: jl, p_p_groupInterface: jl): jl = let
   val l_l_groupInterface = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_groupInterface := p_p_groupInterface;
-    if jt(jm_contains_1__hO(CompositeGroup__uget_list(p_this), !l_l_groupInterface)) then
+    if jt(jm_contains_1__hO__xGroup(CompositeGroup__uget_list(p_this), !l_l_groupInterface)) then
       (
         (!jret := 1LL; $raise JRet())
       )

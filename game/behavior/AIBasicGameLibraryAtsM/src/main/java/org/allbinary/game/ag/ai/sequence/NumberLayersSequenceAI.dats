@@ -79,7 +79,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement NumberLayersSequenceAI__m_processAI_1__pO (p_this: jl, p_p_allBinaryLayerManager: jl): jl = let
+implement NumberLayersSequenceAI__m_processAI_1__pO__xAllBinaryLayerManager (p_this: jl, p_p_allBinaryLayerManager: jl): jl = let
   val l_l_allBinaryLayerManager = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -97,7 +97,7 @@ in
               )
           )
       );
-    jr_discard(SequenceAI__m_processAI_1__hO(p_this, !l_l_allBinaryLayerManager));
+    jr_discard(SequenceAI__m_processAI_1__hO__xAllBinaryLayerManager(p_this, !l_l_allBinaryLayerManager));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

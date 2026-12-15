@@ -111,7 +111,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement OrderedIntArrayPermutationUtil__m_getNext_1__pA (p_this: jl, p_p_data: jl): jl = let
+implement OrderedIntArrayPermutationUtil__m_getNext_1__pA__xintA (p_this: jl, p_p_data: jl): jl = let
   val l_l_data = ref<jl>(0LL)
   val l_l_length = ref<jl>(0LL)
   val l_l_i = ref<jl>(0LL)
@@ -165,7 +165,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement OrderedIntArrayPermutationUtil__m_swap_3__pAII (p_this: jl, p_p_data: jl, p_p_a: jl, p_p_b: jl): jl = let
+implement OrderedIntArrayPermutationUtil__m_swap_3__pAII__xintA_int_int (p_this: jl, p_p_data: jl, p_p_a: jl, p_p_b: jl): jl = let
   val l_l_data = ref<jl>(0LL)
   val l_l_a = ref<jl>(0LL)
   val l_l_b = ref<jl>(0LL)
@@ -232,7 +232,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement OrderedIntArrayPermutationUtil__m_generate_2__pAO (p_this: jl, p_p_data: jl, p_p_visitor: jl): jl = let
+implement OrderedIntArrayPermutationUtil__m_generate_2__pAO__xintA_Visitor (p_this: jl, p_p_data: jl, p_p_visitor: jl): jl = let
   val l_l_data = ref<jl>(0LL)
   val l_l_visitor = ref<jl>(0LL)
   val l_l_iterations = ref<jl>(0LL)

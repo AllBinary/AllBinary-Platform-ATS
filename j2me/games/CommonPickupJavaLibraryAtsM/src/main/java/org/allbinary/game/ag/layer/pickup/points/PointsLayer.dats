@@ -73,7 +73,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement PointsLayer__m_paint_1__pO (p_this: jl, p_p_graphics: jl): jl = let
+implement PointsLayer__m_paint_1__pO__xGraphics (p_this: jl, p_p_graphics: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
 in
   (
@@ -81,7 +81,7 @@ in
     0LL
   )
 end
-implement PointsLayer__m_visit_1__pO (p_this: jl, p_p_scoreableInterface: jl): jl = let
+implement PointsLayer__m_visit_1__pO__xScoreableInterface (p_this: jl, p_p_scoreableInterface: jl): jl = let
   val l_l_scoreableInterface = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in

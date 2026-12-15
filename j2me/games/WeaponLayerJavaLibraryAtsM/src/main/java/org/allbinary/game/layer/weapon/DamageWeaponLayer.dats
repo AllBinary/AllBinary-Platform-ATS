@@ -70,7 +70,7 @@ in
         (!jret := 0LL; $raise JRet())
       );
     jr_discard(DamageWeaponLayer__initFields(p_this));
-    jr_discard(jm_setCollidableInferface_1__hO(p_this, CollidableDamageWeaponBehavior__new_1(1LL)));
+    jr_discard(jm_setCollidableInferface_1__hO__xCollidableDamageWeaponBehavior(p_this, CollidableDamageWeaponBehavior__new_1(1LL)));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

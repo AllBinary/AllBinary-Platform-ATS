@@ -59,7 +59,7 @@ implement BasicTopViewGeographicMapCellTypeFactory__init_2 (p_this: jl, p_p_tile
   val l_l_key = ref<jl>(0LL)
   val l_l_basicPlatormGeographicMapCellType = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N69310 = ref<bool>(false)
+  val l_jfirst_N69353 = ref<bool>(false)
   val jret = ref<jl>(0LL)
 in
   try
@@ -120,7 +120,7 @@ in
     !l_l_STAIRS_UP_CELL_TYPE := !l_l_BLOCK_CELL_TYPE;
     !l_l_STAIRS_DOWN_CELL_TYPE := !l_l_BLOCK_CELL_TYPE;
     !l_l_OTHER_CELL_TYPE := !l_l_BLOCK_CELL_TYPE;
-    !l_l_keyArray := jm_getKeysAsArray_1__hO(HashtableUtil__s_getInstance_0(), !l_l_tileTypeToTileIdsMap);
+    !l_l_keyArray := jm_getKeysAsArray_1__hO__xABHashtable(HashtableUtil__s_getInstance_0(), !l_l_tileTypeToTileIdsMap);
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -131,14 +131,14 @@ in
     !l_l_basicPlatormGeographicMapCellType := 0LL;
     (
       !l_l_index := 0LL;
-      !l_jfirst_N69310 := true;
+      !l_jfirst_N69353 := true;
       while (true)
         (
-          if not(!l_jfirst_N69310) then
+          if not(!l_jfirst_N69353) then
             (
               !l_l_index := ji((!l_l_index + 1LL))
             );
-          !l_jfirst_N69310 := false;
+          !l_jfirst_N69353 := false;
           if not(jt(jb((!l_l_index < !l_l_size)))) then
             (
               $break
@@ -302,14 +302,14 @@ in
     )
   with ~JRet() => !jret
 end
-implement BasicTopViewGeographicMapCellTypeFactory__m_isPath_1__pO (p_this: jl, p_p_cellType: jl): jl = let
+implement BasicTopViewGeographicMapCellTypeFactory__m_isPath_1__pO__xGeographicMapCellType (p_this: jl, p_p_cellType: jl): jl = let
   val l_l_cellType = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_cellType := p_p_cellType;
-    if jt(jm_isType_1__hO(BasicTopViewGeographicMapCellTypeFactory__uget_FLOOR_CELL_TYPE(p_this), !l_l_cellType)) then
+    if jt(jm_isType_1__hO__xGeographicMapCellType(BasicTopViewGeographicMapCellTypeFactory__uget_FLOOR_CELL_TYPE(p_this), !l_l_cellType)) then
       (
         (!jret := 1LL; $raise JRet())
       );

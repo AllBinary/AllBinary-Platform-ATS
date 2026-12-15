@@ -114,12 +114,12 @@ in
         (!jret := 0LL; $raise JRet())
       );
     jr_discard(BuildingLayer__initFields(p_this));
-    jr_discard(jm_setCollidableInferface_1__hO(p_this, CollidableRTSBehavior__new_1(1LL)));
+    jr_discard(jm_setCollidableInferface_1__hO__xCollidableRTSBehavior(p_this, CollidableRTSBehavior__new_1(1LL)));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_setWaypoint_1__hO(jm_getWaypointBehavior_0(p_this), Waypoint__new_2(p_this, SelectSound__s_getInstance_0())));
+    jr_discard(jm_setWaypoint_1__hO__xWaypoint(jm_getWaypointBehavior_0(p_this), Waypoint__new_2(p_this, SelectSound__s_getInstance_0())));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -192,7 +192,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement BuildingLayer__m_initVisibility_1__pO (p_this: jl, p_p_rtsPlayerLayerInterface: jl): jl = let
+implement BuildingLayer__m_initVisibility_1__pO__xRTSPlayerLayerInterface (p_this: jl, p_p_rtsPlayerLayerInterface: jl): jl = let
   val l_l_rtsPlayerLayerInterface = ref<jl>(0LL)
   val l_l_advancedRTSPlayerLayerInterface = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -214,7 +214,7 @@ in
       (
         jr_discard(BuildingLayer__uset_local(p_this, 0LL))
       );
-    jr_discard(AdvancedRTSGameLayer__m_initVisibility_1__hO(p_this, !l_l_rtsPlayerLayerInterface));
+    jr_discard(AdvancedRTSGameLayer__m_initVisibility_1__hO__xRTSPlayerLayerInterface(p_this, !l_l_rtsPlayerLayerInterface));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -223,14 +223,14 @@ in
     )
   with ~JRet() => !jret
 end
-implement BuildingLayer__m_construct_1__pO (p_this: jl, p_p_rtsPlayerLayerInterface: jl): jl = let
+implement BuildingLayer__m_construct_1__pO__xRTSPlayerLayerInterface (p_this: jl, p_p_rtsPlayerLayerInterface: jl): jl = let
   val l_l_rtsPlayerLayerInterface = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_rtsPlayerLayerInterface := p_p_rtsPlayerLayerInterface;
-    jr_discard(AdvancedRTSGameLayer__m_construct_1__hO(p_this, !l_l_rtsPlayerLayerInterface));
+    jr_discard(AdvancedRTSGameLayer__m_construct_1__hO__xRTSPlayerLayerInterface(p_this, !l_l_rtsPlayerLayerInterface));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -244,7 +244,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement BuildingLayer__m_onMovement_1__pO (p_this: jl, p_p_trackingEvent: jl): jl = let
+implement BuildingLayer__m_onMovement_1__pO__xTrackingEvent (p_this: jl, p_p_trackingEvent: jl): jl = let
   val l_l_trackingEvent = ref<jl>(0LL)
   val l_l_layerInterface = ref<jl>(0LL)
   val l_l_e = ref<jl>(0LL)
@@ -288,7 +288,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement BuildingLayer__m_processBuiltTick_1__pO (p_this: jl, p_p_allBinaryLayerManager: jl): jl = let
+implement BuildingLayer__m_processBuiltTick_1__pO__xAllBinaryLayerManager (p_this: jl, p_p_allBinaryLayerManager: jl): jl = let
   val l_l_allBinaryLayerManager = ref<jl>(0LL)
   val l_l_currentFrame = ref<jl>(0LL)
   val l_l_size = ref<jl>(0LL)
@@ -375,7 +375,7 @@ in
       )
     else
       (
-        jr_discard(AdvancedRTSGameLayer__m_processBuiltTick_1__hO(p_this, !l_l_allBinaryLayerManager));
+        jr_discard(AdvancedRTSGameLayer__m_processBuiltTick_1__hO__xAllBinaryLayerManager(p_this, !l_l_allBinaryLayerManager));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
@@ -578,9 +578,9 @@ implement BuildingLayer__m_generateMoveOutOfBuildAreaPaths_0 (p_this: jl): jl = 
   val l_l_surroundGeographicMapCellPosition = ref<jl>(0LL)
   val l_l_list = ref<jl>(0LL)
   val l_l_index2 = ref<jl>(0LL)
-  val l_jfirst_N90315 = ref<bool>(false)
+  val l_jfirst_N91561 = ref<bool>(false)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N90408 = ref<bool>(false)
+  val l_jfirst_N91654 = ref<bool>(false)
   val jret = ref<jl>(0LL)
 in
   try
@@ -611,14 +611,14 @@ in
     !l_l_list := 0LL;
     (
       !l_l_index2 := ji((jm_size_0(!l_l_occupyList) - 1LL));
-      !l_jfirst_N90315 := true;
+      !l_jfirst_N91561 := true;
       while (true)
         (
-          if not(!l_jfirst_N90315) then
+          if not(!l_jfirst_N91561) then
             (
               !l_l_index2 := ji((!l_l_index2 - 1LL))
             );
-          !l_jfirst_N90315 := false;
+          !l_jfirst_N91561 := false;
           if not(jt(jb((!l_l_index2 >= 0LL)))) then
             (
               $break
@@ -635,14 +635,14 @@ in
             );
           (
             !l_l_index := ji((jm_size_0(!l_l_surroundList) - 1LL));
-            !l_jfirst_N90408 := true;
+            !l_jfirst_N91654 := true;
             while (true)
               (
-                if not(!l_jfirst_N90408) then
+                if not(!l_jfirst_N91654) then
                   (
                     !l_l_index := ji((!l_l_index - 1LL))
                   );
-                !l_jfirst_N90408 := false;
+                !l_jfirst_N91654 := false;
                 if not(jt(jb((!l_l_index >= 0LL)))) then
                   (
                     $break
@@ -652,19 +652,19 @@ in
                   (
                     $break
                   );
-                if jt(jb((jm_getEightDirectionFromCellPositionToAdjacentCellPosition_2__hOO(!l_l_geographicMapDirectionUtil, !l_l_surroundGeographicMapCellPosition, !l_l_occupyGeographicMapCellPosition) != !l_l_NO_DIRECTION))) then
+                if jt(jb((jm_getEightDirectionFromCellPositionToAdjacentCellPosition_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition(!l_l_geographicMapDirectionUtil, !l_l_surroundGeographicMapCellPosition, !l_l_occupyGeographicMapCellPosition) != !l_l_NO_DIRECTION))) then
                   (
                     !l_l_list := BasicArrayListS__new_1(1LL);
                     if (!jexc != 0LL) then
                       (
                         $break
                       );
-                    jr_discard(jm_add_1__hO(!l_l_list, !l_l_surroundGeographicMapCellPosition));
+                    jr_discard(jm_add_1__hO__xGeographicMapCellPosition(!l_l_list, !l_l_surroundGeographicMapCellPosition));
                     if (!jexc != 0LL) then
                       (
                         $break
                       );
-                    jr_discard(jm_add_1__hO(!l_l_pathsList, !l_l_list));
+                    jr_discard(jm_add_1__hO__xBasicArrayList(!l_l_pathsList, !l_l_list));
                     if (!jexc != 0LL) then
                       (
                         $break
@@ -676,7 +676,7 @@ in
             (
               $break
             );
-          jr_discard(jm_put_2__hOO(BuildingLayer__uget_pathsHashtable(p_this), !l_l_occupyGeographicMapCellPosition, !l_l_pathsList));
+          jr_discard(jm_put_2__hOO__xGeographicMapCellPosition_BasicArrayList(BuildingLayer__uget_pathsHashtable(p_this), !l_l_occupyGeographicMapCellPosition, !l_l_pathsList));
           if (!jexc != 0LL) then
             (
               $break
@@ -691,7 +691,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement BuildingLayer__m_getMoveOutOfBuildAreaPath_1__pO (p_this: jl, p_p_geographicMapCellPosition: jl): jl = let
+implement BuildingLayer__m_getMoveOutOfBuildAreaPath_1__pO__xGeographicMapCellPosition (p_this: jl, p_p_geographicMapCellPosition: jl): jl = let
   val l_l_geographicMapCellPosition = ref<jl>(0LL)
   val l_l_pathsList = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -699,7 +699,7 @@ in
   try
     (
     !l_l_geographicMapCellPosition := p_p_geographicMapCellPosition;
-    !l_l_pathsList := jm_get_1__hO(BuildingLayer__uget_pathsHashtable(p_this), !l_l_geographicMapCellPosition);
+    !l_l_pathsList := jm_get_1__hO__xGeographicMapCellPosition(BuildingLayer__uget_pathsHashtable(p_this), !l_l_geographicMapCellPosition);
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -729,7 +729,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement BuildingLayer__m_paint_1__pO (p_this: jl, p_p_graphics: jl): jl = let
+implement BuildingLayer__m_paint_1__pO__xGraphics (p_this: jl, p_p_graphics: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -738,17 +738,17 @@ in
     !l_l_graphics := p_p_graphics;
     if jt(jm_isVisible_0(p_this)) then
       (
-        jr_discard(AdvancedRTSGameLayer__m_paint_1__hO(p_this, !l_l_graphics));
+        jr_discard(AdvancedRTSGameLayer__m_paint_1__hO__xGraphics(p_this, !l_l_graphics));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
           );
-        jr_discard(jm_paint_1__hO(BuildingLayer__uget_damageFloatersPaintableInterface(p_this), !l_l_graphics));
+        jr_discard(jm_paint_1__hO__xGraphics(BuildingLayer__uget_damageFloatersPaintableInterface(p_this), !l_l_graphics));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
           );
-        jr_discard(jm_paint_1__hO(BuildingLayer__uget_healthBar(p_this), !l_l_graphics));
+        jr_discard(jm_paint_1__hO__xGraphics(BuildingLayer__uget_healthBar(p_this), !l_l_graphics));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
@@ -815,7 +815,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_addStationaryCellPositions_1__hO(VisibleCellPositionsSingleton__s_getInstance_0(), !l_l_occupyList));
+    jr_discard(jm_addStationaryCellPositions_1__hO__xBasicArrayList(VisibleCellPositionsSingleton__s_getInstance_0(), !l_l_occupyList));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -825,7 +825,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_addStationaryCellPositions_1__hO(VisibleCellPositionsSingleton__s_getInstance_0(), !l_l_surroundList));
+    jr_discard(jm_addStationaryCellPositions_1__hO__xBasicArrayList(VisibleCellPositionsSingleton__s_getInstance_0(), !l_l_surroundList));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -846,7 +846,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_removeStationaryCellPositions_1__hO(VisibleCellPositionsSingleton__s_getInstance_0(), !l_l_occupyList));
+    jr_discard(jm_removeStationaryCellPositions_1__hO__xBasicArrayList(VisibleCellPositionsSingleton__s_getInstance_0(), !l_l_occupyList));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -856,7 +856,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_removeStationaryCellPositions_1__hO(VisibleCellPositionsSingleton__s_getInstance_0(), !l_l_surroundList));
+    jr_discard(jm_removeStationaryCellPositions_1__hO__xBasicArrayList(VisibleCellPositionsSingleton__s_getInstance_0(), !l_l_surroundList));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

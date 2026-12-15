@@ -98,7 +98,7 @@ in
           (
             (!jret := 0LL; $raise JRet())
           );
-        jr_discard(jm_init_2__hOO(!l_l_scrollSelectionForm, !l_l_rectangle, !l_l_formType));
+        jr_discard(jm_init_2__hOO__xRectangle_FormType(!l_l_scrollSelectionForm, !l_l_rectangle, !l_l_formType));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())

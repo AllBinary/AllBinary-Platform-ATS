@@ -71,7 +71,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_setGameKey_1__hO(p_this, !l_l_gameKey));
+    jr_discard(jm_setGameKey_1__hO__xGameKey(p_this, !l_l_gameKey));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -97,7 +97,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement GameInputMapping__m_setGameKey_1__pO (p_this: jl, p_p_gameKey: jl): jl = let
+implement GameInputMapping__m_setGameKey_1__pO__xGameKey (p_this: jl, p_p_gameKey: jl): jl = let
   val l_l_gameKey = ref<jl>(0LL)
 in
   (

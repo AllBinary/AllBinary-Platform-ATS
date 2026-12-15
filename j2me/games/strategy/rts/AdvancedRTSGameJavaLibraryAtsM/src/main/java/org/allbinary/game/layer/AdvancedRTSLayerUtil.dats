@@ -95,7 +95,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement AdvancedRTSLayerUtil__m_createFakeRTSLayerHashtable_1__pO (p_this: jl, p_p_baseRaceTrackGeographicMap: jl): jl = let
+implement AdvancedRTSLayerUtil__m_createFakeRTSLayerHashtable_1__pO__xBaseRaceTrackGeographicMap (p_this: jl, p_p_baseRaceTrackGeographicMap: jl): jl = let
   val l_l_baseRaceTrackGeographicMap = ref<jl>(0LL)
   val l_l_hashtable = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -103,7 +103,7 @@ in
   try
     (
     !l_l_baseRaceTrackGeographicMap := p_p_baseRaceTrackGeographicMap;
-    !l_l_hashtable := jm_createFakeRTSLayerHashtable_1__hO(RTSLayerUtil__s_getInstance_0(), !l_l_baseRaceTrackGeographicMap);
+    !l_l_hashtable := jm_createFakeRTSLayerHashtable_1__hO__xBaseRaceTrackGeographicMap(RTSLayerUtil__s_getInstance_0(), !l_l_baseRaceTrackGeographicMap);
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

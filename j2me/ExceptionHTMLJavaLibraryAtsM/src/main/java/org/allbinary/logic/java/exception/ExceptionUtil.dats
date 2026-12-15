@@ -123,7 +123,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ExceptionUtil__m_getStackTrace_1__pO (p_this: jl, p_p_e: jl): jl = let
+implement ExceptionUtil__m_getStackTrace_1__pO__xThrowable (p_this: jl, p_p_e: jl): jl = let
   val l_l_e = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in

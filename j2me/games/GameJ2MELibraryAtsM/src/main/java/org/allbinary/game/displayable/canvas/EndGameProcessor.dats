@@ -112,7 +112,7 @@ in
                       (
                         (!jret := 0LL; $raise JRet())
                       );
-                    jr_discard(jm_setHighScores_1__hO(jm_getRealHighScoresPaintable_0(EndGameProcessor__uget_gameCanvas(p_this)), !l_l_highScores));
+                    jr_discard(jm_setHighScores_1__hO__xHighScores(jm_getRealHighScoresPaintable_0(EndGameProcessor__uget_gameCanvas(p_this)), !l_l_highScores));
                     if (!jexc != 0LL) then
                       (
                         (!jret := 0LL; $raise JRet())

@@ -195,7 +195,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement BasicTouchInputFactory__m_init_1__pO (p_this: jl, p_p_inputToGameKeyMapping: jl): jl = let
+implement BasicTouchInputFactory__m_init_1__pO__xInputToGameKeyMapping (p_this: jl, p_p_inputToGameKeyMapping: jl): jl = let
   val l_l_inputToGameKeyMapping = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -280,7 +280,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement BasicTouchInputFactory__m_updateAll_1__pO (p_this: jl, p_p_inputToGameKeyMapping: jl): jl = let
+implement BasicTouchInputFactory__m_updateAll_1__pO__xInputToGameKeyMapping (p_this: jl, p_p_inputToGameKeyMapping: jl): jl = let
   val l_l_inputToGameKeyMapping = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -296,7 +296,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement BasicTouchInputFactory__m_updateAllFromList_2__pOO (p_this: jl, p_p_list: jl, p_p_inputToGameKeyMapping: jl): jl = let
+implement BasicTouchInputFactory__m_updateAllFromList_2__pOO__xBasicArrayList_InputToGameKeyMapping (p_this: jl, p_p_list: jl, p_p_inputToGameKeyMapping: jl): jl = let
   val l_l_list = ref<jl>(0LL)
   val l_l_inputToGameKeyMapping = ref<jl>(0LL)
   val l_l_touchButtonInput = ref<jl>(0LL)
@@ -333,7 +333,7 @@ in
             (
               $break
             );
-          jr_discard(jm_update_1__hO(!l_l_touchButtonInput, !l_l_inputToGameKeyMapping));
+          jr_discard(jm_update_1__hO__xInputToGameKeyMapping(!l_l_touchButtonInput, !l_l_inputToGameKeyMapping));
           if (!jexc != 0LL) then
             (
               $break

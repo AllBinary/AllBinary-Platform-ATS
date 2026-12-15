@@ -68,7 +68,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement NumberLayersSequenceAIFactory__m_getInstance_4__pIAOO (p_this: jl, p_p_numberOfEnemiesLeft: jl, p_p_artificialIntelligenceInterface: jl, p_p_ownerLayerInterface: jl, p_p_gameInput: jl): jl = let
+implement NumberLayersSequenceAIFactory__m_getInstance_4__pIAOO__xint_ArtificialIntelligenceInterfaceA_AllBinaryLayer_GameInput (p_this: jl, p_p_numberOfEnemiesLeft: jl, p_p_artificialIntelligenceInterface: jl, p_p_ownerLayerInterface: jl, p_p_gameInput: jl): jl = let
   val l_l_numberOfEnemiesLeft = ref<jl>(0LL)
   val l_l_artificialIntelligenceInterface = ref<jl>(0LL)
   val l_l_ownerLayerInterface = ref<jl>(0LL)

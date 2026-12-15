@@ -83,7 +83,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement MultiPlayerGameFeatureFactory__m_addCommands_1__pO (p_this: jl, p_p_anyType: jl): jl = let
+implement MultiPlayerGameFeatureFactory__m_addCommands_1__pO__xAny (p_this: jl, p_p_anyType: jl): jl = let
   val l_l_anyType = ref<jl>(0LL)
   val l_l_gameCommandsFactory = ref<jl>(0LL)
   val l_l_canvas = ref<jl>(0LL)

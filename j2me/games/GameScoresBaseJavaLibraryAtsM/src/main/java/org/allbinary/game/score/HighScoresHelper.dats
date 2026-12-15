@@ -82,7 +82,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement HighScoresHelper__m_setHighScoresArray_1__pA (p_this: jl, p_p_highScoresArrayP: jl): jl = let
+implement HighScoresHelper__m_setHighScoresArray_1__pA__xHighScoresA (p_this: jl, p_p_highScoresArrayP: jl): jl = let
   val l_l_highScoresArrayP = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in

@@ -113,7 +113,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement MotionGestureConfiguration__m_addMotionGestureAction_2__pOO (p_this: jl, p_p_list: jl, p_p_commandAction: jl): jl = let
+implement MotionGestureConfiguration__m_addMotionGestureAction_2__pOO__xBasicArrayList_CompleteMotionGestureInputEvent (p_this: jl, p_p_list: jl, p_p_commandAction: jl): jl = let
   val l_l_list = ref<jl>(0LL)
   val l_l_commandAction = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -122,7 +122,7 @@ in
     (
     !l_l_list := p_p_list;
     !l_l_commandAction := p_p_commandAction;
-    jr_discard(jm_add_1__hO(MotionGestureConfiguration__uget_activeCommands(p_this), MotionGestureToMotionGestureActionAssociation__new_2(!l_l_list, !l_l_commandAction)));
+    jr_discard(jm_add_1__hO__xMotionGestureToMotionGestureActionAssociation(MotionGestureConfiguration__uget_activeCommands(p_this), MotionGestureToMotionGestureActionAssociation__new_2(!l_l_list, !l_l_commandAction)));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -260,7 +260,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement MotionGestureConfiguration__m_setColor_1__pO (p_this: jl, p_p_color: jl): jl = let
+implement MotionGestureConfiguration__m_setColor_1__pO__xBasicColor (p_this: jl, p_p_color: jl): jl = let
   val l_l_color = ref<jl>(0LL)
 in
   (

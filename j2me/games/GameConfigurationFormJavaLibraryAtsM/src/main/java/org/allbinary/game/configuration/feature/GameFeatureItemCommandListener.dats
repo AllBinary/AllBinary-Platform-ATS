@@ -81,7 +81,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement GameFeatureItemCommandListener__m_commandAction_2__pOO (p_this: jl, p_p_command: jl, p_p_item: jl): jl = let
+implement GameFeatureItemCommandListener__m_commandAction_2__pOO__xCommand_LcduiItem (p_this: jl, p_p_command: jl, p_p_item: jl): jl = let
   val l_l_command = ref<jl>(0LL)
   val l_l_item = ref<jl>(0LL)
   val l_l_itemLabel = ref<jl>(0LL)

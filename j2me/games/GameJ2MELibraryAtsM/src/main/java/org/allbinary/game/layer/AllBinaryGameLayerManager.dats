@@ -182,7 +182,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement AllBinaryGameLayerManager__m_setBackgroundBasicColor_1__pO (p_this: jl, p_p_backgroundBasicColor: jl): jl = let
+implement AllBinaryGameLayerManager__m_setBackgroundBasicColor_1__pO__xBasicColor (p_this: jl, p_p_backgroundBasicColor: jl): jl = let
   val l_l_backgroundBasicColor = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -209,7 +209,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement AllBinaryGameLayerManager__m_setForegroundBasicColor_1__pO (p_this: jl, p_p_foregroundBasicColor: jl): jl = let
+implement AllBinaryGameLayerManager__m_setForegroundBasicColor_1__pO__xBasicColor (p_this: jl, p_p_foregroundBasicColor: jl): jl = let
   val l_l_foregroundBasicColor = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -236,7 +236,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement AllBinaryGameLayerManager__m_setGameInfo_1__pO (p_this: jl, p_p_gameInfo: jl): jl = let
+implement AllBinaryGameLayerManager__m_setGameInfo_1__pO__xGameInfo (p_this: jl, p_p_gameInfo: jl): jl = let
   val l_l_gameInfo = ref<jl>(0LL)
 in
   (
@@ -245,7 +245,7 @@ in
     0LL
   )
 end
-implement AllBinaryGameLayerManager__m_setLayerProcessorList_1__pO (p_this: jl, p_p_list: jl): jl = let
+implement AllBinaryGameLayerManager__m_setLayerProcessorList_1__pO__xBasicArrayList (p_this: jl, p_p_list: jl): jl = let
   val l_l_list = ref<jl>(0LL)
   val l_l_layerProcessorInterfaceArray = ref<jl>(0LL)
   val l_l_size = ref<jl>(0LL)
@@ -296,7 +296,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement AllBinaryGameLayerManager__m_setPlayerGameInputCompositeInterface_1__pO (p_this: jl, p_p_playerGameInputCompositeInterface: jl): jl = let
+implement AllBinaryGameLayerManager__m_setPlayerGameInputCompositeInterface_1__pO__xPlayerGameInputCompositeInterface (p_this: jl, p_p_playerGameInputCompositeInterface: jl): jl = let
   val l_l_playerGameInputCompositeInterface = ref<jl>(0LL)
 in
   (

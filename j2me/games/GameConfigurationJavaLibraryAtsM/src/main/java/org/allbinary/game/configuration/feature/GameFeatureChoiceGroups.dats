@@ -144,7 +144,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement GameFeatureChoiceGroups__m_add_2__pSO (p_this: jl, p_p_name: jl, p_p_list: jl): jl = let
+implement GameFeatureChoiceGroups__m_add_2__pSO__xString_BasicArrayList (p_this: jl, p_p_name: jl, p_p_list: jl): jl = let
   val l_l_name = ref<jl>(0LL)
   val l_l_list = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -153,7 +153,7 @@ in
     (
     !l_l_name := p_p_name;
     !l_l_list := p_p_list;
-    jr_discard(jm_put_2__hSO(GameFeatureChoiceGroups__uget_hashtable(p_this), !l_l_name, !l_l_list));
+    jr_discard(jm_put_2__hSO__xString_BasicArrayList(GameFeatureChoiceGroups__uget_hashtable(p_this), !l_l_name, !l_l_list));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

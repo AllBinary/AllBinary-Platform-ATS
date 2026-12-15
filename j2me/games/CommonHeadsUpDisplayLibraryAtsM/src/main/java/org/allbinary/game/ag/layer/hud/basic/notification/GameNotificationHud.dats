@@ -108,7 +108,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement GameNotificationHud__m_onEvent_1__pO (p_this: jl, p_p_eventObject: jl): jl = let
+implement GameNotificationHud__m_onEvent_1__pO__xAllBinaryEventObject (p_this: jl, p_p_eventObject: jl): jl = let
   val l_l_eventObject = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -124,7 +124,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement GameNotificationHud__m_onGameNotificationEvent_1__pO (p_this: jl, p_p_gameNotificationEvent: jl): jl = let
+implement GameNotificationHud__m_onGameNotificationEvent_1__pO__xGameNotificationEvent (p_this: jl, p_p_gameNotificationEvent: jl): jl = let
   val l_l_gameNotificationEvent = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -149,7 +149,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement GameNotificationHud__m_add_4__pSOOO (p_this: jl, p_p_string: jl, p_p_seconds: jl, p_p_basicColor: jl, p_p_permanent: jl): jl = let
+implement GameNotificationHud__m_add_4__pSOOO__xString_Integer_BasicColor_Boolean (p_this: jl, p_p_string: jl, p_p_seconds: jl, p_p_basicColor: jl, p_p_permanent: jl): jl = let
   val l_l_string = ref<jl>(0LL)
   val l_l_seconds = ref<jl>(0LL)
   val l_l_basicColor = ref<jl>(0LL)
@@ -169,7 +169,7 @@ in
     0LL
   )
 end
-implement GameNotificationHud__m_paint_1__pO (p_this: jl, p_p_graphics: jl): jl = let
+implement GameNotificationHud__m_paint_1__pO__xGraphics (p_this: jl, p_p_graphics: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
 in
   (

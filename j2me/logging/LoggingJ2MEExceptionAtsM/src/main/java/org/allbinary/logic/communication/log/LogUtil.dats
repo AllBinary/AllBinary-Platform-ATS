@@ -111,7 +111,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement LogUtil__m_putL_1__pO (p_this: jl, p_p_log: jl): jl = let
+implement LogUtil__m_putL_1__pO__xLog (p_this: jl, p_p_log: jl): jl = let
   val l_l_log = ref<jl>(0LL)
   val l_l_exception = ref<jl>(0LL)
   val l_l_specialMessage = ref<jl>(0LL)
@@ -150,7 +150,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_put_4__hSOSO(p_this, !l_l_specialMessage, !l_l_anyType, !l_l_functionName, !l_l_exception));
+    jr_discard(jm_put_4__hSOSO__xString_Any_String_Any(p_this, !l_l_specialMessage, !l_l_anyType, !l_l_functionName, !l_l_exception));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -159,7 +159,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement LogUtil__m_putF_3__pSOS (p_this: jl, p_p_specialMessage: jl, p_p_anyType: jl, p_p_functionName: jl): jl = let
+implement LogUtil__m_putF_3__pSOS__xString_Any_String (p_this: jl, p_p_specialMessage: jl, p_p_anyType: jl, p_p_functionName: jl): jl = let
   val l_l_specialMessage = ref<jl>(0LL)
   val l_l_anyType = ref<jl>(0LL)
   val l_l_functionName = ref<jl>(0LL)
@@ -183,7 +183,7 @@ in
     0LL
   )
 end
-implement LogUtil__m_put_4__pSOSO (p_this: jl, p_p_specialMessage: jl, p_p_anyType: jl, p_p_functionName: jl, p_p_exception: jl): jl = let
+implement LogUtil__m_put_4__pSOSO__xString_Any_String_Any (p_this: jl, p_p_specialMessage: jl, p_p_anyType: jl, p_p_functionName: jl, p_p_exception: jl): jl = let
   val l_l_specialMessage = ref<jl>(0LL)
   val l_l_anyType = ref<jl>(0LL)
   val l_l_functionName = ref<jl>(0LL)
@@ -211,7 +211,7 @@ in
             (!jret := 0LL; $raise JRet())
           )
       );
-    !l_l_message := jm_get_4__hSSSO(LogUtil__uget_logFormatUtil(p_this), !l_l_className, !l_l_functionName, !l_l_specialMessage, !l_l_exception);
+    !l_l_message := jm_get_4__hSSSO__xString_String_String_Any(LogUtil__uget_logFormatUtil(p_this), !l_l_className, !l_l_functionName, !l_l_specialMessage, !l_l_exception);
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

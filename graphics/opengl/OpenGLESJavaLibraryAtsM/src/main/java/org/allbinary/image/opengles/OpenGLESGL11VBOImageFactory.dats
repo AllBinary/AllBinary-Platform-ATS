@@ -68,7 +68,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement OpenGLESGL11VBOImageFactory__m_getInstance_3__pOOO (p_this: jl, p_p_image: jl, p_p_bitmapFactory: jl, p_p_textureFactory: jl): jl = let
+implement OpenGLESGL11VBOImageFactory__m_getInstance_3__pOOO__xImage_PlatformBitmapBaseFactory_PlatformTextureBaseFactory (p_this: jl, p_p_image: jl, p_p_bitmapFactory: jl, p_p_textureFactory: jl): jl = let
   val l_l_image = ref<jl>(0LL)
   val l_l_bitmapFactory = ref<jl>(0LL)
   val l_l_textureFactory = ref<jl>(0LL)

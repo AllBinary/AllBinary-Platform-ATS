@@ -178,7 +178,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(UnitWaypointBehavior2__uset_waypointPathRunnable(p_this, (if jt(J2MEUtil__s_isHTML_0()) then MultipassWaypointPathRunnable__new_0() else WaypointPathRunnable__new_0())));
+    jr_discard(UnitWaypointBehavior2__uset_waypointPathRunnable(p_this, ((if jt(J2MEUtil__s_isHTML_0()) then MultipassWaypointPathRunnable__new_0() else WaypointPathRunnable__new_0()) : jl)));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -254,7 +254,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement UnitWaypointBehavior2__m_processTick_1__pO (p_this: jl, p_p_allBinaryLayerManager: jl): jl = let
+implement UnitWaypointBehavior2__m_processTick_1__pO__xAllBinaryLayerManager (p_this: jl, p_p_allBinaryLayerManager: jl): jl = let
   val l_l_allBinaryLayerManager = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -280,7 +280,7 @@ in
               )
             else (if jt(UnitWaypointBehavior2__uget_waitingOnWaypointPath(p_this)) then
               (
-                jr_discard(jm_setWaypointPath_1__hO(p_this, jm_getTargetLayer_0(UnitWaypointBehavior2__uget_waypointPathRunnable(p_this))));
+                jr_discard(jm_setWaypointPath_1__hO__xAdvancedRTSGameLayer(p_this, jm_getTargetLayer_0(UnitWaypointBehavior2__uget_waypointPathRunnable(p_this))));
                 if (!jexc != 0LL) then
                   (
                     (!jret := 0LL; $raise JRet())
@@ -345,7 +345,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement UnitWaypointBehavior2__m_onEnemyMovement_1__pO (p_this: jl, p_p_layerInterface: jl): jl = let
+implement UnitWaypointBehavior2__m_onEnemyMovement_1__pO__xAdvancedRTSGameLayer (p_this: jl, p_p_layerInterface: jl): jl = let
   val l_l_layerInterface = ref<jl>(0LL)
   val l_l_anotherTargetDistance = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -368,7 +368,7 @@ in
       )
     else
       (
-        jr_discard(jm_processPossibleTarget_2__hOI(p_this, !l_l_layerInterface, !l_l_anotherTargetDistance));
+        jr_discard(jm_processPossibleTarget_2__hOI__xAdvancedRTSGameLayer_int(p_this, !l_l_layerInterface, !l_l_anotherTargetDistance));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
@@ -378,7 +378,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement UnitWaypointBehavior2__m_processPossibleTarget_2__pOI (p_this: jl, p_p_layerInterface: jl, p_p_anotherTargetDistance: jl): jl = let
+implement UnitWaypointBehavior2__m_processPossibleTarget_2__pOI__xAdvancedRTSGameLayer_int (p_this: jl, p_p_layerInterface: jl, p_p_anotherTargetDistance: jl): jl = let
   val l_l_layerInterface = ref<jl>(0LL)
   val l_l_anotherTargetDistance = ref<jl>(0LL)
   val l_l_isShorterThanCurrentTargetDistance = ref<jl>(0LL)
@@ -404,27 +404,27 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    if jt(jb((jt(jb((jt(jm_isWaypointListEmptyOrOnlyTargets_0(p_this)) && jt(jm_isInSensorRange_2__hOI(p_this, !l_l_layerInterface, !l_l_anotherTargetDistance))))) && jt((jb((jt(!l_l_isShorterThanCurrentTargetDistance) || jt(!l_l_isCurrentTargetDestroyed)))))))) then
+    if jt(jb((jt(jb((jt(jm_isWaypointListEmptyOrOnlyTargets_0(p_this)) && jt(jm_isInSensorRange_2__hOI__xAdvancedRTSGameLayer_int(p_this, !l_l_layerInterface, !l_l_anotherTargetDistance))))) && jt((jb((jt(!l_l_isShorterThanCurrentTargetDistance) || jt(!l_l_isCurrentTargetDestroyed)))))))) then
       (
         jr_discard(jm_processSetTarget_4__hUOOI(jgetf_waypoint2LogHelperP(UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer(p_this)), UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer(p_this), p_this, !l_l_layerInterface, !l_l_anotherTargetDistance));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
           );
-        jr_discard(jm_setTarget_2__hOI(p_this, !l_l_layerInterface, !l_l_anotherTargetDistance));
+        jr_discard(jm_setTarget_2__hOI__xAdvancedRTSGameLayer_int(p_this, !l_l_layerInterface, !l_l_anotherTargetDistance));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
           )
       )
-    else (if jt(jb((jt(jm_isCloseRange_2__hOI(p_this, !l_l_layerInterface, !l_l_anotherTargetDistance)) && jt((jb((jt(!l_l_isShorterThanCurrentTargetDistance) || jt(!l_l_isCurrentTargetDestroyed)))))))) then
+    else (if jt(jb((jt(jm_isCloseRange_2__hOI__xAdvancedRTSGameLayer_int(p_this, !l_l_layerInterface, !l_l_anotherTargetDistance)) && jt((jb((jt(!l_l_isShorterThanCurrentTargetDistance) || jt(!l_l_isCurrentTargetDestroyed)))))))) then
       (
         jr_discard(jm_processPossibleTargetCloser_4__hUOOI(jgetf_waypoint2LogHelperP(UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer(p_this)), UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer(p_this), p_this, !l_l_layerInterface, !l_l_anotherTargetDistance));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
           );
-        jr_discard(jm_setTarget_2__hOI(p_this, !l_l_layerInterface, !l_l_anotherTargetDistance));
+        jr_discard(jm_setTarget_2__hOI__xAdvancedRTSGameLayer_int(p_this, !l_l_layerInterface, !l_l_anotherTargetDistance));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
@@ -457,7 +457,7 @@ in
               (
                 (!jret := 0LL; $raise JRet())
               );
-            jr_discard(jm_teleportTo_1__hO(UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer(p_this), !l_l_geographicMapCellPosition));
+            jr_discard(jm_teleportTo_1__hO__xGeographicMapCellPosition(UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer(p_this), !l_l_geographicMapCellPosition));
             if (!jexc != 0LL) then
               (
                 (!jret := 0LL; $raise JRet())
@@ -468,7 +468,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement UnitWaypointBehavior2__m_setTarget_2__pOI (p_this: jl, p_p_layerInterface: jl, p_p_anotherTargetDistance: jl): jl = let
+implement UnitWaypointBehavior2__m_setTarget_2__pOI__xAdvancedRTSGameLayer_int (p_this: jl, p_p_layerInterface: jl, p_p_anotherTargetDistance: jl): jl = let
   val l_l_layerInterface = ref<jl>(0LL)
   val l_l_anotherTargetDistance = ref<jl>(0LL)
   val l_l_geographicMapCellPosition = ref<jl>(0LL)
@@ -501,7 +501,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_setCurrentTargetLayerInterface_1__hO(p_this, !l_l_layerInterface));
+    jr_discard(jm_setCurrentTargetLayerInterface_1__hO__xAdvancedRTSGameLayer(p_this, !l_l_layerInterface));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -516,7 +516,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    if jt(jb((jt(jnot(jm_isCloseRange_2__hOI(p_this, !l_l_layerInterface, !l_l_anotherTargetDistance))) && jt(jm_canInsertWaypoint_2__hIU(p_this, 0LL, UnitWaypointBehavior2__uget_currentTargetLayerInterfaceP(p_this)))))) then
+    if jt(jb((jt(jnot(jm_isCloseRange_2__hOI__xAdvancedRTSGameLayer_int(p_this, !l_l_layerInterface, !l_l_anotherTargetDistance))) && jt(jm_canInsertWaypoint_2__hIU(p_this, 0LL, UnitWaypointBehavior2__uget_currentTargetLayerInterfaceP(p_this)))))) then
       (
         !l_l_geographicMapCellPosition := jm_getCurrentGeographicMapCellPosition_0(UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer(p_this));
         if (!jexc != 0LL) then
@@ -529,12 +529,12 @@ in
           (
             (!jret := 0LL; $raise JRet())
           );
-        !l_l_list := jm_getPathsListFromCacheOnly_1__hO(!l_l_waypoint, !l_l_geographicMapCellPosition);
+        !l_l_list := jm_getPathsListFromCacheOnly_1__hO__xGeographicMapCellPosition(!l_l_waypoint, !l_l_geographicMapCellPosition);
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
           );
-        jr_discard(jm_setWaypointPathsList_1__hO(p_this, !l_l_list));
+        jr_discard(jm_setWaypointPathsList_1__hO__xBasicArrayList(p_this, !l_l_list));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
@@ -605,7 +605,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement UnitWaypointBehavior2__m_setGeographicMapCellHistoryPath_1__pO (p_this: jl, p_p_geographicMapCellPositionBasicArrayList: jl): jl = let
+implement UnitWaypointBehavior2__m_setGeographicMapCellHistoryPath_1__pO__xBasicArrayList (p_this: jl, p_p_geographicMapCellPositionBasicArrayList: jl): jl = let
   val l_l_geographicMapCellPositionBasicArrayList = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -618,7 +618,7 @@ in
         (!jret := 0LL; $raise JRet())
       );
     jr_discard(UnitWaypointBehavior2__uset_nextUnvisitedPathGeographicMapCellPosition(p_this, SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION()));
-    jr_discard(UnitWaypointBehavior__m_setGeographicMapCellHistoryPath_1__hO(p_this, !l_l_geographicMapCellPositionBasicArrayList));
+    jr_discard(UnitWaypointBehavior__m_setGeographicMapCellHistoryPath_1__hO__xBasicArrayList(p_this, !l_l_geographicMapCellPositionBasicArrayList));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -661,7 +661,7 @@ in
               (
                 (!jret := 0LL; $raise JRet())
               );
-            jr_discard(jm_removeWaypoint_2__hOS(p_this, !l_l_targetLayer, jgetf_WAYPOINT_DESTROYED(UnitWaypointBehavior2__uget_unitWaypointStrings(p_this))));
+            jr_discard(jm_removeWaypoint_2__hOS__xAdvancedRTSGameLayer_String(p_this, !l_l_targetLayer, jgetf_WAYPOINT_DESTROYED(UnitWaypointBehavior2__uget_unitWaypointStrings(p_this))));
             if (!jexc != 0LL) then
               (
                 (!jret := 0LL; $raise JRet())
@@ -681,7 +681,7 @@ in
                   (
                     (!jret := 0LL; $raise JRet())
                   );
-                if jt(jm_visitIfAtMidPoint_1__hO(p_this, !l_l_geographicMapCellPosition)) then
+                if jt(jm_visitIfAtMidPoint_1__hO__xGeographicMapCellPosition(p_this, !l_l_geographicMapCellPosition)) then
                   (
                     jr_discard(jm_processWaypointTrackedVisit_2__hUO(jgetf_waypoint2LogHelperP(UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer(p_this)), UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer(p_this), !l_l_geographicMapCellPosition));
                     if (!jexc != 0LL) then
@@ -702,7 +702,7 @@ in
                       (
                         (!jret := 0LL; $raise JRet())
                       );
-                    jr_discard(jm_removeWaypoint_2__hOS(p_this, UnitWaypointBehavior2__uget_currentTargetLayerInterfaceP(p_this), jgetf_ALL_VISITED(UnitWaypointBehavior2__uget_unitWaypointStrings(p_this))));
+                    jr_discard(jm_removeWaypoint_2__hOS__xAdvancedRTSGameLayer_String(p_this, UnitWaypointBehavior2__uget_currentTargetLayerInterfaceP(p_this), jgetf_ALL_VISITED(UnitWaypointBehavior2__uget_unitWaypointStrings(p_this))));
                     if (!jexc != 0LL) then
                       (
                         (!jret := 0LL; $raise JRet())
@@ -711,12 +711,12 @@ in
               )
             else (if jt(jb((jt(jb((UnitWaypointBehavior2__uget_currentTargetLayerInterfaceP(p_this) = 0LL))) || jt(UnitWaypointBehavior2__uget_waypointOverridesAttacking(p_this))))) then
               (
-                !l_l_list := jm_getPathsListFromCacheOnly_1__hO(jm_getWaypoint_0(jm_getWaypointBehavior_0(!l_l_targetLayer)), !l_l_geographicMapCellPosition);
+                !l_l_list := jm_getPathsListFromCacheOnly_1__hO__xGeographicMapCellPosition(jm_getWaypoint_0(jm_getWaypointBehavior_0(!l_l_targetLayer)), !l_l_geographicMapCellPosition);
                 if (!jexc != 0LL) then
                   (
                     (!jret := 0LL; $raise JRet())
                   );
-                jr_discard(jm_setWaypointPathsList_1__hO(p_this, !l_l_list));
+                jr_discard(jm_setWaypointPathsList_1__hO__xBasicArrayList(p_this, !l_l_list));
                 if (!jexc != 0LL) then
                   (
                     (!jret := 0LL; $raise JRet())
@@ -729,14 +729,14 @@ in
                       (
                         (!jret := 0LL; $raise JRet())
                       );
-                    jr_discard(jm_runWaypointPathTask_1__hO(p_this, !l_l_targetLayer));
+                    jr_discard(jm_runWaypointPathTask_1__hO__xAdvancedRTSGameLayer(p_this, !l_l_targetLayer));
                     if (!jexc != 0LL) then
                       (
                         (!jret := 0LL; $raise JRet())
                       );
                     (!jret := 0LL; $raise JRet())
                   );
-                jr_discard(jm_setWaypointPath_1__hO(p_this, !l_l_targetLayer));
+                jr_discard(jm_setWaypointPath_1__hO__xAdvancedRTSGameLayer(p_this, !l_l_targetLayer));
                 if (!jexc != 0LL) then
                   (
                     (!jret := 0LL; $raise JRet())
@@ -800,7 +800,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement UnitWaypointBehavior2__m_visitIfAtMidPoint_1__pO (p_this: jl, p_p_geographicMapCellPosition: jl): jl = let
+implement UnitWaypointBehavior2__m_visitIfAtMidPoint_1__pO__xGeographicMapCellPosition (p_this: jl, p_p_geographicMapCellPosition: jl): jl = let
   val l_l_geographicMapCellPosition = ref<jl>(0LL)
   val l_l_unitLayer = ref<jl>(0LL)
   val l_l_point = ref<jl>(0LL)
@@ -859,7 +859,7 @@ in
           ));
         if jt(!l_l_beyondMidPoint) then
           (
-            (!jret := jm_visit_1__hO(UnitWaypointBehavior2__uget_currentGeographicMapCellHistoryP(p_this), !l_l_geographicMapCellPosition); $raise JRet())
+            (!jret := jm_visit_1__hO__xGeographicMapCellPosition(UnitWaypointBehavior2__uget_currentGeographicMapCellHistoryP(p_this), !l_l_geographicMapCellPosition); $raise JRet())
           )
       );
     (!jret := 0LL; $raise JRet());
@@ -869,7 +869,7 @@ in
 end
 implement UnitWaypointBehavior2__m_processTargetList_0 (p_this: jl): jl = let
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N88514 = ref<bool>(false)
+  val l_jfirst_N88529 = ref<bool>(false)
   val l_l_layerInterface = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -882,14 +882,14 @@ in
       );
     (
       !l_l_index := ji((jm_size_0(jm_getPossibleTargetList_0(p_this)) - 1LL));
-      !l_jfirst_N88514 := true;
+      !l_jfirst_N88529 := true;
       while (true)
         (
-          if not(!l_jfirst_N88514) then
+          if not(!l_jfirst_N88529) then
             (
               !l_l_index := ji((!l_l_index - 1LL))
             );
-          !l_jfirst_N88514 := false;
+          !l_jfirst_N88529 := false;
           if not(jt(jb((!l_l_index >= 0LL)))) then
             (
               $break
@@ -901,7 +901,7 @@ in
             );
           if jt(jm_isDestroyed_0(!l_l_layerInterface)) then
             (
-              jr_discard(jm_remove_1__hO(jm_getPossibleTargetList_0(p_this), !l_l_layerInterface));
+              jr_discard(jm_remove_1__hO__xAdvancedRTSGameLayer(jm_getPossibleTargetList_0(p_this), !l_l_layerInterface));
               if (!jexc != 0LL) then
                 (
                   $break
@@ -909,7 +909,7 @@ in
             )
           else
             (
-              jr_discard(jm_onEnemyMovement_1__hO(p_this, !l_l_layerInterface));
+              jr_discard(jm_onEnemyMovement_1__hO__xAdvancedRTSGameLayer(p_this, !l_l_layerInterface));
               if (!jexc != 0LL) then
                 (
                   $break
@@ -929,7 +929,7 @@ in
           (
             (!jret := 0LL; $raise JRet())
           );
-        jr_discard(jm_runWaypointPathTask_1__hO(p_this, UnitWaypointBehavior2__uget_currentTargetLayerInterfaceP(p_this)));
+        jr_discard(jm_runWaypointPathTask_1__hO__xAdvancedRTSGameLayer(p_this, UnitWaypointBehavior2__uget_currentTargetLayerInterfaceP(p_this)));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
@@ -1095,7 +1095,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement UnitWaypointBehavior2__m_setWaypointPath_1__pO (p_this: jl, p_p_waypointLayer: jl): jl = let
+implement UnitWaypointBehavior2__m_setWaypointPath_1__pO__xAdvancedRTSGameLayer (p_this: jl, p_p_waypointLayer: jl): jl = let
   val l_l_waypointLayer = ref<jl>(0LL)
   val l_l_MAX = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -1105,7 +1105,7 @@ in
     !l_l_waypointLayer := p_p_waypointLayer;
     if jt(jb((jm_size_0(UnitWaypointBehavior2__uget_waypointPathsListP(p_this)) != 0LL))) then
       (
-        jr_discard(jm_setCurrentTargetLayerInterface_1__hO(p_this, !l_l_waypointLayer));
+        jr_discard(jm_setCurrentTargetLayerInterface_1__hO__xAdvancedRTSGameLayer(p_this, !l_l_waypointLayer));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
@@ -1134,7 +1134,7 @@ in
           (
             (!jret := 0LL; $raise JRet())
           );
-        jr_discard(jm_removeWaypoint_2__hOS(p_this, !l_l_waypointLayer, jgetf_ALREADY_THERE(UnitWaypointBehavior2__uget_unitWaypointStrings(p_this))));
+        jr_discard(jm_removeWaypoint_2__hOS__xAdvancedRTSGameLayer_String(p_this, !l_l_waypointLayer, jgetf_ALREADY_THERE(UnitWaypointBehavior2__uget_unitWaypointStrings(p_this))));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
@@ -1144,7 +1144,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement UnitWaypointBehavior2__m_runWaypointPathTask_1__pO (p_this: jl, p_p_waypointLayer: jl): jl = let
+implement UnitWaypointBehavior2__m_runWaypointPathTask_1__pO__xAdvancedRTSGameLayer (p_this: jl, p_p_waypointLayer: jl): jl = let
   val l_l_waypointLayer = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -1174,7 +1174,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_setTargetLayer_1__hO(UnitWaypointBehavior2__uget_waypointPathRunnable(p_this), !l_l_waypointLayer));
+    jr_discard(jm_setTargetLayer_1__hO__xAdvancedRTSGameLayer(UnitWaypointBehavior2__uget_waypointPathRunnable(p_this), !l_l_waypointLayer));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -1188,7 +1188,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement UnitWaypointBehavior2__m_removeWaypoint_2__pOS (p_this: jl, p_p_waypointLayer: jl, p_p_reason: jl): jl = let
+implement UnitWaypointBehavior2__m_removeWaypoint_2__pOS__xRTSLayer_String (p_this: jl, p_p_waypointLayer: jl, p_p_reason: jl): jl = let
   val l_l_waypointLayer = ref<jl>(0LL)
   val l_l_reason = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -1202,7 +1202,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_remove_1__hO(UnitWaypointBehavior2__uget_targetList(p_this), !l_l_waypointLayer));
+    jr_discard(jm_remove_1__hO__xRTSLayer(UnitWaypointBehavior2__uget_targetList(p_this), !l_l_waypointLayer));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -1268,7 +1268,7 @@ end
 implement UnitWaypointBehavior2__m_isWaypointListEmptyOrOnlyTargets_0 (p_this: jl): jl = let
   val l_l_list = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N91934 = ref<bool>(false)
+  val l_jfirst_N91949 = ref<bool>(false)
   val l_l_layerInterface = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -1281,14 +1281,14 @@ in
       );
     (
       !l_l_index := ji((jm_size_0(!l_l_list) - 1LL));
-      !l_jfirst_N91934 := true;
+      !l_jfirst_N91949 := true;
       while (true)
         (
-          if not(!l_jfirst_N91934) then
+          if not(!l_jfirst_N91949) then
             (
               !l_l_index := ji((!l_l_index - 1LL))
             );
-          !l_jfirst_N91934 := false;
+          !l_jfirst_N91949 := false;
           if not(jt(jb((!l_l_index >= 0LL)))) then
             (
               $break
@@ -1313,7 +1313,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement UnitWaypointBehavior2__m_isCloseRange_2__pOI (p_this: jl, p_p_layerInterface: jl, p_p_targetDistance: jl): jl = let
+implement UnitWaypointBehavior2__m_isCloseRange_2__pOI__xAdvancedRTSGameLayer_int (p_this: jl, p_p_layerInterface: jl, p_p_targetDistance: jl): jl = let
   val l_l_layerInterface = ref<jl>(0LL)
   val l_l_targetDistance = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -1327,7 +1327,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement UnitWaypointBehavior2__m_isInSensorRange_2__pOI (p_this: jl, p_p_layerInterface: jl, p_p_targetDistance: jl): jl = let
+implement UnitWaypointBehavior2__m_isInSensorRange_2__pOI__xCollidableDestroyableDamageableLayer_int (p_this: jl, p_p_layerInterface: jl, p_p_targetDistance: jl): jl = let
   val l_l_layerInterface = ref<jl>(0LL)
   val l_l_targetDistance = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -1395,7 +1395,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement UnitWaypointBehavior2__m_addWaypointFromUser_1__pO (p_this: jl, p_p_advancedRTSGameLayer: jl): jl = let
+implement UnitWaypointBehavior2__m_addWaypointFromUser_1__pO__xAdvancedRTSGameLayer (p_this: jl, p_p_advancedRTSGameLayer: jl): jl = let
   val l_l_advancedRTSGameLayer = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -1420,7 +1420,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_add_1__hO(UnitWaypointBehavior2__uget_targetList(p_this), !l_l_advancedRTSGameLayer));
+    jr_discard(jm_add_1__hO__xAdvancedRTSGameLayer(UnitWaypointBehavior2__uget_targetList(p_this), !l_l_advancedRTSGameLayer));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -1434,7 +1434,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement UnitWaypointBehavior2__m_addBuildingChase_2__pOO (p_this: jl, p_p_allbinaryLayer: jl, p_p_cellPosition: jl): jl = let
+implement UnitWaypointBehavior2__m_addBuildingChase_2__pOO__xAllBinaryLayer_GeographicMapCellPosition (p_this: jl, p_p_allbinaryLayer: jl, p_p_cellPosition: jl): jl = let
   val l_l_allbinaryLayer = ref<jl>(0LL)
   val l_l_cellPosition = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -1443,14 +1443,14 @@ in
     (
     !l_l_allbinaryLayer := p_p_allbinaryLayer;
     !l_l_cellPosition := p_p_cellPosition;
-    if jt(jnot(jm_contains_1__hO(jm_getList_0(UnitWaypointBehavior2__uget_buildingSteeringVisitor(p_this)), !l_l_allbinaryLayer))) then
+    if jt(jnot(jm_contains_1__hO__xAllBinaryLayer(jm_getList_0(UnitWaypointBehavior2__uget_buildingSteeringVisitor(p_this)), !l_l_allbinaryLayer))) then
       (
-        jr_discard(jm_add_1__hO(jm_getList_0(UnitWaypointBehavior2__uget_buildingSteeringVisitor(p_this)), !l_l_allbinaryLayer));
+        jr_discard(jm_add_1__hO__xAllBinaryLayer(jm_getList_0(UnitWaypointBehavior2__uget_buildingSteeringVisitor(p_this)), !l_l_allbinaryLayer));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
           );
-        jr_discard(jm_add_1__hO(jm_getPositionList_0(UnitWaypointBehavior2__uget_buildingSteeringVisitor(p_this)), !l_l_cellPosition));
+        jr_discard(jm_add_1__hO__xGeographicMapCellPosition(jm_getPositionList_0(UnitWaypointBehavior2__uget_buildingSteeringVisitor(p_this)), !l_l_cellPosition));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
@@ -1468,7 +1468,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement UnitWaypointBehavior2__m_buildingChase_2__pOO (p_this: jl, p_p_allbinaryLayer: jl, p_p_cellPosition: jl): jl = let
+implement UnitWaypointBehavior2__m_buildingChase_2__pOO__xAllBinaryLayer_GeographicMapCellPosition (p_this: jl, p_p_allbinaryLayer: jl, p_p_cellPosition: jl): jl = let
   val l_l_allbinaryLayer = ref<jl>(0LL)
   val l_l_cellPosition = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -1477,12 +1477,12 @@ in
     (
     !l_l_allbinaryLayer := p_p_allbinaryLayer;
     !l_l_cellPosition := p_p_cellPosition;
-    (!jret := jm_buildingChase_2__hOO(UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer(p_this), !l_l_allbinaryLayer, !l_l_cellPosition); $raise JRet());
+    (!jret := jm_buildingChase_2__hOO__xAllBinaryLayer_GeographicMapCellPosition(UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer(p_this), !l_l_allbinaryLayer, !l_l_cellPosition); $raise JRet());
     0LL
     )
   with ~JRet() => !jret
 end
-// jclass BuildingSteeringVisitor extends UnitWaypointBehavior
+// jclass BuildingSteeringVisitor extends SteeringVisitor
 // jfield BuildingSteeringVisitor jouter positionList
 // jouter BuildingSteeringVisitor UnitWaypointBehavior2
 val BuildingSteeringVisitor__sinit = ref<jl>(0LL)
@@ -1496,7 +1496,7 @@ in
         (!jret := 0LL; $raise JRet())
       );
     !BuildingSteeringVisitor__sinit := 1LL;
-    jr_discard(UnitWaypointBehavior__clinit());
+    jr_discard(SteeringVisitor__clinit());
     0LL
     )
   with ~JRet() => !jret
@@ -1521,7 +1521,7 @@ in
   try
     (
     jr_discard(BuildingSteeringVisitor__uset_jouter(p_this, p_p_jouter));
-    jr_discard(UnitWaypointBehavior__init_0(p_this));
+    jr_discard(SteeringVisitor__init_0(p_this));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -1547,7 +1547,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement UnitWaypointBehavior2__m_visit_1__pO (p_this: jl, p_p_anyType: jl): jl = let
+implement BuildingSteeringVisitor__m_visit_1__pO__xAny (p_this: jl, p_p_anyType: jl): jl = let
   val l_l_anyType = ref<jl>(0LL)
   val l_l_logUtil = ref<jl>(0LL)
   val l_l_allbinaryLayer = ref<jl>(0LL)
@@ -1579,7 +1579,7 @@ in
               (
                 $break
               );
-            !l_l_clear := jm_buildingChase_2__hOO(p_this, !l_l_allbinaryLayer, !l_l_cellPosition);
+            !l_l_clear := jm_buildingChase_2__hOO__xAllBinaryLayer_GeographicMapCellPosition(BuildingSteeringVisitor__uget_jouter(p_this), !l_l_allbinaryLayer, !l_l_cellPosition);
             if (!jexc != 0LL) then
               (
                 $break
@@ -1591,7 +1591,7 @@ in
                   (
                     $break
                   );
-                jr_discard(jm_clear_0(UnitWaypointBehavior2__uget_positionList(p_this)));
+                jr_discard(jm_clear_0(BuildingSteeringVisitor__uget_positionList(p_this)));
                 if (!jexc != 0LL) then
                   (
                     $break
@@ -1627,12 +1627,12 @@ in
     )
   with ~JRet() => !jret
 end
-implement UnitWaypointBehavior2__m_getPositionList_0 (p_this: jl): jl = let
+implement BuildingSteeringVisitor__m_getPositionList_0 (p_this: jl): jl = let
   val jret = ref<jl>(0LL)
 in
   try
     (
-    (!jret := UnitWaypointBehavior2__uget_positionList(p_this); $raise JRet());
+    (!jret := BuildingSteeringVisitor__uget_positionList(p_this); $raise JRet());
     0LL
     )
   with ~JRet() => !jret

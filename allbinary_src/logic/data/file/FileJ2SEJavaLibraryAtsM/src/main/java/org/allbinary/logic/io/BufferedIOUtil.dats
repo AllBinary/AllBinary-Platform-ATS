@@ -86,12 +86,12 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    !l_l_tmpOut := BufferedWriter__new_1(FileWriter__new_1(AbFileNativeUtil__s_get_1__hO(!l_l_backupFileBak)));
+    !l_l_tmpOut := BufferedWriter__new_1(FileWriter__new_1(AbFileNativeUtil__s_get_1__hO__xAbFile(!l_l_backupFileBak)));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    !l_l_tmpIn := BufferedReader__new_1(FileReader__new_1(AbFileNativeUtil__s_get_1__hO(!l_l_backupFile)));
+    !l_l_tmpIn := BufferedReader__new_1(FileReader__new_1(AbFileNativeUtil__s_get_1__hO__xAbFile(!l_l_backupFile)));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

@@ -77,7 +77,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO (p_this: jl, p_p_hashtable: jl, p_p_artificialIntelligenceInterface: jl, p_p_ownerLayerInterface: jl, p_p_gameInput: jl): jl = let
+implement NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO__xABHashtable_ArtificialIntelligenceInterfaceA_AllBinaryLayer_GameInput (p_this: jl, p_p_hashtable: jl, p_p_artificialIntelligenceInterface: jl, p_p_ownerLayerInterface: jl, p_p_gameInput: jl): jl = let
   val l_l_hashtable = ref<jl>(0LL)
   val l_l_artificialIntelligenceInterface = ref<jl>(0LL)
   val l_l_ownerLayerInterface = ref<jl>(0LL)
@@ -85,13 +85,13 @@ implement NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO (p_this: jl,
   val l_l_integerArray = ref<jl>(0LL)
   val l_l_list = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N71220 = ref<bool>(false)
+  val l_jfirst_N71278 = ref<bool>(false)
   val l_l_integerCanBeNull = ref<jl>(0LL)
   val l_l_stringBuffer = ref<jl>(0LL)
   val l_l_commonStrings = ref<jl>(0LL)
   val l_l_numberOnSameTeam = ref<jl>(0LL)
   val l_l_index_2 = ref<jl>(0LL)
-  val l_jfirst_N71984 = ref<bool>(false)
+  val l_jfirst_N72042 = ref<bool>(false)
   val jret = ref<jl>(0LL)
 in
   try
@@ -112,19 +112,19 @@ in
       );
     (
       !l_l_index := 0LL;
-      !l_jfirst_N71220 := true;
+      !l_jfirst_N71278 := true;
       while (true)
         (
-          if not(!l_jfirst_N71220) then
+          if not(!l_jfirst_N71278) then
             (
               !l_l_index := ji((!l_l_index + 1LL))
             );
-          !l_jfirst_N71220 := false;
+          !l_jfirst_N71278 := false;
           if not(jt(jb((!l_l_index < jr_alen(!l_l_integerArray))))) then
             (
               $break
             );
-          !l_l_integerCanBeNull := jm_get_1__hO(!l_l_hashtable, jr_aget(!l_l_integerArray, !l_l_index));
+          !l_l_integerCanBeNull := jm_get_1__hO__xAny(!l_l_hashtable, jr_aget(!l_l_integerArray, !l_l_index));
           if (!jexc != 0LL) then
             (
               $break
@@ -133,7 +133,7 @@ in
             (
               $break
             );
-          jr_discard(jm_add_1__hO(!l_l_list, !l_l_integerCanBeNull));
+          jr_discard(jm_add_1__hO__xAny(!l_l_list, !l_l_integerCanBeNull));
           if (!jexc != 0LL) then
             (
               $break
@@ -207,14 +207,14 @@ in
       );
     (
       !l_l_index_2 := 0LL;
-      !l_jfirst_N71984 := true;
+      !l_jfirst_N72042 := true;
       while (true)
         (
-          if not(!l_jfirst_N71984) then
+          if not(!l_jfirst_N72042) then
             (
               !l_l_index_2 := ji((!l_l_index_2 + 1LL))
             );
-          !l_jfirst_N71984 := false;
+          !l_jfirst_N72042 := false;
           if not(jt(jb((!l_l_index_2 < jr_alen(!l_l_numberOnSameTeam))))) then
             (
               $break

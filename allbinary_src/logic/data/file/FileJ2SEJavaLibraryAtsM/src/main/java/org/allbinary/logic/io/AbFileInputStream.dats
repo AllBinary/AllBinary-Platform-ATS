@@ -79,7 +79,7 @@ in
     (
     jr_discard(AbFileInputStream__clinit());
     !l_l_file := p_p_file;
-    (!jret := AbFileInputStream__new_1(jm_getPath_0(AbFileNativeUtil__s_get_1__hO(!l_l_file))); $raise JRet());
+    (!jret := AbFileInputStream__new_1(jm_getPath_0(AbFileNativeUtil__s_get_1__hO__xAbFile(!l_l_file))); $raise JRet());
     0LL
     )
   with ~JRet() => !jret

@@ -134,12 +134,12 @@ in
               (
                 $break
               );
-            jr_discard(jm_add_1__hO(!l_l_list, !l_l_UP));
+            jr_discard(jm_add_1__hO__xTouchButton(!l_l_list, !l_l_UP));
             if (!jexc != 0LL) then
               (
                 $break
               );
-            jr_discard(jm_add_1__hO(!l_l_list, !l_l_DOWN));
+            jr_discard(jm_add_1__hO__xTouchButton(!l_l_list, !l_l_DOWN));
             if (!jexc != 0LL) then
               (
                 $break

@@ -94,7 +94,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement BasicHighScoresFactory__m_fetchHighScores_2__pOO (p_this: jl, p_p_gameInfo: jl, p_p_highScoresResultsListener: jl): jl = let
+implement BasicHighScoresFactory__m_fetchHighScores_2__pOO__xGameInfo_HighScoresResultsListener (p_this: jl, p_p_gameInfo: jl, p_p_highScoresResultsListener: jl): jl = let
   val l_l_gameInfo = ref<jl>(0LL)
   val l_l_highScoresResultsListener = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -108,7 +108,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_fetchHighScoresPreload_3__hOOZ(p_this, !l_l_gameInfo, !l_l_highScoresResultsListener, 1LL));
+    jr_discard(jm_fetchHighScoresPreload_3__hOOZ__xGameInfo_HighScoresResultsListener_boolean(p_this, !l_l_gameInfo, !l_l_highScoresResultsListener, 1LL));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -117,7 +117,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement BasicHighScoresFactory__m_fetchHighScoresPreload_3__pOOZ (p_this: jl, p_p_gameInfo: jl, p_p_highScoresResultsListener: jl, p_p_preload: jl): jl = let
+implement BasicHighScoresFactory__m_fetchHighScoresPreload_3__pOOZ__xGameInfo_HighScoresResultsListener_boolean (p_this: jl, p_p_gameInfo: jl, p_p_highScoresResultsListener: jl, p_p_preload: jl): jl = let
   val l_l_gameInfo = ref<jl>(0LL)
   val l_l_highScoresResultsListener = ref<jl>(0LL)
   val l_l_preload = ref<jl>(0LL)

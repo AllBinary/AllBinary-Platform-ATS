@@ -195,7 +195,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement BasicGeographicMapCellPositionFactory__m_visit_1__pO (p_this: jl, p_p_geographicMapCelPositionFactoryInitVisitorInterface: jl): jl = let
+implement BasicGeographicMapCellPositionFactory__m_visit_1__pO__xGeographicMapCellPositionFactoryInitVisitorInterface (p_this: jl, p_p_geographicMapCelPositionFactoryInitVisitorInterface: jl): jl = let
   val l_l_geographicMapCelPositionFactoryInitVisitorInterface = ref<jl>(0LL)
   val l_l_tiledLayer = ref<jl>(0LL)
   val l_l_columns = ref<jl>(0LL)
@@ -259,7 +259,7 @@ in
                       (
                         $break
                       );
-                    jr_discard(jm_visit_2__hOO(!l_l_geographicMapCelPositionFactoryInitVisitorInterface, !l_l_tiledLayer, !l_l_cellPosition));
+                    jr_discard(jm_visit_2__hOO__xAllBinaryTiledLayer_GeographicMapCellPosition(!l_l_geographicMapCelPositionFactoryInitVisitorInterface, !l_l_tiledLayer, !l_l_cellPosition));
                     if (!jexc != 0LL) then
                       (
                         $break
@@ -320,7 +320,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement BasicGeographicMapCellPositionFactory__m_getInstance_1__pO (p_this: jl, p_p_anotherMapGeographicMapCellPosition: jl): jl = let
+implement BasicGeographicMapCellPositionFactory__m_getInstance_1__pO__xGeographicMapCellPosition (p_this: jl, p_p_anotherMapGeographicMapCellPosition: jl): jl = let
   val l_l_anotherMapGeographicMapCellPosition = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in

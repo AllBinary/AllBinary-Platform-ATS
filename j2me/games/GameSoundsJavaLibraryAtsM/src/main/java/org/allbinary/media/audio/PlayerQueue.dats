@@ -103,7 +103,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement PlayerQueue__m_add_1__pO (p_this: jl, p_p_sound: jl): jl = let
+implement PlayerQueue__m_add_1__pO__xSound (p_this: jl, p_p_sound: jl): jl = let
   val l_l_sound = ref<jl>(0LL)
   val l_l_e = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -113,9 +113,9 @@ in
     !l_l_sound := p_p_sound;
     while (true)
       (
-        if jt(jnot(jm_contains_1__hO(PlayerQueue__uget_list(p_this), !l_l_sound))) then
+        if jt(jnot(jm_contains_1__hO__xSound(PlayerQueue__uget_list(p_this), !l_l_sound))) then
           (
-            jr_discard(jm_add_1__hO(PlayerQueue__uget_list(p_this), !l_l_sound));
+            jr_discard(jm_add_1__hO__xSound(PlayerQueue__uget_list(p_this), !l_l_sound));
             if (!jexc != 0LL) then
               (
                 $break

@@ -96,7 +96,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement DecalAnimationInterfaceFactory__m_getAnimationFactory_2__pOO (p_this: jl, p_p_basicGameResources: jl, p_p_basicColor: jl): jl = let
+implement DecalAnimationInterfaceFactory__m_getAnimationFactory_2__pOO__xBasicGameResources_BasicColor (p_this: jl, p_p_basicGameResources: jl, p_p_basicColor: jl): jl = let
   val l_l_basicGameResources = ref<jl>(0LL)
   val l_l_basicColor = ref<jl>(0LL)
   val l_l_animationInterfaceFactoryInterface = ref<jl>(0LL)

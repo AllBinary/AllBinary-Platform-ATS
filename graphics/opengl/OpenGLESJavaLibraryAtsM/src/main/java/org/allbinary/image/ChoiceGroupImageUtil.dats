@@ -103,7 +103,7 @@ implement ChoiceGroupImageUtil__m_init_0 (p_this: jl): jl = let
   val l_l_preResourceImageUtil = ref<jl>(0LL)
   val l_l_size = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N71876 = ref<bool>(false)
+  val l_jfirst_N71903 = ref<bool>(false)
   val jret = ref<jl>(0LL)
 in
   try
@@ -133,14 +133,14 @@ in
         !l_l_size := jr_alen(!l_l_imageArray);
         (
           !l_l_index := 0LL;
-          !l_jfirst_N71876 := true;
+          !l_jfirst_N71903 := true;
           while (true)
             (
-              if not(!l_jfirst_N71876) then
+              if not(!l_jfirst_N71903) then
                 (
                   !l_l_index := ji((!l_l_index + 1LL))
                 );
-              !l_jfirst_N71876 := false;
+              !l_jfirst_N71903 := false;
               if not(jt(jb((!l_l_index < !l_l_size)))) then
                 (
                   $break
@@ -166,7 +166,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ChoiceGroupImageUtil__m_update_1__pO (p_this: jl, p_p_gl: jl): jl = let
+implement ChoiceGroupImageUtil__m_update_1__pO__xGL (p_this: jl, p_p_gl: jl): jl = let
   val l_l_gl = ref<jl>(0LL)
   val l_l_features = ref<jl>(0LL)
   val l_l_choiceGroupFactory = ref<jl>(0LL)
@@ -174,7 +174,7 @@ implement ChoiceGroupImageUtil__m_update_1__pO (p_this: jl, p_p_gl: jl): jl = le
   val l_l_preResourceImageUtil = ref<jl>(0LL)
   val l_l_size = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N72379 = ref<bool>(false)
+  val l_jfirst_N72406 = ref<bool>(false)
   val jret = ref<jl>(0LL)
 in
   try
@@ -205,14 +205,14 @@ in
         !l_l_size := jr_alen(!l_l_imageArray);
         (
           !l_l_index := 0LL;
-          !l_jfirst_N72379 := true;
+          !l_jfirst_N72406 := true;
           while (true)
             (
-              if not(!l_jfirst_N72379) then
+              if not(!l_jfirst_N72406) then
                 (
                   !l_l_index := ji((!l_l_index + 1LL))
                 );
-              !l_jfirst_N72379 := false;
+              !l_jfirst_N72406 := false;
               if not(jt(jb((!l_l_index < !l_l_size)))) then
                 (
                   $break
@@ -238,7 +238,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ChoiceGroupImageUtil__m_update_1__pO (p_this: jl, p_p_graphics: jl): jl = let
+implement ChoiceGroupImageUtil__m_update_1__pO__xGraphics (p_this: jl, p_p_graphics: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
   val l_l_features = ref<jl>(0LL)
   val l_l_choiceGroupFactory = ref<jl>(0LL)
@@ -246,7 +246,7 @@ implement ChoiceGroupImageUtil__m_update_1__pO (p_this: jl, p_p_graphics: jl): j
   val l_l_preResourceImageUtil = ref<jl>(0LL)
   val l_l_size = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N72885 = ref<bool>(false)
+  val l_jfirst_N72912 = ref<bool>(false)
   val jret = ref<jl>(0LL)
 in
   try
@@ -277,14 +277,14 @@ in
         !l_l_size := jr_alen(!l_l_imageArray);
         (
           !l_l_index := 0LL;
-          !l_jfirst_N72885 := true;
+          !l_jfirst_N72912 := true;
           while (true)
             (
-              if not(!l_jfirst_N72885) then
+              if not(!l_jfirst_N72912) then
                 (
                   !l_l_index := ji((!l_l_index + 1LL))
                 );
-              !l_jfirst_N72885 := false;
+              !l_jfirst_N72912 := false;
               if not(jt(jb((!l_l_index < !l_l_size)))) then
                 (
                   $break

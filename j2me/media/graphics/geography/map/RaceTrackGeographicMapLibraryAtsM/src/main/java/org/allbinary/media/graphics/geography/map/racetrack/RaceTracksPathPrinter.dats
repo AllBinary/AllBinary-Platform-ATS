@@ -68,7 +68,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement RaceTracksPathPrinter__m_printPath_1__pO (p_this: jl, p_p_list: jl): jl = let
+implement RaceTracksPathPrinter__m_printPath_1__pO__xBasicArrayList (p_this: jl, p_p_list: jl): jl = let
   val l_l_list = ref<jl>(0LL)
   val l_l_size = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
@@ -118,7 +118,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement RaceTracksPathPrinter__m_printPaths_1__pO (p_this: jl, p_p_list: jl): jl = let
+implement RaceTracksPathPrinter__m_printPaths_1__pO__xBasicArrayList (p_this: jl, p_p_list: jl): jl = let
   val l_l_list = ref<jl>(0LL)
   val l_l_size = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
@@ -152,7 +152,7 @@ in
             (
               $break
             );
-          jr_discard(jm_printPath_1__hO(p_this, jm_get_1__hI(!l_l_list, !l_l_index)));
+          jr_discard(jm_printPath_1__hO__xBasicArrayList(p_this, jm_get_1__hI(!l_l_list, !l_l_index)));
           if (!jexc != 0LL) then
             (
               $break

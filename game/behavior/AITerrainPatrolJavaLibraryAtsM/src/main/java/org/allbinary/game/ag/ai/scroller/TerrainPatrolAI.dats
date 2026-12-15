@@ -73,7 +73,7 @@ in
         (!jret := 0LL; $raise JRet())
       );
     jr_discard(TerrainPatrolAI__initFields(p_this));
-    jr_discard(jm_addListener_1__hO(TerrainEventHandler__s_getInstance_1__hO(!l_l_ownerLayerInterface), TerrainPatrolAI__uget_terrainEventListener(p_this)));
+    jr_discard(jm_addListener_1__hO(TerrainEventHandler__s_getInstance_1__hO__xAllBinaryLayer(!l_l_ownerLayerInterface), TerrainPatrolAI__uget_terrainEventListener(p_this)));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -127,7 +127,7 @@ implement TerrainPatrolAI__m_changeDirectionIfCliffReached_0 (p_this: jl): jl = 
   val l_l_list = ref<jl>(0LL)
   val l_l_size = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N71593 = ref<bool>(false)
+  val l_jfirst_N71651 = ref<bool>(false)
   val l_l_terrainEvent = ref<jl>(0LL)
   val l_l_basicTerrainInfo = ref<jl>(0LL)
   val l_l_angle = ref<jl>(0LL)
@@ -147,14 +147,14 @@ in
       );
     (
       !l_l_index := 0LL;
-      !l_jfirst_N71593 := true;
+      !l_jfirst_N71651 := true;
       while (true)
         (
-          if not(!l_jfirst_N71593) then
+          if not(!l_jfirst_N71651) then
             (
               !l_l_index := ji((!l_l_index + 1LL))
             );
-          !l_jfirst_N71593 := false;
+          !l_jfirst_N71651 := false;
           if not(jt(jb((!l_l_index < !l_l_size)))) then
             (
               $break

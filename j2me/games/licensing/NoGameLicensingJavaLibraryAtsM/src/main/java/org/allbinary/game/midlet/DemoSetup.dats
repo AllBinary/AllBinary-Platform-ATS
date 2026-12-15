@@ -68,7 +68,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement DemoSetup__m_init_1__pO (p_this: jl, p_p_gameMidlet: jl): jl = let
+implement DemoSetup__m_init_1__pO__xGameMidlet (p_this: jl, p_p_gameMidlet: jl): jl = let
   val l_l_gameMidlet = ref<jl>(0LL)
 in
   (

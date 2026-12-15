@@ -160,7 +160,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement GroupFactory__m_init_2__pIA (p_this: jl, p_p_groups: jl, p_p_nameArray: jl): jl = let
+implement GroupFactory__m_init_2__pIA__xshort_StringA (p_this: jl, p_p_groups: jl, p_p_nameArray: jl): jl = let
   val l_l_groups = ref<jl>(0LL)
   val l_l_nameArray = ref<jl>(0LL)
   val l_l_stringMaker = ref<jl>(0LL)
@@ -221,7 +221,7 @@ in
                 $break
               )
           );
-        jr_discard(jm_add_1__hO(GroupFactory__uget_list(p_this), Group__new_2(!l_l_name, jr_i16((ji((!l_l_size + 3LL)))))));
+        jr_discard(jm_add_1__hO__xGroup(GroupFactory__uget_list(p_this), Group__new_2(!l_l_name, jr_i16((ji((!l_l_size + 3LL)))))));
         if (!jexc != 0LL) then
           (
             $break

@@ -115,7 +115,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement MyFormUtil__m_updateMeasurement_1__pO (p_this: jl, p_p_graphics: jl): jl = let
+implement MyFormUtil__m_updateMeasurement_1__pO__xGraphics (p_this: jl, p_p_graphics: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
   val l_l_font = ref<jl>(0LL)
   val l_l_displayInfo = ref<jl>(0LL)
@@ -149,12 +149,12 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    !l_l_TOTAL_CHAR_WIDTH := (if jt(jb((jt(jm_isJOGL_0(SWTJOGLProcessor__s_getInstance_0())) && jt(!l_l_isOpenGL)))) then 2LL else 3LL);
+    !l_l_TOTAL_CHAR_WIDTH := ((if jt(jb((jt(jm_isJOGL_0(SWTJOGLProcessor__s_getInstance_0())) && jt(!l_l_isOpenGL)))) then 2LL else 3LL) : jl);
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    !l_l_width := MyFontProcessor__s_defaultStringWidth_2__hOI(!l_l_font, !l_l_TOTAL_CHAR_WIDTH);
+    !l_l_width := MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int(!l_l_font, !l_l_TOTAL_CHAR_WIDTH);
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

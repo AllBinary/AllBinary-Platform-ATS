@@ -92,7 +92,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement BaseChangedGameFeatureListener__m_onEvent_1__pO (p_this: jl, p_p_eventObject: jl): jl = let
+implement BaseChangedGameFeatureListener__m_onEvent_1__pO__xAllBinaryEventObject (p_this: jl, p_p_eventObject: jl): jl = let
   val l_l_eventObject = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -108,7 +108,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement BaseChangedGameFeatureListener__m_onGameFeatureChange_1__pO (p_this: jl, p_p_gameFeatureEvent: jl): jl = let
+implement BaseChangedGameFeatureListener__m_onGameFeatureChange_1__pO__xGameFeatureEvent (p_this: jl, p_p_gameFeatureEvent: jl): jl = let
   val l_l_gameFeatureEvent = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -134,14 +134,14 @@ in
     )
   with ~JRet() => !jret
 end
-implement BaseChangedGameFeatureListener__m_add_1__pO (p_this: jl, p_p_gameFeature: jl): jl = let
+implement BaseChangedGameFeatureListener__m_add_1__pO__xFeature (p_this: jl, p_p_gameFeature: jl): jl = let
   val l_l_gameFeature = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_gameFeature := p_p_gameFeature;
-    jr_discard(jm_add_1__hO(BaseChangedGameFeatureListener__uget_list(p_this), !l_l_gameFeature));
+    jr_discard(jm_add_1__hO__xFeature(BaseChangedGameFeatureListener__uget_list(p_this), !l_l_gameFeature));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -150,14 +150,14 @@ in
     )
   with ~JRet() => !jret
 end
-implement BaseChangedGameFeatureListener__m_remove_1__pO (p_this: jl, p_p_gameFeature: jl): jl = let
+implement BaseChangedGameFeatureListener__m_remove_1__pO__xFeature (p_this: jl, p_p_gameFeature: jl): jl = let
   val l_l_gameFeature = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_gameFeature := p_p_gameFeature;
-    jr_discard(jm_remove_1__hO(BaseChangedGameFeatureListener__uget_list(p_this), !l_l_gameFeature));
+    jr_discard(jm_remove_1__hO__xFeature(BaseChangedGameFeatureListener__uget_list(p_this), !l_l_gameFeature));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -186,7 +186,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement BaseChangedGameFeatureListener__m_isChangedFeature_1__pO (p_this: jl, p_p_gameFeature: jl): jl = let
+implement BaseChangedGameFeatureListener__m_isChangedFeature_1__pO__xFeature (p_this: jl, p_p_gameFeature: jl): jl = let
   val l_l_gameFeature = ref<jl>(0LL)
   val l_l_isChanged = ref<jl>(0LL)
   val l_l_stringBuffer = ref<jl>(0LL)
@@ -195,7 +195,7 @@ in
   try
     (
     !l_l_gameFeature := p_p_gameFeature;
-    !l_l_isChanged := jm_contains_1__hO(BaseChangedGameFeatureListener__uget_list(p_this), !l_l_gameFeature);
+    !l_l_isChanged := jm_contains_1__hO__xFeature(BaseChangedGameFeatureListener__uget_list(p_this), !l_l_gameFeature);
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -210,7 +210,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_append_1__hS(!l_l_stringBuffer, jm_toString_1__hO(StringUtil__s_getInstance_0(), !l_l_gameFeature)));
+    jr_discard(jm_append_1__hS(!l_l_stringBuffer, jm_toString_1__hO__xFeature(StringUtil__s_getInstance_0(), !l_l_gameFeature)));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -220,7 +220,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_appendboolean_1__hZ(!l_l_stringBuffer, jm_isFeature_1__hO(Features__s_getInstance_0(), !l_l_gameFeature)));
+    jr_discard(jm_appendboolean_1__hZ(!l_l_stringBuffer, jm_isFeature_1__hO__xFeature(Features__s_getInstance_0(), !l_l_gameFeature)));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

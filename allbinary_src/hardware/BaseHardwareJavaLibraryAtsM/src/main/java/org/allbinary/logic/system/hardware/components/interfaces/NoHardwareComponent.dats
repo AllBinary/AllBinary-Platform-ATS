@@ -96,7 +96,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement NoHardwareComponent__m_compareTo_1__pO (p_this: jl, p_p_componentInterface: jl): jl = let
+implement NoHardwareComponent__m_compareTo_1__pO__xHardwareComponentInterface (p_this: jl, p_p_componentInterface: jl): jl = let
   val l_l_componentInterface = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in

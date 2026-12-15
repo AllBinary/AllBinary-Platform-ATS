@@ -202,7 +202,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_setSpeed_1__hO(p_this, BasicDecimal__new_1(!l_l_speed)));
+    jr_discard(jm_setSpeed_1__hO__xBasicDecimal(p_this, BasicDecimal__new_1(!l_l_speed)));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -295,7 +295,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement WeaponProperties__m_setSpeed_1__pO (p_this: jl, p_p_speed: jl): jl = let
+implement WeaponProperties__m_setSpeed_1__pO__xBasicDecimal (p_this: jl, p_p_speed: jl): jl = let
   val l_l_speed = ref<jl>(0LL)
 in
   (

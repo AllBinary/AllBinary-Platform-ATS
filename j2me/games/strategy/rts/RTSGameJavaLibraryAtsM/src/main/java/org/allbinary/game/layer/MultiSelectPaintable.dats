@@ -98,7 +98,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement MultiSelectPaintable__m_updateMeasurement_1__pO (p_this: jl, p_p_graphics: jl): jl = let
+implement MultiSelectPaintable__m_updateMeasurement_1__pO__xGraphics (p_this: jl, p_p_graphics: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
   val l_l_font = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -106,7 +106,7 @@ in
   try
     (
     !l_l_graphics := p_p_graphics;
-    jr_discard(SelectionHudPaintable__m_updateMeasurement_1__hO(p_this, !l_l_graphics));
+    jr_discard(SelectionHudPaintable__m_updateMeasurement_1__hO__xGraphics(p_this, !l_l_graphics));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -130,16 +130,16 @@ in
     )
   with ~JRet() => !jret
 end
-implement MultiSelectPaintable__m_update_1__pO (p_this: jl, p_p_list: jl): jl = let
+implement MultiSelectPaintable__m_update_1__pO__xBasicArrayList (p_this: jl, p_p_list: jl): jl = let
   val l_l_list = ref<jl>(0LL)
   val l_l_size = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N77804 = ref<bool>(false)
+  val l_jfirst_N77819 = ref<bool>(false)
   val l_l_rtsLayer = ref<jl>(0LL)
   val l_l_COMMA_SEP = ref<jl>(0LL)
   val l_l_stringBuffer = ref<jl>(0LL)
   val l_l_index_2 = ref<jl>(0LL)
-  val l_jfirst_N78161 = ref<bool>(false)
+  val l_jfirst_N78176 = ref<bool>(false)
   val l_l_rootName = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -163,14 +163,14 @@ in
       );
     (
       !l_l_index := ji((jm_size_0(!l_l_list) - 1LL));
-      !l_jfirst_N77804 := true;
+      !l_jfirst_N77819 := true;
       while (true)
         (
-          if not(!l_jfirst_N77804) then
+          if not(!l_jfirst_N77819) then
             (
               !l_l_index := ji((!l_l_index - 1LL))
             );
-          !l_jfirst_N77804 := false;
+          !l_jfirst_N77819 := false;
           if not(jt(jb((!l_l_index >= 0LL)))) then
             (
               $break
@@ -206,14 +206,14 @@ in
       );
     (
       !l_l_index_2 := ji((jm_size_0(MultiSelectPaintable__uget_rootNameList(p_this)) - 1LL));
-      !l_jfirst_N78161 := true;
+      !l_jfirst_N78176 := true;
       while (true)
         (
-          if not(!l_jfirst_N78161) then
+          if not(!l_jfirst_N78176) then
             (
               !l_l_index_2 := ji((!l_l_index_2 - 1LL))
             );
-          !l_jfirst_N78161 := false;
+          !l_jfirst_N78176 := false;
           if not(jt(jb((!l_l_index_2 >= 0LL)))) then
             (
               $break
@@ -265,7 +265,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement MultiSelectPaintable__m_paint_1__pO (p_this: jl, p_p_graphics: jl): jl = let
+implement MultiSelectPaintable__m_paint_1__pO__xGraphics (p_this: jl, p_p_graphics: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in

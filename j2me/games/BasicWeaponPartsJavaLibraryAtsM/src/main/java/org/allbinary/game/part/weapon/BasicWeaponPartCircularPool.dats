@@ -94,7 +94,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement BasicWeaponPartCircularPool__m_init_1__pO (p_this: jl, p_p_basicWeaponPartFactoryInterface: jl): jl = let
+implement BasicWeaponPartCircularPool__m_init_1__pO__xBasicWeaponPartFactoryInterface (p_this: jl, p_p_basicWeaponPartFactoryInterface: jl): jl = let
   val l_l_basicWeaponPartFactoryInterface = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -110,7 +110,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement BasicWeaponPartCircularPool__m_getInstance_4__pOOOO (p_this: jl, p_p_sourceLayerInterface: jl, p_p_weaponProperties: jl, p_p_scoreableInterface: jl, p_p_relativeRelationship: jl): jl = let
+implement BasicWeaponPartCircularPool__m_getInstance_4__pOOOO__xAllBinaryLayer_WeaponProperties_ScoreableInterface_RelativeRelationship (p_this: jl, p_p_sourceLayerInterface: jl, p_p_weaponProperties: jl, p_p_scoreableInterface: jl, p_p_relativeRelationship: jl): jl = let
   val l_l_sourceLayerInterface = ref<jl>(0LL)
   val l_l_weaponProperties = ref<jl>(0LL)
   val l_l_scoreableInterface = ref<jl>(0LL)
@@ -123,7 +123,7 @@ in
     !l_l_weaponProperties := p_p_weaponProperties;
     !l_l_scoreableInterface := p_p_scoreableInterface;
     !l_l_relativeRelationship := p_p_relativeRelationship;
-    jr_discard(jm_init_4__hOOOO(BasicWeaponPartCircularPool__uget_basicWeaponPart(p_this), !l_l_sourceLayerInterface, !l_l_weaponProperties, !l_l_scoreableInterface, !l_l_relativeRelationship));
+    jr_discard(jm_init_4__hOOOO__xAllBinaryLayer_WeaponProperties_ScoreableInterface_RelativeRelationship(BasicWeaponPartCircularPool__uget_basicWeaponPart(p_this), !l_l_sourceLayerInterface, !l_l_weaponProperties, !l_l_scoreableInterface, !l_l_relativeRelationship));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

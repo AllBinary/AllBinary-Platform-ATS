@@ -98,7 +98,7 @@ in
           (
             $break
           );
-        jr_discard(jm_onInput_1__hO(GameInputProcessorComposite__uget_gameInputProcessorInterface(p_this), !l_l_list));
+        jr_discard(jm_onInput_1__hO__xBasicArrayList(GameInputProcessorComposite__uget_gameInputProcessorInterface(p_this), !l_l_list));
         if (!jexc != 0LL) then
           (
             $break

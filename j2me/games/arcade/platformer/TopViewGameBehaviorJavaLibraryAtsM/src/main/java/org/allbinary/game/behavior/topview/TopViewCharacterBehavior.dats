@@ -68,7 +68,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement TopViewCharacterBehavior__m_terrainEvent_6__pOOIIAO (p_this: jl, p_p_layer: jl, p_p_direction: jl, p_p_x: jl, p_p_y: jl, p_p_geographicMapInterfaceArray: jl, p_p_geographicMapCellPosition: jl): jl = let
+implement TopViewCharacterBehavior__m_terrainEvent_6__pOOIIAO__xAllBinaryLayer_Direction_int_int_BasicGeographicMapA_GeographicMapCellPosition (p_this: jl, p_p_layer: jl, p_p_direction: jl, p_p_x: jl, p_p_y: jl, p_p_geographicMapInterfaceArray: jl, p_p_geographicMapCellPosition: jl): jl = let
   val l_l_layer = ref<jl>(0LL)
   val l_l_direction = ref<jl>(0LL)
   val l_l_x = ref<jl>(0LL)
@@ -86,7 +86,7 @@ in
     0LL
   )
 end
-implement TopViewCharacterBehavior__m_terrainMove_4__pOAII (p_this: jl, p_p_layer: jl, p_p_geographicMapInterfaceArray: jl, p_p_x: jl, p_p_y: jl): jl = let
+implement TopViewCharacterBehavior__m_terrainMove_4__pOAII__xAllBinaryLayer_BasicGeographicMapA_int_int (p_this: jl, p_p_layer: jl, p_p_geographicMapInterfaceArray: jl, p_p_x: jl, p_p_y: jl): jl = let
   val l_l_layer = ref<jl>(0LL)
   val l_l_geographicMapInterfaceArray = ref<jl>(0LL)
   val l_l_x = ref<jl>(0LL)
@@ -100,13 +100,13 @@ in
     0LL
   )
 end
-implement TopViewCharacterBehavior__m_hasSolidBlock_2__pAA (p_this: jl, p_p_geographicMapInterfaceArray: jl, p_p_geographicMapCellTypeArray: jl): jl = let
+implement TopViewCharacterBehavior__m_hasSolidBlock_2__pAA__xBasicGeographicMapA_GeographicMapCellTypeA (p_this: jl, p_p_geographicMapInterfaceArray: jl, p_p_geographicMapCellTypeArray: jl): jl = let
   val l_l_geographicMapInterfaceArray = ref<jl>(0LL)
   val l_l_geographicMapCellTypeArray = ref<jl>(0LL)
   val l_l_size = ref<jl>(0LL)
   val l_l_basicTopViewGeographicMapCellTypeFactory = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N70375 = ref<bool>(false)
+  val l_jfirst_N70390 = ref<bool>(false)
   val jret = ref<jl>(0LL)
 in
   try
@@ -117,14 +117,14 @@ in
     !l_l_basicTopViewGeographicMapCellTypeFactory := 0LL;
     (
       !l_l_index := 0LL;
-      !l_jfirst_N70375 := true;
+      !l_jfirst_N70390 := true;
       while (true)
         (
-          if not(!l_jfirst_N70375) then
+          if not(!l_jfirst_N70390) then
             (
               !l_l_index := ji((!l_l_index + 1LL))
             );
-          !l_jfirst_N70375 := false;
+          !l_jfirst_N70390 := false;
           if not(jt(jb((!l_l_index < !l_l_size)))) then
             (
               $break

@@ -105,7 +105,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement LayerDistanceUtil__m_getDistance_2__pOO (p_this: jl, p_p_layerInterface: jl, p_p_layerInterface2: jl): jl = let
+implement LayerDistanceUtil__m_getDistance_2__pOO__xAllBinaryLayer_AllBinaryLayer (p_this: jl, p_p_layerInterface: jl, p_p_layerInterface2: jl): jl = let
   val l_l_layerInterface = ref<jl>(0LL)
   val l_l_layerInterface2 = ref<jl>(0LL)
   val l_l_dx = ref<jl>(0LL)
@@ -131,7 +131,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement LayerDistanceUtil__m_getDistance3D_2__pOO (p_this: jl, p_p_layerInterface: jl, p_p_layerInterface2: jl): jl = let
+implement LayerDistanceUtil__m_getDistance3D_2__pOO__xAllBinaryLayer_AllBinaryLayer (p_this: jl, p_p_layerInterface: jl, p_p_layerInterface2: jl): jl = let
   val l_l_layerInterface = ref<jl>(0LL)
   val l_l_layerInterface2 = ref<jl>(0LL)
   val l_l_dx = ref<jl>(0LL)
@@ -163,7 +163,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement LayerDistanceUtil__m_getDistanceAt_2__pOO (p_this: jl, p_p_layerInterface: jl, p_p_point: jl): jl = let
+implement LayerDistanceUtil__m_getDistanceAt_2__pOO__xAllBinaryLayer_GPoint (p_this: jl, p_p_layerInterface: jl, p_p_point: jl): jl = let
   val l_l_layerInterface = ref<jl>(0LL)
   val l_l_point = ref<jl>(0LL)
   val l_l_dx = ref<jl>(0LL)

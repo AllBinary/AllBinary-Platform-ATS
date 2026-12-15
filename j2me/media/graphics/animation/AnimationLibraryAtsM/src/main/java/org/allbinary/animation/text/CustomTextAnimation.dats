@@ -100,7 +100,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement CustomTextAnimation__m_paintXY_3__pOII (p_this: jl, p_p_graphics: jl, p_p_x: jl, p_p_y: jl): jl = let
+implement CustomTextAnimation__m_paintXY_3__pOII__xGraphics_int_int (p_this: jl, p_p_graphics: jl, p_p_x: jl, p_p_y: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
   val l_l_x = ref<jl>(0LL)
   val l_l_y = ref<jl>(0LL)
@@ -112,7 +112,7 @@ in
     !l_l_graphics := p_p_graphics;
     !l_l_x := p_p_x;
     !l_l_y := p_p_y;
-    jr_discard(jm_process_1__hO(CustomTextAnimation__uget_myFontProcessor(p_this), !l_l_graphics));
+    jr_discard(jm_process_1__hO__xGraphics(CustomTextAnimation__uget_myFontProcessor(p_this), !l_l_graphics));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -127,12 +127,12 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(TextAnimation__m_paintXYNoUpdate_3__hOII(p_this, !l_l_graphics, !l_l_x, !l_l_y));
+    jr_discard(TextAnimation__m_paintXYNoUpdate_3__hOII__xGraphics_int_int(p_this, !l_l_graphics, !l_l_x, !l_l_y));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_setFont_2__hOO(CustomTextAnimation__uget_fontDebugFactory(p_this), !l_l_existingFont, !l_l_graphics));
+    jr_discard(jm_setFont_2__hOO__xFont_Graphics(CustomTextAnimation__uget_fontDebugFactory(p_this), !l_l_existingFont, !l_l_graphics));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -168,7 +168,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement CustomTextAnimation__m_setTextWithOnMeasure_2__pSO (p_this: jl, p_p_text: jl, p_p_textChangeListener: jl): jl = let
+implement CustomTextAnimation__m_setTextWithOnMeasure_2__pSO__xString_TextChangeListener (p_this: jl, p_p_text: jl, p_p_textChangeListener: jl): jl = let
   val l_l_text = ref<jl>(0LL)
   val l_l_textChangeListener = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -177,7 +177,7 @@ in
     (
     !l_l_text := p_p_text;
     !l_l_textChangeListener := p_p_textChangeListener;
-    jr_discard(TextAnimation__m_setTextWithOnMeasure_2__hSO(p_this, !l_l_text, !l_l_textChangeListener));
+    jr_discard(TextAnimation__m_setTextWithOnMeasure_2__hSO__xString_TextChangeListener(p_this, !l_l_text, !l_l_textChangeListener));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

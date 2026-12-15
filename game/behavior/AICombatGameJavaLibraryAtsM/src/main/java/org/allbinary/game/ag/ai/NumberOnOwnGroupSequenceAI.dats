@@ -79,7 +79,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement NumberOnOwnGroupSequenceAI__m_processAI_1__pO (p_this: jl, p_p_allBinaryLayerManager: jl): jl = let
+implement NumberOnOwnGroupSequenceAI__m_processAI_1__pO__xAllBinaryLayerManager (p_this: jl, p_p_allBinaryLayerManager: jl): jl = let
   val l_l_allBinaryLayerManager = ref<jl>(0LL)
   val l_l_layerInterface = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
@@ -101,7 +101,7 @@ in
       );
     if jt(jb((jr_alen(NumberOnOwnGroupSequenceAI__uget_numberOnSameTeam(p_this)) > !l_l_index))) then
       (
-        !l_l_size := jm_getGroupSizeFromInterface_1__hO(GroupLayerManagerListener__s_getInstance_0(), !l_l_layerInterface);
+        !l_l_size := jm_getGroupSizeFromInterface_1__hO__xAllBinaryLayer(GroupLayerManagerListener__s_getInstance_0(), !l_l_layerInterface);
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
@@ -115,7 +115,7 @@ in
               )
           )
       );
-    jr_discard(SequenceAI__m_processAI_1__hO(p_this, !l_l_allBinaryLayerManager));
+    jr_discard(SequenceAI__m_processAI_1__hO__xAllBinaryLayerManager(p_this, !l_l_allBinaryLayerManager));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

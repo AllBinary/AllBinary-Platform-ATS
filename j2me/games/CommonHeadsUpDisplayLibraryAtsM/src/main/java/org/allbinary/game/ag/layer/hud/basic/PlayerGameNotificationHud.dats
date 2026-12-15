@@ -167,7 +167,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement PlayerGameNotificationHud__m_updateMeasurement_1__pO (p_this: jl, p_p_graphics: jl): jl = let
+implement PlayerGameNotificationHud__m_updateMeasurement_1__pO__xGraphics (p_this: jl, p_p_graphics: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
   val l_l_font = ref<jl>(0LL)
   val l_l_e = ref<jl>(0LL)
@@ -180,7 +180,7 @@ in
     !l_l_graphics := p_p_graphics;
     while (true)
       (
-        jr_discard(GameNotificationHud__m_updateMeasurement_1__hO(p_this, !l_l_graphics));
+        jr_discard(GameNotificationHud__m_updateMeasurement_1__hO__xGraphics(p_this, !l_l_graphics));
         if (!jexc != 0LL) then
           (
             $break
@@ -264,7 +264,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement PlayerGameNotificationHud__m_add_4__pSOOO (p_this: jl, p_p_string: jl, p_p_seconds: jl, p_p_basicColor: jl, p_p_permanent: jl): jl = let
+implement PlayerGameNotificationHud__m_add_4__pSOOO__xString_Integer_BasicColor_Boolean (p_this: jl, p_p_string: jl, p_p_seconds: jl, p_p_basicColor: jl, p_p_permanent: jl): jl = let
   val l_l_string = ref<jl>(0LL)
   val l_l_seconds = ref<jl>(0LL)
   val l_l_basicColor = ref<jl>(0LL)
@@ -288,7 +288,7 @@ in
                 (!jret := 0LL; $raise JRet())
               )
           );
-        jr_discard(jm_add_3__hSOO(PlayerGameNotificationHud__uget_permanentGameNotification(p_this), !l_l_string, !l_l_seconds, !l_l_basicColor));
+        jr_discard(jm_add_3__hSOO__xString_Integer_BasicColor(PlayerGameNotificationHud__uget_permanentGameNotification(p_this), !l_l_string, !l_l_seconds, !l_l_basicColor));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
@@ -301,7 +301,7 @@ in
       )
     else
       (
-        jr_discard(jm_add_3__hSOO(PlayerGameNotificationHud__uget_gameNotification(p_this), !l_l_string, !l_l_seconds, !l_l_basicColor));
+        jr_discard(jm_add_3__hSOO__xString_Integer_BasicColor(PlayerGameNotificationHud__uget_gameNotification(p_this), !l_l_string, !l_l_seconds, !l_l_basicColor));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
@@ -409,7 +409,7 @@ in
         !l_l_iTime := 500LL
       );
     jr_discard(jsetf_delay(PlayerGameNotificationHud__uget_timeDelayHelper(p_this), !l_l_iTime));
-    jr_discard(jm_setBasicColorP_1__hO(p_this, jm_removeAt_1__hI(jgetf_colorList(PlayerGameNotificationHud__uget_gameNotification(p_this)), 0LL)));
+    jr_discard(jm_setBasicColorP_1__hO__xBasicColor(p_this, jm_removeAt_1__hI(jgetf_colorList(PlayerGameNotificationHud__uget_gameNotification(p_this)), 0LL)));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -476,7 +476,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_setBasicColorP_1__hO(p_this, jr_aget(jgetf_objectArray(jgetf_colorList(PlayerGameNotificationHud__uget_permanentGameNotification(p_this))), !l_l_index)));
+    jr_discard(jm_setBasicColorP_1__hO__xBasicColor(p_this, jr_aget(jgetf_objectArray(jgetf_colorList(PlayerGameNotificationHud__uget_permanentGameNotification(p_this))), !l_l_index)));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -509,19 +509,19 @@ in
     )
   with ~JRet() => !jret
 end
-implement PlayerGameNotificationHud__m_paint_1__pO (p_this: jl, p_p_graphics: jl): jl = let
+implement PlayerGameNotificationHud__m_paint_1__pO__xGraphics (p_this: jl, p_p_graphics: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_graphics := p_p_graphics;
-    jr_discard(jm_process_1__hO(PlayerGameNotificationHud__uget_myFontProcessor(p_this), !l_l_graphics));
+    jr_discard(jm_process_1__hO__xGraphics(PlayerGameNotificationHud__uget_myFontProcessor(p_this), !l_l_graphics));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(GameNotificationHud__m_paintString_2__hOS(p_this, !l_l_graphics, PlayerGameNotificationHud__uget_string(p_this)));
+    jr_discard(GameNotificationHud__m_paintString_2__hOS__xGraphics_String(p_this, !l_l_graphics, PlayerGameNotificationHud__uget_string(p_this)));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

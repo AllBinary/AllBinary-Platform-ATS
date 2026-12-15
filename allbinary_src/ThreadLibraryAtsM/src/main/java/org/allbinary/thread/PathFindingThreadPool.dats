@@ -103,14 +103,14 @@ in
     )
   with ~JRet() => !jret
 end
-implement PathFindingThreadPool__m_runTaskWithPriority_1__pO (p_this: jl, p_p_task: jl): jl = let
+implement PathFindingThreadPool__m_runTaskWithPriority_1__pO__xPriorityRunnable (p_this: jl, p_p_task: jl): jl = let
   val l_l_task = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_task := p_p_task;
-    jr_discard(ThreadPool__m_runTaskWithPriority_1__hO(p_this, !l_l_task));
+    jr_discard(ThreadPool__m_runTaskWithPriority_1__hO__xPriorityRunnable(p_this, !l_l_task));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -119,14 +119,14 @@ in
     )
   with ~JRet() => !jret
 end
-implement PathFindingThreadPool__m_runTask_1__pO (p_this: jl, p_p_task: jl): jl = let
+implement PathFindingThreadPool__m_runTask_1__pO__xRunnable (p_this: jl, p_p_task: jl): jl = let
   val l_l_task = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_task := p_p_task;
-    jr_discard(ThreadPool__m_runTask_1__hO(p_this, !l_l_task));
+    jr_discard(ThreadPool__m_runTask_1__hO__xRunnable(p_this, !l_l_task));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -135,7 +135,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement PathFindingThreadPool__m_startTask_1__pO (p_this: jl, p_p_task: jl): jl = let
+implement PathFindingThreadPool__m_startTask_1__pO__xRunnable (p_this: jl, p_p_task: jl): jl = let
   val l_l_task = ref<jl>(0LL)
 in
   (
@@ -143,7 +143,7 @@ in
     0LL
   )
 end
-implement PathFindingThreadPool__m_completedTask_1__pO (p_this: jl, p_p_task: jl): jl = let
+implement PathFindingThreadPool__m_completedTask_1__pO__xRunnable (p_this: jl, p_p_task: jl): jl = let
   val l_l_task = ref<jl>(0LL)
 in
   (

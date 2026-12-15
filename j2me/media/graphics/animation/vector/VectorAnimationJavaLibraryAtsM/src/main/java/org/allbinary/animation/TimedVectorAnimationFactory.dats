@@ -68,7 +68,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement TimedVectorAnimationFactory__m_getInstance_2__pAO (p_this: jl, p_p_points: jl, p_p_basicColor: jl): jl = let
+implement TimedVectorAnimationFactory__m_getInstance_2__pAO__xintAAA_BasicColor (p_this: jl, p_p_points: jl, p_p_basicColor: jl): jl = let
   val l_l_points = ref<jl>(0LL)
   val l_l_basicColor = ref<jl>(0LL)
   val jret = ref<jl>(0LL)

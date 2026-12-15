@@ -78,7 +78,7 @@ implement DemoCanvasBasicStartInputProcessor__m_processInputList_0 (p_this: jl):
   val l_l_size = ref<jl>(0LL)
   val l_l_gameKeyEvent = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N76742 = ref<bool>(false)
+  val l_jfirst_N76820 = ref<bool>(false)
   val jret = ref<jl>(0LL)
 in
   try
@@ -96,14 +96,14 @@ in
     !l_l_gameKeyEvent := 0LL;
     (
       !l_l_index := 0LL;
-      !l_jfirst_N76742 := true;
+      !l_jfirst_N76820 := true;
       while (true)
         (
-          if not(!l_jfirst_N76742) then
+          if not(!l_jfirst_N76820) then
             (
               !l_l_index := ji((!l_l_index + 1LL))
             );
-          !l_jfirst_N76742 := false;
+          !l_jfirst_N76820 := false;
           if not(jt(jb((!l_l_index < !l_l_size)))) then
             (
               $break
@@ -113,7 +113,7 @@ in
             (
               $break
             );
-          jr_discard(jm_putF_3__hSOS(DemoCanvasBasicStartInputProcessor__uget_logUtil(p_this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("Start GameKey: ")), jm_toString_1__hO(StringUtil__s_getInstance_0(), !l_l_gameKeyEvent))), p_this, jgetf_PROCESS_INPUT(GameInputStrings__s_getInstance_0())));
+          jr_discard(jm_putF_3__hSOS(DemoCanvasBasicStartInputProcessor__uget_logUtil(p_this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("Start GameKey: ")), jm_toString_1__hO__xGameKeyEvent(StringUtil__s_getInstance_0(), !l_l_gameKeyEvent))), p_this, jgetf_PROCESS_INPUT(GameInputStrings__s_getInstance_0())));
           if (!jexc != 0LL) then
             (
               $break

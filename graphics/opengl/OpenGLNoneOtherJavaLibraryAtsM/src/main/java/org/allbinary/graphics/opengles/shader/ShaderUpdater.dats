@@ -110,7 +110,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ShaderUpdater__m_onSurfaceCreated_2__pOO (p_this: jl, p_p_gl: jl, p_p_eglConfig: jl): jl = let
+implement ShaderUpdater__m_onSurfaceCreated_2__pOO__xGL10_EGLConfig (p_this: jl, p_p_gl: jl, p_p_eglConfig: jl): jl = let
   val l_l_gl = ref<jl>(0LL)
   val l_l_eglConfig = ref<jl>(0LL)
 in

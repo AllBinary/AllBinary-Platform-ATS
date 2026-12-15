@@ -162,7 +162,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement BasicUserRole__m_equals_1__pO (p_this: jl, p_p_basicUserRole: jl): jl = let
+implement BasicUserRole__m_equals_1__pO__xBasicUserRole (p_this: jl, p_p_basicUserRole: jl): jl = let
   val l_l_basicUserRole = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in

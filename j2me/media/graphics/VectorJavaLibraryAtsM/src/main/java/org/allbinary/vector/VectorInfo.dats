@@ -130,7 +130,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement VectorInfo__m_setPoints_1__pA (p_this: jl, p_p_points: jl): jl = let
+implement VectorInfo__m_setPoints_1__pA__xintAA (p_this: jl, p_p_points: jl): jl = let
   val l_l_points = ref<jl>(0LL)
 in
   (

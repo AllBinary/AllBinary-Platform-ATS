@@ -97,7 +97,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement BasicColorSetUtil__m_setBasicColorP_2__pOO (p_this: jl, p_p_graphics: jl, p_p_basicColor: jl): jl = let
+implement BasicColorSetUtil__m_setBasicColorP_2__pOO__xGraphics_BasicColor (p_this: jl, p_p_graphics: jl, p_p_basicColor: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
   val l_l_basicColor = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -115,7 +115,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement BasicColorSetUtil__m_setBasicColorP3_3__pOOI (p_this: jl, p_p_graphics: jl, p_p_basicColor: jl, p_p_value: jl): jl = let
+implement BasicColorSetUtil__m_setBasicColorP3_3__pOOI__xGraphics_BasicColor_int (p_this: jl, p_p_graphics: jl, p_p_basicColor: jl, p_p_value: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
   val l_l_basicColor = ref<jl>(0LL)
   val l_l_value = ref<jl>(0LL)

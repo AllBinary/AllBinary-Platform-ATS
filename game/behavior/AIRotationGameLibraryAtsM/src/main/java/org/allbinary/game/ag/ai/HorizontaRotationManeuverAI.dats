@@ -162,7 +162,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement HorizontaRotationManeuverAI__m_processAI_1__pO (p_this: jl, p_p_allBinaryLayerManager: jl): jl = let
+implement HorizontaRotationManeuverAI__m_processAI_1__pO__xAllBinaryLayerManager (p_this: jl, p_p_allBinaryLayerManager: jl): jl = let
   val l_l_allBinaryLayerManager = ref<jl>(0LL)
   val l_l_rotationAnimationInterface = ref<jl>(0LL)
   val l_l_angleIncrementInfo = ref<jl>(0LL)

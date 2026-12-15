@@ -131,14 +131,14 @@ in
     )
   with ~JRet() => !jret
 end
-implement Points30kPickedUpLayerInterfaceFactory__m_process_1__pO (p_this: jl, p_p_sourceLayerInterface: jl): jl = let
+implement Points30kPickedUpLayerInterfaceFactory__m_process_1__pO__xAllBinaryLayer (p_this: jl, p_p_sourceLayerInterface: jl): jl = let
   val l_l_sourceLayerInterface = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_sourceLayerInterface := p_p_sourceLayerInterface;
-    jr_discard(jm_visit_1__hO(Points30kPickedUpLayerInterfaceFactory__uget_pool(p_this), !l_l_sourceLayerInterface));
+    jr_discard(jm_visit_1__hO__xAllBinaryLayer(Points30kPickedUpLayerInterfaceFactory__uget_pool(p_this), !l_l_sourceLayerInterface));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

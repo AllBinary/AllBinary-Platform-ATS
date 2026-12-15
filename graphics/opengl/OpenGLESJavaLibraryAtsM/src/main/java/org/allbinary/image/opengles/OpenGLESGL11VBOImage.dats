@@ -178,7 +178,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement OpenGLESGL11VBOImage__m_set_1__pO (p_this: jl, p_p_gl: jl): jl = let
+implement OpenGLESGL11VBOImage__m_set_1__pO__xGL (p_this: jl, p_p_gl: jl): jl = let
   val l_l_gl = ref<jl>(0LL)
   val l_l_gl10 = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -187,7 +187,7 @@ in
     (
     !l_l_gl := p_p_gl;
     !l_l_gl10 := !l_l_gl;
-    if jt(OpenGLESImage__m_initTexture_1__hO(p_this, !l_l_gl10)) then
+    if jt(OpenGLESImage__m_initTexture_1__hO__xGL10(p_this, !l_l_gl10)) then
       (
         jr_discard(jm_load_6__hOIIOIZ(OpenGLESGL11VBOImage__uget_textureFactory(p_this), !l_l_gl10, GL10__sget_GL_TEXTURE_2D(), 0LL, p_this, 0LL, 1LL));
         if (!jexc != 0LL) then
@@ -209,7 +209,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement OpenGLESGL11VBOImage__m_drawRegion_9__pOIDDDDIII (p_this: jl, p_p_gl: jl, p_p_viewHeight: jl, p_p_x_src: jl, p_p_y_src: jl, p_p_width: jl, p_p_height: jl, p_p_x: jl, p_p_y: jl, p_p_z: jl): jl = let
+implement OpenGLESGL11VBOImage__m_drawRegion_9__pOIDDDDIII__xGL10_int_float_float_float_float_int_int_int (p_this: jl, p_p_gl: jl, p_p_viewHeight: jl, p_p_x_src: jl, p_p_y_src: jl, p_p_width: jl, p_p_height: jl, p_p_x: jl, p_p_y: jl, p_p_z: jl): jl = let
   val l_l_gl = ref<jl>(0LL)
   val l_l_viewHeight = ref<jl>(0LL)
   val l_l_x_src = ref<jl>(0LL)
@@ -376,7 +376,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement OpenGLESGL11VBOImage__m_draw_4__pOIII (p_this: jl, p_p_gl: jl, p_p_x: jl, p_p_y: jl, p_p_z: jl): jl = let
+implement OpenGLESGL11VBOImage__m_draw_4__pOIII__xGL10_int_int_int (p_this: jl, p_p_gl: jl, p_p_x: jl, p_p_y: jl, p_p_z: jl): jl = let
   val l_l_gl = ref<jl>(0LL)
   val l_l_x = ref<jl>(0LL)
   val l_l_y = ref<jl>(0LL)

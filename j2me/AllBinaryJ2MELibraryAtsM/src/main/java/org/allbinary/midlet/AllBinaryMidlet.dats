@@ -149,7 +149,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement AllBinaryMidlet__m_setDisplay_1__pO (p_this: jl, p_p_newDisplay: jl): jl = let
+implement AllBinaryMidlet__m_setDisplay_1__pO__xDisplayable (p_this: jl, p_p_newDisplay: jl): jl = let
   val l_l_newDisplay = ref<jl>(0LL)
   val l_l_title = ref<jl>(0LL)
   val l_l_display = ref<jl>(0LL)
@@ -170,7 +170,7 @@ in
           (
             (!jret := 0LL; $raise JRet())
           );
-        jr_discard(jm_putF_3__hSOS(AllBinaryMidlet__uget_logUtil(p_this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), AllBinaryMidlet__uget_SETTING_(p_this)), !l_l_title), AllBinaryMidlet__uget__DISPLAY_(p_this)), jm_toString_1__hO(StringUtil__s_getInstance_0(), !l_l_newDisplay))), p_this, AllBinaryMidlet__uget_SET_DISPLAY(p_this)));
+        jr_discard(jm_putF_3__hSOS(AllBinaryMidlet__uget_logUtil(p_this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), AllBinaryMidlet__uget_SETTING_(p_this)), !l_l_title), AllBinaryMidlet__uget__DISPLAY_(p_this)), jm_toString_1__hO__xDisplayable(StringUtil__s_getInstance_0(), !l_l_newDisplay))), p_this, AllBinaryMidlet__uget_SET_DISPLAY(p_this)));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
@@ -181,7 +181,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_setCurrent_1__hO(!l_l_display, !l_l_newDisplay));
+    jr_discard(jm_setCurrent_1__hO__xDisplayable(!l_l_display, !l_l_newDisplay));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -314,14 +314,14 @@ in
     )
   with ~JRet() => !jret
 end
-implement AllBinaryMidlet__m_setStartStateHashtable_1__pO (p_this: jl, p_p_hashtable: jl): jl = let
+implement AllBinaryMidlet__m_setStartStateHashtable_1__pO__xABHashtable (p_this: jl, p_p_hashtable: jl): jl = let
   val l_l_hashtable = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_hashtable := p_p_hashtable;
-    jr_discard(jm_putF_3__hSOS(AllBinaryMidlet__uget_logUtil(p_this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_toString_1__hO(StringUtil__s_getInstance_0(), !l_l_hashtable))), p_this, jr_str("setStartStateHashtable")));
+    jr_discard(jm_putF_3__hSOS(AllBinaryMidlet__uget_logUtil(p_this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_toString_1__hO__xABHashtable(StringUtil__s_getInstance_0(), !l_l_hashtable))), p_this, jr_str("setStartStateHashtable")));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -361,7 +361,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement AllBinaryMidlet__m_commandAction_2__pOO (p_this: jl, p_p_command: jl, p_p_displayable: jl): jl = let
+implement AllBinaryMidlet__m_commandAction_2__pOO__xCommand_Displayable (p_this: jl, p_p_command: jl, p_p_displayable: jl): jl = let
   val l_l_command = ref<jl>(0LL)
   val l_l_displayable = ref<jl>(0LL)
 in

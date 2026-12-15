@@ -82,7 +82,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement HighScoresHelperBase__m_setHighScoresArray_1__pA (p_this: jl, p_p_highScoresArrayP: jl): jl = let
+implement HighScoresHelperBase__m_setHighScoresArray_1__pA__xHighScoresA (p_this: jl, p_p_highScoresArrayP: jl): jl = let
   val l_l_highScoresArrayP = ref<jl>(0LL)
   val l_l_commonStrings = ref<jl>(0LL)
   val l_l_commonStrings_2 = ref<jl>(0LL)
@@ -146,7 +146,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement HighScoresHelperBase__m_setSelectedHighScores_1__pO (p_this: jl, p_p_selectedHighScores: jl): jl = let
+implement HighScoresHelperBase__m_setSelectedHighScores_1__pO__xHighScores (p_this: jl, p_p_selectedHighScores: jl): jl = let
   val l_l_selectedHighScores = ref<jl>(0LL)
 in
   (

@@ -143,7 +143,7 @@ in
     0LL
   )
 end
-implement PathFindingNodeCostInfo__m_compareTo_1__pO (p_this: jl, p_p_pathFindingNodeCostInfo: jl): jl = let
+implement PathFindingNodeCostInfo__m_compareTo_1__pO__xPathFindingNodeCostInfo (p_this: jl, p_p_pathFindingNodeCostInfo: jl): jl = let
   val l_l_pathFindingNodeCostInfo = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in

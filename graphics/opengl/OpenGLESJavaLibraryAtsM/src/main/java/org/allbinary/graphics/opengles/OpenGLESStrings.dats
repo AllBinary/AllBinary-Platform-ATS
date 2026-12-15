@@ -68,7 +68,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement OpenGLESStrings__m_set_1__pO (p_this: jl, p_p_gl: jl): jl = let
+implement OpenGLESStrings__m_set_1__pO__xGL10 (p_this: jl, p_p_gl: jl): jl = let
   val l_l_gl = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -84,27 +84,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement OpenGLESStrings__m_initFont_3__pOII (p_this: jl, p_p_gl: jl, p_p_width: jl, p_p_height: jl): jl = let
-  val l_l_gl = ref<jl>(0LL)
-  val l_l_width = ref<jl>(0LL)
-  val l_l_height = ref<jl>(0LL)
-  val jret = ref<jl>(0LL)
-in
-  try
-    (
-    !l_l_gl := p_p_gl;
-    !l_l_width := p_p_width;
-    !l_l_height := p_p_height;
-    jr_discard(jthrow(RuntimeException__new_0()));
-    if (!jexc != 0LL) then
-      (
-        (!jret := 0LL; $raise JRet())
-      );
-    0LL
-    )
-  with ~JRet() => !jret
-end
-implement OpenGLESStrings__m_update_3__pOII (p_this: jl, p_p_gl: jl, p_p_width: jl, p_p_height: jl): jl = let
+implement OpenGLESStrings__m_initFont_3__pOII__xGL10_int_int (p_this: jl, p_p_gl: jl, p_p_width: jl, p_p_height: jl): jl = let
   val l_l_gl = ref<jl>(0LL)
   val l_l_width = ref<jl>(0LL)
   val l_l_height = ref<jl>(0LL)
@@ -124,7 +104,27 @@ in
     )
   with ~JRet() => !jret
 end
-implement OpenGLESStrings__m_drawChar_6__pOOCIII (p_this: jl, p_p_gl: jl, p_p_graphics: jl, p_p_character: jl, p_p_x: jl, p_p_y: jl, p_p_anchor: jl): jl = let
+implement OpenGLESStrings__m_update_3__pOII__xGL10_int_int (p_this: jl, p_p_gl: jl, p_p_width: jl, p_p_height: jl): jl = let
+  val l_l_gl = ref<jl>(0LL)
+  val l_l_width = ref<jl>(0LL)
+  val l_l_height = ref<jl>(0LL)
+  val jret = ref<jl>(0LL)
+in
+  try
+    (
+    !l_l_gl := p_p_gl;
+    !l_l_width := p_p_width;
+    !l_l_height := p_p_height;
+    jr_discard(jthrow(RuntimeException__new_0()));
+    if (!jexc != 0LL) then
+      (
+        (!jret := 0LL; $raise JRet())
+      );
+    0LL
+    )
+  with ~JRet() => !jret
+end
+implement OpenGLESStrings__m_drawChar_6__pOOCIII__xGL10_Graphics_char_int_int_int (p_this: jl, p_p_gl: jl, p_p_graphics: jl, p_p_character: jl, p_p_x: jl, p_p_y: jl, p_p_anchor: jl): jl = let
   val l_l_gl = ref<jl>(0LL)
   val l_l_graphics = ref<jl>(0LL)
   val l_l_character = ref<jl>(0LL)
@@ -150,7 +150,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement OpenGLESStrings__m_drawChars_8__pOOAIIIII (p_this: jl, p_p_gl: jl, p_p_graphics: jl, p_p_data: jl, p_p_offset: jl, p_p_length: jl, p_p_x: jl, p_p_y: jl, p_p_anchor: jl): jl = let
+implement OpenGLESStrings__m_drawChars_8__pOOAIIIII__xGL10_Graphics_charA_int_int_int_int_int (p_this: jl, p_p_gl: jl, p_p_graphics: jl, p_p_data: jl, p_p_offset: jl, p_p_length: jl, p_p_x: jl, p_p_y: jl, p_p_anchor: jl): jl = let
   val l_l_gl = ref<jl>(0LL)
   val l_l_graphics = ref<jl>(0LL)
   val l_l_data = ref<jl>(0LL)
@@ -180,7 +180,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement OpenGLESStrings__m_drawString_6__pOOSIII (p_this: jl, p_p_gl: jl, p_p_graphics: jl, p_p_string: jl, p_p_x: jl, p_p_y: jl, p_p_anchor: jl): jl = let
+implement OpenGLESStrings__m_drawString_6__pOOSIII__xGL10_Graphics_String_int_int_int (p_this: jl, p_p_gl: jl, p_p_graphics: jl, p_p_string: jl, p_p_x: jl, p_p_y: jl, p_p_anchor: jl): jl = let
   val l_l_gl = ref<jl>(0LL)
   val l_l_graphics = ref<jl>(0LL)
   val l_l_string = ref<jl>(0LL)
@@ -206,7 +206,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement OpenGLESStrings__m_drawSubstring_8__pOOSIIIII (p_this: jl, p_p_gl: jl, p_p_graphics: jl, p_p_string: jl, p_p_offset: jl, p_p_len: jl, p_p_x: jl, p_p_y: jl, p_p_anchor: jl): jl = let
+implement OpenGLESStrings__m_drawSubstring_8__pOOSIIIII__xGL10_Graphics_String_int_int_int_int_int (p_this: jl, p_p_gl: jl, p_p_graphics: jl, p_p_string: jl, p_p_offset: jl, p_p_len: jl, p_p_x: jl, p_p_y: jl, p_p_anchor: jl): jl = let
   val l_l_gl = ref<jl>(0LL)
   val l_l_graphics = ref<jl>(0LL)
   val l_l_string = ref<jl>(0LL)
@@ -252,7 +252,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement OpenGLESStrings__m_charsWidth_3__pAII (p_this: jl, p_p_ch: jl, p_p_offset: jl, p_p_length: jl): jl = let
+implement OpenGLESStrings__m_charsWidth_3__pAII__xcharA_int_int (p_this: jl, p_p_ch: jl, p_p_offset: jl, p_p_length: jl): jl = let
   val l_l_ch = ref<jl>(0LL)
   val l_l_offset = ref<jl>(0LL)
   val l_l_length = ref<jl>(0LL)

@@ -77,7 +77,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ABRunnable__m_setThread_1__pO (p_this: jl, p_p_thread: jl): jl = let
+implement ABRunnable__m_setThread_1__pO__xThread (p_this: jl, p_p_thread: jl): jl = let
   val l_l_thread = ref<jl>(0LL)
 in
   (

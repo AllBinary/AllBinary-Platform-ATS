@@ -73,7 +73,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement UniformTextureOpenGLProcessor__m_process_3__pOOI (p_this: jl, p_p_gl: jl, p_p_unused: jl, p_p_index: jl): jl = let
+implement UniformTextureOpenGLProcessor__m_process_3__pOOI__xGL10_Any_int (p_this: jl, p_p_gl: jl, p_p_unused: jl, p_p_index: jl): jl = let
   val l_l_gl = ref<jl>(0LL)
   val l_l_unused = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)

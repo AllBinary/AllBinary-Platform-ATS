@@ -105,7 +105,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement OpenGLESGraphicsCompositeFactory__m_set_1__pO (p_this: jl, p_p_openGLESGraphicsFactory: jl): jl = let
+implement OpenGLESGraphicsCompositeFactory__m_set_1__pO__xOpenGLESGraphicsFactory (p_this: jl, p_p_openGLESGraphicsFactory: jl): jl = let
   val l_l_openGLESGraphicsFactory = ref<jl>(0LL)
 in
   (

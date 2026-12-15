@@ -167,7 +167,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement CancelTouchButtonInputFactory__m_getCancel_1__pO (p_this: jl, p_p_touchButtonInput: jl): jl = let
+implement CancelTouchButtonInputFactory__m_getCancel_1__pO__xTouchButtonInput (p_this: jl, p_p_touchButtonInput: jl): jl = let
   val l_l_touchButtonInput = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in

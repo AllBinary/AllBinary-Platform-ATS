@@ -87,7 +87,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement CollidableDamageWeaponBehavior__m_init_1__pO (p_this: jl, p_p_sourceLayerInterface: jl): jl = let
+implement CollidableDamageWeaponBehavior__m_init_1__pO__xAllBinaryLayer (p_this: jl, p_p_sourceLayerInterface: jl): jl = let
   val l_l_sourceLayerInterface = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -99,7 +99,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_setOwnerLayerInterface_1__hO(CollidableDamageWeaponBehavior__uget_collisionHelper(p_this), !l_l_sourceLayerInterface));
+    jr_discard(jm_setOwnerLayerInterface_1__hO__xAllBinaryLayer(CollidableDamageWeaponBehavior__uget_collisionHelper(p_this), !l_l_sourceLayerInterface));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -108,7 +108,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement CollidableDamageWeaponBehavior__m_isCollision_2__pOO (p_this: jl, p_p_ownerLayer: jl, p_p_collisionLayer: jl): jl = let
+implement CollidableDamageWeaponBehavior__m_isCollision_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer (p_this: jl, p_p_ownerLayer: jl, p_p_collisionLayer: jl): jl = let
   val l_l_ownerLayer = ref<jl>(0LL)
   val l_l_collisionLayer = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -117,11 +117,11 @@ in
     (
     !l_l_ownerLayer := p_p_ownerLayer;
     !l_l_collisionLayer := p_p_collisionLayer;
-    if jt(jm_isCollidable_1__hO(CollidableDamageWeaponBehavior__uget_collisionHelper(p_this), !l_l_collisionLayer)) then
+    if jt(jm_isCollidable_1__hO__xCollidableCompositeLayer(CollidableDamageWeaponBehavior__uget_collisionHelper(p_this), !l_l_collisionLayer)) then
       (
         if jt(jb((jr_aget(jm_getGroupInterface_0(!l_l_ownerLayer), 0LL) != jr_aget(jm_getGroupInterface_0(!l_l_collisionLayer), 0LL)))) then
           (
-            (!jret := CollidableDestroyableDamageableBehavior__m_isCollision_2__hOO(p_this, !l_l_ownerLayer, !l_l_collisionLayer); $raise JRet())
+            (!jret := CollidableDestroyableDamageableBehavior__m_isCollision_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(p_this, !l_l_ownerLayer, !l_l_collisionLayer); $raise JRet())
           )
       );
     (!jret := 0LL; $raise JRet());
@@ -129,7 +129,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement CollidableDamageWeaponBehavior__m_collide_2__pOO (p_this: jl, p_p_ownerLayer: jl, p_p_collisionLayer: jl): jl = let
+implement CollidableDamageWeaponBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer (p_this: jl, p_p_ownerLayer: jl, p_p_collisionLayer: jl): jl = let
   val l_l_ownerLayer = ref<jl>(0LL)
   val l_l_collisionLayer = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -138,7 +138,7 @@ in
     (
     !l_l_ownerLayer := p_p_ownerLayer;
     !l_l_collisionLayer := p_p_collisionLayer;
-    jr_discard(CollidableDestroyableDamageableBehavior__m_collide_2__hOO(p_this, !l_l_ownerLayer, !l_l_collisionLayer));
+    jr_discard(CollidableDestroyableDamageableBehavior__m_collide_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(p_this, !l_l_ownerLayer, !l_l_collisionLayer));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -148,7 +148,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement CollidableDamageWeaponBehavior__m_isCollisionInterface_2__pOO (p_this: jl, p_p_ownerLayer: jl, p_p_collidableInterfaceCompositeInterface: jl): jl = let
+implement CollidableDamageWeaponBehavior__m_isCollisionInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface (p_this: jl, p_p_ownerLayer: jl, p_p_collidableInterfaceCompositeInterface: jl): jl = let
   val l_l_ownerLayer = ref<jl>(0LL)
   val l_l_collidableInterfaceCompositeInterface = ref<jl>(0LL)
   val l_l_layerInterface = ref<jl>(0LL)
@@ -158,12 +158,12 @@ in
     (
     !l_l_ownerLayer := p_p_ownerLayer;
     !l_l_collidableInterfaceCompositeInterface := p_p_collidableInterfaceCompositeInterface;
-    if jt(jm_isCollidable_1__hO(CollidableDamageWeaponBehavior__uget_collisionHelper(p_this), !l_l_collidableInterfaceCompositeInterface)) then
+    if jt(jm_isCollidable_1__hO__xCollidableCompositeLayer(CollidableDamageWeaponBehavior__uget_collisionHelper(p_this), !l_l_collidableInterfaceCompositeInterface)) then
       (
         !l_l_layerInterface := !l_l_collidableInterfaceCompositeInterface;
         if jt(jb((jr_aget(jm_getGroupInterface_0(!l_l_ownerLayer), 0LL) != jr_aget(jm_getGroupInterface_0(!l_l_layerInterface), 0LL)))) then
           (
-            if jt(jm_isCollision_2__hOO(CollidableDamageWeaponBehavior__uget_layerCollisionUtil(p_this), !l_l_ownerLayer, !l_l_layerInterface)) then
+            if jt(jm_isCollision_2__hOO__xCollidableCompositeLayer_AllBinaryLayer(CollidableDamageWeaponBehavior__uget_layerCollisionUtil(p_this), !l_l_ownerLayer, !l_l_layerInterface)) then
               (
                 (!jret := 1LL; $raise JRet())
               )
@@ -174,7 +174,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement CollidableDamageWeaponBehavior__m_collideInterface_2__pOO (p_this: jl, p_p_ownerLayer: jl, p_p_collidableInterfaceCompositeInterface: jl): jl = let
+implement CollidableDamageWeaponBehavior__m_collideInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface (p_this: jl, p_p_ownerLayer: jl, p_p_collidableInterfaceCompositeInterface: jl): jl = let
   val l_l_ownerLayer = ref<jl>(0LL)
   val l_l_collidableInterfaceCompositeInterface = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -183,7 +183,7 @@ in
     (
     !l_l_ownerLayer := p_p_ownerLayer;
     !l_l_collidableInterfaceCompositeInterface := p_p_collidableInterfaceCompositeInterface;
-    jr_discard(jm_process_2__hOO(CollidableDamageWeaponBehavior__uget_damageUtil(p_this), !l_l_ownerLayer, !l_l_collidableInterfaceCompositeInterface));
+    jr_discard(jm_process_2__hOO__xDamageableInterface_DamageableInterface(CollidableDamageWeaponBehavior__uget_damageUtil(p_this), !l_l_ownerLayer, !l_l_collidableInterfaceCompositeInterface));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -193,7 +193,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement CollidableDamageWeaponBehavior__m_getCollisionTypeWith_1__pO (p_this: jl, p_p_layerInterface: jl): jl = let
+implement CollidableDamageWeaponBehavior__m_getCollisionTypeWith_1__pO__xAllBinaryLayer (p_this: jl, p_p_layerInterface: jl): jl = let
   val l_l_layerInterface = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in

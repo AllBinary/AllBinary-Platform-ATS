@@ -111,7 +111,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ImageRotationUtil__m_rotateImage_3__pOOI (p_this: jl, p_p_originalImage: jl, p_p_image: jl, p_p_totalAngle: jl): jl = let
+implement ImageRotationUtil__m_rotateImage_3__pOOI__xImage_Image_int (p_this: jl, p_p_originalImage: jl, p_p_image: jl, p_p_totalAngle: jl): jl = let
   val l_l_originalImage = ref<jl>(0LL)
   val l_l_image = ref<jl>(0LL)
   val l_l_totalAngle = ref<jl>(0LL)
@@ -133,7 +133,7 @@ in
       (
         if jt(jb((jm_getType_0(!l_l_image) >= OpenGLESImage__sget_TYPE()))) then
           (
-            !l_l_openGLESImage := SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO(!l_l_image);
+            !l_l_openGLESImage := SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage(!l_l_image);
             if (!jexc != 0LL) then
               (
                 (!jret := 0LL; $raise JRet())
@@ -170,7 +170,7 @@ in
           (
             (!jret := 0LL; $raise JRet())
           );
-        jr_discard(jm_rotateImage_4__hOOOI(ImageRotationUtil__uget_imageSwtRotationUtil(p_this), !l_l_originalSwtImage, !l_l_copySwtImage, !l_l_gc, !l_l_totalAngle));
+        jr_discard(jm_rotateImage_4__hOOOI__xSwtGraphicsImage_SwtGraphicsImage_GC_int(ImageRotationUtil__uget_imageSwtRotationUtil(p_this), !l_l_originalSwtImage, !l_l_copySwtImage, !l_l_gc, !l_l_totalAngle));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
@@ -188,7 +188,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ImageRotationUtil__m_createRotatedImage_2__pOI (p_this: jl, p_p_originalImage: jl, p_p_rotationInDegrees: jl): jl = let
+implement ImageRotationUtil__m_createRotatedImage_2__pOI__xImage_int (p_this: jl, p_p_originalImage: jl, p_p_rotationInDegrees: jl): jl = let
   val l_l_originalImage = ref<jl>(0LL)
   val l_l_rotationInDegrees = ref<jl>(0LL)
   val jret = ref<jl>(0LL)

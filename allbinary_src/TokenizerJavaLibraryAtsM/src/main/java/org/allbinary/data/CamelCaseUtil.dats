@@ -105,7 +105,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement CamelCaseUtil__m_getAsCamelCase_2__pSO (p_this: jl, p_p_string: jl, p_p_stringBuilder: jl): jl = let
+implement CamelCaseUtil__m_getAsCamelCase_2__pSO__xString_StringMaker (p_this: jl, p_p_string: jl, p_p_stringBuilder: jl): jl = let
   val l_l_string = ref<jl>(0LL)
   val l_l_stringBuilder = ref<jl>(0LL)
   val l_l_stringValidationUtil = ref<jl>(0LL)
@@ -114,7 +114,7 @@ implement CamelCaseUtil__m_getAsCamelCase_2__pSO (p_this: jl, p_p_string: jl, p_
   val l_l_size = ref<jl>(0LL)
   val l_l_word = ref<jl>(0LL)
   val l_l_i = ref<jl>(0LL)
-  val l_jfirst_N68086 = ref<bool>(false)
+  val l_jfirst_N69269 = ref<bool>(false)
   val jret = ref<jl>(0LL)
 in
   try
@@ -141,7 +141,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_getTokensFromString_2__hSO(!l_l_tokenizer, !l_l_string, !l_l_list));
+    jr_discard(jm_getTokensFromString_2__hSO__xString_BasicArrayList(!l_l_tokenizer, !l_l_string, !l_l_list));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -154,14 +154,14 @@ in
     !l_l_word := 0LL;
     (
       !l_l_i := 0LL;
-      !l_jfirst_N68086 := true;
+      !l_jfirst_N69269 := true;
       while (true)
         (
-          if not(!l_jfirst_N68086) then
+          if not(!l_jfirst_N69269) then
             (
               !l_l_i := ji((!l_l_i + 1LL))
             );
-          !l_jfirst_N68086 := false;
+          !l_jfirst_N69269 := false;
           if not(jt(jb((!l_l_i < !l_l_size)))) then
             (
               $break
@@ -171,7 +171,7 @@ in
             (
               $break
             );
-          !l_l_word := (if jt(jm_isEmpty_1__hS(!l_l_stringValidationUtil, !l_l_word)) then !l_l_word else jm_toString_0(jm_append_1__hS(jm_appendchar_1__hS(StringMaker__new_0(), Character__s_toUpperCase_1__hC(jm_charAt_1__hI(!l_l_word, 0LL))), jm_toLowerCase_0(jm_substring_1__hI(!l_l_word, 1LL)))));
+          !l_l_word := ((if jt(jm_isEmpty_1__hS(!l_l_stringValidationUtil, !l_l_word)) then !l_l_word else jm_toString_0(jm_append_1__hS(jm_appendchar_1__hS(StringMaker__new_0(), Character__s_toUpperCase_1__hC(jm_charAt_1__hI(!l_l_word, 0LL))), jm_toLowerCase_0(jm_substring_1__hI(!l_l_word, 1LL))))) : jl);
           if (!jexc != 0LL) then
             (
               $break

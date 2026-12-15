@@ -121,12 +121,12 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    !l_l_file := AbFile__s_createAbFileFromAbPath_1__hO(!l_l_FILEABPATH);
+    !l_l_file := AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(!l_l_FILEABPATH);
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    (!jret := AbFileInputStream__s_createFromAbFile_1__hO(!l_l_file); $raise JRet());
+    (!jret := AbFileInputStream__s_createFromAbFile_1__hO__xAbFile(!l_l_file); $raise JRet());
     0LL
     )
   with ~JRet() => !jret
@@ -147,7 +147,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    !l_l_file := AbFile__s_createAbFileFromAbPath_1__hO(!l_l_FILEABPATH);
+    !l_l_file := AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(!l_l_FILEABPATH);
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -165,7 +165,7 @@ in
             (!jret := 0LL; $raise JRet())
           )
       );
-    (!jret := AbFileOutputStream__s_createFromAbFile_1__hO(!l_l_file); $raise JRet());
+    (!jret := AbFileOutputStream__s_createFromAbFile_1__hO__xAbFile(!l_l_file); $raise JRet());
     0LL
     )
   with ~JRet() => !jret
@@ -186,7 +186,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    !l_l_file := AbFile__s_createAbFileFromAbPath_1__hO(!l_l_FILEABPATH);
+    !l_l_file := AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(!l_l_FILEABPATH);
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

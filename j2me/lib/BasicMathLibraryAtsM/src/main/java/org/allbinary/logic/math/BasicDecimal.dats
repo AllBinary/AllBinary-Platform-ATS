@@ -155,7 +155,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement BasicDecimal__m_set_1__pO (p_this: jl, p_p_bigDecimal: jl): jl = let
+implement BasicDecimal__m_set_1__pO__xBasicDecimal (p_this: jl, p_p_bigDecimal: jl): jl = let
   val l_l_bigDecimal = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -210,7 +210,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement BasicDecimal__m_add_1__pO (p_this: jl, p_p_bigDecimal: jl): jl = let
+implement BasicDecimal__m_add_1__pO__xBasicDecimal (p_this: jl, p_p_bigDecimal: jl): jl = let
   val l_l_bigDecimal = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -265,7 +265,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement BasicDecimal__m_subtract_1__pO (p_this: jl, p_p_bigDecimal: jl): jl = let
+implement BasicDecimal__m_subtract_1__pO__xBasicDecimal (p_this: jl, p_p_bigDecimal: jl): jl = let
   val l_l_bigDecimal = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -320,7 +320,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement BasicDecimal__m_multiply_1__pO (p_this: jl, p_p_bigDecimal: jl): jl = let
+implement BasicDecimal__m_multiply_1__pO__xBasicDecimal (p_this: jl, p_p_bigDecimal: jl): jl = let
   val l_l_bigDecimal = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -375,7 +375,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement BasicDecimal__m_divide_1__pO (p_this: jl, p_p_bigDecimal: jl): jl = let
+implement BasicDecimal__m_divide_1__pO__xBasicDecimal (p_this: jl, p_p_bigDecimal: jl): jl = let
   val l_l_bigDecimal = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in

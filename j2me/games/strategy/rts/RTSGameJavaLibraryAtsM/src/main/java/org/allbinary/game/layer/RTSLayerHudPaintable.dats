@@ -111,7 +111,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement RTSLayerHudPaintable__m_updateMeasurement_1__pO (p_this: jl, p_p_graphics: jl): jl = let
+implement RTSLayerHudPaintable__m_updateMeasurement_1__pO__xGraphics (p_this: jl, p_p_graphics: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
   val l_l_font = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -119,7 +119,7 @@ in
   try
     (
     !l_l_graphics := p_p_graphics;
-    jr_discard(SelectionHudPaintable__m_updateMeasurement_1__hO(p_this, !l_l_graphics));
+    jr_discard(SelectionHudPaintable__m_updateMeasurement_1__hO__xGraphics(p_this, !l_l_graphics));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -173,17 +173,17 @@ in
     )
   with ~JRet() => !jret
 end
-implement RTSLayerHudPaintable__m_paint_1__pO (p_this: jl, p_p_graphics: jl): jl = let
+implement RTSLayerHudPaintable__m_paint_1__pO__xGraphics (p_this: jl, p_p_graphics: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
   val l_l_size = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N77858 = ref<bool>(false)
+  val l_jfirst_N77873 = ref<bool>(false)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_graphics := p_p_graphics;
-    jr_discard(SelectionHudPaintable__m_paint_1__hO(p_this, !l_l_graphics));
+    jr_discard(SelectionHudPaintable__m_paint_1__hO__xGraphics(p_this, !l_l_graphics));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -191,14 +191,14 @@ in
     !l_l_size := jr_alen(RTSLayerHudPaintable__uget_weaponProperties(p_this));
     (
       !l_l_index := 0LL;
-      !l_jfirst_N77858 := true;
+      !l_jfirst_N77873 := true;
       while (true)
         (
-          if not(!l_jfirst_N77858) then
+          if not(!l_jfirst_N77873) then
             (
               !l_l_index := ji((!l_l_index + 1LL))
             );
-          !l_jfirst_N77858 := false;
+          !l_jfirst_N77873 := false;
           if not(jt(jb((!l_l_index < !l_l_size)))) then
             (
               $break
@@ -218,7 +218,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement RTSLayerHudPaintable__m_setRtsLayer_1__pO (p_this: jl, p_p_rtsLayer: jl): jl = let
+implement RTSLayerHudPaintable__m_setRtsLayer_1__pO__xRTSLayer (p_this: jl, p_p_rtsLayer: jl): jl = let
   val l_l_rtsLayer = ref<jl>(0LL)
 in
   (

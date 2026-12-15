@@ -115,7 +115,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement DrawVerticalStringUtil__m_updateMeasurement_2__pOS (p_this: jl, p_p_graphics: jl, p_p_string: jl): jl = let
+implement DrawVerticalStringUtil__m_updateMeasurement_2__pOS__xGraphics_String (p_this: jl, p_p_graphics: jl, p_p_string: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
   val l_l_string = ref<jl>(0LL)
   val l_l_openGLFeatureUtil = ref<jl>(0LL)
@@ -210,7 +210,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement DrawVerticalStringUtil__m_paintVerticle_5__pOSIII (p_this: jl, p_p_graphics: jl, p_p_string: jl, p_p_x: jl, p_p_y: jl, p_p_anchor: jl): jl = let
+implement DrawVerticalStringUtil__m_paintVerticle_5__pOSIII__xGraphics_String_int_int_int (p_this: jl, p_p_graphics: jl, p_p_string: jl, p_p_x: jl, p_p_y: jl, p_p_anchor: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
   val l_l_string = ref<jl>(0LL)
   val l_l_x = ref<jl>(0LL)
@@ -269,7 +269,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement DrawVerticalStringUtil__m_drawCenterString_6__pOSIIII (p_this: jl, p_p_graphics: jl, p_p_string: jl, p_p_offset: jl, p_p_length: jl, p_p_x: jl, p_p_y: jl): jl = let
+implement DrawVerticalStringUtil__m_drawCenterString_6__pOSIIII__xGraphics_String_int_int_int_int (p_this: jl, p_p_graphics: jl, p_p_string: jl, p_p_offset: jl, p_p_length: jl, p_p_x: jl, p_p_y: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
   val l_l_string = ref<jl>(0LL)
   val l_l_offset = ref<jl>(0LL)
@@ -320,7 +320,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement DrawVerticalStringUtil__m_drawCenterStrings_5__pOAIII (p_this: jl, p_p_graphics: jl, p_p_stringArray: jl, p_p_maxWidth: jl, p_p_x: jl, p_p_y: jl): jl = let
+implement DrawVerticalStringUtil__m_drawCenterStrings_5__pOAIII__xGraphics_StringA_int_int_int (p_this: jl, p_p_graphics: jl, p_p_stringArray: jl, p_p_maxWidth: jl, p_p_x: jl, p_p_y: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
   val l_l_stringArray = ref<jl>(0LL)
   val l_l_maxWidth = ref<jl>(0LL)
@@ -410,7 +410,7 @@ in
                           !l_l_currentLength := !l_l_linePortion
                         )
                     );
-                  jr_discard(jm_drawCenterString_6__hOSIIII(p_this, !l_l_graphics, !l_l_string, !l_l_offset, !l_l_currentLength, !l_l_x, ji((!l_l_y + (ji(((ji((!l_l_index + jr_postinc(l_l_extraLines)))) * DrawVerticalStringUtil__uget_charHeight(p_this))))))));
+                  jr_discard(jm_drawCenterString_6__hOSIIII__xGraphics_String_int_int_int_int(p_this, !l_l_graphics, !l_l_string, !l_l_offset, !l_l_currentLength, !l_l_x, ji((!l_l_y + (ji(((ji((!l_l_index + jr_postinc(l_l_extraLines)))) * DrawVerticalStringUtil__uget_charHeight(p_this))))))));
                   if (!jexc != 0LL) then
                     (
                       $break

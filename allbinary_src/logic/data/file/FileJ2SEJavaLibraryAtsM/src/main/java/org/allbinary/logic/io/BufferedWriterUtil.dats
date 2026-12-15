@@ -195,7 +195,7 @@ in
               )
           )
       );
-    jr_discard(jm_write_2__hOS(p_this, !l_l_abFile, !l_l_data));
+    jr_discard(jm_write_2__hOS__xAbFile_String(p_this, !l_l_abFile, !l_l_data));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -204,7 +204,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement BufferedWriterUtil__m_overwrite_2__pOS (p_this: jl, p_p_abFile: jl, p_p_data: jl): jl = let
+implement BufferedWriterUtil__m_overwrite_2__pOS__xAbFile_String (p_this: jl, p_p_abFile: jl, p_p_data: jl): jl = let
   val l_l_abFile = ref<jl>(0LL)
   val l_l_data = ref<jl>(0LL)
   val l_l_name = ref<jl>(0LL)
@@ -273,7 +273,7 @@ in
               )
           )
       );
-    jr_discard(jm_write_2__hOS(p_this, !l_l_abFile, !l_l_data));
+    jr_discard(jm_write_2__hOS__xAbFile_String(p_this, !l_l_abFile, !l_l_data));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -282,7 +282,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement BufferedWriterUtil__m_write_2__pOS (p_this: jl, p_p_abFile: jl, p_p_data: jl): jl = let
+implement BufferedWriterUtil__m_write_2__pOS__xAbFile_String (p_this: jl, p_p_abFile: jl, p_p_data: jl): jl = let
   val l_l_abFile = ref<jl>(0LL)
   val l_l_data = ref<jl>(0LL)
   val l_l_fileOut = ref<jl>(0LL)
@@ -292,7 +292,7 @@ in
     (
     !l_l_abFile := p_p_abFile;
     !l_l_data := p_p_data;
-    !l_l_fileOut := BufferedWriter__new_1(FileWriter__new_1(AbFileNativeUtil__s_get_1__hO(!l_l_abFile)));
+    !l_l_fileOut := BufferedWriter__new_1(FileWriter__new_1(AbFileNativeUtil__s_get_1__hO__xAbFile(!l_l_abFile)));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

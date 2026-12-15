@@ -144,7 +144,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement HorizontalScreenPatrolAI__m_processAI_1__pO (p_this: jl, p_p_allBinaryLayerManager: jl): jl = let
+implement HorizontalScreenPatrolAI__m_processAI_1__pO__xAllBinaryLayerManager (p_this: jl, p_p_allBinaryLayerManager: jl): jl = let
   val l_l_allBinaryLayerManager = ref<jl>(0LL)
   val l_l_layerInterface = ref<jl>(0LL)
   val l_l_currentOwnerLayerX = ref<jl>(0LL)

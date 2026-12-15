@@ -120,7 +120,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ResourceRelativeRelationshipFactory__m_addResourceRelativeRelationship_2__pSO (p_this: jl, p_p_resource: jl, p_p_hardPoint: jl): jl = let
+implement ResourceRelativeRelationshipFactory__m_addResourceRelativeRelationship_2__pSO__xString_RelativeRelationship (p_this: jl, p_p_resource: jl, p_p_hardPoint: jl): jl = let
   val l_l_resource = ref<jl>(0LL)
   val l_l_hardPoint = ref<jl>(0LL)
   val l_l_list = ref<jl>(0LL)
@@ -143,12 +143,12 @@ in
             (!jret := 0LL; $raise JRet())
           )
       );
-    jr_discard(jm_add_1__hO(!l_l_list, !l_l_hardPoint));
+    jr_discard(jm_add_1__hO__xRelativeRelationship(!l_l_list, !l_l_hardPoint));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_put_2__hSO(ResourceRelativeRelationshipFactory__uget_hashtable(p_this), !l_l_resource, !l_l_list));
+    jr_discard(jm_put_2__hSO__xString_BasicArrayList(ResourceRelativeRelationshipFactory__uget_hashtable(p_this), !l_l_resource, !l_l_list));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

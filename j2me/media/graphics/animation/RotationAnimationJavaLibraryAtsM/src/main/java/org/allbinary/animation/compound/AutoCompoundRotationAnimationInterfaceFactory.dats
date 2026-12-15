@@ -85,7 +85,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement AutoCompoundRotationAnimationInterfaceFactory__m_createAnimation_1__pA (p_this: jl, p_p_animationInterfaceArray: jl): jl = let
+implement AutoCompoundRotationAnimationInterfaceFactory__m_createAnimation_1__pA__xAnimationA (p_this: jl, p_p_animationInterfaceArray: jl): jl = let
   val l_l_animationInterfaceArray = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in

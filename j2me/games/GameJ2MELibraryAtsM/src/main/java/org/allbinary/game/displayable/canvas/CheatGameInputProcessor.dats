@@ -108,7 +108,7 @@ implement CheatGameInputProcessor__m_update_0 (p_this: jl): jl = let
   val l_l_list = ref<jl>(0LL)
   val l_l_size = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N83136 = ref<bool>(false)
+  val l_jfirst_N83214 = ref<bool>(false)
   val l_l_anyType = ref<jl>(0LL)
   val l_l_key = ref<jl>(0LL)
   val l_l_e = ref<jl>(0LL)
@@ -135,14 +135,14 @@ in
           );
         (
           !l_l_index := 0LL;
-          !l_jfirst_N83136 := true;
+          !l_jfirst_N83214 := true;
           while (true)
             (
-              if not(!l_jfirst_N83136) then
+              if not(!l_jfirst_N83214) then
                 (
                   !l_l_index := ji((!l_l_index + 1LL))
                 );
-              !l_jfirst_N83136 := false;
+              !l_jfirst_N83214 := false;
               if not(jt(jb((!l_l_index < !l_l_size)))) then
                 (
                   $break
@@ -152,7 +152,7 @@ in
                 (
                   $break
                 );
-              !l_l_key := GameKeyEventUtil__s_getKey_1__hO(!l_l_anyType);
+              !l_l_key := GameKeyEventUtil__s_getKey_1__hO__xAny(!l_l_anyType);
               if (!jexc != 0LL) then
                 (
                   $break

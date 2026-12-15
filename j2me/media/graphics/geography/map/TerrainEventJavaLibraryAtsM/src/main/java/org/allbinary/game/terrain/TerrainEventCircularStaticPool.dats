@@ -110,7 +110,7 @@ implement TerrainEventCircularStaticPool__m_init_0 (p_this: jl): jl = let
 in
   try
     (
-    jr_discard(jm_initAllBinaryEventCircularPool_1__hO(TerrainEventCircularStaticPool__uget_EVENT_POOL(p_this), TerrainEventFactory__new_0()));
+    jr_discard(jm_initAllBinaryEventCircularPool_1__hO__xTerrainEventFactory(TerrainEventCircularStaticPool__uget_EVENT_POOL(p_this), TerrainEventFactory__new_0()));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -119,7 +119,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement TerrainEventCircularStaticPool__m_getNext_1__pO (p_this: jl, p_p_basicTerrainInfo: jl): jl = let
+implement TerrainEventCircularStaticPool__m_getNext_1__pO__xBasicTerrainInfo (p_this: jl, p_p_basicTerrainInfo: jl): jl = let
   val l_l_basicTerrainInfo = ref<jl>(0LL)
   val l_l_trackingEvent = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -132,7 +132,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_setBasicTerrainInfoForCircularStaticPool_1__hO(!l_l_trackingEvent, !l_l_basicTerrainInfo));
+    jr_discard(jm_setBasicTerrainInfoForCircularStaticPool_1__hO__xBasicTerrainInfo(!l_l_trackingEvent, !l_l_basicTerrainInfo));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

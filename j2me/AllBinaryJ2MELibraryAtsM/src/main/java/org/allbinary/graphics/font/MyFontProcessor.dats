@@ -108,7 +108,7 @@ in
     jr_discard(MyFontProcessor__clinit());
     !l_l_font := p_p_font;
     !l_l_size := p_p_size;
-    (!jret := ji((MyFontProcessor__s_defaultCharWidth_1__hO(!l_l_font) * !l_l_size)); $raise JRet());
+    (!jret := ji((MyFontProcessor__s_defaultCharWidth_1__hO__xFont(!l_l_font) * !l_l_size)); $raise JRet());
     0LL
     )
   with ~JRet() => !jret
@@ -124,7 +124,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement MyFontProcessor__m_process_1__pO (p_this: jl, p_p_graphics: jl): jl = let
+implement MyFontProcessor__m_process_1__pO__xGraphics (p_this: jl, p_p_graphics: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
 in
   (

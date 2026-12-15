@@ -78,7 +78,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_addListenerInterface_1__hO(!l_l_gameInitializedEventHandler, p_this));
+    jr_discard(jm_addListenerInterface_1__hO__xGameInitializedListenerInterface(!l_l_gameInitializedEventHandler, p_this));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -104,7 +104,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement DefaultGameInitializationListener__m_onEvent_1__pO (p_this: jl, p_p_eventObject: jl): jl = let
+implement DefaultGameInitializationListener__m_onEvent_1__pO__xAllBinaryEventObject (p_this: jl, p_p_eventObject: jl): jl = let
   val l_l_eventObject = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -120,7 +120,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement DefaultGameInitializationListener__m_onGameInitialized_1__pO (p_this: jl, p_p_gameInitializedEvent: jl): jl = let
+implement DefaultGameInitializationListener__m_onGameInitialized_1__pO__xGameInitializedEvent (p_this: jl, p_p_gameInitializedEvent: jl): jl = let
   val l_l_gameInitializedEvent = ref<jl>(0LL)
   val l_l_ON_GAME_INITIALIZED = ref<jl>(0LL)
   val l_l_commonStrings = ref<jl>(0LL)

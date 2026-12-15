@@ -84,16 +84,16 @@ in
     )
   with ~JRet() => !jret
 end
-implement BasicPaintablesCanvas__m_paint_1__pO (p_this: jl, p_p_graphics: jl): jl = let
+implement BasicPaintablesCanvas__m_paint_1__pO__xGraphics (p_this: jl, p_p_graphics: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N78999 = ref<bool>(false)
+  val l_jfirst_N79104 = ref<bool>(false)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_graphics := p_p_graphics;
-    jr_discard(jm_paint_1__hO(BasicPaintablesCanvas__uget_colorFillPaintable(p_this), !l_l_graphics));
+    jr_discard(jm_paint_1__hO__xGraphics(BasicPaintablesCanvas__uget_colorFillPaintable(p_this), !l_l_graphics));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -105,19 +105,19 @@ in
       );
     (
       !l_l_index := ji((jr_alen(BasicPaintablesCanvas__uget_paintableArray(p_this)) - 1LL));
-      !l_jfirst_N78999 := true;
+      !l_jfirst_N79104 := true;
       while (true)
         (
-          if not(!l_jfirst_N78999) then
+          if not(!l_jfirst_N79104) then
             (
               !l_l_index := ji((!l_l_index - 1LL))
             );
-          !l_jfirst_N78999 := false;
+          !l_jfirst_N79104 := false;
           if not(jt(jb((!l_l_index >= 0LL)))) then
             (
               $break
             );
-          jr_discard(jm_paint_1__hO(jr_aget(BasicPaintablesCanvas__uget_paintableArray(p_this), !l_l_index), !l_l_graphics));
+          jr_discard(jm_paint_1__hO__xGraphics(jr_aget(BasicPaintablesCanvas__uget_paintableArray(p_this), !l_l_index), !l_l_graphics));
           if (!jexc != 0LL) then
             (
               $break
@@ -128,7 +128,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(GameCommandCanvas__m_paint_1__hO(p_this, !l_l_graphics));
+    jr_discard(GameCommandCanvas__m_paint_1__hO__xGraphics(p_this, !l_l_graphics));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

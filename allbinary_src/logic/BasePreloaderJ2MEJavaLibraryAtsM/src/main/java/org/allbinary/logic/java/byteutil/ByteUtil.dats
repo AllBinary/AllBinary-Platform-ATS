@@ -97,7 +97,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ByteUtil__m_xor_2__pAI (p_this: jl, p_p_array: jl, p_p_mask: jl): jl = let
+implement ByteUtil__m_xor_2__pAI__xbyteA_byte (p_this: jl, p_p_array: jl, p_p_mask: jl): jl = let
   val l_l_array = ref<jl>(0LL)
   val l_l_mask = ref<jl>(0LL)
   val l_l_bytes = ref<jl>(0LL)
@@ -141,7 +141,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ByteUtil__m_not_1__pA (p_this: jl, p_p_array: jl): jl = let
+implement ByteUtil__m_not_1__pA__xbyteA (p_this: jl, p_p_array: jl): jl = let
   val l_l_array = ref<jl>(0LL)
   val l_l_bytes = ref<jl>(0LL)
   val l_l_size = ref<jl>(0LL)
@@ -176,7 +176,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ByteUtil__m_xorByte_2__pAI (p_this: jl, p_p_array: jl, p_p_index: jl): jl = let
+implement ByteUtil__m_xorByte_2__pAI__xbyteA_int (p_this: jl, p_p_array: jl, p_p_index: jl): jl = let
   val l_l_array = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
   val l_l_mask = ref<jl>(0LL)
@@ -224,7 +224,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ByteUtil__m_compare_2__pAA (p_this: jl, p_p_newByteArray: jl, p_p_oldByteArray: jl): jl = let
+implement ByteUtil__m_compare_2__pAA__xbyteA_byteA (p_this: jl, p_p_newByteArray: jl, p_p_oldByteArray: jl): jl = let
   val l_l_newByteArray = ref<jl>(0LL)
   val l_l_oldByteArray = ref<jl>(0LL)
   val l_l_size = ref<jl>(0LL)
@@ -272,7 +272,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ByteUtil__m_compareWithStats_4__pAIAA (p_this: jl, p_p_newByteArray: jl, p_p_newSize: jl, p_p_oldByteArray: jl, p_p_stats: jl): jl = let
+implement ByteUtil__m_compareWithStats_4__pAIAA__xbyteA_int_byteA_intA (p_this: jl, p_p_newByteArray: jl, p_p_newSize: jl, p_p_oldByteArray: jl, p_p_stats: jl): jl = let
   val l_l_newByteArray = ref<jl>(0LL)
   val l_l_newSize = ref<jl>(0LL)
   val l_l_oldByteArray = ref<jl>(0LL)

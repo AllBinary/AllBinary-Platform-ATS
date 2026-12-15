@@ -57,7 +57,7 @@ in
     !l_l_geographicMapCellPositionBaseFactory := p_p_geographicMapCellPositionBaseFactory;
     !l_l_geographicMapCellTypeFactory := p_p_geographicMapCellTypeFactory;
     !l_l_customMapGeneratorBaseFactory := p_p_customMapGeneratorBaseFactory;
-    jr_discard(BaseRaceTrackGeographicMap__init_7(p_this, !l_l_raceTrackInfo, !l_l_raceTrackData, jm_getInstance_2__hOO(!l_l_tiledLayerFactoryInterface, !l_l_raceTrackInfo, !l_l_raceTrackData), jm_getInstance_5__hOOOOO(BasicGeographicMapFactory__new_0(), !l_l_raceTrackInfo, !l_l_raceTrackData, !l_l_tiledLayerFactoryInterface, !l_l_geographicMapCellPositionFactoryInterface, !l_l_geographicMapCellTypeFactory), !l_l_geographicMapCellPositionFactoryInterface, !l_l_geographicMapCellPositionBaseFactory, !l_l_geographicMapCellTypeFactory));
+    jr_discard(BaseRaceTrackGeographicMap__init_7(p_this, !l_l_raceTrackInfo, !l_l_raceTrackData, jm_getInstance_2__hOO__xRaceTrackInfo_RaceTrackData(!l_l_tiledLayerFactoryInterface, !l_l_raceTrackInfo, !l_l_raceTrackData), jm_getInstance_5__hOOOOO__xRaceTrackInfo_RaceTrackData_AllBinaryTiledLayerFactoryInterface_GeographicMapCellPositionFactoryInterface_GeographicMapCellTypeFactory(BasicGeographicMapFactory__new_0(), !l_l_raceTrackInfo, !l_l_raceTrackData, !l_l_tiledLayerFactoryInterface, !l_l_geographicMapCellPositionFactoryInterface, !l_l_geographicMapCellTypeFactory), !l_l_geographicMapCellPositionFactoryInterface, !l_l_geographicMapCellPositionBaseFactory, !l_l_geographicMapCellTypeFactory));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -99,7 +99,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement RaceTrackGeographicMap__m_isValid_1__pO (p_this: jl, p_p_geographicMapCellPosition: jl): jl = let
+implement RaceTrackGeographicMap__m_isValid_1__pO__xGeographicMapCellPosition (p_this: jl, p_p_geographicMapCellPosition: jl): jl = let
   val l_l_geographicMapCellPosition = ref<jl>(0LL)
   val l_l_customMapArray = ref<jl>(0LL)
   val l_l_stringBuffer = ref<jl>(0LL)

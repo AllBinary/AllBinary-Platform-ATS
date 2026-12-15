@@ -105,7 +105,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement LevelLayersFinder__m_get_1__pO (p_this: jl, p_p_hashtable: jl): jl = let
+implement LevelLayersFinder__m_get_1__pO__xABHashtable (p_this: jl, p_p_hashtable: jl): jl = let
   val l_l_hashtable = ref<jl>(0LL)
   val l_l_smallIntegerSingletonFactory = ref<jl>(0LL)
   val l_l_list = ref<jl>(0LL)
@@ -136,14 +136,14 @@ in
     !l_l_layerHashtableCanBeNull := 0LL;
     !l_l_integerCanBeNull := 0LL;
     !l_l_cachedIntegerCanBeNull := 0LL;
-    while (jt(jm_hasMoreElements_1__hO(LevelLayersFinder__uget_enumerationUtil(p_this), !l_l_enumeration)))
+    while (jt(jm_hasMoreElements_1__hO__xEnumeration(LevelLayersFinder__uget_enumerationUtil(p_this), !l_l_enumeration)))
       (
-        !l_l_layerHashtableCanBeNull := jm_get_1__hO(!l_l_hashtable, jm_nextElement_1__hO(LevelLayersFinder__uget_enumerationUtil(p_this), !l_l_enumeration));
+        !l_l_layerHashtableCanBeNull := jm_get_1__hO__xAny(!l_l_hashtable, jm_nextElement_1__hO__xEnumeration(LevelLayersFinder__uget_enumerationUtil(p_this), !l_l_enumeration));
         if (!jexc != 0LL) then
           (
             $break
           );
-        !l_l_integerCanBeNull := jm_get_1__hO(!l_l_layerHashtableCanBeNull, Layer__sget_ID());
+        !l_l_integerCanBeNull := jm_get_1__hO__xAny(!l_l_layerHashtableCanBeNull, Layer__sget_ID());
         if (!jexc != 0LL) then
           (
             $break
@@ -153,9 +153,9 @@ in
           (
             $break
           );
-        if jt(jnot(jm_contains_1__hO(!l_l_list, !l_l_cachedIntegerCanBeNull))) then
+        if jt(jnot(jm_contains_1__hO__xInteger(!l_l_list, !l_l_cachedIntegerCanBeNull))) then
           (
-            jr_discard(jm_add_1__hO(!l_l_list, !l_l_cachedIntegerCanBeNull));
+            jr_discard(jm_add_1__hO__xInteger(!l_l_list, !l_l_cachedIntegerCanBeNull));
             if (!jexc != 0LL) then
               (
                 $break

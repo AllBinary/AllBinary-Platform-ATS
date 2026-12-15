@@ -67,7 +67,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement FillAnimation__m_setBasicColorP_1__pO (p_this: jl, p_p_basicColor: jl): jl = let
+implement FillAnimation__m_setBasicColorP_1__pO__xBasicColor (p_this: jl, p_p_basicColor: jl): jl = let
   val l_l_basicColor = ref<jl>(0LL)
   val l_l_changed = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -80,7 +80,7 @@ in
       (
         !l_l_changed := 1LL
       );
-    jr_discard(IndexedAnimation__m_setBasicColorP_1__hO(p_this, !l_l_basicColor));
+    jr_discard(IndexedAnimation__m_setBasicColorP_1__hO__xBasicColor(p_this, !l_l_basicColor));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -97,7 +97,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement FillAnimation__m_changeBasicColor_1__pO (p_this: jl, p_p_basicColor: jl): jl = let
+implement FillAnimation__m_changeBasicColor_1__pO__xBasicColor (p_this: jl, p_p_basicColor: jl): jl = let
   val l_l_basicColor = ref<jl>(0LL)
   val l_l_changed = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -110,7 +110,7 @@ in
       (
         !l_l_changed := 1LL
       );
-    jr_discard(IndexedAnimation__m_changeBasicColor_1__hO(p_this, !l_l_basicColor));
+    jr_discard(IndexedAnimation__m_changeBasicColor_1__hO__xBasicColor(p_this, !l_l_basicColor));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -183,7 +183,7 @@ in
     0LL
   )
 end
-implement FillAnimation__m_paint_1__pO (p_this: jl, p_p_g: jl): jl = let
+implement FillAnimation__m_paint_1__pO__xGraphics (p_this: jl, p_p_g: jl): jl = let
   val l_l_g = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in

@@ -73,7 +73,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement SelectAdvancedRTSLayerVisitor__m_visit_1__pO (p_this: jl, p_p_anyType: jl): jl = let
+implement SelectAdvancedRTSLayerVisitor__m_visit_1__pO__xAny (p_this: jl, p_p_anyType: jl): jl = let
   val l_l_anyType = ref<jl>(0LL)
   val l_l_selectedLayer = ref<jl>(0LL)
   val l_l_rtsGameLayer = ref<jl>(0LL)
@@ -82,7 +82,7 @@ implement SelectAdvancedRTSLayerVisitor__m_visit_1__pO (p_this: jl, p_p_anyType:
   val l_l_currentRTSLayer = ref<jl>(0LL)
   val l_l_unitLayer = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N78922 = ref<bool>(false)
+  val l_jfirst_N78937 = ref<bool>(false)
   val jret = ref<jl>(0LL)
 in
   try
@@ -106,14 +106,14 @@ in
         !l_l_unitLayer := 0LL;
         (
           !l_l_index := ji((jm_size_0(!l_l_list) - 1LL));
-          !l_jfirst_N78922 := true;
+          !l_jfirst_N78937 := true;
           while (true)
             (
-              if not(!l_jfirst_N78922) then
+              if not(!l_jfirst_N78937) then
                 (
                   !l_l_index := ji((!l_l_index - 1LL))
                 );
-              !l_jfirst_N78922 := false;
+              !l_jfirst_N78937 := false;
               if not(jt(jb((!l_l_index >= 0LL)))) then
                 (
                   $break
@@ -126,12 +126,12 @@ in
               if jt(jb((jm_getType_0(!l_l_currentRTSLayer) = UnitLayer__s_getStaticType_0()))) then
                 (
                   !l_l_unitLayer := !l_l_currentRTSLayer;
-                  jr_discard(jm_setParentLayer_1__hO(!l_l_unitLayer, !l_l_rtsGameLayer));
+                  jr_discard(jm_setParentLayer_1__hO__xAdvancedRTSGameLayer(!l_l_unitLayer, !l_l_rtsGameLayer));
                   if (!jexc != 0LL) then
                     (
                       $break
                     );
-                  jr_discard(jm_set_2__hOO(!l_l_assignWaypointsUtil, !l_l_unitLayer, !l_l_rtsGameLayer));
+                  jr_discard(jm_set_2__hOO__xUnitLayer_AdvancedRTSGameLayer(!l_l_assignWaypointsUtil, !l_l_unitLayer, !l_l_rtsGameLayer));
                   if (!jexc != 0LL) then
                     (
                       $break

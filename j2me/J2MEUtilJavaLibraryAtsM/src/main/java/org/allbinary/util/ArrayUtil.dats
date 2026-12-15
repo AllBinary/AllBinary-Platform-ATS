@@ -91,7 +91,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ArrayUtil__m_copyOf_2__pAI (p_this: jl, p_p_original: jl, p_p_newLength: jl): jl = let
+implement ArrayUtil__m_copyOf_2__pAI__xAnyA_int (p_this: jl, p_p_original: jl, p_p_newLength: jl): jl = let
   val l_l_original = ref<jl>(0LL)
   val l_l_newLength = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -105,7 +105,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ArrayUtil__m_copyOfType_3__pAIO (p_this: jl, p_p_original: jl, p_p_newLength: jl, p_p_newType: jl): jl = let
+implement ArrayUtil__m_copyOfType_3__pAIO__xAnyA_int_Class (p_this: jl, p_p_original: jl, p_p_newLength: jl, p_p_newType: jl): jl = let
   val l_l_original = ref<jl>(0LL)
   val l_l_newLength = ref<jl>(0LL)
   val l_l_newType = ref<jl>(0LL)
@@ -132,7 +132,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ArrayUtil__m_copyOfbyte_2__pAI (p_this: jl, p_p_original: jl, p_p_newLength: jl): jl = let
+implement ArrayUtil__m_copyOfbyte_2__pAI__xbyteA_int (p_this: jl, p_p_original: jl, p_p_newLength: jl): jl = let
   val l_l_original = ref<jl>(0LL)
   val l_l_newLength = ref<jl>(0LL)
   val l_l_copy = ref<jl>(0LL)
@@ -157,7 +157,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ArrayUtil__m_copyOfshort_2__pAI (p_this: jl, p_p_original: jl, p_p_newLength: jl): jl = let
+implement ArrayUtil__m_copyOfshort_2__pAI__xshortA_int (p_this: jl, p_p_original: jl, p_p_newLength: jl): jl = let
   val l_l_original = ref<jl>(0LL)
   val l_l_newLength = ref<jl>(0LL)
   val l_l_copy = ref<jl>(0LL)
@@ -182,7 +182,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ArrayUtil__m_copyOfint_2__pAI (p_this: jl, p_p_original: jl, p_p_newLength: jl): jl = let
+implement ArrayUtil__m_copyOfint_2__pAI__xintA_int (p_this: jl, p_p_original: jl, p_p_newLength: jl): jl = let
   val l_l_original = ref<jl>(0LL)
   val l_l_newLength = ref<jl>(0LL)
   val l_l_copy = ref<jl>(0LL)
@@ -207,7 +207,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ArrayUtil__m_copyOflong_2__pAI (p_this: jl, p_p_original: jl, p_p_newLength: jl): jl = let
+implement ArrayUtil__m_copyOflong_2__pAI__xlongA_int (p_this: jl, p_p_original: jl, p_p_newLength: jl): jl = let
   val l_l_original = ref<jl>(0LL)
   val l_l_newLength = ref<jl>(0LL)
   val l_l_copy = ref<jl>(0LL)
@@ -232,7 +232,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ArrayUtil__m_copyOfchar_2__pAI (p_this: jl, p_p_original: jl, p_p_newLength: jl): jl = let
+implement ArrayUtil__m_copyOfchar_2__pAI__xcharA_int (p_this: jl, p_p_original: jl, p_p_newLength: jl): jl = let
   val l_l_original = ref<jl>(0LL)
   val l_l_newLength = ref<jl>(0LL)
   val l_l_copy = ref<jl>(0LL)
@@ -257,7 +257,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ArrayUtil__m_copyOffloat_2__pAI (p_this: jl, p_p_original: jl, p_p_newLength: jl): jl = let
+implement ArrayUtil__m_copyOffloat_2__pAI__xfloatA_int (p_this: jl, p_p_original: jl, p_p_newLength: jl): jl = let
   val l_l_original = ref<jl>(0LL)
   val l_l_newLength = ref<jl>(0LL)
   val l_l_copy = ref<jl>(0LL)
@@ -282,7 +282,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ArrayUtil__m_copyOfdouble_2__pAI (p_this: jl, p_p_original: jl, p_p_newLength: jl): jl = let
+implement ArrayUtil__m_copyOfdouble_2__pAI__xdoubleA_int (p_this: jl, p_p_original: jl, p_p_newLength: jl): jl = let
   val l_l_original = ref<jl>(0LL)
   val l_l_newLength = ref<jl>(0LL)
   val l_l_copy = ref<jl>(0LL)
@@ -307,7 +307,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ArrayUtil__m_copyOfboolean_2__pAI (p_this: jl, p_p_original: jl, p_p_newLength: jl): jl = let
+implement ArrayUtil__m_copyOfboolean_2__pAI__xbooleanA_int (p_this: jl, p_p_original: jl, p_p_newLength: jl): jl = let
   val l_l_original = ref<jl>(0LL)
   val l_l_newLength = ref<jl>(0LL)
   val l_l_copy = ref<jl>(0LL)
@@ -332,7 +332,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ArrayUtil__m_reverse_1__pA (p_this: jl, p_p_intArray: jl): jl = let
+implement ArrayUtil__m_reverse_1__pA__xintA (p_this: jl, p_p_intArray: jl): jl = let
   val l_l_intArray = ref<jl>(0LL)
   val l_l_length = ref<jl>(0LL)
   val l_l_temp = ref<jl>(0LL)
@@ -386,7 +386,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ArrayUtil__m_flip_3__pAII (p_this: jl, p_p_intArray: jl, p_p_width: jl, p_p_height: jl): jl = let
+implement ArrayUtil__m_flip_3__pAII__xintA_int_int (p_this: jl, p_p_intArray: jl, p_p_width: jl, p_p_height: jl): jl = let
   val l_l_intArray = ref<jl>(0LL)
   val l_l_width = ref<jl>(0LL)
   val l_l_height = ref<jl>(0LL)
@@ -470,7 +470,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ArrayUtil__m_toStringFromTwoDimensionaArray_1__pA (p_this: jl, p_p_twoDimensionalIntArray: jl): jl = let
+implement ArrayUtil__m_toStringFromTwoDimensionaArray_1__pA__xintAA (p_this: jl, p_p_twoDimensionalIntArray: jl): jl = let
   val l_l_twoDimensionalIntArray = ref<jl>(0LL)
   val l_l_stringBuffer = ref<jl>(0LL)
   val l_l_commonSeps = ref<jl>(0LL)
@@ -571,7 +571,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ArrayUtil__m_toStringFromObjectArray_1__pA (p_this: jl, p_p_objectArray: jl): jl = let
+implement ArrayUtil__m_toStringFromObjectArray_1__pA__xAnyA (p_this: jl, p_p_objectArray: jl): jl = let
   val l_l_objectArray = ref<jl>(0LL)
   val l_l_stringBuffer = ref<jl>(0LL)
   val l_l_commonSeps = ref<jl>(0LL)
@@ -627,7 +627,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ArrayUtil__m_toStringFromByteArray_1__pA (p_this: jl, p_p_byteArray: jl): jl = let
+implement ArrayUtil__m_toStringFromByteArray_1__pA__xbyteA (p_this: jl, p_p_byteArray: jl): jl = let
   val l_l_byteArray = ref<jl>(0LL)
   val l_l_stringBuffer = ref<jl>(0LL)
   val l_l_commonSeps = ref<jl>(0LL)

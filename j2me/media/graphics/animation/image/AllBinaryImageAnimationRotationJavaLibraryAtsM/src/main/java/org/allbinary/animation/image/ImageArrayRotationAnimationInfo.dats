@@ -85,7 +85,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ImageArrayRotationAnimationInfo__m_setImageArray_1__pA (p_this: jl, p_p_imageArray: jl): jl = let
+implement ImageArrayRotationAnimationInfo__m_setImageArray_1__pA__xImageA (p_this: jl, p_p_imageArray: jl): jl = let
   val l_l_imageArray = ref<jl>(0LL)
 in
   (

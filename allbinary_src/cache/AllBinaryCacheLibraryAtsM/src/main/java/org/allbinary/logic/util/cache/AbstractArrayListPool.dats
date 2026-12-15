@@ -100,7 +100,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement AbstractArrayListPool__m_remove_1__pO (p_this: jl, p_p_key: jl): jl = let
+implement AbstractArrayListPool__m_remove_1__pO__xAny (p_this: jl, p_p_key: jl): jl = let
   val l_l_key = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -116,14 +116,14 @@ in
     )
   with ~JRet() => !jret
 end
-implement AbstractArrayListPool__m_add_1__pO (p_this: jl, p_p_cacheableInterface: jl): jl = let
+implement AbstractArrayListPool__m_add_1__pO__xCacheableInterface (p_this: jl, p_p_cacheableInterface: jl): jl = let
   val l_l_cacheableInterface = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_cacheableInterface := p_p_cacheableInterface;
-    jr_discard(jm_add_1__hO(AbstractArrayListPool__uget_buffers(p_this), !l_l_cacheableInterface));
+    jr_discard(jm_add_1__hO__xCacheableInterface(AbstractArrayListPool__uget_buffers(p_this), !l_l_cacheableInterface));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -132,7 +132,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement AbstractArrayListPool__m_addArray_1__pA (p_this: jl, p_p_cacheableInterfaces: jl): jl = let
+implement AbstractArrayListPool__m_addArray_1__pA__xCacheableInterfaceA (p_this: jl, p_p_cacheableInterfaces: jl): jl = let
   val l_l_cacheableInterfaces = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
   val l_jfirst_N67341 = ref<bool>(false)

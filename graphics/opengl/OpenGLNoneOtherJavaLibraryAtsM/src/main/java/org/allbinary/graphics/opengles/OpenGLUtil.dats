@@ -82,7 +82,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement OpenGLUtil__m_addImage_1__pO (p_this: jl, p_p_image: jl): jl = let
+implement OpenGLUtil__m_addImage_1__pO__xImage (p_this: jl, p_p_image: jl): jl = let
   val l_l_image = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -100,7 +100,7 @@ in
     0LL
   )
 end
-implement OpenGLUtil__m_addRunnable_1__pO (p_this: jl, p_p_runnable: jl): jl = let
+implement OpenGLUtil__m_addRunnable_1__pO__xRunnable (p_this: jl, p_p_runnable: jl): jl = let
   val l_l_runnable = ref<jl>(0LL)
 in
   (

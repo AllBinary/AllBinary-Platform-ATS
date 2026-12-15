@@ -123,7 +123,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement PaintableForm__m_init_2__pOO (p_this: jl, p_p_rectangle: jl, p_p_formType: jl): jl = let
+implement PaintableForm__m_init_2__pOO__xRectangle_FormType (p_this: jl, p_p_rectangle: jl, p_p_formType: jl): jl = let
   val l_l_rectangle = ref<jl>(0LL)
   val l_l_formType = ref<jl>(0LL)
   val l_l_point = ref<jl>(0LL)

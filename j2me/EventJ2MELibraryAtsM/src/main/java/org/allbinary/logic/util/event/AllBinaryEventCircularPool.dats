@@ -81,7 +81,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement AllBinaryEventCircularPool__m_initAllBinaryEventCircularPool_1__pO (p_this: jl, p_p_allBinaryEventObjectFactoryInterface: jl): jl = let
+implement AllBinaryEventCircularPool__m_initAllBinaryEventCircularPool_1__pO__xAllBinaryEventObjectFactoryInterface (p_this: jl, p_p_allBinaryEventObjectFactoryInterface: jl): jl = let
   val l_l_allBinaryEventObjectFactoryInterface = ref<jl>(0LL)
   val l_l_size = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)

@@ -103,7 +103,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement OpenGLImageCache__m_addListener_1__pO (p_this: jl, p_p_renderer: jl): jl = let
+implement OpenGLImageCache__m_addListener_1__pO__xAny (p_this: jl, p_p_renderer: jl): jl = let
   val l_l_renderer = ref<jl>(0LL)
 in
   (
@@ -112,10 +112,10 @@ in
     0LL
   )
 end
-implement OpenGLImageCache__m_update_1__pO (p_this: jl, p_p_gl: jl): jl = let
+implement OpenGLImageCache__m_update_1__pO__xGL10 (p_this: jl, p_p_gl: jl): jl = let
   val l_l_gl = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N77471 = ref<bool>(false)
+  val l_jfirst_N77576 = ref<bool>(false)
   val l_l_openGLESImage = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -126,14 +126,14 @@ in
     (
       (
         !l_l_index := ji((jm_size_0(OpenGLImageCache__uget_list(p_this)) - 1LL));
-        !l_jfirst_N77471 := true;
+        !l_jfirst_N77576 := true;
         while (true)
           (
-            if not(!l_jfirst_N77471) then
+            if not(!l_jfirst_N77576) then
               (
                 !l_l_index := ji((!l_l_index - 1LL))
               );
-            !l_jfirst_N77471 := false;
+            !l_jfirst_N77576 := false;
             if not(jt(jb((!l_l_index >= 0LL)))) then
               (
                 $break
@@ -145,7 +145,7 @@ in
               );
             if jt(jb((!l_l_openGLESImage != OpenGLESImage__sget_NULL_OPENGL_IMAGE()))) then
               (
-                jr_discard(jm_set_1__hO(!l_l_openGLESImage, !l_l_gl));
+                jr_discard(jm_set_1__hO__xGL10(!l_l_openGLESImage, !l_l_gl));
                 if (!jexc != 0LL) then
                   (
                     $break
@@ -192,7 +192,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    !l_l_image := jm_encapsulate_1__hO(OpenGLImageCache__uget_preResourceImageUtil(p_this), !l_l_image2);
+    !l_l_image := jm_encapsulate_1__hO__xImage(OpenGLImageCache__uget_preResourceImageUtil(p_this), !l_l_image2);
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -200,7 +200,7 @@ in
     (
       if jt(jb((!l_l_image != NullImage__sget_NULL_IMAGE()))) then
         (
-          jr_discard(jm_add_1__hO(OpenGLImageCache__uget_list(p_this), !l_l_image));
+          jr_discard(jm_add_1__hO__xImage(OpenGLImageCache__uget_list(p_this), !l_l_image));
           if (!jexc != 0LL) then
             (
               (!jret := 0LL; $raise JRet())
@@ -212,7 +212,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement OpenGLImageCache__m_createImageFromInputStream_2__pOO (p_this: jl, p_p_key: jl, p_p_inputStream: jl): jl = let
+implement OpenGLImageCache__m_createImageFromInputStream_2__pOO__xAny_InputStream (p_this: jl, p_p_key: jl, p_p_inputStream: jl): jl = let
   val l_l_key = ref<jl>(0LL)
   val l_l_inputStream = ref<jl>(0LL)
   val l_l_cachedImage = ref<jl>(0LL)
@@ -223,12 +223,12 @@ in
     (
     !l_l_key := p_p_key;
     !l_l_inputStream := p_p_inputStream;
-    !l_l_cachedImage := jm_getWithKey_1__hO(OpenGLImageCache__uget_imageCache(p_this), !l_l_key);
+    !l_l_cachedImage := jm_getWithKey_1__hO__xAny(OpenGLImageCache__uget_imageCache(p_this), !l_l_key);
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    !l_l_image := jm_encapsulate_1__hO(OpenGLImageCache__uget_preResourceImageUtil(p_this), !l_l_cachedImage);
+    !l_l_image := jm_encapsulate_1__hO__xImage(OpenGLImageCache__uget_preResourceImageUtil(p_this), !l_l_cachedImage);
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -236,7 +236,7 @@ in
     (
       if jt(jb((!l_l_image != NullImage__sget_NULL_IMAGE()))) then
         (
-          jr_discard(jm_add_1__hO(OpenGLImageCache__uget_list(p_this), !l_l_image));
+          jr_discard(jm_add_1__hO__xImage(OpenGLImageCache__uget_list(p_this), !l_l_image));
           if (!jexc != 0LL) then
             (
               (!jret := 0LL; $raise JRet())
@@ -258,7 +258,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement OpenGLImageCache__m_init_1__pO (p_this: jl, p_p_image: jl): jl = let
+implement OpenGLImageCache__m_init_1__pO__xImage (p_this: jl, p_p_image: jl): jl = let
   val l_l_image = ref<jl>(0LL)
   val l_l_e = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -269,7 +269,7 @@ in
     while (true)
       (
         (
-          if jt(jm_contains_1__hO(OpenGLImageCache__uget_list(p_this), !l_l_image)) then
+          if jt(jm_contains_1__hO__xImage(OpenGLImageCache__uget_list(p_this), !l_l_image)) then
             (
               jr_discard(jthrow(RuntimeException__new_0()));
               if (!jexc != 0LL) then
@@ -277,13 +277,13 @@ in
                   $break
                 )
             );
-          jr_discard(jm_add_1__hO(OpenGLImageCache__uget_list(p_this), !l_l_image));
+          jr_discard(jm_add_1__hO__xImage(OpenGLImageCache__uget_list(p_this), !l_l_image));
           if (!jexc != 0LL) then
             (
               $break
             )
         );
-        jr_discard(jm_add_1__hO(OpenGLImageCache__uget_renderer(p_this), !l_l_image));
+        jr_discard(jm_add_1__hO__xImage(OpenGLImageCache__uget_renderer(p_this), !l_l_image));
         if (!jexc != 0LL) then
           (
             $break

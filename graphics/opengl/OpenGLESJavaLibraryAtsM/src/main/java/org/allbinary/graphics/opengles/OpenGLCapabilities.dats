@@ -237,7 +237,7 @@ in
     0LL
   )
 end
-implement OpenGLCapabilities__m_initCapabilities_1__pO (p_this: jl, p_p_gl: jl): jl = let
+implement OpenGLCapabilities__m_initCapabilities_1__pO__xGL10 (p_this: jl, p_p_gl: jl): jl = let
   val l_l_gl = ref<jl>(0LL)
   val l_l_METHOD_NAME = ref<jl>(0LL)
   val l_l_features = ref<jl>(0LL)
@@ -454,7 +454,7 @@ in
           (
             if jt(OpenGLCapabilities__uget_vertexBufferObjectSupport(p_this)) then
               (
-                jr_discard(jm_setImageFactory_1__hO(!l_l_openGLImageSpecificFactory, OpenGLESGL11VBOImageFactory__new_0()));
+                jr_discard(jm_setImageFactory_1__hO__xOpenGLESGL11VBOImageFactory(!l_l_openGLImageSpecificFactory, OpenGLESGL11VBOImageFactory__new_0()));
                 if (!jexc != 0LL) then
                   (
                     $break
@@ -482,7 +482,7 @@ in
                   (
                     $break
                   );
-                jr_discard(jm_setImageFactory_1__hO(!l_l_openGLImageSpecificFactory, OpenGLESGL10ImageFactory__new_0()));
+                jr_discard(jm_setImageFactory_1__hO__xOpenGLESGL10ImageFactory(!l_l_openGLImageSpecificFactory, OpenGLESGL10ImageFactory__new_0()));
                 if (!jexc != 0LL) then
                   (
                     $break
@@ -506,7 +506,7 @@ in
               (
                 $break
               );
-            jr_discard(jm_setImageFactory_1__hO(!l_l_openGLImageSpecificFactory, OpenGLESGL10ImageFactory__new_0()));
+            jr_discard(jm_setImageFactory_1__hO__xOpenGLESGL10ImageFactory(!l_l_openGLImageSpecificFactory, OpenGLESGL10ImageFactory__new_0()));
             if (!jexc != 0LL) then
               (
                 $break
@@ -553,7 +553,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement OpenGLCapabilities__m_isExtension_1__pO (p_this: jl, p_p_gameFeature: jl): jl = let
+implement OpenGLCapabilities__m_isExtension_1__pO__xOpenGLFeature (p_this: jl, p_p_gameFeature: jl): jl = let
   val l_l_gameFeature = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -736,7 +736,7 @@ implement OpenGLCapabilities__m_toString_0 (p_this: jl): jl = let
   val l_l_list = ref<jl>(0LL)
   val l_l_size = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N79144 = ref<bool>(false)
+  val l_jfirst_N80327 = ref<bool>(false)
   val l_l_e = ref<jl>(0LL)
   val l_l_commonStrings = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -855,7 +855,7 @@ in
           (
             $break
           );
-        !l_l_list := jm_getTokensFromString_2__hSO(!l_l_tokenizer, OpenGLCapabilities__uget_glExtensions(p_this), BasicArrayListD__new_0());
+        !l_l_list := jm_getTokensFromString_2__hSO__xString_BasicArrayListD(!l_l_tokenizer, OpenGLCapabilities__uget_glExtensions(p_this), BasicArrayListD__new_0());
         if (!jexc != 0LL) then
           (
             $break
@@ -867,14 +867,14 @@ in
           );
         (
           !l_l_index := 0LL;
-          !l_jfirst_N79144 := true;
+          !l_jfirst_N80327 := true;
           while (true)
             (
-              if not(!l_jfirst_N79144) then
+              if not(!l_jfirst_N80327) then
                 (
                   !l_l_index := ji((!l_l_index + 1LL))
                 );
-              !l_jfirst_N79144 := false;
+              !l_jfirst_N80327 := false;
               if not(jt(jb((!l_l_index < !l_l_size)))) then
                 (
                   $break

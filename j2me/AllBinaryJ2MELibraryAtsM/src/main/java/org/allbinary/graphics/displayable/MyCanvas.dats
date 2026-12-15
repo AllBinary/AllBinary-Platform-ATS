@@ -198,33 +198,33 @@ in
     )
   with ~JRet() => !jret
 end
-implement MyCanvas__m_isCommand_1__pO (p_this: jl, p_p_command: jl): jl = let
+implement MyCanvas__m_isCommand_1__pO__xCommand (p_this: jl, p_p_command: jl): jl = let
   val l_l_command = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_command := p_p_command;
-    (!jret := jm_contains_1__hO(MyCanvas__uget_commandStack(p_this), !l_l_command); $raise JRet());
+    (!jret := jm_contains_1__hO__xCommand(MyCanvas__uget_commandStack(p_this), !l_l_command); $raise JRet());
     0LL
     )
   with ~JRet() => !jret
 end
-implement MyCanvas__m_addCommand_1__pO (p_this: jl, p_p_command: jl): jl = let
+implement MyCanvas__m_addCommand_1__pO__xCommand (p_this: jl, p_p_command: jl): jl = let
   val l_l_command = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_command := p_p_command;
-    if jt(jnot(jm_contains_1__hO(MyCanvas__uget_commandStack(p_this), !l_l_command))) then
+    if jt(jnot(jm_contains_1__hO__xCommand(MyCanvas__uget_commandStack(p_this), !l_l_command))) then
       (
-        jr_discard(jm_push_1__hO(MyCanvas__uget_commandStack(p_this), !l_l_command));
+        jr_discard(jm_push_1__hO__xCommand(MyCanvas__uget_commandStack(p_this), !l_l_command));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
           );
-        jr_discard(Canvas__m_addCommand_1__hO(p_this, !l_l_command));
+        jr_discard(Canvas__m_addCommand_1__hO__xCommand(p_this, !l_l_command));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
@@ -234,19 +234,19 @@ in
     )
   with ~JRet() => !jret
 end
-implement MyCanvas__m_removeCommand_1__pO (p_this: jl, p_p_command: jl): jl = let
+implement MyCanvas__m_removeCommand_1__pO__xCommand (p_this: jl, p_p_command: jl): jl = let
   val l_l_command = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_command := p_p_command;
-    jr_discard(jm_removeElement_1__hO(MyCanvas__uget_commandStack(p_this), !l_l_command));
+    jr_discard(jm_removeElement_1__hO__xCommand(MyCanvas__uget_commandStack(p_this), !l_l_command));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(Canvas__m_removeCommand_1__hO(p_this, !l_l_command));
+    jr_discard(Canvas__m_removeCommand_1__hO__xCommand(p_this, !l_l_command));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -258,7 +258,7 @@ end
 implement MyCanvas__m_removeAllCommands_0 (p_this: jl): jl = let
   val l_l_size = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N80596 = ref<bool>(false)
+  val l_jfirst_N80708 = ref<bool>(false)
   val jret = ref<jl>(0LL)
 in
   try
@@ -270,19 +270,19 @@ in
       );
     (
       !l_l_index := 0LL;
-      !l_jfirst_N80596 := true;
+      !l_jfirst_N80708 := true;
       while (true)
         (
-          if not(!l_jfirst_N80596) then
+          if not(!l_jfirst_N80708) then
             (
               !l_l_index := ji((!l_l_index + 1LL))
             );
-          !l_jfirst_N80596 := false;
+          !l_jfirst_N80708 := false;
           if not(jt(jb((!l_l_index < !l_l_size)))) then
             (
               $break
             );
-          jr_discard(Canvas__m_removeCommand_1__hO(p_this, jm_pop_0(MyCanvas__uget_commandStack(p_this))));
+          jr_discard(Canvas__m_removeCommand_1__hO__xCommand(p_this, jm_pop_0(MyCanvas__uget_commandStack(p_this))));
           if (!jexc != 0LL) then
             (
               $break
@@ -297,14 +297,14 @@ in
     )
   with ~JRet() => !jret
 end
-implement MyCanvas__m_setCommandListener_1__pO (p_this: jl, p_p_l: jl): jl = let
+implement MyCanvas__m_setCommandListener_1__pO__xCommandListener (p_this: jl, p_p_l: jl): jl = let
   val l_l_l = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_l := p_p_l;
-    jr_discard(Canvas__m_setCommandListener_1__hO(p_this, !l_l_l));
+    jr_discard(Canvas__m_setCommandListener_1__hO__xCommandListener(p_this, !l_l_l));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -420,7 +420,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement MyCanvas__m_paint_1__pO (p_this: jl, p_p_graphics: jl): jl = let
+implement MyCanvas__m_paint_1__pO__xGraphics (p_this: jl, p_p_graphics: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
 in
   (
@@ -428,7 +428,7 @@ in
     0LL
   )
 end
-implement MyCanvas__m_draw_1__pO (p_this: jl, p_p_graphics: jl): jl = let
+implement MyCanvas__m_draw_1__pO__xGraphics (p_this: jl, p_p_graphics: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
 in
   (
@@ -436,7 +436,7 @@ in
     0LL
   )
 end
-implement MyCanvas__m_hasChild_1__pO (p_this: jl, p_p_displayable: jl): jl = let
+implement MyCanvas__m_hasChild_1__pO__xMyCanvas (p_this: jl, p_p_displayable: jl): jl = let
   val l_l_displayable = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -555,7 +555,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement MyCanvas__m_nextSong_3__pOII (p_this: jl, p_p_nextSongSound: jl, p_p_leftVolume: jl, p_p_rightVolume: jl): jl = let
+implement MyCanvas__m_nextSong_3__pOII__xSound_int_int (p_this: jl, p_p_nextSongSound: jl, p_p_leftVolume: jl, p_p_rightVolume: jl): jl = let
   val l_l_nextSongSound = ref<jl>(0LL)
   val l_l_leftVolume = ref<jl>(0LL)
   val l_l_rightVolume = ref<jl>(0LL)

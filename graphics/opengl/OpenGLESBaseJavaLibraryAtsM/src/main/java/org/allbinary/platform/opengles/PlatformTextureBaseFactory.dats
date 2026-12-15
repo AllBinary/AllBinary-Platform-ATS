@@ -94,7 +94,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement PlatformTextureBaseFactory__m_load_6__pOIIOIZ (p_this: jl, p_p_gl: jl, p_p_target: jl, p_p_level: jl, p_p_image: jl, p_p_border: jl, p_p_flip: jl): jl = let
+implement PlatformTextureBaseFactory__m_load_6__pOIIOIZ__xGL10_int_int_Image_int_boolean (p_this: jl, p_p_gl: jl, p_p_target: jl, p_p_level: jl, p_p_image: jl, p_p_border: jl, p_p_flip: jl): jl = let
   val l_l_gl = ref<jl>(0LL)
   val l_l_target = ref<jl>(0LL)
   val l_l_level = ref<jl>(0LL)

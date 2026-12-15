@@ -127,14 +127,14 @@ in
     )
   with ~JRet() => !jret
 end
-implement BasicGameDemoPaintable__m_paint_1__pO (p_this: jl, p_p_graphics: jl): jl = let
+implement BasicGameDemoPaintable__m_paint_1__pO__xGraphics (p_this: jl, p_p_graphics: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_graphics := p_p_graphics;
-    jr_discard(jm_paint_1__hO(jm_getCurrentStatePaintable_0(p_this), !l_l_graphics));
+    jr_discard(jm_paint_1__hO__xGraphics(jm_getCurrentStatePaintable_0(p_this), !l_l_graphics));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -153,7 +153,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement BasicGameDemoPaintable__m_setCurrentStatePaintable_1__pO (p_this: jl, p_p_currentStatePaintable: jl): jl = let
+implement BasicGameDemoPaintable__m_setCurrentStatePaintable_1__pO__xPaintable (p_this: jl, p_p_currentStatePaintable: jl): jl = let
   val l_l_currentStatePaintable = ref<jl>(0LL)
 in
   (

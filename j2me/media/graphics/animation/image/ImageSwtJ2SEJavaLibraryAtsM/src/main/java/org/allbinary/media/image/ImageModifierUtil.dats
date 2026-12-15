@@ -115,7 +115,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ImageModifierUtil__m_setBasicColorP_1__pO (p_this: jl, p_p_basicColor: jl): jl = let
+implement ImageModifierUtil__m_setBasicColorP_1__pO__xBasicColor (p_this: jl, p_p_basicColor: jl): jl = let
   val l_l_basicColor = ref<jl>(0LL)
 in
   (
@@ -123,7 +123,7 @@ in
     0LL
   )
 end
-implement ImageModifierUtil__m_setColor_4__pOOIO (p_this: jl, p_p_unusedOriginalImage: jl, p_p_image: jl, p_p_imageIndex: jl, p_p_basicColor: jl): jl = let
+implement ImageModifierUtil__m_setColor_4__pOOIO__xImage_Image_int_BasicColor (p_this: jl, p_p_unusedOriginalImage: jl, p_p_image: jl, p_p_imageIndex: jl, p_p_basicColor: jl): jl = let
   val l_l_unusedOriginalImage = ref<jl>(0LL)
   val l_l_image = ref<jl>(0LL)
   val l_l_imageIndex = ref<jl>(0LL)
@@ -142,9 +142,9 @@ implement ImageModifierUtil__m_setColor_4__pOOIO (p_this: jl, p_p_unusedOriginal
   val l_l_bx = ref<jl>(0LL)
   val l_l_index3 = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N74799 = ref<bool>(false)
+  val l_jfirst_N75051 = ref<bool>(false)
   val l_l_index2 = ref<jl>(0LL)
-  val l_jfirst_N74807 = ref<bool>(false)
+  val l_jfirst_N75059 = ref<bool>(false)
   val jret = ref<jl>(0LL)
 in
   try
@@ -198,28 +198,28 @@ in
         !l_l_index3 := 0LL;
         (
           !l_l_index := 0LL;
-          !l_jfirst_N74799 := true;
+          !l_jfirst_N75051 := true;
           while (true)
             (
-              if not(!l_jfirst_N74799) then
+              if not(!l_jfirst_N75051) then
                 (
                   !l_l_index := ji((!l_l_index + 1LL))
                 );
-              !l_jfirst_N74799 := false;
+              !l_jfirst_N75051 := false;
               if not(jt(jb((!l_l_index < !l_l_width)))) then
                 (
                   $break
                 );
               (
                 !l_l_index2 := 0LL;
-                !l_jfirst_N74807 := true;
+                !l_jfirst_N75059 := true;
                 while (true)
                   (
-                    if not(!l_jfirst_N74807) then
+                    if not(!l_jfirst_N75059) then
                       (
                         !l_l_index2 := ji((!l_l_index2 + 1LL))
                       );
-                    !l_jfirst_N74807 := false;
+                    !l_jfirst_N75059 := false;
                     if not(jt(jb((!l_l_index2 < !l_l_height)))) then
                       (
                         $break
@@ -275,7 +275,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ImageModifierUtil__m_changeColor_4__pOOIO (p_this: jl, p_p_unusedOriginalImage: jl, p_p_image: jl, p_p_imageIndex: jl, p_p_basicColor: jl): jl = let
+implement ImageModifierUtil__m_changeColor_4__pOOIO__xImage_Image_int_BasicColor (p_this: jl, p_p_unusedOriginalImage: jl, p_p_image: jl, p_p_imageIndex: jl, p_p_basicColor: jl): jl = let
   val l_l_unusedOriginalImage = ref<jl>(0LL)
   val l_l_image = ref<jl>(0LL)
   val l_l_imageIndex = ref<jl>(0LL)
@@ -294,7 +294,7 @@ implement ImageModifierUtil__m_changeColor_4__pOOIO (p_this: jl, p_p_unusedOrigi
   val l_l_imageData = ref<jl>(0LL)
   val l_l_size = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N76794 = ref<bool>(false)
+  val l_jfirst_N77046 = ref<bool>(false)
   val jret = ref<jl>(0LL)
 in
   try
@@ -307,7 +307,7 @@ in
       (
         if jt(jb((jm_getType_0(!l_l_image) >= OpenGLESImage__sget_TYPE()))) then
           (
-            !l_l_openGLESImage := SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO(!l_l_image);
+            !l_l_openGLESImage := SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage(!l_l_image);
             if (!jexc != 0LL) then
               (
                 (!jret := 0LL; $raise JRet())
@@ -371,14 +371,14 @@ in
         !l_l_size := jr_alen(jgetf_data(!l_l_imageData));
         (
           !l_l_index := 0LL;
-          !l_jfirst_N76794 := true;
+          !l_jfirst_N77046 := true;
           while (true)
             (
-              if not(!l_jfirst_N76794) then
+              if not(!l_jfirst_N77046) then
                 (
                   !l_l_index := ji((!l_l_index + 4LL))
                 );
-              !l_jfirst_N76794 := false;
+              !l_jfirst_N77046 := false;
               if not(jt(jb((!l_l_index < !l_l_size)))) then
                 (
                   $break
@@ -427,7 +427,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ImageModifierUtil__m_setAlpha_4__pOOII (p_this: jl, p_p_unusedOriginalImage: jl, p_p_image: jl, p_p_imageIndex: jl, p_p_alphaInt: jl): jl = let
+implement ImageModifierUtil__m_setAlpha_4__pOOII__xImage_Image_int_int (p_this: jl, p_p_unusedOriginalImage: jl, p_p_image: jl, p_p_imageIndex: jl, p_p_alphaInt: jl): jl = let
   val l_l_unusedOriginalImage = ref<jl>(0LL)
   val l_l_image = ref<jl>(0LL)
   val l_l_imageIndex = ref<jl>(0LL)
@@ -445,7 +445,7 @@ in
       (
         if jt(jb((jm_getType_0(!l_l_image) >= OpenGLESImage__sget_TYPE()))) then
           (
-            !l_l_openGLESImage := SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO(!l_l_image);
+            !l_l_openGLESImage := SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage(!l_l_image);
             if (!jexc != 0LL) then
               (
                 (!jret := 0LL; $raise JRet())
@@ -459,7 +459,7 @@ in
             (!jret := 0LL; $raise JRet())
           )
       );
-    jr_discard(jm_setAlphaSWT_2__hOI(p_this, !l_l_image, !l_l_alphaInt));
+    jr_discard(jm_setAlphaSWT_2__hOI__xImage_int(p_this, !l_l_image, !l_l_alphaInt));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -468,7 +468,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ImageModifierUtil__m_setAlphaSWT_2__pOI (p_this: jl, p_p_image: jl, p_p_alphaInt: jl): jl = let
+implement ImageModifierUtil__m_setAlphaSWT_2__pOI__xImage_int (p_this: jl, p_p_image: jl, p_p_alphaInt: jl): jl = let
   val l_l_image = ref<jl>(0LL)
   val l_l_alphaInt = ref<jl>(0LL)
   val l_l_alpha = ref<jl>(0LL)
@@ -510,13 +510,13 @@ in
     )
   with ~JRet() => !jret
 end
-implement ImageModifierUtil__m_getImageArray_1__pA (p_this: jl, p_p_originalImageArray: jl): jl = let
+implement ImageModifierUtil__m_getImageArray_1__pA__xImageA (p_this: jl, p_p_originalImageArray: jl): jl = let
   val l_l_originalImageArray = ref<jl>(0LL)
   val l_l_newImageArray = ref<jl>(0LL)
   val l_l_size = ref<jl>(0LL)
   val l_l_originalImage = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N78557 = ref<bool>(false)
+  val l_jfirst_N78809 = ref<bool>(false)
   val l_l_image = ref<jl>(0LL)
   val l_l_e = ref<jl>(0LL)
   val l_l_commonStrings = ref<jl>(0LL)
@@ -536,14 +536,14 @@ in
         !l_l_originalImage := 0LL;
         (
           !l_l_index := 0LL;
-          !l_jfirst_N78557 := true;
+          !l_jfirst_N78809 := true;
           while (true)
             (
-              if not(!l_jfirst_N78557) then
+              if not(!l_jfirst_N78809) then
                 (
                   !l_l_index := ji((!l_l_index + 1LL))
                 );
-              !l_jfirst_N78557 := false;
+              !l_jfirst_N78809 := false;
               if not(jt(jb((!l_l_index < !l_l_size)))) then
                 (
                   $break
@@ -553,7 +553,7 @@ in
                 (
                   $break
                 );
-              !l_l_image := jm_createImage_1__hO(ImageModifierUtil__uget_imageCopyUtil(p_this), !l_l_originalImage);
+              !l_l_image := jm_createImage_1__hO__xImage(ImageModifierUtil__uget_imageCopyUtil(p_this), !l_l_originalImage);
               if (!jexc != 0LL) then
                 (
                   $break
@@ -596,7 +596,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ImageModifierUtil__m_handleImage_3__pAIO (p_this: jl, p_p_imageArray: jl, p_p_index: jl, p_p_image: jl): jl = let
+implement ImageModifierUtil__m_handleImage_3__pAIO__xImageA_int_Image (p_this: jl, p_p_imageArray: jl, p_p_index: jl, p_p_image: jl): jl = let
   val l_l_imageArray = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
   val l_l_image = ref<jl>(0LL)

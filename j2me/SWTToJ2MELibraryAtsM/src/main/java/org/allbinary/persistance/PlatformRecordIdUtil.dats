@@ -105,7 +105,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement PlatformRecordIdUtil__m_getRecordId_2__pOS (p_this: jl, p_p_abeClientInformation: jl, p_p_baseRecordId: jl): jl = let
+implement PlatformRecordIdUtil__m_getRecordId_2__pOS__xAbeClientInformationInterface_String (p_this: jl, p_p_abeClientInformation: jl, p_p_baseRecordId: jl): jl = let
   val l_l_abeClientInformation = ref<jl>(0LL)
   val l_l_baseRecordId = ref<jl>(0LL)
   val jret = ref<jl>(0LL)

@@ -165,12 +165,12 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    (!jret := Image__new_3(!l_l_display, !l_l_width, !l_l_height); $raise JRet());
+    (!jret := SwtGraphicsImage__new_3(!l_l_display, !l_l_width, !l_l_height); $raise JRet());
     0LL
     )
   with ~JRet() => !jret
 end
-implement ImageUtil__m_createBufferedImage_3__pAIZ (p_this: jl, p_p_bufferedImageArray: jl, p_p_percent: jl, p_p_scale: jl): jl = let
+implement ImageUtil__m_createBufferedImage_3__pAIZ__xSwtGraphicsImageA_int_boolean (p_this: jl, p_p_bufferedImageArray: jl, p_p_percent: jl, p_p_scale: jl): jl = let
   val l_l_bufferedImageArray = ref<jl>(0LL)
   val l_l_percent = ref<jl>(0LL)
   val l_l_scale = ref<jl>(0LL)
@@ -179,7 +179,7 @@ implement ImageUtil__m_createBufferedImage_3__pAIZ (p_this: jl, p_p_bufferedImag
   val l_l_bufferedImage = ref<jl>(0LL)
   val l_l_imageData = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N91094 = ref<bool>(false)
+  val l_jfirst_N96644 = ref<bool>(false)
   val l_l_newWidth = ref<jl>(0LL)
   val l_l_newHeight = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -199,14 +199,14 @@ in
     !l_l_imageData := 0LL;
     (
       !l_l_index := 0LL;
-      !l_jfirst_N91094 := true;
+      !l_jfirst_N96644 := true;
       while (true)
         (
-          if not(!l_jfirst_N91094) then
+          if not(!l_jfirst_N96644) then
             (
               !l_l_index := ji((!l_l_index + 1LL))
             );
-          !l_jfirst_N91094 := false;
+          !l_jfirst_N96644 := false;
           if not(jt(jb((!l_l_index < !l_l_size)))) then
             (
               $break
@@ -223,7 +223,7 @@ in
             );
           !l_l_newWidth := (jidiv(ji((jgetf_width(!l_l_imageData) * !l_l_percent)), 100LL));
           !l_l_newHeight := (jidiv(ji((jgetf_height(!l_l_imageData) * !l_l_percent)), 100LL));
-          jr_discard(jr_aset(!l_l_scaledBufferedImageArray, !l_l_index, jm_createBufferedImage5_4__hOIIZ(p_this, !l_l_bufferedImage, !l_l_newWidth, !l_l_newHeight, !l_l_scale)));
+          jr_discard(jr_aset(!l_l_scaledBufferedImageArray, !l_l_index, jm_createBufferedImage5_4__hOIIZ__xSwtGraphicsImage_int_int_boolean(p_this, !l_l_bufferedImage, !l_l_newWidth, !l_l_newHeight, !l_l_scale)));
           if (!jexc != 0LL) then
             (
               $break
@@ -239,7 +239,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ImageUtil__m_createBufferedImage2_3__pADZ (p_this: jl, p_p_bufferedImageArray: jl, p_p_percent: jl, p_p_scale: jl): jl = let
+implement ImageUtil__m_createBufferedImage2_3__pADZ__xSwtGraphicsImageA_float_boolean (p_this: jl, p_p_bufferedImageArray: jl, p_p_percent: jl, p_p_scale: jl): jl = let
   val l_l_bufferedImageArray = ref<jl>(0LL)
   val l_l_percent = ref<jl>(0LL)
   val l_l_scale = ref<jl>(0LL)
@@ -248,7 +248,7 @@ implement ImageUtil__m_createBufferedImage2_3__pADZ (p_this: jl, p_p_bufferedIma
   val l_l_bufferedImage = ref<jl>(0LL)
   val l_l_imageData = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N91769 = ref<bool>(false)
+  val l_jfirst_N97319 = ref<bool>(false)
   val l_l_newWidth = ref<jl>(0LL)
   val l_l_newHeight = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -268,14 +268,14 @@ in
     !l_l_imageData := 0LL;
     (
       !l_l_index := 0LL;
-      !l_jfirst_N91769 := true;
+      !l_jfirst_N97319 := true;
       while (true)
         (
-          if not(!l_jfirst_N91769) then
+          if not(!l_jfirst_N97319) then
             (
               !l_l_index := ji((!l_l_index + 1LL))
             );
-          !l_jfirst_N91769 := false;
+          !l_jfirst_N97319 := false;
           if not(jt(jb((!l_l_index < !l_l_size)))) then
             (
               $break
@@ -292,7 +292,7 @@ in
             );
           !l_l_newWidth := jr_d2i((jd2f(jd((jf(jd2f(jl2d(jgetf_width(!l_l_imageData)))) * jf(!l_l_percent))))));
           !l_l_newHeight := jr_d2i((jd2f(jd((jf(jd2f(jl2d(jgetf_height(!l_l_imageData)))) * jf(!l_l_percent))))));
-          jr_discard(jr_aset(!l_l_scaledBufferedImageArray, !l_l_index, jm_createBufferedImage5_4__hOIIZ(p_this, !l_l_bufferedImage, !l_l_newWidth, !l_l_newHeight, !l_l_scale)));
+          jr_discard(jr_aset(!l_l_scaledBufferedImageArray, !l_l_index, jm_createBufferedImage5_4__hOIIZ__xSwtGraphicsImage_int_int_boolean(p_this, !l_l_bufferedImage, !l_l_newWidth, !l_l_newHeight, !l_l_scale)));
           if (!jexc != 0LL) then
             (
               $break
@@ -308,7 +308,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ImageUtil__m_createBufferedImage3_4__pAIIZ (p_this: jl, p_p_bufferedImageArray: jl, p_p_width: jl, p_p_height: jl, p_p_scale: jl): jl = let
+implement ImageUtil__m_createBufferedImage3_4__pAIIZ__xSwtGraphicsImageA_int_int_boolean (p_this: jl, p_p_bufferedImageArray: jl, p_p_width: jl, p_p_height: jl, p_p_scale: jl): jl = let
   val l_l_bufferedImageArray = ref<jl>(0LL)
   val l_l_width = ref<jl>(0LL)
   val l_l_height = ref<jl>(0LL)
@@ -316,7 +316,7 @@ implement ImageUtil__m_createBufferedImage3_4__pAIIZ (p_this: jl, p_p_bufferedIm
   val l_l_size = ref<jl>(0LL)
   val l_l_scaledBufferedImageArray = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N92372 = ref<bool>(false)
+  val l_jfirst_N97922 = ref<bool>(false)
   val jret = ref<jl>(0LL)
 in
   try
@@ -333,14 +333,14 @@ in
       );
     (
       !l_l_index := 0LL;
-      !l_jfirst_N92372 := true;
+      !l_jfirst_N97922 := true;
       while (true)
         (
-          if not(!l_jfirst_N92372) then
+          if not(!l_jfirst_N97922) then
             (
               !l_l_index := ji((!l_l_index + 1LL))
             );
-          !l_jfirst_N92372 := false;
+          !l_jfirst_N97922 := false;
           if not(jt(jb((!l_l_index < !l_l_size)))) then
             (
               $break
@@ -361,7 +361,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ImageUtil__m_createBufferedImage4_3__pOII (p_this: jl, p_p_bufferedImage: jl, p_p_newWidth: jl, p_p_newHeight: jl): jl = let
+implement ImageUtil__m_createBufferedImage4_3__pOII__xSwtGraphicsImage_int_int (p_this: jl, p_p_bufferedImage: jl, p_p_newWidth: jl, p_p_newHeight: jl): jl = let
   val l_l_bufferedImage = ref<jl>(0LL)
   val l_l_newWidth = ref<jl>(0LL)
   val l_l_newHeight = ref<jl>(0LL)
@@ -372,12 +372,12 @@ in
     !l_l_bufferedImage := p_p_bufferedImage;
     !l_l_newWidth := p_p_newWidth;
     !l_l_newHeight := p_p_newHeight;
-    (!jret := jm_createBufferedImage5_4__hOIIZ(p_this, !l_l_bufferedImage, !l_l_newWidth, !l_l_newHeight, 1LL); $raise JRet());
+    (!jret := jm_createBufferedImage5_4__hOIIZ__xSwtGraphicsImage_int_int_boolean(p_this, !l_l_bufferedImage, !l_l_newWidth, !l_l_newHeight, 1LL); $raise JRet());
     0LL
     )
   with ~JRet() => !jret
 end
-implement ImageUtil__m_createBufferedImage5_4__pOIIZ (p_this: jl, p_p_bufferedImage: jl, p_p_newWidth: jl, p_p_newHeight: jl, p_p_scale: jl): jl = let
+implement ImageUtil__m_createBufferedImage5_4__pOIIZ__xSwtGraphicsImage_int_int_boolean (p_this: jl, p_p_bufferedImage: jl, p_p_newWidth: jl, p_p_newHeight: jl, p_p_scale: jl): jl = let
   val l_l_bufferedImage = ref<jl>(0LL)
   val l_l_newWidth = ref<jl>(0LL)
   val l_l_newHeight = ref<jl>(0LL)
@@ -390,12 +390,12 @@ in
     !l_l_newWidth := p_p_newWidth;
     !l_l_newHeight := p_p_newHeight;
     !l_l_scale := p_p_scale;
-    (!jret := jm_createBufferedImage6_5__hOIIZZ(p_this, !l_l_bufferedImage, !l_l_newWidth, !l_l_newHeight, !l_l_scale, 0LL); $raise JRet());
+    (!jret := jm_createBufferedImage6_5__hOIIZZ__xSwtGraphicsImage_int_int_boolean_boolean(p_this, !l_l_bufferedImage, !l_l_newWidth, !l_l_newHeight, !l_l_scale, 0LL); $raise JRet());
     0LL
     )
   with ~JRet() => !jret
 end
-implement ImageUtil__m_createBufferedImage6_5__pOIIZZ (p_this: jl, p_p_bufferedImage: jl, p_p_newWidth: jl, p_p_newHeight: jl, p_p_scale: jl, p_p_allowTranslate: jl): jl = let
+implement ImageUtil__m_createBufferedImage6_5__pOIIZZ__xSwtGraphicsImage_int_int_boolean_boolean (p_this: jl, p_p_bufferedImage: jl, p_p_newWidth: jl, p_p_newHeight: jl, p_p_scale: jl, p_p_allowTranslate: jl): jl = let
   val l_l_bufferedImage = ref<jl>(0LL)
   val l_l_newWidth = ref<jl>(0LL)
   val l_l_newHeight = ref<jl>(0LL)
@@ -459,7 +459,7 @@ in
             (!jret := 0LL; $raise JRet())
           )
       );
-    !l_l_newBufferedImage := Image__new_3(jm_getDisplay_0(BareMain__sget_shell()), !l_l_newWidth, !l_l_newHeight);
+    !l_l_newBufferedImage := SwtGraphicsImage__new_3(jm_getDisplay_0(BareMain__sget_shell()), !l_l_newWidth, !l_l_newHeight);
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -484,7 +484,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_setTransform_1__hO(!l_l_gc, !l_l_affineTransform));
+    jr_discard(jm_setTransform_1__hO__xTransform(!l_l_gc, !l_l_affineTransform));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -499,7 +499,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_drawImage_9__hOIIUIIIII(!l_l_gc, !l_l_bufferedImage, 0LL, 0LL, jgetf_width(jm_getBounds_0(!l_l_bufferedImage)), jgetf_height(jm_getBounds_0(!l_l_bufferedImage)), 0LL, 0LL, !l_l_newWidth, !l_l_newHeight));
+    jr_discard(jm_drawImage_9__hOIIUUIIII(!l_l_gc, !l_l_bufferedImage, 0LL, 0LL, jgetf_width(jm_getBounds_0(!l_l_bufferedImage)), jgetf_height(jm_getBounds_0(!l_l_bufferedImage)), 0LL, 0LL, !l_l_newWidth, !l_l_newHeight));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -514,7 +514,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ImageUtil__m_drawTransformedImage_6__pOOIIII (p_this: jl, p_p_image: jl, p_p_parent: jl, p_p_dx: jl, p_p_dy: jl, p_p_width: jl, p_p_height: jl): jl = let
+implement ImageUtil__m_drawTransformedImage_6__pOOIIII__xSwtGraphicsImage_Composite_int_int_int_int (p_this: jl, p_p_image: jl, p_p_parent: jl, p_p_dx: jl, p_p_dy: jl, p_p_width: jl, p_p_height: jl): jl = let
   val l_l_image = ref<jl>(0LL)
   val l_l_parent = ref<jl>(0LL)
   val l_l_dx = ref<jl>(0LL)
@@ -532,12 +532,12 @@ in
     !l_l_dy := p_p_dy;
     !l_l_width := p_p_width;
     !l_l_height := p_p_height;
-    !l_l_imageCanvas := Canvas__new_2(!l_l_parent, SWT__sget_NONE());
+    !l_l_imageCanvas := SwtWidgetsCanvas__new_2(!l_l_parent, SWT__sget_NONE());
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_addPaintListener_1__hO(!l_l_imageCanvas, ImageUtil_1__new_6(p_this, !l_l_dx, !l_l_dy, !l_l_image, !l_l_width, !l_l_height)));
+    jr_discard(jm_addPaintListener_1__hO__xPaintListener(!l_l_imageCanvas, ImageUtil_1__new_6(p_this, !l_l_dx, !l_l_dy, !l_l_image, !l_l_width, !l_l_height)));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -547,7 +547,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ImageUtil__m_toString_1__pO (p_this: jl, p_p_bufferedImage: jl): jl = let
+implement ImageUtil__m_toString_1__pO__xSwtGraphicsImage (p_this: jl, p_p_bufferedImage: jl): jl = let
   val l_l_bufferedImage = ref<jl>(0LL)
   val l_l_commonLabels = ref<jl>(0LL)
   val l_l_stringBuffer = ref<jl>(0LL)
@@ -654,7 +654,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ImageUtil_1__m_paintControl_1__pO (p_this: jl, p_p_event: jl): jl = let
+implement ImageUtil_1__m_paintControl_1__pO__xPaintEvent (p_this: jl, p_p_event: jl): jl = let
   val l_l_event = ref<jl>(0LL)
   val l_l_gc = ref<jl>(0LL)
   val l_l_affineTransform = ref<jl>(0LL)
@@ -684,7 +684,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_drawImage_9__hOIIUIIIII(!l_l_gc, ImageUtil_1__uget_c_image(p_this), 0LL, 0LL, jgetf_width(jm_getBounds_0(ImageUtil_1__uget_c_image(p_this))), jgetf_height(jm_getBounds_0(ImageUtil_1__uget_c_image(p_this))), 0LL, 0LL, ImageUtil_1__uget_c_width(p_this), ImageUtil_1__uget_c_height(p_this)));
+    jr_discard(jm_drawImage_9__hOIIUUIIII(!l_l_gc, ImageUtil_1__uget_c_image(p_this), 0LL, 0LL, jgetf_width(jm_getBounds_0(ImageUtil_1__uget_c_image(p_this))), jgetf_height(jm_getBounds_0(ImageUtil_1__uget_c_image(p_this))), 0LL, 0LL, ImageUtil_1__uget_c_width(p_this), ImageUtil_1__uget_c_height(p_this)));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

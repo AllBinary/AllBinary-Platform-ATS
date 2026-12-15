@@ -98,7 +98,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI (p_this: jl, p_p_imageCache: jl, p_p_level: jl): jl = let
+implement TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI__xImageCache_int (p_this: jl, p_p_imageCache: jl, p_p_level: jl): jl = let
   val l_l_imageCache = ref<jl>(0LL)
   val l_l_level = ref<jl>(0LL)
   val l_l_portion = ref<jl>(0LL)
@@ -271,7 +271,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_waitForImage_2__hOS(!l_l_imageCompleteUtil, !l_l_touchButtonBlankResourceImage, jgetf_RESOURCE(!l_l_touchButtonBlankResource)));
+    jr_discard(jm_waitForImage_2__hOS__xImage_String(!l_l_imageCompleteUtil, !l_l_touchButtonBlankResourceImage, jgetf_RESOURCE(!l_l_touchButtonBlankResource)));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -281,7 +281,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_add_2__hSO(p_this, jgetf_HINT(!l_l_touchButtonBlankResource), !l_l_nullAnimationFactory));
+    jr_discard(jm_add_2__hSO__xString_NullAnimationFactory(p_this, jgetf_HINT(!l_l_touchButtonBlankResource), !l_l_nullAnimationFactory));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -291,7 +291,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_waitForImage_2__hOS(!l_l_imageCompleteUtil, !l_l_touchButtonGenericActionResourceImage, jgetf_RESOURCE(!l_l_touchButtonGenericActionResource)));
+    jr_discard(jm_waitForImage_2__hOS__xImage_String(!l_l_imageCompleteUtil, !l_l_touchButtonGenericActionResourceImage, jgetf_RESOURCE(!l_l_touchButtonGenericActionResource)));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -301,7 +301,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_add_2__hSO(p_this, jgetf_HINT(!l_l_touchButtonGenericActionResource), !l_l_nullAnimationFactory));
+    jr_discard(jm_add_2__hSO__xString_NullAnimationFactory(p_this, jgetf_HINT(!l_l_touchButtonGenericActionResource), !l_l_nullAnimationFactory));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -311,7 +311,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_waitForImage_2__hOS(!l_l_imageCompleteUtil, !l_l_touchButtonStartResourceImage, jgetf_RESOURCE(!l_l_touchButtonStartResource)));
+    jr_discard(jm_waitForImage_2__hOS__xImage_String(!l_l_imageCompleteUtil, !l_l_touchButtonStartResourceImage, jgetf_RESOURCE(!l_l_touchButtonStartResource)));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -326,7 +326,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_waitForImage_2__hOS(!l_l_imageCompleteUtil, !l_l_touchButtonUpResourceImage, jgetf_RESOURCE(!l_l_touchButtonUpResource)));
+    jr_discard(jm_waitForImage_2__hOS__xImage_String(!l_l_imageCompleteUtil, !l_l_touchButtonUpResourceImage, jgetf_RESOURCE(!l_l_touchButtonUpResource)));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -336,7 +336,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_add_2__hSO(p_this, jgetf_HINT(!l_l_touchButtonUpResource), !l_l_nullAnimationFactory));
+    jr_discard(jm_add_2__hSO__xString_NullAnimationFactory(p_this, jgetf_HINT(!l_l_touchButtonUpResource), !l_l_nullAnimationFactory));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -346,7 +346,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_waitForImage_2__hOS(!l_l_imageCompleteUtil, !l_l_touchButtonDownResourceImage, jgetf_RESOURCE(!l_l_touchButtonDownResource)));
+    jr_discard(jm_waitForImage_2__hOS__xImage_String(!l_l_imageCompleteUtil, !l_l_touchButtonDownResourceImage, jgetf_RESOURCE(!l_l_touchButtonDownResource)));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -356,7 +356,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_add_2__hSO(p_this, jgetf_HINT(!l_l_touchButtonDownResource), !l_l_nullAnimationFactory));
+    jr_discard(jm_add_2__hSO__xString_NullAnimationFactory(p_this, jgetf_HINT(!l_l_touchButtonDownResource), !l_l_nullAnimationFactory));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -366,7 +366,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_waitForImage_2__hOS(!l_l_imageCompleteUtil, !l_l_touchButtonTurnLeftResourceImage, jgetf_RESOURCE(!l_l_touchButtonTurnLeftResource)));
+    jr_discard(jm_waitForImage_2__hOS__xImage_String(!l_l_imageCompleteUtil, !l_l_touchButtonTurnLeftResourceImage, jgetf_RESOURCE(!l_l_touchButtonTurnLeftResource)));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -376,7 +376,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_add_2__hSO(p_this, jgetf_HINT(!l_l_touchButtonTurnLeftResource), !l_l_nullAnimationFactory));
+    jr_discard(jm_add_2__hSO__xString_NullAnimationFactory(p_this, jgetf_HINT(!l_l_touchButtonTurnLeftResource), !l_l_nullAnimationFactory));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -386,7 +386,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_waitForImage_2__hOS(!l_l_imageCompleteUtil, !l_l_touchButtonTurnRightResourceImage, jgetf_RESOURCE(!l_l_touchButtonTurnRightResource)));
+    jr_discard(jm_waitForImage_2__hOS__xImage_String(!l_l_imageCompleteUtil, !l_l_touchButtonTurnRightResourceImage, jgetf_RESOURCE(!l_l_touchButtonTurnRightResource)));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -396,7 +396,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_add_2__hSO(p_this, jgetf_HINT(!l_l_touchButtonTurnRightResource), !l_l_nullAnimationFactory));
+    jr_discard(jm_add_2__hSO__xString_NullAnimationFactory(p_this, jgetf_HINT(!l_l_touchButtonTurnRightResource), !l_l_nullAnimationFactory));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -406,7 +406,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_waitForImage_2__hOS(!l_l_imageCompleteUtil, !l_l_touchButtonStrafeLeftResourceImage, jgetf_RESOURCE(!l_l_touchButtonStrafeLeftResource)));
+    jr_discard(jm_waitForImage_2__hOS__xImage_String(!l_l_imageCompleteUtil, !l_l_touchButtonStrafeLeftResourceImage, jgetf_RESOURCE(!l_l_touchButtonStrafeLeftResource)));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -416,7 +416,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_add_2__hSO(p_this, jgetf_HINT(!l_l_touchButtonStrafeLeftResource), !l_l_nullAnimationFactory));
+    jr_discard(jm_add_2__hSO__xString_NullAnimationFactory(p_this, jgetf_HINT(!l_l_touchButtonStrafeLeftResource), !l_l_nullAnimationFactory));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -426,7 +426,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_waitForImage_2__hOS(!l_l_imageCompleteUtil, !l_l_touchButtonStrafeRightResourceImage, jgetf_RESOURCE(!l_l_touchButtonStrafeRightResource)));
+    jr_discard(jm_waitForImage_2__hOS__xImage_String(!l_l_imageCompleteUtil, !l_l_touchButtonStrafeRightResourceImage, jgetf_RESOURCE(!l_l_touchButtonStrafeRightResource)));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -436,7 +436,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_add_2__hSO(p_this, jgetf_HINT(!l_l_touchButtonStrafeRightResource), !l_l_nullAnimationFactory));
+    jr_discard(jm_add_2__hSO__xString_NullAnimationFactory(p_this, jgetf_HINT(!l_l_touchButtonStrafeRightResource), !l_l_nullAnimationFactory));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -456,7 +456,7 @@ in
       )
     else
       (
-        jr_discard(jm_add_2__hSO(p_this, jgetf_HINT(!l_l_touchButtonStartResource), !l_l_nullAnimationFactory));
+        jr_discard(jm_add_2__hSO__xString_NullAnimationFactory(p_this, jgetf_HINT(!l_l_touchButtonStartResource), !l_l_nullAnimationFactory));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())

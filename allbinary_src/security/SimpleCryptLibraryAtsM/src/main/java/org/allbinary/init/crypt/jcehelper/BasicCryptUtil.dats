@@ -115,7 +115,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement BasicCryptUtil__m_getDecryptedInputStream_2__pOO (p_this: jl, p_p_inputStream: jl, p_p_cryptInterface: jl): jl = let
+implement BasicCryptUtil__m_getDecryptedInputStream_2__pOO__xInputStream_CryptInterface (p_this: jl, p_p_inputStream: jl, p_p_cryptInterface: jl): jl = let
   val l_l_inputStream = ref<jl>(0LL)
   val l_l_cryptInterface = ref<jl>(0LL)
   val l_l_buffer = ref<jl>(0LL)

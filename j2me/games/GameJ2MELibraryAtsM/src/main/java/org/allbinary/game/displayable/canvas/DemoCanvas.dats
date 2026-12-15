@@ -306,7 +306,7 @@ in
       );
     jr_discard(DemoCanvas__uset_overlayPaintable(p_this, !l_l_overlayPaintable));
     jr_discard(DemoCanvas__uset_highScoresFactoryInterface(p_this, !l_l_highScoresFactoryInterface));
-    jr_discard(jm_setDefaultPaintableInterface_1__hO(p_this, !l_l_paintable));
+    jr_discard(jm_setDefaultPaintableInterface_1__hO__xPaintable(p_this, !l_l_paintable));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -363,7 +363,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement DemoCanvas__m_onEvent_1__pO (p_this: jl, p_p_eventObject: jl): jl = let
+implement DemoCanvas__m_onEvent_1__pO__xAllBinaryEventObject (p_this: jl, p_p_eventObject: jl): jl = let
   val l_l_eventObject = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -379,7 +379,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement DemoCanvas__m_onDisplayChangeEvent_1__pO (p_this: jl, p_p_displayChangeEvent: jl): jl = let
+implement DemoCanvas__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent (p_this: jl, p_p_displayChangeEvent: jl): jl = let
   val l_l_displayChangeEvent = ref<jl>(0LL)
   val l_l_scrollSelectionForm = ref<jl>(0LL)
   val l_l_formType = ref<jl>(0LL)
@@ -414,7 +414,7 @@ in
               (
                 $break
               );
-            jr_discard(jm_init_2__hOO(!l_l_scrollSelectionForm, !l_l_rectangle, !l_l_formType));
+            jr_discard(jm_init_2__hOO__xRectangle_FormType(!l_l_scrollSelectionForm, !l_l_rectangle, !l_l_formType));
             if (!jexc != 0LL) then
               (
                 $break
@@ -496,7 +496,7 @@ in
               (
                 (!jret := 0LL; $raise JRet())
               );
-            if jt(jb((jt(jb((jm_size_0(!l_l_list) > 0LL))) && jt(jnot(jm_isPurchased_1__hO(!l_l_inApplicationPurchaseFactory, jm_get_1__hI(!l_l_list, 0LL))))))) then
+            if jt(jb((jt(jb((jm_size_0(!l_l_list) > 0LL))) && jt(jnot(jm_isPurchased_1__hO__xLockableFeature(!l_l_inApplicationPurchaseFactory, jm_get_1__hI(!l_l_list, 0LL))))))) then
               (
                 jr_discard(jm_add_1__hU(!l_l_commandList, jgetf_BUY_COMMAND(!l_l_gameCommandsFactory)));
                 if (!jexc != 0LL) then
@@ -570,12 +570,12 @@ in
     )
   with ~JRet() => !jret
 end
-implement DemoCanvas__m_initCommands_1__pO (p_this: jl, p_p_cmdListener: jl): jl = let
+implement DemoCanvas__m_initCommands_1__pO__xCommandListener (p_this: jl, p_p_cmdListener: jl): jl = let
   val l_l_cmdListener = ref<jl>(0LL)
   val l_l_commandArray = ref<jl>(0LL)
   val l_l_size = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N106225 = ref<bool>(false)
+  val l_jfirst_N106765 = ref<bool>(false)
   val jret = ref<jl>(0LL)
 in
   try
@@ -594,19 +594,19 @@ in
     !l_l_size := jr_alen(!l_l_commandArray);
     (
       !l_l_index := 0LL;
-      !l_jfirst_N106225 := true;
+      !l_jfirst_N106765 := true;
       while (true)
         (
-          if not(!l_jfirst_N106225) then
+          if not(!l_jfirst_N106765) then
             (
               !l_l_index := ji((!l_l_index + 1LL))
             );
-          !l_jfirst_N106225 := false;
+          !l_jfirst_N106765 := false;
           if not(jt(jb((!l_l_index < !l_l_size)))) then
             (
               $break
             );
-          jr_discard(jm_addCommand_1__hO(p_this, jr_aget(!l_l_commandArray, !l_l_index)));
+          jr_discard(jm_addCommand_1__hO__xCommand(p_this, jr_aget(!l_l_commandArray, !l_l_index)));
           if (!jexc != 0LL) then
             (
               $break
@@ -622,7 +622,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_setCommandListener_1__hO(p_this, !l_l_cmdListener));
+    jr_discard(jm_setCommandListener_1__hO__xCommandListener(p_this, !l_l_cmdListener));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -651,7 +651,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement DemoCanvas__m_itemStateChanged_1__pO (p_this: jl, p_p_item: jl): jl = let
+implement DemoCanvas__m_itemStateChanged_1__pO__xLcduiItem (p_this: jl, p_p_item: jl): jl = let
   val l_l_item = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -714,7 +714,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_setMenuForm_1__hO(p_this, !l_l_scrollSelectionForm));
+    jr_discard(jm_setMenuForm_1__hO__xScrollSelectionForm(p_this, !l_l_scrollSelectionForm));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -729,14 +729,14 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_init_2__hOO(!l_l_scrollSelectionForm, !l_l_rectangle2, !l_l_formType2));
+    jr_discard(jm_init_2__hOO__xRectangle_FormType(!l_l_scrollSelectionForm, !l_l_rectangle2, !l_l_formType2));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
     if jt(jb((jm_getMenuForm_0(p_this) != ScrollSelectionFormNoneFactory__s_getInstance_0()))) then
       (
-        jr_discard(jm_setMenuInputProcessor_1__hO(p_this, CommandFormInputProcessor__new_4(BasicArrayListD__new_0(), (~1LL), p_this, jm_getMenuForm_0(p_this))));
+        jr_discard(jm_setMenuInputProcessor_1__hO__xCommandFormInputProcessor(p_this, CommandFormInputProcessor__new_4(BasicArrayListD__new_0(), (~1LL), p_this, jm_getMenuForm_0(p_this))));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
@@ -930,7 +930,7 @@ in
               (
                 $break
               );
-            jr_discard(jm_fireEvent_1__hO(DownGameKeyEventHandler__s_getInstance_0(), !l_l_gameKeyEvent));
+            jr_discard(jm_fireEvent_1__hO__xGameKeyEvent(DownGameKeyEventHandler__s_getInstance_0(), !l_l_gameKeyEvent));
             if (!jexc != 0LL) then
               (
                 $break
@@ -994,7 +994,7 @@ in
               (
                 $break
               );
-            jr_discard(jm_fireEvent_1__hO(UpGameKeyEventHandler__s_getInstance_0(), !l_l_gameKeyEvent));
+            jr_discard(jm_fireEvent_1__hO__xGameKeyEvent(UpGameKeyEventHandler__s_getInstance_0(), !l_l_gameKeyEvent));
             if (!jexc != 0LL) then
               (
                 $break
@@ -1114,7 +1114,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement DemoCanvas__m_setLoadStateHashtable_1__pO (p_this: jl, p_p_hashtable: jl): jl = let
+implement DemoCanvas__m_setLoadStateHashtable_1__pO__xABHashtable (p_this: jl, p_p_hashtable: jl): jl = let
   val l_l_hashtable = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -1168,44 +1168,44 @@ in
     0LL
   )
 end
-implement DemoCanvas__m_paint_1__pO (p_this: jl, p_p_graphics: jl): jl = let
+implement DemoCanvas__m_paint_1__pO__xGraphics (p_this: jl, p_p_graphics: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_graphics := p_p_graphics;
-    jr_discard(jm_paint_1__hO(DemoCanvas__uget_paintableInterface(p_this), !l_l_graphics));
+    jr_discard(jm_paint_1__hO__xGraphics(DemoCanvas__uget_paintableInterface(p_this), !l_l_graphics));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_paintXY_3__hOII(DemoCanvas__uget_paintedSpecialAnimationInterface(p_this), !l_l_graphics, 0LL, 0LL));
+    jr_discard(jm_paintXY_3__hOII__xGraphics_int_int(DemoCanvas__uget_paintedSpecialAnimationInterface(p_this), !l_l_graphics, 0LL, 0LL));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_paint_1__hO(DemoCanvas__uget_highScoresPaintable(p_this), !l_l_graphics));
+    jr_discard(jm_paint_1__hO__xGraphics(DemoCanvas__uget_highScoresPaintable(p_this), !l_l_graphics));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_paint_1__hO(jm_getBasicGameDemoPaintable_0(p_this), !l_l_graphics));
+    jr_discard(jm_paint_1__hO__xGraphics(jm_getBasicGameDemoPaintable_0(p_this), !l_l_graphics));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_paint_1__hO(DemoCanvas__uget_overlayPaintable(p_this), !l_l_graphics));
+    jr_discard(jm_paint_1__hO__xGraphics(DemoCanvas__uget_overlayPaintable(p_this), !l_l_graphics));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_paint_1__hO(DemoCanvas__uget_fullscreenPaintable(p_this), !l_l_graphics));
+    jr_discard(jm_paint_1__hO__xGraphics(DemoCanvas__uget_fullscreenPaintable(p_this), !l_l_graphics));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_paint_1__hO(DemoCanvas__uget_progressPaintable(p_this), !l_l_graphics));
+    jr_discard(jm_paint_1__hO__xGraphics(DemoCanvas__uget_progressPaintable(p_this), !l_l_graphics));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -1214,19 +1214,19 @@ in
     )
   with ~JRet() => !jret
 end
-implement DemoCanvas__m_paintThreed_1__pO (p_this: jl, p_p_graphics: jl): jl = let
+implement DemoCanvas__m_paintThreed_1__pO__xGraphics (p_this: jl, p_p_graphics: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_graphics := p_p_graphics;
-    jr_discard(jm_paintThreed_1__hO(DemoCanvas__uget_paintableInterface(p_this), !l_l_graphics));
+    jr_discard(jm_paintThreed_1__hO__xGraphics(DemoCanvas__uget_paintableInterface(p_this), !l_l_graphics));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_paintThreedXYZ_4__hOIII(DemoCanvas__uget_paintedSpecialAnimationInterface(p_this), !l_l_graphics, 0LL, 0LL, 0LL));
+    jr_discard(jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(DemoCanvas__uget_paintedSpecialAnimationInterface(p_this), !l_l_graphics, 0LL, 0LL, 0LL));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -1280,7 +1280,7 @@ in
               )
             else
               (
-                jr_discard(jm_setHighScores_1__hO(jm_getRealHighScoresPaintable_0(p_this), !l_l_highScores));
+                jr_discard(jm_setHighScores_1__hO__xHighScores(jm_getRealHighScoresPaintable_0(p_this), !l_l_highScores));
                 if (!jexc != 0LL) then
                   (
                     (!jret := 0LL; $raise JRet())
@@ -1478,12 +1478,12 @@ in
   try
     (
     !l_l_gameCanvas := DemoCanvas__uget_gameCanvas(p_this);
-    jr_discard(PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("Game Thread in DemoCanvas: ")), jm_toString_1__hO(DemoCanvas__uget_stringUtil(p_this), !l_l_gameCanvas))), p_this, jgetf_START(DemoCanvas__uget_commonStrings(p_this))));
+    jr_discard(PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("Game Thread in DemoCanvas: ")), jm_toString_1__hO__xAllBinaryGameCanvas(DemoCanvas__uget_stringUtil(p_this), !l_l_gameCanvas))), p_this, jgetf_START(DemoCanvas__uget_commonStrings(p_this))));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(DemoCanvas__uset_canvasThread(p_this, jm_getInstanceGameCanvasRunnable_1__hO(DemoCanvas__uget_threadFactoryUtil(p_this), !l_l_gameCanvas)));
+    jr_discard(DemoCanvas__uset_canvasThread(p_this, jm_getInstanceGameCanvasRunnable_1__hO__xAllBinaryGameCanvas(DemoCanvas__uget_threadFactoryUtil(p_this), !l_l_gameCanvas)));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -1635,12 +1635,12 @@ in
                   (
                     (!jret := 0LL; $raise JRet())
                   );
-                jr_discard(jm_setThread_1__hO(DemoCanvas__uget_demoGameRunnable(p_this), !l_l_thread));
+                jr_discard(jm_setThread_1__hO__xThread(DemoCanvas__uget_demoGameRunnable(p_this), !l_l_thread));
                 if (!jexc != 0LL) then
                   (
                     (!jret := 0LL; $raise JRet())
                   );
-                jr_discard(jm_start_1__hO(DemoCanvas__uget_threadFactoryUtil(p_this), !l_l_thread));
+                jr_discard(jm_start_1__hO__xThread(DemoCanvas__uget_threadFactoryUtil(p_this), !l_l_thread));
                 if (!jexc != 0LL) then
                   (
                     (!jret := 0LL; $raise JRet())
@@ -1915,7 +1915,7 @@ in
               (
                 $break
               );
-            jr_discard(jm_setRunnable_1__hO(!l_l_currentDisplayableFactory, !l_l_demoGameRunnable));
+            jr_discard(jm_setRunnable_1__hO__xDemoGameRunnable(!l_l_currentDisplayableFactory, !l_l_demoGameRunnable));
             if (!jexc != 0LL) then
               (
                 $break
@@ -1943,7 +1943,7 @@ in
               (
                 $break
               );
-            jr_discard(jm_setRunnable_1__hO(!l_l_currentDisplayableFactory_2, !l_l_demoGameRunnable_2));
+            jr_discard(jm_setRunnable_1__hO__xDemoGameRunnable(!l_l_currentDisplayableFactory_2, !l_l_demoGameRunnable_2));
             if (!jexc != 0LL) then
               (
                 $break
@@ -1956,19 +1956,7 @@ in
           )
         else
           (
-            while (jt(jm_isRunning_0(p_this)))
-              (
-                jr_discard(jm_run3_0(p_this));
-                if (!jexc != 0LL) then
-                  (
-                    $break
-                  )
-              );
-            if (!jexc != 0LL) then
-              (
-                $break
-              );
-            jr_discard(jm_end_0(p_this));
+            jr_discard(jm_runCanvasLoop_0(p_this));
             if (!jexc != 0LL) then
               (
                 $break
@@ -1991,6 +1979,32 @@ in
         (!jret := 0LL; $raise JRet())
       );
     jr_discard(jm_putF_3__hSOS(DemoCanvas__uget_logUtil(p_this), jgetf_END_RUNNABLE(DemoCanvas__uget_commonStrings(p_this)), p_this, jgetf_RUN(DemoCanvas__uget_commonStrings(p_this))));
+    if (!jexc != 0LL) then
+      (
+        (!jret := 0LL; $raise JRet())
+      );
+    0LL
+    )
+  with ~JRet() => !jret
+end
+implement DemoCanvas__m_runCanvasLoop_0 (p_this: jl): jl = let
+  val jret = ref<jl>(0LL)
+in
+  try
+    (
+    while (jt(jm_isRunning_0(p_this)))
+      (
+        jr_discard(jm_run3_0(p_this));
+        if (!jexc != 0LL) then
+          (
+            $break
+          )
+      );
+    if (!jexc != 0LL) then
+      (
+        (!jret := 0LL; $raise JRet())
+      );
+    jr_discard(jm_end_0(p_this));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -2153,7 +2167,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement DemoCanvas__m_setGameState_1__pO (p_this: jl, p_p_gameState: jl): jl = let
+implement DemoCanvas__m_setGameState_1__pO__xGameState (p_this: jl, p_p_gameState: jl): jl = let
   val l_l_gameState = ref<jl>(0LL)
 in
   (
@@ -2245,7 +2259,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement DemoCanvas__m_setSpecialAnimationInterface_1__pO (p_this: jl, p_p_specialAnimationInterface: jl): jl = let
+implement DemoCanvas__m_setSpecialAnimationInterface_1__pO__xSpecialAnimation (p_this: jl, p_p_specialAnimationInterface: jl): jl = let
   val l_l_specialAnimationInterface = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -2272,7 +2286,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement DemoCanvas__m_setPaintableInterface_1__pO (p_this: jl, p_p_paintableInterface: jl): jl = let
+implement DemoCanvas__m_setPaintableInterface_1__pO__xPaintableInterface (p_this: jl, p_p_paintableInterface: jl): jl = let
   val l_l_paintableInterface = ref<jl>(0LL)
 in
   (
@@ -2291,7 +2305,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement DemoCanvas__m_setDefaultPaintableInterface_1__pO (p_this: jl, p_p_defaultPaintableInterface: jl): jl = let
+implement DemoCanvas__m_setDefaultPaintableInterface_1__pO__xPaintable (p_this: jl, p_p_defaultPaintableInterface: jl): jl = let
   val l_l_defaultPaintableInterface = ref<jl>(0LL)
 in
   (
@@ -2320,7 +2334,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement DemoCanvas__m_setMenuInputProcessor_1__pO (p_this: jl, p_p_menuInputProcessor: jl): jl = let
+implement DemoCanvas__m_setMenuInputProcessor_1__pO__xBasicMenuInputProcessor (p_this: jl, p_p_menuInputProcessor: jl): jl = let
   val l_l_menuInputProcessor = ref<jl>(0LL)
 in
   (
@@ -2349,7 +2363,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement DemoCanvas__m_setMenuForm_1__pO (p_this: jl, p_p_menuForm: jl): jl = let
+implement DemoCanvas__m_setMenuForm_1__pO__xScrollSelectionForm (p_this: jl, p_p_menuForm: jl): jl = let
   val l_l_menuForm = ref<jl>(0LL)
 in
   (
@@ -2378,7 +2392,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement DemoCanvas__m_setBasicGameDemoPaintable_1__pO (p_this: jl, p_p_basicGameDemoPaintable: jl): jl = let
+implement DemoCanvas__m_setBasicGameDemoPaintable_1__pO__xStatePaintable (p_this: jl, p_p_basicGameDemoPaintable: jl): jl = let
   val l_l_basicGameDemoPaintable = ref<jl>(0LL)
 in
   (

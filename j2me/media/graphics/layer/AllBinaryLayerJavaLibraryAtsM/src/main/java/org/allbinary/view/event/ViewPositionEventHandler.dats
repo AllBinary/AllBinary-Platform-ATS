@@ -106,16 +106,16 @@ in
     )
   with ~JRet() => !jret
 end
-implement ViewPositionEventHandler__m_addListener_1__pO (p_this: jl, p_p_layerInterface: jl): jl = let
+implement ViewPositionEventHandler__m_addListener_1__pO__xAllBinaryLayer (p_this: jl, p_p_layerInterface: jl): jl = let
   val l_l_layerInterface = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_layerInterface := p_p_layerInterface;
-    if jt(jnot(jm_contains_1__hO(ViewPositionEventHandler__uget_list(p_this), !l_l_layerInterface))) then
+    if jt(jnot(jm_contains_1__hO__xAllBinaryLayer(ViewPositionEventHandler__uget_list(p_this), !l_l_layerInterface))) then
       (
-        jr_discard(jm_add_1__hO(ViewPositionEventHandler__uget_list(p_this), !l_l_layerInterface));
+        jr_discard(jm_add_1__hO__xAllBinaryLayer(ViewPositionEventHandler__uget_list(p_this), !l_l_layerInterface));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
@@ -144,19 +144,19 @@ in
     )
   with ~JRet() => !jret
 end
-implement ViewPositionEventHandler__m_removeListener_1__pO (p_this: jl, p_p_eventListenerInterface: jl): jl = let
+implement ViewPositionEventHandler__m_removeListener_1__pO__xEventListenerInterface (p_this: jl, p_p_eventListenerInterface: jl): jl = let
   val l_l_eventListenerInterface = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_eventListenerInterface := p_p_eventListenerInterface;
-    jr_discard(jm_remove_1__hO(ViewPositionEventHandler__uget_list(p_this), !l_l_eventListenerInterface));
+    jr_discard(jm_remove_1__hO__xEventListenerInterface(ViewPositionEventHandler__uget_list(p_this), !l_l_eventListenerInterface));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(BasicEventHandler__m_removeListener_1__hO(p_this, !l_l_eventListenerInterface));
+    jr_discard(BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface(p_this, !l_l_eventListenerInterface));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -165,10 +165,10 @@ in
     )
   with ~JRet() => !jret
 end
-implement ViewPositionEventHandler__m_fireEvent_1__pO (p_this: jl, p_p_eventObject: jl): jl = let
+implement ViewPositionEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject (p_this: jl, p_p_eventObject: jl): jl = let
   val l_l_eventObject = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N69686 = ref<bool>(false)
+  val l_jfirst_N69701 = ref<bool>(false)
   val l_l_layerInterface = ref<jl>(0LL)
   val l_l_e = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -178,10 +178,10 @@ in
     !l_l_eventObject := p_p_eventObject;
     (
       !l_l_index := jm_size_0(ViewPositionEventHandler__uget_list(p_this));
-      !l_jfirst_N69686 := true;
+      !l_jfirst_N69701 := true;
       while (true)
         (
-          !l_jfirst_N69686 := false;
+          !l_jfirst_N69701 := false;
           if not(jt(jb((jr_predec(l_l_index) >= 0LL)))) then
             (
               $break
@@ -193,7 +193,7 @@ in
                 (
                   $break
                 );
-              jr_discard(jm_onChangeEvent_1__hO(!l_l_layerInterface, !l_l_eventObject));
+              jr_discard(jm_onChangeEvent_1__hO__xViewPositionEvent(!l_l_layerInterface, !l_l_eventObject));
               if (!jexc != 0LL) then
                 (
                   $break
@@ -220,7 +220,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(BasicEventHandler__m_fireEvent_1__hO(p_this, !l_l_eventObject));
+    jr_discard(BasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject(p_this, !l_l_eventObject));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -229,7 +229,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ViewPositionEventHandler__m_process_2__pOO (p_this: jl, p_p_eventObject: jl, p_p_eventListenerInterface: jl): jl = let
+implement ViewPositionEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface (p_this: jl, p_p_eventObject: jl, p_p_eventListenerInterface: jl): jl = let
   val l_l_eventObject = ref<jl>(0LL)
   val l_l_eventListenerInterface = ref<jl>(0LL)
   val l_l_viewPositionEventListenerInterface = ref<jl>(0LL)
@@ -240,7 +240,7 @@ in
     !l_l_eventObject := p_p_eventObject;
     !l_l_eventListenerInterface := p_p_eventListenerInterface;
     !l_l_viewPositionEventListenerInterface := (!l_l_eventListenerInterface);
-    jr_discard(jm_onChangeEvent_1__hO(!l_l_viewPositionEventListenerInterface, !l_l_eventObject));
+    jr_discard(jm_onChangeEvent_1__hO__xViewPositionEvent(!l_l_viewPositionEventListenerInterface, !l_l_eventObject));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

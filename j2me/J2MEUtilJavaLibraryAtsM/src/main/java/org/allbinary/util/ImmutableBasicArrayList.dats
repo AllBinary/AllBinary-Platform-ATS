@@ -75,7 +75,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ImmutableBasicArrayList__m_add_1__pO (p_this: jl, p_p_e: jl): jl = let
+implement ImmutableBasicArrayList__m_add_1__pO__xAny (p_this: jl, p_p_e: jl): jl = let
   val l_l_e = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -92,7 +92,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ImmutableBasicArrayList__m_addAt_2__pIO (p_this: jl, p_p_index: jl, p_p_element: jl): jl = let
+implement ImmutableBasicArrayList__m_addAt_2__pIO__xint_Any (p_this: jl, p_p_index: jl, p_p_element: jl): jl = let
   val l_l_index = ref<jl>(0LL)
   val l_l_element = ref<jl>(0LL)
   val jret = ref<jl>(0LL)

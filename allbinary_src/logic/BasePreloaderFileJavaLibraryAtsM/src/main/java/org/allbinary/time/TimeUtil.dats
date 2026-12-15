@@ -113,7 +113,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement TimeUtil__m_setCalendar_5__pOSSSS (p_this: jl, p_p_calendar: jl, p_p_yearString: jl, p_p_monthString: jl, p_p_dayString: jl, p_p_hourString: jl): jl = let
+implement TimeUtil__m_setCalendar_5__pOSSSS__xCalendar_String_String_String_String (p_this: jl, p_p_calendar: jl, p_p_yearString: jl, p_p_monthString: jl, p_p_dayString: jl, p_p_hourString: jl): jl = let
   val l_l_calendar = ref<jl>(0LL)
   val l_l_yearString = ref<jl>(0LL)
   val l_l_monthString = ref<jl>(0LL)
@@ -161,7 +161,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement TimeUtil__m_setCalendarWithTime_7__pOSSSSSS (p_this: jl, p_p_calendar: jl, p_p_yearString: jl, p_p_monthString: jl, p_p_dayString: jl, p_p_hourString: jl, p_p_minuteString: jl, p_p_secondString: jl): jl = let
+implement TimeUtil__m_setCalendarWithTime_7__pOSSSSSS__xCalendar_String_String_String_String_String_String (p_this: jl, p_p_calendar: jl, p_p_yearString: jl, p_p_monthString: jl, p_p_dayString: jl, p_p_hourString: jl, p_p_minuteString: jl, p_p_secondString: jl): jl = let
   val l_l_calendar = ref<jl>(0LL)
   val l_l_yearString = ref<jl>(0LL)
   val l_l_monthString = ref<jl>(0LL)
@@ -225,7 +225,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement TimeUtil__m_setExpirationCalendar_7__pOSSSSSS (p_this: jl, p_p_calendar: jl, p_p_yearsString: jl, p_p_monthsString: jl, p_p_daysString: jl, p_p_hoursString: jl, p_p_minutesString: jl, p_p_secondsString: jl): jl = let
+implement TimeUtil__m_setExpirationCalendar_7__pOSSSSSS__xCalendar_String_String_String_String_String_String (p_this: jl, p_p_calendar: jl, p_p_yearsString: jl, p_p_monthsString: jl, p_p_daysString: jl, p_p_hoursString: jl, p_p_minutesString: jl, p_p_secondsString: jl): jl = let
   val l_l_calendar = ref<jl>(0LL)
   val l_l_yearsString = ref<jl>(0LL)
   val l_l_monthsString = ref<jl>(0LL)

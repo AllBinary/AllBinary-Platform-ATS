@@ -123,7 +123,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ExceptionUtil__m_getStackTrace_1__pO (p_this: jl, p_p_e: jl): jl = let
+implement ExceptionUtil__m_getStackTrace_1__pO__xThrowable (p_this: jl, p_p_e: jl): jl = let
   val l_l_e = ref<jl>(0LL)
   val l_l_byteArrayOutputStream = ref<jl>(0LL)
   val l_l_printStream = ref<jl>(0LL)
@@ -145,7 +145,7 @@ in
           (
             (!jret := 0LL; $raise JRet())
           );
-        jr_discard(jm_printStackTrace_1__hO(!l_l_e, !l_l_printStream));
+        jr_discard(jm_printStackTrace_1__hO__xPrintStream(!l_l_e, !l_l_printStream));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())

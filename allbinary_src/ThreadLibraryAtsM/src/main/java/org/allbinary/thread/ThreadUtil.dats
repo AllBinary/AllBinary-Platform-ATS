@@ -110,7 +110,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ThreadUtil__m_isRunning_1__pO (p_this: jl, p_p_thread: jl): jl = let
+implement ThreadUtil__m_isRunning_1__pO__xThread (p_this: jl, p_p_thread: jl): jl = let
   val l_l_thread = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -129,14 +129,14 @@ in
     )
   with ~JRet() => !jret
 end
-implement ThreadUtil__m_join_1__pO (p_this: jl, p_p_thread: jl): jl = let
+implement ThreadUtil__m_join_1__pO__xThread (p_this: jl, p_p_thread: jl): jl = let
   val l_l_thread = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_thread := p_p_thread;
-    if jt(jm_isRunning_1__hO(ThreadUtil__s_getInstance_0(), !l_l_thread)) then
+    if jt(jm_isRunning_1__hO__xThread(ThreadUtil__s_getInstance_0(), !l_l_thread)) then
       (
         jr_discard(jm_putF_3__hSOS(ThreadUtil__uget_logUtil(p_this), jr_str("Waiting for Thread To Join/End"), p_this, ThreadUtil__uget_JOIN(p_this)));
         if (!jexc != 0LL) then

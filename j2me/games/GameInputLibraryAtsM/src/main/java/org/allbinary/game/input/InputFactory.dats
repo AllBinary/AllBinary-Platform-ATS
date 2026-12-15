@@ -173,7 +173,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement InputFactory__m_add_2__pIO (p_this: jl, p_p_id: jl, p_p_input: jl): jl = let
+implement InputFactory__m_add_2__pIO__xint_Input (p_this: jl, p_p_id: jl, p_p_input: jl): jl = let
   val l_l_id = ref<jl>(0LL)
   val l_l_input = ref<jl>(0LL)
   val jret = ref<jl>(0LL)

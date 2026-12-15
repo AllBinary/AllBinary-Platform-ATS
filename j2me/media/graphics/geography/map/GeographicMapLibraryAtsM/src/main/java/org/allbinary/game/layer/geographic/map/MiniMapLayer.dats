@@ -128,7 +128,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement MiniMapLayer__m_onEvent_1__pO (p_this: jl, p_p_eventObject: jl): jl = let
+implement MiniMapLayer__m_onEvent_1__pO__xAllBinaryEventObject (p_this: jl, p_p_eventObject: jl): jl = let
   val l_l_eventObject = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -144,7 +144,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement MiniMapLayer__m_onRemoveGeographicMapCellPositionEvent_1__pO (p_this: jl, p_p_geographicMapCellPositionEvent: jl): jl = let
+implement MiniMapLayer__m_onRemoveGeographicMapCellPositionEvent_1__pO__xGeographicMapCellPositionEvent (p_this: jl, p_p_geographicMapCellPositionEvent: jl): jl = let
   val l_l_geographicMapCellPositionEvent = ref<jl>(0LL)
   val l_l_colorCompositeInterface = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
@@ -158,7 +158,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    !l_l_index := jm_indexOf_1__hO(MiniMapLayer__uget_list(p_this), !l_l_colorCompositeInterface);
+    !l_l_index := jm_indexOf_1__hO__xColorCompositeInterface(MiniMapLayer__uget_list(p_this), !l_l_colorCompositeInterface);
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -185,14 +185,14 @@ in
     )
   with ~JRet() => !jret
 end
-implement MiniMapLayer__m_onGeographicMapCellPositionEvent_1__pO (p_this: jl, p_p_geographicMapCellPositionEvent: jl): jl = let
+implement MiniMapLayer__m_onGeographicMapCellPositionEvent_1__pO__xGeographicMapCellPositionEvent (p_this: jl, p_p_geographicMapCellPositionEvent: jl): jl = let
   val l_l_geographicMapCellPositionEvent = ref<jl>(0LL)
   val l_l_colorCompositeInterface = ref<jl>(0LL)
   val l_l_layerIndex = ref<jl>(0LL)
   val l_l_size = ref<jl>(0LL)
   val l_l_nextColorCompositeInterface = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N73839 = ref<bool>(false)
+  val l_jfirst_N73866 = ref<bool>(false)
   val l_l_geographicMapCellPosition = ref<jl>(0LL)
   val l_l_point = ref<jl>(0LL)
   val l_l_basicColor = ref<jl>(0LL)
@@ -215,14 +215,14 @@ in
     !l_l_nextColorCompositeInterface := 0LL;
     (
       !l_l_index := 0LL;
-      !l_jfirst_N73839 := true;
+      !l_jfirst_N73866 := true;
       while (true)
         (
-          if not(!l_jfirst_N73839) then
+          if not(!l_jfirst_N73866) then
             (
               !l_l_index := ji((!l_l_index + 1LL))
             );
-          !l_jfirst_N73839 := false;
+          !l_jfirst_N73866 := false;
           if not(jt(jb((!l_l_index < !l_l_size)))) then
             (
               $break
@@ -255,7 +255,7 @@ in
       );
     if jt(jb((!l_l_layerIndex = (~1LL)))) then
       (
-        jr_discard(jm_add_1__hO(MiniMapLayer__uget_list(p_this), !l_l_colorCompositeInterface));
+        jr_discard(jm_add_1__hO__xColorCompositeInterface(MiniMapLayer__uget_list(p_this), !l_l_colorCompositeInterface));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
@@ -265,12 +265,12 @@ in
           (
             (!jret := 0LL; $raise JRet())
           );
-        jr_discard(jm_add_1__hO(MiniMapLayer__uget_basicColorList(p_this), !l_l_basicColor));
+        jr_discard(jm_add_1__hO__xBasicColor(MiniMapLayer__uget_basicColorList(p_this), !l_l_basicColor));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
           );
-        jr_discard(jm_add_1__hO(MiniMapLayer__uget_positionList(p_this), !l_l_point));
+        jr_discard(jm_add_1__hO__xGPoint(MiniMapLayer__uget_positionList(p_this), !l_l_point));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
@@ -283,7 +283,7 @@ in
       )
     else
       (
-        jr_discard(jm_set_2__hIO(MiniMapLayer__uget_positionList(p_this), !l_l_layerIndex, !l_l_point));
+        jr_discard(jm_set_2__hIO__xint_GPoint(MiniMapLayer__uget_positionList(p_this), !l_l_layerIndex, !l_l_point));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
@@ -293,7 +293,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement MiniMapLayer__m_paintDots_1__pO (p_this: jl, p_p_graphics: jl): jl = let
+implement MiniMapLayer__m_paintDots_1__pO__xGraphics (p_this: jl, p_p_graphics: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
   val l_l_localPositionList = ref<jl>(0LL)
   val l_l_localBasicColorList = ref<jl>(0LL)
@@ -301,7 +301,7 @@ implement MiniMapLayer__m_paintDots_1__pO (p_this: jl, p_p_graphics: jl): jl = l
   val l_l_point = ref<jl>(0LL)
   val l_l_basicColor = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N74695 = ref<bool>(false)
+  val l_jfirst_N74722 = ref<bool>(false)
   val jret = ref<jl>(0LL)
 in
   try
@@ -318,10 +318,10 @@ in
     !l_l_basicColor := 0LL;
     (
       !l_l_index := !l_l_length;
-      !l_jfirst_N74695 := true;
+      !l_jfirst_N74722 := true;
       while (true)
         (
-          !l_jfirst_N74695 := false;
+          !l_jfirst_N74722 := false;
           if not(jt(jb((jr_predec(l_l_index) >= 0LL)))) then
             (
               $break
@@ -341,7 +341,7 @@ in
             (
               $break
             );
-          jr_discard(jm_setBasicColorP_1__hO(MiniMapLayer__uget_animationInterface(p_this), !l_l_basicColor));
+          jr_discard(jm_setBasicColorP_1__hO__xBasicColor(MiniMapLayer__uget_animationInterface(p_this), !l_l_basicColor));
           if (!jexc != 0LL) then
             (
               $break
@@ -361,19 +361,19 @@ in
     )
   with ~JRet() => !jret
 end
-implement MiniMapLayer__m_paint_1__pO (p_this: jl, p_p_graphics: jl): jl = let
+implement MiniMapLayer__m_paint_1__pO__xGraphics (p_this: jl, p_p_graphics: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_graphics := p_p_graphics;
-    jr_discard(jm_paint_1__hO(MiniMapLayer__uget_allBinaryTiledLayer(p_this), !l_l_graphics));
+    jr_discard(jm_paint_1__hO__xGraphics(MiniMapLayer__uget_allBinaryTiledLayer(p_this), !l_l_graphics));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_paintDots_1__hO(p_this, !l_l_graphics));
+    jr_discard(jm_paintDots_1__hO__xGraphics(p_this, !l_l_graphics));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

@@ -82,7 +82,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement NonPlayerTopViewCharacterBehavior__m_terrainEvent_7__pOOIIAAO (p_this: jl, p_p_layer: jl, p_p_direction: jl, p_p_x: jl, p_p_y: jl, p_p_geographicMapInterfaceArray: jl, p_p_geographicMapCellTypeArray: jl, p_p_geographicMapCellPosition: jl): jl = let
+implement NonPlayerTopViewCharacterBehavior__m_terrainEvent_7__pOOIIAAO__xAllBinaryLayer_Direction_int_int_BasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition (p_this: jl, p_p_layer: jl, p_p_direction: jl, p_p_x: jl, p_p_y: jl, p_p_geographicMapInterfaceArray: jl, p_p_geographicMapCellTypeArray: jl, p_p_geographicMapCellPosition: jl): jl = let
   val l_l_layer = ref<jl>(0LL)
   val l_l_direction = ref<jl>(0LL)
   val l_l_x = ref<jl>(0LL)
@@ -152,7 +152,7 @@ in
               (
                 (!jret := 0LL; $raise JRet())
               );
-            jr_discard(jm_fireEvent_1__hO(TerrainEventHandler__s_getInstance_1__hO(!l_l_layer), !l_l_terrainEvent));
+            jr_discard(jm_fireEvent_1__hO__xTerrainEvent(TerrainEventHandler__s_getInstance_1__hO__xAllBinaryLayer(!l_l_layer), !l_l_terrainEvent));
             if (!jexc != 0LL) then
               (
                 (!jret := 0LL; $raise JRet())
@@ -163,7 +163,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement NonPlayerTopViewCharacterBehavior__m_terrainMove_4__pOAII (p_this: jl, p_p_layer: jl, p_p_geographicMapInterfaceArray: jl, p_p_x: jl, p_p_y: jl): jl = let
+implement NonPlayerTopViewCharacterBehavior__m_terrainMove_4__pOAII__xAllBinaryLayer_BasicGeographicMapA_int_int (p_this: jl, p_p_layer: jl, p_p_geographicMapInterfaceArray: jl, p_p_x: jl, p_p_y: jl): jl = let
   val l_l_layer = ref<jl>(0LL)
   val l_l_geographicMapInterfaceArray = ref<jl>(0LL)
   val l_l_x = ref<jl>(0LL)

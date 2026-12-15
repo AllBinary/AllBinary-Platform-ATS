@@ -115,14 +115,14 @@ in
     )
   with ~JRet() => !jret
 end
-implement PositionWidget__m_paint_1__pO (p_this: jl, p_p_graphics: jl): jl = let
+implement PositionWidget__m_paint_1__pO__xGraphics (p_this: jl, p_p_graphics: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_graphics := p_p_graphics;
-    jr_discard(BasicHud__m_paintString_2__hOS(p_this, !l_l_graphics, PositionWidget__uget_positionString(p_this)));
+    jr_discard(BasicHud__m_paintString_2__hOS__xGraphics_String(p_this, !l_l_graphics, PositionWidget__uget_positionString(p_this)));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

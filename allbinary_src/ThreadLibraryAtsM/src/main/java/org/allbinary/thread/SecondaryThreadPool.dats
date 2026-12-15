@@ -103,35 +103,19 @@ in
     )
   with ~JRet() => !jret
 end
-implement SecondaryThreadPool__m_runTask_1__pO (p_this: jl, p_p_task: jl): jl = let
+implement SecondaryThreadPool__m_runTask_1__pO__xRunnable (p_this: jl, p_p_task: jl): jl = let
   val l_l_task = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_task := p_p_task;
-    jr_discard(jm_putF_3__hSOS(SecondaryThreadPool__uget_logUtil(p_this), jm_toString_0(jm_appendlong_1__hL(jm_append_1__hS(StringMaker__new_0(), jm_toString_1__hO(StringUtil__s_getInstance_0(), !l_l_task)), System__s_currentTimeMillis_0())), p_this, jgetf_ADD_TASK(SecondaryThreadPool__uget_threadPoolStrings(p_this))));
+    jr_discard(jm_putF_3__hSOS(SecondaryThreadPool__uget_logUtil(p_this), jm_toString_0(jm_appendlong_1__hL(jm_append_1__hS(StringMaker__new_0(), jm_toString_1__hO__xRunnable(StringUtil__s_getInstance_0(), !l_l_task)), System__s_currentTimeMillis_0())), p_this, jgetf_ADD_TASK(SecondaryThreadPool__uget_threadPoolStrings(p_this))));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(ThreadPool__m_runTask_1__hO(p_this, !l_l_task));
-    if (!jexc != 0LL) then
-      (
-        (!jret := 0LL; $raise JRet())
-      );
-    0LL
-    )
-  with ~JRet() => !jret
-end
-implement SecondaryThreadPool__m_startTask_1__pO (p_this: jl, p_p_task: jl): jl = let
-  val l_l_task = ref<jl>(0LL)
-  val jret = ref<jl>(0LL)
-in
-  try
-    (
-    !l_l_task := p_p_task;
-    jr_discard(jm_putF_3__hSOS(SecondaryThreadPool__uget_logUtil(p_this), jm_toString_0(jm_appendlong_1__hL(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_TASK(SecondaryThreadPool__uget_threadPoolStrings(p_this))), jm_toString_1__hO(StringUtil__s_getInstance_0(), !l_l_task)), System__s_currentTimeMillis_0())), p_this, jgetf_RUN(SecondaryThreadPool__uget_commonStrings(p_this))));
+    jr_discard(ThreadPool__m_runTask_1__hO__xRunnable(p_this, !l_l_task));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -140,14 +124,30 @@ in
     )
   with ~JRet() => !jret
 end
-implement SecondaryThreadPool__m_completedTask_1__pO (p_this: jl, p_p_task: jl): jl = let
+implement SecondaryThreadPool__m_startTask_1__pO__xRunnable (p_this: jl, p_p_task: jl): jl = let
   val l_l_task = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_task := p_p_task;
-    jr_discard(jm_putF_3__hSOS(SecondaryThreadPool__uget_logUtil(p_this), jm_toString_0(jm_appendlong_1__hL(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_COMPLETE_TASK(SecondaryThreadPool__uget_threadPoolStrings(p_this))), jm_toString_1__hO(StringUtil__s_getInstance_0(), !l_l_task)), System__s_currentTimeMillis_0())), p_this, jgetf_RUN(SecondaryThreadPool__uget_commonStrings(p_this))));
+    jr_discard(jm_putF_3__hSOS(SecondaryThreadPool__uget_logUtil(p_this), jm_toString_0(jm_appendlong_1__hL(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_TASK(SecondaryThreadPool__uget_threadPoolStrings(p_this))), jm_toString_1__hO__xRunnable(StringUtil__s_getInstance_0(), !l_l_task)), System__s_currentTimeMillis_0())), p_this, jgetf_RUN(SecondaryThreadPool__uget_commonStrings(p_this))));
+    if (!jexc != 0LL) then
+      (
+        (!jret := 0LL; $raise JRet())
+      );
+    0LL
+    )
+  with ~JRet() => !jret
+end
+implement SecondaryThreadPool__m_completedTask_1__pO__xRunnable (p_this: jl, p_p_task: jl): jl = let
+  val l_l_task = ref<jl>(0LL)
+  val jret = ref<jl>(0LL)
+in
+  try
+    (
+    !l_l_task := p_p_task;
+    jr_discard(jm_putF_3__hSOS(SecondaryThreadPool__uget_logUtil(p_this), jm_toString_0(jm_appendlong_1__hL(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_COMPLETE_TASK(SecondaryThreadPool__uget_threadPoolStrings(p_this))), jm_toString_1__hO__xRunnable(StringUtil__s_getInstance_0(), !l_l_task)), System__s_currentTimeMillis_0())), p_this, jgetf_RUN(SecondaryThreadPool__uget_commonStrings(p_this))));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

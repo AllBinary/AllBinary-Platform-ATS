@@ -73,14 +73,14 @@ in
     )
   with ~JRet() => !jret
 end
-implement MultipleScrollSelectionFormRectPaintable__m_paint_1__pO (p_this: jl, p_p_graphics: jl): jl = let
+implement MultipleScrollSelectionFormRectPaintable__m_paint_1__pO__xGraphics (p_this: jl, p_p_graphics: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_graphics := p_p_graphics;
-    jr_discard(jm_fillRect_1__hO(MultipleScrollSelectionFormRectPaintable__uget_multipleScrollSelectionForm(p_this), !l_l_graphics));
+    jr_discard(jm_fillRect_1__hO__xGraphics(MultipleScrollSelectionFormRectPaintable__uget_multipleScrollSelectionForm(p_this), !l_l_graphics));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

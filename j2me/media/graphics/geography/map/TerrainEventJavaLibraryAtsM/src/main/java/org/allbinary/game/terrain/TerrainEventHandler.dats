@@ -87,7 +87,7 @@ in
     (
     jr_discard(TerrainEventHandler__clinit());
     !l_l_anyType := p_p_anyType;
-    !l_l_eventHandlerCanBeNull := jm_get_1__hO(TerrainEventHandler__sget_hashtable(), !l_l_anyType);
+    !l_l_eventHandlerCanBeNull := jm_get_1__hO__xAny(TerrainEventHandler__sget_hashtable(), !l_l_anyType);
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -99,7 +99,7 @@ in
           (
             (!jret := 0LL; $raise JRet())
           );
-        jr_discard(jm_put_2__hOO(TerrainEventHandler__sget_hashtable(), !l_l_anyType, !l_l_eventHandlerCanBeNull));
+        jr_discard(jm_put_2__hOO__xAny_Any(TerrainEventHandler__sget_hashtable(), !l_l_anyType, !l_l_eventHandlerCanBeNull));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
@@ -142,16 +142,16 @@ in
     )
   with ~JRet() => !jret
 end
-implement TerrainEventHandler__m_addListener_1__pO (p_this: jl, p_p_terrainEventListener: jl): jl = let
+implement TerrainEventHandler__m_addListener_1__pO__xTerrainEventListener (p_this: jl, p_p_terrainEventListener: jl): jl = let
   val l_l_terrainEventListener = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_terrainEventListener := p_p_terrainEventListener;
-    if jt(jnot(jm_contains_1__hO(TerrainEventHandler__uget_list(p_this), !l_l_terrainEventListener))) then
+    if jt(jnot(jm_contains_1__hO__xTerrainEventListener(TerrainEventHandler__uget_list(p_this), !l_l_terrainEventListener))) then
       (
-        jr_discard(jm_add_1__hO(TerrainEventHandler__uget_list(p_this), !l_l_terrainEventListener));
+        jr_discard(jm_add_1__hO__xTerrainEventListener(TerrainEventHandler__uget_list(p_this), !l_l_terrainEventListener));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
@@ -180,19 +180,19 @@ in
     )
   with ~JRet() => !jret
 end
-implement TerrainEventHandler__m_removeListener_1__pO (p_this: jl, p_p_eventListenerInterface: jl): jl = let
+implement TerrainEventHandler__m_removeListener_1__pO__xEventListenerInterface (p_this: jl, p_p_eventListenerInterface: jl): jl = let
   val l_l_eventListenerInterface = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_eventListenerInterface := p_p_eventListenerInterface;
-    jr_discard(jm_remove_1__hO(TerrainEventHandler__uget_list(p_this), !l_l_eventListenerInterface));
+    jr_discard(jm_remove_1__hO__xEventListenerInterface(TerrainEventHandler__uget_list(p_this), !l_l_eventListenerInterface));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(BasicEventHandler__m_removeListener_1__hO(p_this, !l_l_eventListenerInterface));
+    jr_discard(BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface(p_this, !l_l_eventListenerInterface));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -201,10 +201,10 @@ in
     )
   with ~JRet() => !jret
 end
-implement TerrainEventHandler__m_fireEvent_1__pO (p_this: jl, p_p_eventObject: jl): jl = let
+implement TerrainEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject (p_this: jl, p_p_eventObject: jl): jl = let
   val l_l_eventObject = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N69420 = ref<bool>(false)
+  val l_jfirst_N69463 = ref<bool>(false)
   val l_l_terrainEventListener = ref<jl>(0LL)
   val l_l_e = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -214,10 +214,10 @@ in
     !l_l_eventObject := p_p_eventObject;
     (
       !l_l_index := jm_size_0(TerrainEventHandler__uget_list(p_this));
-      !l_jfirst_N69420 := true;
+      !l_jfirst_N69463 := true;
       while (true)
         (
-          !l_jfirst_N69420 := false;
+          !l_jfirst_N69463 := false;
           if not(jt(jb((jr_predec(l_l_index) >= 0LL)))) then
             (
               $break
@@ -229,7 +229,7 @@ in
                 (
                   $break
                 );
-              jr_discard(jm_onTerrainEvent_1__hO(!l_l_terrainEventListener, !l_l_eventObject));
+              jr_discard(jm_onTerrainEvent_1__hO__xTerrainEvent(!l_l_terrainEventListener, !l_l_eventObject));
               if (!jexc != 0LL) then
                 (
                   $break
@@ -256,7 +256,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(BasicEventHandler__m_fireEvent_1__hO(p_this, !l_l_eventObject));
+    jr_discard(BasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject(p_this, !l_l_eventObject));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -265,7 +265,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement TerrainEventHandler__m_process_2__pOO (p_this: jl, p_p_eventObject: jl, p_p_eventListenerInterface: jl): jl = let
+implement TerrainEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface (p_this: jl, p_p_eventObject: jl, p_p_eventListenerInterface: jl): jl = let
   val l_l_eventObject = ref<jl>(0LL)
   val l_l_eventListenerInterface = ref<jl>(0LL)
   val l_l_terrainEventListenerInterface = ref<jl>(0LL)
@@ -276,7 +276,7 @@ in
     !l_l_eventObject := p_p_eventObject;
     !l_l_eventListenerInterface := p_p_eventListenerInterface;
     !l_l_terrainEventListenerInterface := !l_l_eventListenerInterface;
-    jr_discard(jm_onTerrainEvent_1__hO(!l_l_terrainEventListenerInterface, !l_l_eventObject));
+    jr_discard(jm_onTerrainEvent_1__hO__xTerrainEvent(!l_l_terrainEventListenerInterface, !l_l_eventObject));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

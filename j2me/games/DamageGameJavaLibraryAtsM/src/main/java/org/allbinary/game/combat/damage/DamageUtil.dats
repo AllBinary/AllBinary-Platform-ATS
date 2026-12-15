@@ -111,7 +111,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement DamageUtil__m_process_2__pOO (p_this: jl, p_p_damageableInterface: jl, p_p_damageableInterface2: jl): jl = let
+implement DamageUtil__m_process_2__pOO__xDamageableInterface_DamageableInterface (p_this: jl, p_p_damageableInterface: jl, p_p_damageableInterface2: jl): jl = let
   val l_l_damageableInterface = ref<jl>(0LL)
   val l_l_damageableInterface2 = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -129,7 +129,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement DamageUtil__m_debugDamage_2__pOO (p_this: jl, p_p_collidableInterfaceCompositeInterface1: jl, p_p_collidableInterfaceCompositeInterface: jl): jl = let
+implement DamageUtil__m_debugDamage_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer (p_this: jl, p_p_collidableInterfaceCompositeInterface1: jl, p_p_collidableInterfaceCompositeInterface: jl): jl = let
   val l_l_collidableInterfaceCompositeInterface1 = ref<jl>(0LL)
   val l_l_collidableInterfaceCompositeInterface = ref<jl>(0LL)
   val l_l_collidableDestroyableDamageableLayer = ref<jl>(0LL)
@@ -184,7 +184,7 @@ in
           (
             (!jret := 0LL; $raise JRet())
           );
-        jr_discard(jm_putF_3__hSOS(DamageUtil__uget_logUtil(p_this), jm_toString_0(!l_l_stringBuffer), !l_l_collidableInterfaceCompositeInterface1, DamageUtil__uget_COLLIDE(p_this)));
+        jr_discard(jm_putF_3__hSOS__xString_CollidableCompositeLayer_String(DamageUtil__uget_logUtil(p_this), jm_toString_0(!l_l_stringBuffer), !l_l_collidableInterfaceCompositeInterface1, DamageUtil__uget_COLLIDE(p_this)));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())

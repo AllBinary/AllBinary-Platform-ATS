@@ -106,7 +106,7 @@ in
             (!jret := 0LL; $raise JRet())
           )
       );
-    jr_discard(TrueTypeFontUtil__uset_widthScale(p_this, (if jt((jb((TrueTypeFontUtil__uget_scale(p_this) = 2LL)))) then jd(1.2) else jd(1.0))));
+    jr_discard(TrueTypeFontUtil__uset_widthScale(p_this, ((if jt((jb((TrueTypeFontUtil__uget_scale(p_this) = 2LL)))) then jd(1.2) else jd(1.0)) : jl)));
     0LL
     )
   with ~JRet() => !jret
@@ -128,7 +128,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO (p_this: jl, p_p_gl: jl, p_p_filename: jl, p_p_cellSize: jl, p_p_basicColor: jl): jl = let
+implement TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO__xGL10_String_int_BasicColor (p_this: jl, p_p_gl: jl, p_p_filename: jl, p_p_cellSize: jl, p_p_basicColor: jl): jl = let
   val l_l_gl = ref<jl>(0LL)
   val l_l_filename = ref<jl>(0LL)
   val l_l_cellSize = ref<jl>(0LL)
@@ -178,7 +178,7 @@ in
                   (
                     $break
                   );
-                jr_discard(TrueTypeFontUtil__uset_fontImage(p_this, jm_encapsulate_1__hO(TrueTypeFontUtil__uget_preResourceImageUtil(p_this), !l_l_image)));
+                jr_discard(TrueTypeFontUtil__uset_fontImage(p_this, jm_encapsulate_1__hO__xImage(TrueTypeFontUtil__uget_preResourceImageUtil(p_this), !l_l_image)));
                 if (!jexc != 0LL) then
                   (
                     $break
@@ -197,7 +197,7 @@ in
                   (
                     $break
                   );
-                jr_discard(TrueTypeFontUtil__uset_fontImage(p_this, jm_encapsulate_1__hO(TrueTypeFontUtil__uget_preResourceImageUtil(p_this), !l_l_image_2)));
+                jr_discard(TrueTypeFontUtil__uset_fontImage(p_this, jm_encapsulate_1__hO__xImage(TrueTypeFontUtil__uget_preResourceImageUtil(p_this), !l_l_image_2)));
                 if (!jexc != 0LL) then
                   (
                     $break
@@ -216,7 +216,7 @@ in
                   (
                     $break
                   );
-                jr_discard(TrueTypeFontUtil__uset_fontImage(p_this, jm_encapsulate_1__hO(TrueTypeFontUtil__uget_preResourceImageUtil(p_this), !l_l_image_3)));
+                jr_discard(TrueTypeFontUtil__uset_fontImage(p_this, jm_encapsulate_1__hO__xImage(TrueTypeFontUtil__uget_preResourceImageUtil(p_this), !l_l_image_3)));
                 if (!jexc != 0LL) then
                   (
                     $break
@@ -266,9 +266,9 @@ implement TrueTypeFontUtil__m_saveFontAtlasAsFile_0 (p_this: jl): jl = let
   val l_l_pixels = ref<jl>(0LL)
   val l_l_imageData = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N81788 = ref<bool>(false)
+  val l_jfirst_N81920 = ref<bool>(false)
   val l_l_row = ref<jl>(0LL)
-  val l_jfirst_N81903 = ref<bool>(false)
+  val l_jfirst_N82035 = ref<bool>(false)
   val jret = ref<jl>(0LL)
 in
   try
@@ -310,14 +310,14 @@ in
       );
     (
       !l_l_index := 0LL;
-      !l_jfirst_N81788 := true;
+      !l_jfirst_N81920 := true;
       while (true)
         (
-          if not(!l_jfirst_N81788) then
+          if not(!l_jfirst_N81920) then
             (
               !l_l_index := ji((!l_l_index + 1LL))
             );
-          !l_jfirst_N81788 := false;
+          !l_jfirst_N81920 := false;
           if not(jt(jb((!l_l_index < jr_alen(!l_l_pixels))))) then
             (
               $break
@@ -335,14 +335,14 @@ in
       );
     (
       !l_l_row := 0LL;
-      !l_jfirst_N81903 := true;
+      !l_jfirst_N82035 := true;
       while (true)
         (
-          if not(!l_jfirst_N81903) then
+          if not(!l_jfirst_N82035) then
             (
               !l_l_row := ji((!l_l_row + 1LL))
             );
-          !l_jfirst_N81903 := false;
+          !l_jfirst_N82035 := false;
           if not(jt(jb((!l_l_row < !l_l_height)))) then
             (
               $break
@@ -377,7 +377,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement TrueTypeFontUtil__m_getFontBitmap_3__pSIO (p_this: jl, p_p_filename: jl, p_p_cellSize: jl, p_p_basicColor: jl): jl = let
+implement TrueTypeFontUtil__m_getFontBitmap_3__pSIO__xString_int_BasicColor (p_this: jl, p_p_filename: jl, p_p_cellSize: jl, p_p_basicColor: jl): jl = let
   val l_l_filename = ref<jl>(0LL)
   val l_l_cellSize = ref<jl>(0LL)
   val l_l_basicColor = ref<jl>(0LL)
@@ -394,7 +394,7 @@ implement TrueTypeFontUtil__m_getFontBitmap_3__pSIO (p_this: jl, p_p_filename: j
   val l_l_x = ref<jl>(0LL)
   val l_l_y = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N82923 = ref<bool>(false)
+  val l_jfirst_N83055 = ref<bool>(false)
   val jret = ref<jl>(0LL)
 in
   try
@@ -433,14 +433,14 @@ in
     !l_l_y := 0LL;
     (
       !l_l_index := 0LL;
-      !l_jfirst_N82923 := true;
+      !l_jfirst_N83055 := true;
       while (true)
         (
-          if not(!l_jfirst_N82923) then
+          if not(!l_jfirst_N83055) then
             (
               !l_l_index := ji((!l_l_index + 1LL))
             );
-          !l_jfirst_N82923 := false;
+          !l_jfirst_N83055 := false;
           if not(jt(jb((!l_l_index < TrueTypeFontUtil__uget_size(p_this))))) then
             (
               $break
@@ -522,7 +522,7 @@ implement TrueTypeFontUtil__m_getFontWidths_2__pSI (p_this: jl, p_p_filename: jl
   val l_l_fontSize = ref<jl>(0LL)
   val l_l_commonStrings = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N84071 = ref<bool>(false)
+  val l_jfirst_N84203 = ref<bool>(false)
   val l_l_shortPatternIndex = ref<jl>(0LL)
   val l_l_w = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -538,14 +538,14 @@ in
       );
     (
       !l_l_index := 0LL;
-      !l_jfirst_N84071 := true;
+      !l_jfirst_N84203 := true;
       while (true)
         (
-          if not(!l_jfirst_N84071) then
+          if not(!l_jfirst_N84203) then
             (
               !l_l_index := ji((!l_l_index + 1LL))
             );
-          !l_jfirst_N84071 := false;
+          !l_jfirst_N84203 := false;
           if not(jt(jb((!l_l_index < TrueTypeFontUtil__uget_size(p_this))))) then
             (
               $break

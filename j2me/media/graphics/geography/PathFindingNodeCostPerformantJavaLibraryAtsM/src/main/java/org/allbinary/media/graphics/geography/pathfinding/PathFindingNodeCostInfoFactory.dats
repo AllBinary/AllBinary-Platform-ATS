@@ -71,7 +71,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement PathFindingNodeCostInfoFactory__m_create_5__pOOOLL (p_this: jl, p_p_geographicMapInterface: jl, p_p_goingToGeographicMapCellPosition: jl, p_p_geographicMapCellPosition: jl, p_p_costFromStart: jl, p_p_costToEnd: jl): jl = let
+implement PathFindingNodeCostInfoFactory__m_create_5__pOOOLL__xBasicGeographicMap_GeographicMapCellPosition_GeographicMapCellPosition_long_long (p_this: jl, p_p_geographicMapInterface: jl, p_p_goingToGeographicMapCellPosition: jl, p_p_geographicMapCellPosition: jl, p_p_costFromStart: jl, p_p_costToEnd: jl): jl = let
   val l_l_geographicMapInterface = ref<jl>(0LL)
   val l_l_goingToGeographicMapCellPosition = ref<jl>(0LL)
   val l_l_geographicMapCellPosition = ref<jl>(0LL)
@@ -87,7 +87,7 @@ in
     0LL
   )
 end
-implement PathFindingNodeCostInfoFactory__m_getTotalCost_3__pOOO (p_this: jl, p_p_geographicMapInterface: jl, p_p_comingFromGeographicMapCellPosition: jl, p_p_geographicMapCellPosition: jl): jl = let
+implement PathFindingNodeCostInfoFactory__m_getTotalCost_3__pOOO__xBasicGeographicMap_GeographicMapCellPosition_GeographicMapCellPosition (p_this: jl, p_p_geographicMapInterface: jl, p_p_comingFromGeographicMapCellPosition: jl, p_p_geographicMapCellPosition: jl): jl = let
   val l_l_geographicMapInterface = ref<jl>(0LL)
   val l_l_comingFromGeographicMapCellPosition = ref<jl>(0LL)
   val l_l_geographicMapCellPosition = ref<jl>(0LL)
@@ -102,12 +102,12 @@ in
     !l_l_geographicMapInterface := p_p_geographicMapInterface;
     !l_l_comingFromGeographicMapCellPosition := p_p_comingFromGeographicMapCellPosition;
     !l_l_geographicMapCellPosition := p_p_geographicMapCellPosition;
-    !l_l_geographicMapCellType := jm_getCellTypeAt_1__hO(!l_l_geographicMapInterface, !l_l_comingFromGeographicMapCellPosition);
+    !l_l_geographicMapCellType := jm_getCellTypeAt_1__hO__xGeographicMapCellPosition(!l_l_geographicMapInterface, !l_l_comingFromGeographicMapCellPosition);
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    !l_l_geographicMapCellType2 := jm_getCellTypeAt_1__hO(!l_l_geographicMapInterface, !l_l_geographicMapCellPosition);
+    !l_l_geographicMapCellType2 := jm_getCellTypeAt_1__hO__xGeographicMapCellPosition(!l_l_geographicMapInterface, !l_l_geographicMapCellPosition);
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

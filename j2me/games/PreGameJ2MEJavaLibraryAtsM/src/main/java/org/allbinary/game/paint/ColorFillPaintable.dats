@@ -80,7 +80,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ColorFillPaintable__m_paint_1__pO (p_this: jl, p_p_graphics: jl): jl = let
+implement ColorFillPaintable__m_paint_1__pO__xGraphics (p_this: jl, p_p_graphics: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in

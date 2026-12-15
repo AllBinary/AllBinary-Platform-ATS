@@ -106,16 +106,16 @@ in
     )
   with ~JRet() => !jret
 end
-implement AnalogControllerConfigurationEventHandler__m_addListener_1__pO (p_this: jl, p_p_analogControllerConfigurationEventListenerInterface: jl): jl = let
+implement AnalogControllerConfigurationEventHandler__m_addListener_1__pO__xAnalogControllerConfigurationEventListenerInterface (p_this: jl, p_p_analogControllerConfigurationEventListenerInterface: jl): jl = let
   val l_l_analogControllerConfigurationEventListenerInterface = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_analogControllerConfigurationEventListenerInterface := p_p_analogControllerConfigurationEventListenerInterface;
-    if jt(jnot(jm_contains_1__hO(AnalogControllerConfigurationEventHandler__uget_list(p_this), !l_l_analogControllerConfigurationEventListenerInterface))) then
+    if jt(jnot(jm_contains_1__hO__xAnalogControllerConfigurationEventListenerInterface(AnalogControllerConfigurationEventHandler__uget_list(p_this), !l_l_analogControllerConfigurationEventListenerInterface))) then
       (
-        jr_discard(jm_add_1__hO(AnalogControllerConfigurationEventHandler__uget_list(p_this), !l_l_analogControllerConfigurationEventListenerInterface));
+        jr_discard(jm_add_1__hO__xAnalogControllerConfigurationEventListenerInterface(AnalogControllerConfigurationEventHandler__uget_list(p_this), !l_l_analogControllerConfigurationEventListenerInterface));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
@@ -144,19 +144,19 @@ in
     )
   with ~JRet() => !jret
 end
-implement AnalogControllerConfigurationEventHandler__m_removeListener_1__pO (p_this: jl, p_p_eventListenerInterface: jl): jl = let
+implement AnalogControllerConfigurationEventHandler__m_removeListener_1__pO__xEventListenerInterface (p_this: jl, p_p_eventListenerInterface: jl): jl = let
   val l_l_eventListenerInterface = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_eventListenerInterface := p_p_eventListenerInterface;
-    jr_discard(jm_remove_1__hO(AnalogControllerConfigurationEventHandler__uget_list(p_this), !l_l_eventListenerInterface));
+    jr_discard(jm_remove_1__hO__xEventListenerInterface(AnalogControllerConfigurationEventHandler__uget_list(p_this), !l_l_eventListenerInterface));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(BasicEventHandler__m_removeListener_1__hO(p_this, !l_l_eventListenerInterface));
+    jr_discard(BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface(p_this, !l_l_eventListenerInterface));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -165,7 +165,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement AnalogControllerConfigurationEventHandler__m_fireEvent_1__pO (p_this: jl, p_p_eventObject: jl): jl = let
+implement AnalogControllerConfigurationEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject (p_this: jl, p_p_eventObject: jl): jl = let
   val l_l_eventObject = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
   val l_jfirst_N67668 = ref<bool>(false)
@@ -193,7 +193,7 @@ in
                 (
                   $break
                 );
-              jr_discard(jm_onAnalogControllerConfigurationEvent_1__hO(!l_l_playerGameInput, !l_l_eventObject));
+              jr_discard(jm_onAnalogControllerConfigurationEvent_1__hO__xAnalogControllerConfigurationEvent(!l_l_playerGameInput, !l_l_eventObject));
               if (!jexc != 0LL) then
                 (
                   $break
@@ -220,7 +220,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(BasicEventHandler__m_fireEvent_1__hO(p_this, !l_l_eventObject));
+    jr_discard(BasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject(p_this, !l_l_eventObject));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -229,7 +229,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement AnalogControllerConfigurationEventHandler__m_process_2__pOO (p_this: jl, p_p_eventObject: jl, p_p_eventListenerInterface: jl): jl = let
+implement AnalogControllerConfigurationEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface (p_this: jl, p_p_eventObject: jl, p_p_eventListenerInterface: jl): jl = let
   val l_l_eventObject = ref<jl>(0LL)
   val l_l_eventListenerInterface = ref<jl>(0LL)
   val l_l_analogControllerConfigurationEventListenerInterface = ref<jl>(0LL)
@@ -240,7 +240,7 @@ in
     !l_l_eventObject := p_p_eventObject;
     !l_l_eventListenerInterface := p_p_eventListenerInterface;
     !l_l_analogControllerConfigurationEventListenerInterface := (!l_l_eventListenerInterface);
-    jr_discard(jm_onAnalogControllerConfigurationEvent_1__hO(!l_l_analogControllerConfigurationEventListenerInterface, !l_l_eventObject));
+    jr_discard(jm_onAnalogControllerConfigurationEvent_1__hO__xAnalogControllerConfigurationEvent(!l_l_analogControllerConfigurationEventListenerInterface, !l_l_eventObject));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

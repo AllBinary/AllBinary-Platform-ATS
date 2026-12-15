@@ -73,7 +73,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement LockableFormPaintableFactory__m_getInstanceItemPaintable_1__pO (p_this: jl, p_p_paintableForm: jl): jl = let
+implement LockableFormPaintableFactory__m_getInstanceItemPaintable_1__pO__xPaintableForm (p_this: jl, p_p_paintableForm: jl): jl = let
   val l_l_paintableForm = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in

@@ -437,12 +437,12 @@ in
     )
   with ~JRet() => !jret
 end
-implement ScrollMapPlayerGameInput__m_processInput_1__pO (p_this: jl, p_p_layerManager: jl): jl = let
+implement ScrollMapPlayerGameInput__m_processInput_1__pO__xAllBinaryLayerManager (p_this: jl, p_p_layerManager: jl): jl = let
   val l_l_layerManager = ref<jl>(0LL)
   val l_l_size = ref<jl>(0LL)
   val l_l_key = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N81940 = ref<bool>(false)
+  val l_jfirst_N82018 = ref<bool>(false)
   val l_l_gameKeyEvent = ref<jl>(0LL)
   val l_l_e = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -460,14 +460,14 @@ in
         !l_l_key := 0LL;
         (
           !l_l_index := 0LL;
-          !l_jfirst_N81940 := true;
+          !l_jfirst_N82018 := true;
           while (true)
             (
-              if not(!l_jfirst_N81940) then
+              if not(!l_jfirst_N82018) then
                 (
                   !l_l_index := ji((!l_l_index + 1LL))
                 );
-              !l_jfirst_N81940 := false;
+              !l_jfirst_N82018 := false;
               if not(jt(jb((!l_l_index < !l_l_size)))) then
                 (
                   $break

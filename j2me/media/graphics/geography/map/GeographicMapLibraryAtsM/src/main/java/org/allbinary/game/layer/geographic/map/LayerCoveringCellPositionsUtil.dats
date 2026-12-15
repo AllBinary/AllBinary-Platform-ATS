@@ -105,7 +105,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement LayerCoveringCellPositionsUtil__m_getAllXY_5__pOOIIO (p_this: jl, p_p_geographicMapInterface: jl, p_p_layerInterface: jl, p_p_x: jl, p_p_y: jl, p_p_reusableList: jl): jl = let
+implement LayerCoveringCellPositionsUtil__m_getAllXY_5__pOOIIO__xBasicGeographicMap_AllBinaryLayer_int_int_BasicArrayList (p_this: jl, p_p_geographicMapInterface: jl, p_p_layerInterface: jl, p_p_x: jl, p_p_y: jl, p_p_reusableList: jl): jl = let
   val l_l_geographicMapInterface = ref<jl>(0LL)
   val l_l_layerInterface = ref<jl>(0LL)
   val l_l_x = ref<jl>(0LL)
@@ -126,12 +126,12 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    (!jret := jm_getAll_4__hOOOO(p_this, !l_l_geographicMapInterface, !l_l_topLeftGeographicMapCellPosition, !l_l_layerInterface, !l_l_reusableList); $raise JRet());
+    (!jret := jm_getAll_4__hOOOO__xBasicGeographicMap_GeographicMapCellPosition_AllBinaryLayer_BasicArrayList(p_this, !l_l_geographicMapInterface, !l_l_topLeftGeographicMapCellPosition, !l_l_layerInterface, !l_l_reusableList); $raise JRet());
     0LL
     )
   with ~JRet() => !jret
 end
-implement LayerCoveringCellPositionsUtil__m_getAll_4__pOOOO (p_this: jl, p_p_geographicMapInterface: jl, p_p_topLeftGeographicMapCellPosition: jl, p_p_layerInterface: jl, p_p_reusableList: jl): jl = let
+implement LayerCoveringCellPositionsUtil__m_getAll_4__pOOOO__xBasicGeographicMap_GeographicMapCellPosition_AllBinaryLayer_BasicArrayList (p_this: jl, p_p_geographicMapInterface: jl, p_p_topLeftGeographicMapCellPosition: jl, p_p_layerInterface: jl, p_p_reusableList: jl): jl = let
   val l_l_geographicMapInterface = ref<jl>(0LL)
   val l_l_topLeftGeographicMapCellPosition = ref<jl>(0LL)
   val l_l_layerInterface = ref<jl>(0LL)
@@ -169,7 +169,7 @@ in
       (
         !l_l_rows := 1LL
       );
-    (!jret := jm_getAll_5__hOOIIO(LayerCoveringCellPositionsUtil__uget_cellPositionsUtil(p_this), !l_l_geographicMapInterface, !l_l_topLeftGeographicMapCellPosition, !l_l_columns, !l_l_rows, !l_l_reusableList); $raise JRet());
+    (!jret := jm_getAll_5__hOOIIO__xBasicGeographicMap_GeographicMapCellPosition_int_int_BasicArrayList(LayerCoveringCellPositionsUtil__uget_cellPositionsUtil(p_this), !l_l_geographicMapInterface, !l_l_topLeftGeographicMapCellPosition, !l_l_columns, !l_l_rows, !l_l_reusableList); $raise JRet());
     0LL
     )
   with ~JRet() => !jret

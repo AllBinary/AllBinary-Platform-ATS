@@ -123,7 +123,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    (!jret := jm_format_1__hO(TimeStampUtil__uget_simpleDataFormat(p_this), !l_l_date); $raise JRet());
+    (!jret := jm_format_1__hO__xDate(TimeStampUtil__uget_simpleDataFormat(p_this), !l_l_date); $raise JRet());
     0LL
     )
   with ~JRet() => !jret

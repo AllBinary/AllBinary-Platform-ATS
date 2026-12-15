@@ -123,7 +123,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement SimultaneousCompoundIndexAnimationInterfaceFactory__m_getOrCreate_1__pA (p_this: jl, p_p_animationInterfaceArray: jl): jl = let
+implement SimultaneousCompoundIndexAnimationInterfaceFactory__m_getOrCreate_1__pA__xIndexedAnimationA (p_this: jl, p_p_animationInterfaceArray: jl): jl = let
   val l_l_animationInterfaceArray = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -145,7 +145,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement SimultaneousCompoundIndexAnimationInterfaceFactory__m_setInitialScale_1__pO (p_this: jl, p_p_scaleProperties: jl): jl = let
+implement SimultaneousCompoundIndexAnimationInterfaceFactory__m_setInitialScale_1__pO__xScaleProperties (p_this: jl, p_p_scaleProperties: jl): jl = let
   val l_l_scaleProperties = ref<jl>(0LL)
 in
   (

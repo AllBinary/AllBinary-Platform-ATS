@@ -89,7 +89,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement BasicArrayList__m_addAt_2__pIO (p_this: jl, p_p_index: jl, p_p_element: jl): jl = let
+implement BasicArrayList__m_addAt_2__pIO__xint_Any (p_this: jl, p_p_index: jl, p_p_element: jl): jl = let
   val l_l_index = ref<jl>(0LL)
   val l_l_element = ref<jl>(0LL)
   val l_l_stringBuffer = ref<jl>(0LL)
@@ -152,7 +152,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement BasicArrayList__m_add_1__pO (p_this: jl, p_p_anyType: jl): jl = let
+implement BasicArrayList__m_add_1__pO__xAny (p_this: jl, p_p_anyType: jl): jl = let
   val l_l_anyType = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -241,7 +241,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement BasicArrayList__m_remove_1__pO (p_this: jl, p_p_anyType: jl): jl = let
+implement BasicArrayList__m_remove_1__pO__xAny (p_this: jl, p_p_anyType: jl): jl = let
   val l_l_anyType = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
   val l_jfirst_N69308 = ref<bool>(false)
@@ -341,7 +341,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement BasicArrayList__m_removeAll2_1__pO (p_this: jl, p_p_list: jl): jl = let
+implement BasicArrayList__m_removeAll2_1__pO__xBasicArrayList (p_this: jl, p_p_list: jl): jl = let
   val l_l_list = ref<jl>(0LL)
   val l_l_result = ref<jl>(0LL)
   val l_l_size = ref<jl>(0LL)
@@ -389,7 +389,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement BasicArrayList__m_addAll2_1__pO (p_this: jl, p_p_list: jl): jl = let
+implement BasicArrayList__m_addAll2_1__pO__xBasicArrayList (p_this: jl, p_p_list: jl): jl = let
   val l_l_list = ref<jl>(0LL)
   val l_l_listSize = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
@@ -435,7 +435,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement BasicArrayList__m_addAllList_1__pO (p_this: jl, p_p_list: jl): jl = let
+implement BasicArrayList__m_addAllList_1__pO__xBasicArrayList (p_this: jl, p_p_list: jl): jl = let
   val l_l_list = ref<jl>(0LL)
   val l_l_newObjectArray = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -453,7 +453,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement BasicArrayList__m_addAll_1__pA (p_this: jl, p_p_newObjectArray: jl): jl = let
+implement BasicArrayList__m_addAll_1__pA__xAnyA (p_this: jl, p_p_newObjectArray: jl): jl = let
   val l_l_newObjectArray = ref<jl>(0LL)
   val l_l_numSize = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -524,7 +524,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement BasicArrayList__m_indexOf_1__pO (p_this: jl, p_p_anyType: jl): jl = let
+implement BasicArrayList__m_indexOf_1__pO__xAny (p_this: jl, p_p_anyType: jl): jl = let
   val l_l_anyType = ref<jl>(0LL)
   val l_l_i = ref<jl>(0LL)
   val l_jfirst_N71421 = ref<bool>(false)
@@ -594,7 +594,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement BasicArrayList__m_lastIndexOf_1__pO (p_this: jl, p_p_anyType: jl): jl = let
+implement BasicArrayList__m_lastIndexOf_1__pO__xAny (p_this: jl, p_p_anyType: jl): jl = let
   val l_l_anyType = ref<jl>(0LL)
   val l_l_i = ref<jl>(0LL)
   val l_jfirst_N71814 = ref<bool>(false)
@@ -710,7 +710,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement BasicArrayList__m_set_2__pIO (p_this: jl, p_p_index: jl, p_p_element: jl): jl = let
+implement BasicArrayList__m_set_2__pIO__xint_Any (p_this: jl, p_p_index: jl, p_p_element: jl): jl = let
   val l_l_index = ref<jl>(0LL)
   val l_l_element = ref<jl>(0LL)
   val l_l_stringBuffer = ref<jl>(0LL)
@@ -826,14 +826,14 @@ in
     )
   with ~JRet() => !jret
 end
-implement BasicArrayList__m_contains_1__pO (p_this: jl, p_p_anyType: jl): jl = let
+implement BasicArrayList__m_contains_1__pO__xAny (p_this: jl, p_p_anyType: jl): jl = let
   val l_l_anyType = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_anyType := p_p_anyType;
-    (!jret := jb((jm_indexOf_1__hO(p_this, !l_l_anyType) >= 0LL)); $raise JRet());
+    (!jret := jb((jm_indexOf_1__hO__xAny(p_this, !l_l_anyType) >= 0LL)); $raise JRet());
     0LL
     )
   with ~JRet() => !jret
@@ -848,7 +848,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement BasicArrayList__m_toArrayType_1__pA (p_this: jl, p_p_objectArray: jl): jl = let
+implement BasicArrayList__m_toArrayType_1__pA__xAnyA (p_this: jl, p_p_objectArray: jl): jl = let
   val l_l_objectArray = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -917,7 +917,7 @@ in
             (
               $break
             );
-          jr_discard(jm_add_1__hO(!l_l_list, !l_l_anyType));
+          jr_discard(jm_add_1__hO__xAny(!l_l_list, !l_l_anyType));
           if (!jexc != 0LL) then
             (
               $break

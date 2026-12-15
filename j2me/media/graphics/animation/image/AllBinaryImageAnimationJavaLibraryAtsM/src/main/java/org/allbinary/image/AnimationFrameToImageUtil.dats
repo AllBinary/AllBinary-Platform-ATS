@@ -96,7 +96,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement AnimationFrameToImageUtil__m_getInstanceTranslate_3__pIIO (p_this: jl, p_p_width: jl, p_p_height: jl, p_p_animationInterface: jl): jl = let
+implement AnimationFrameToImageUtil__m_getInstanceTranslate_3__pIIO__xint_int_Animation (p_this: jl, p_p_width: jl, p_p_height: jl, p_p_animationInterface: jl): jl = let
   val l_l_width = ref<jl>(0LL)
   val l_l_height = ref<jl>(0LL)
   val l_l_animationInterface = ref<jl>(0LL)
@@ -128,7 +128,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_paintXY_3__hOII(!l_l_animationInterface, !l_l_graphics, 0LL, 0LL));
+    jr_discard(jm_paintXY_3__hOII__xGraphics_int_int(!l_l_animationInterface, !l_l_graphics, 0LL, 0LL));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -143,7 +143,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement AnimationFrameToImageUtil__m_getInstanceWH_3__pIIO (p_this: jl, p_p_width: jl, p_p_height: jl, p_p_animationInterface: jl): jl = let
+implement AnimationFrameToImageUtil__m_getInstanceWH_3__pIIO__xint_int_Animation (p_this: jl, p_p_width: jl, p_p_height: jl, p_p_animationInterface: jl): jl = let
   val l_l_width = ref<jl>(0LL)
   val l_l_height = ref<jl>(0LL)
   val l_l_animationInterface = ref<jl>(0LL)
@@ -166,7 +166,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_paintXY_3__hOII(!l_l_animationInterface, !l_l_graphics, 0LL, 0LL));
+    jr_discard(jm_paintXY_3__hOII__xGraphics_int_int(!l_l_animationInterface, !l_l_graphics, 0LL, 0LL));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

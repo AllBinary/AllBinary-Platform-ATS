@@ -97,7 +97,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement NullLayer__m_paint_1__pO (p_this: jl, p_p_graphics: jl): jl = let
+implement NullLayer__m_paint_1__pO__xGraphics (p_this: jl, p_p_graphics: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
 in
   (

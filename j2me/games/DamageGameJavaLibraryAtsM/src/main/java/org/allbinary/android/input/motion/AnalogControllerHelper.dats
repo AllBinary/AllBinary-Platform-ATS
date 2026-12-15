@@ -101,7 +101,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement AnalogControllerHelper__m_right_2__pOI (p_this: jl, p_p_collidableDestroyableDamageableLayer: jl, p_p_xAnalogValue: jl): jl = let
+implement AnalogControllerHelper__m_right_2__pOI__xCollidableDestroyableDamageableLayer_int (p_this: jl, p_p_collidableDestroyableDamageableLayer: jl, p_p_xAnalogValue: jl): jl = let
   val l_l_collidableDestroyableDamageableLayer = ref<jl>(0LL)
   val l_l_xAnalogValue = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -123,7 +123,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement AnalogControllerHelper__m_left_2__pOI (p_this: jl, p_p_collidableDestroyableDamageableLayer: jl, p_p_xAnalogValue: jl): jl = let
+implement AnalogControllerHelper__m_left_2__pOI__xCollidableDestroyableDamageableLayer_int (p_this: jl, p_p_collidableDestroyableDamageableLayer: jl, p_p_xAnalogValue: jl): jl = let
   val l_l_collidableDestroyableDamageableLayer = ref<jl>(0LL)
   val l_l_xAnalogValue = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -145,7 +145,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement AnalogControllerHelper__m_up_2__pOI (p_this: jl, p_p_collidableDestroyableDamageableLayer: jl, p_p_xAnalogValue: jl): jl = let
+implement AnalogControllerHelper__m_up_2__pOI__xCollidableDestroyableDamageableLayer_int (p_this: jl, p_p_collidableDestroyableDamageableLayer: jl, p_p_xAnalogValue: jl): jl = let
   val l_l_collidableDestroyableDamageableLayer = ref<jl>(0LL)
   val l_l_xAnalogValue = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -167,7 +167,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement AnalogControllerHelper__m_down_2__pOI (p_this: jl, p_p_collidableDestroyableDamageableLayer: jl, p_p_xAnalogValue: jl): jl = let
+implement AnalogControllerHelper__m_down_2__pOI__xCollidableDestroyableDamageableLayer_int (p_this: jl, p_p_collidableDestroyableDamageableLayer: jl, p_p_xAnalogValue: jl): jl = let
   val l_l_collidableDestroyableDamageableLayer = ref<jl>(0LL)
   val l_l_xAnalogValue = ref<jl>(0LL)
   val jret = ref<jl>(0LL)

@@ -81,10 +81,10 @@ in
     )
   with ~JRet() => !jret
 end
-implement HighScoreCommandsBaseFactory__m_isHighScoreCommand_1__pO (p_this: jl, p_p_command: jl): jl = let
+implement HighScoreCommandsBaseFactory__m_isHighScoreCommand_1__pO__xCommand (p_this: jl, p_p_command: jl): jl = let
   val l_l_command = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N69092 = ref<bool>(false)
+  val l_jfirst_N69178 = ref<bool>(false)
   val jret = ref<jl>(0LL)
 in
   try
@@ -92,14 +92,14 @@ in
     !l_l_command := p_p_command;
     (
       !l_l_index := ji((jr_alen(HighScoreCommandsBaseFactory__uget_HIGH_SCORE_COMMANDS(p_this)) - 1LL));
-      !l_jfirst_N69092 := true;
+      !l_jfirst_N69178 := true;
       while (true)
         (
-          if not(!l_jfirst_N69092) then
+          if not(!l_jfirst_N69178) then
             (
               !l_l_index := ji((!l_l_index - 1LL))
             );
-          !l_jfirst_N69092 := false;
+          !l_jfirst_N69178 := false;
           if not(jt(jb((!l_l_index >= 0LL)))) then
             (
               $break
@@ -119,10 +119,10 @@ in
     )
   with ~JRet() => !jret
 end
-implement HighScoreCommandsBaseFactory__m_getIndex_1__pO (p_this: jl, p_p_command: jl): jl = let
+implement HighScoreCommandsBaseFactory__m_getIndex_1__pO__xCommand (p_this: jl, p_p_command: jl): jl = let
   val l_l_command = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N69295 = ref<bool>(false)
+  val l_jfirst_N69381 = ref<bool>(false)
   val jret = ref<jl>(0LL)
 in
   try
@@ -130,14 +130,14 @@ in
     !l_l_command := p_p_command;
     (
       !l_l_index := ji((jr_alen(HighScoreCommandsBaseFactory__uget_HIGH_SCORE_COMMANDS(p_this)) - 1LL));
-      !l_jfirst_N69295 := true;
+      !l_jfirst_N69381 := true;
       while (true)
         (
-          if not(!l_jfirst_N69295) then
+          if not(!l_jfirst_N69381) then
             (
               !l_l_index := ji((!l_l_index - 1LL))
             );
-          !l_jfirst_N69295 := false;
+          !l_jfirst_N69381 := false;
           if not(jt(jb((!l_l_index >= 0LL)))) then
             (
               $break

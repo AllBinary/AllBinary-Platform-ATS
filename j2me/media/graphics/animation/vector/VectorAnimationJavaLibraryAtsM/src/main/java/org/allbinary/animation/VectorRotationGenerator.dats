@@ -116,7 +116,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement VectorRotationGenerator__m_getInstance_1__pO (p_this: jl, p_p_vectorRotationInfo: jl): jl = let
+implement VectorRotationGenerator__m_getInstance_1__pO__xVectorInfo (p_this: jl, p_p_vectorRotationInfo: jl): jl = let
   val l_l_vectorRotationInfo = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -128,7 +128,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement VectorRotationGenerator__m_getInstanceFrames_4__pIIAI (p_this: jl, p_p_width: jl, p_p_height: jl, p_p_points: jl, p_p_frames: jl): jl = let
+implement VectorRotationGenerator__m_getInstanceFrames_4__pIIAI__xint_int_intAA_int (p_this: jl, p_p_width: jl, p_p_height: jl, p_p_points: jl, p_p_frames: jl): jl = let
   val l_l_width = ref<jl>(0LL)
   val l_l_height = ref<jl>(0LL)
   val l_l_points = ref<jl>(0LL)
@@ -212,7 +212,7 @@ in
           (
             $break
           );
-        !l_l_newPoints := jm_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__hOI(VectorRotationGenerator__uget_vectorAnimationUtil(p_this), !l_l_pointsBasicArrayList, jm_size_0(!l_l_pointBasicArrayList));
+        !l_l_newPoints := jm_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__hOI__xBasicArrayList_int(VectorRotationGenerator__uget_vectorAnimationUtil(p_this), !l_l_pointsBasicArrayList, jm_size_0(!l_l_pointBasicArrayList));
         if (!jexc != 0LL) then
           (
             $break
@@ -244,7 +244,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement VectorRotationGenerator__m_getListAtAngle_4__pIIOO (p_this: jl, p_p_width: jl, p_p_height: jl, p_p_pointBasicArrayList: jl, p_p_angle: jl): jl = let
+implement VectorRotationGenerator__m_getListAtAngle_4__pIIOO__xint_int_BasicArrayList_Angle (p_this: jl, p_p_width: jl, p_p_height: jl, p_p_pointBasicArrayList: jl, p_p_angle: jl): jl = let
   val l_l_width = ref<jl>(0LL)
   val l_l_height = ref<jl>(0LL)
   val l_l_pointBasicArrayList = ref<jl>(0LL)
@@ -273,7 +273,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_rotateToAngle_1__hO(!l_l_graphicsPipe, !l_l_angle));
+    jr_discard(jm_rotateToAngle_1__hO__xAngle(!l_l_graphicsPipe, !l_l_angle));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

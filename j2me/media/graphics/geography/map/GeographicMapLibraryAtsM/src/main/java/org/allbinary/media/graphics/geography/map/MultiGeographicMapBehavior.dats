@@ -68,7 +68,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement MultiGeographicMapBehavior__m_getCellTypeAt_3__pAAO (p_this: jl, p_p_geographicMapInterfaceArray: jl, p_p_geographicMapCellTypeArray: jl, p_p_geographicMapCellPosition: jl): jl = let
+implement MultiGeographicMapBehavior__m_getCellTypeAt_3__pAAO__xBasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition (p_this: jl, p_p_geographicMapInterfaceArray: jl, p_p_geographicMapCellTypeArray: jl, p_p_geographicMapCellPosition: jl): jl = let
   val l_l_geographicMapInterfaceArray = ref<jl>(0LL)
   val l_l_geographicMapCellTypeArray = ref<jl>(0LL)
   val l_l_geographicMapCellPosition = ref<jl>(0LL)
@@ -95,7 +95,7 @@ in
             (
               $break
             );
-          !l_l_cellType := jm_getCellTypeAt_1__hO(jr_aget(!l_l_geographicMapInterfaceArray, !l_l_index), !l_l_geographicMapCellPosition);
+          !l_l_cellType := jm_getCellTypeAt_1__hO__xGeographicMapCellPosition(jr_aget(!l_l_geographicMapInterfaceArray, !l_l_index), !l_l_geographicMapCellPosition);
           if (!jexc != 0LL) then
             (
               $break

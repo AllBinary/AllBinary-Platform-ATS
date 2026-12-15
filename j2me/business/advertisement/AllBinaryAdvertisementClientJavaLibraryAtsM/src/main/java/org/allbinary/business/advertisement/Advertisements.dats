@@ -87,16 +87,16 @@ in
     )
   with ~JRet() => !jret
 end
-implement Advertisements__m_addPage_1__pO (p_this: jl, p_p_advertisementProcessorInterface: jl): jl = let
+implement Advertisements__m_addPage_1__pO__xAdvertisementProcessorInterface (p_this: jl, p_p_advertisementProcessorInterface: jl): jl = let
   val l_l_advertisementProcessorInterface = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_advertisementProcessorInterface := p_p_advertisementProcessorInterface;
-    if jt(jnot(jm_contains_1__hO(Advertisements__uget_pageList(p_this), !l_l_advertisementProcessorInterface))) then
+    if jt(jnot(jm_contains_1__hO__xAdvertisementProcessorInterface(Advertisements__uget_pageList(p_this), !l_l_advertisementProcessorInterface))) then
       (
-        jr_discard(jm_add_1__hO(Advertisements__uget_pageList(p_this), !l_l_advertisementProcessorInterface));
+        jr_discard(jm_add_1__hO__xAdvertisementProcessorInterface(Advertisements__uget_pageList(p_this), !l_l_advertisementProcessorInterface));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
@@ -217,16 +217,16 @@ in
     )
   with ~JRet() => !jret
 end
-implement Advertisements__m_addBanner_1__pO (p_this: jl, p_p_advertisementProcessorInterface: jl): jl = let
+implement Advertisements__m_addBanner_1__pO__xAdvertisementProcessorInterface (p_this: jl, p_p_advertisementProcessorInterface: jl): jl = let
   val l_l_advertisementProcessorInterface = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_advertisementProcessorInterface := p_p_advertisementProcessorInterface;
-    if jt(jnot(jm_contains_1__hO(Advertisements__uget_bannerList(p_this), !l_l_advertisementProcessorInterface))) then
+    if jt(jnot(jm_contains_1__hO__xAdvertisementProcessorInterface(Advertisements__uget_bannerList(p_this), !l_l_advertisementProcessorInterface))) then
       (
-        jr_discard(jm_add_1__hO(Advertisements__uget_bannerList(p_this), !l_l_advertisementProcessorInterface));
+        jr_discard(jm_add_1__hO__xAdvertisementProcessorInterface(Advertisements__uget_bannerList(p_this), !l_l_advertisementProcessorInterface));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())

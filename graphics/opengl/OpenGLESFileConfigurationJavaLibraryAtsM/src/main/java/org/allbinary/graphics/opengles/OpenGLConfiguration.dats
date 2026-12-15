@@ -399,7 +399,7 @@ implement OpenGLConfiguration__m_write_0 (p_this: jl): jl = let
   val l_l_fileOutputStream = ref<jl>(0LL)
   val l_l_dataOutputStream = ref<jl>(0LL)
   val l_l_e = ref<jl>(0LL)
-  val l_jsave_N75077 = ref<jl>(0LL)
+  val l_jsave_N75197 = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
@@ -482,16 +482,16 @@ in
           )
       );
     (
-      !l_jsave_N75077 := !jexc;
+      !l_jsave_N75197 := !jexc;
       !jexc := 0LL;
-      jr_discard(jm_close_1__hO(StreamUtil__s_getInstance_0(), !l_l_closeable));
+      jr_discard(jm_close_1__hO__xCloseable(StreamUtil__s_getInstance_0(), !l_l_closeable));
       if (!jexc != 0LL) then
         (
           (!jret := 0LL; $raise JRet())
         );
       if (!jexc = 0LL) then
         (
-          !jexc := !l_jsave_N75077
+          !jexc := !l_jsave_N75197
         )
     );
     if (!jexc != 0LL) then
@@ -617,7 +617,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement OpenGLConfiguration__m_update_2__pOZ (p_this: jl, p_p_gameFeature: jl, p_p_colorLocked: jl): jl = let
+implement OpenGLConfiguration__m_update_2__pOZ__xFeature_boolean (p_this: jl, p_p_gameFeature: jl, p_p_colorLocked: jl): jl = let
   val l_l_gameFeature = ref<jl>(0LL)
   val l_l_colorLocked = ref<jl>(0LL)
   val l_l_features = ref<jl>(0LL)
@@ -642,7 +642,7 @@ in
     !l_l_modified := 0LL;
     if jt(jb((!l_l_gameFeature = jgetf_OPENGL(!l_l_openGLFeatureFactory)))) then
       (
-        if jt(jm_isFeature_1__hO(!l_l_features, !l_l_gameFeature)) then
+        if jt(jm_isFeature_1__hO__xFeature(!l_l_features, !l_l_gameFeature)) then
           (
             if jt(jnot(jm_isOpenGL_0(p_this))) then
               (
@@ -669,11 +669,11 @@ in
       );
     if jt(jb((jt(jb((!l_l_gameFeature = jgetf_OPENGL_AND_GAME_HAVE_DIFFERENT_THREADS(!l_l_openGLFeatureFactory)))) || jt(jb((!l_l_gameFeature = jgetf_OPENGL_AS_GAME_THREAD(!l_l_openGLFeatureFactory))))))) then
       (
-        if jt(jm_isFeature_1__hO(!l_l_features, !l_l_gameFeature)) then
+        if jt(jm_isFeature_1__hO__xFeature(!l_l_features, !l_l_gameFeature)) then
           (
             if jt(jb((!l_l_gameFeature != jm_getType_0(p_this)))) then
               (
-                jr_discard(jm_setType_1__hO(p_this, !l_l_gameFeature));
+                jr_discard(jm_setType_1__hO__xOpenGLFeature(p_this, !l_l_gameFeature));
                 if (!jexc != 0LL) then
                   (
                     (!jret := 0LL; $raise JRet())
@@ -684,11 +684,11 @@ in
       );
     if jt(jb((jt(jb((jt(jb((!l_l_gameFeature = jgetf_IMAGE_COLOR_DEPTH_4444(!l_l_openGLFeatureFactory)))) || jt(jb((!l_l_gameFeature = jgetf_IMAGE_COLOR_DEPTH_565(!l_l_openGLFeatureFactory))))))) || jt(jb((!l_l_gameFeature = jgetf_IMAGE_COLOR_DEPTH_8888(!l_l_openGLFeatureFactory))))))) then
       (
-        if jt(jm_isFeature_1__hO(!l_l_features, !l_l_gameFeature)) then
+        if jt(jm_isFeature_1__hO__xFeature(!l_l_features, !l_l_gameFeature)) then
           (
             if jt(jb((jm_getImageColor_0(p_this) != !l_l_gameFeature))) then
               (
-                jr_discard(jm_setImageColor_1__hO(p_this, !l_l_gameFeature));
+                jr_discard(jm_setImageColor_1__hO__xOpenGLFeature(p_this, !l_l_gameFeature));
                 if (!jexc != 0LL) then
                   (
                     (!jret := 0LL; $raise JRet())
@@ -726,11 +726,11 @@ in
       );
     if jt(jb((jt(jb((jt(jb((!l_l_gameFeature = jgetf_OPENGL_COLOR_DEPTH_4444(!l_l_openGLFeatureFactory)))) || jt(jb((!l_l_gameFeature = jgetf_OPENGL_COLOR_DEPTH_565(!l_l_openGLFeatureFactory))))))) || jt(jb((!l_l_gameFeature = jgetf_OPENGL_COLOR_DEPTH_8888(!l_l_openGLFeatureFactory))))))) then
       (
-        if jt(jm_isFeature_1__hO(!l_l_features, !l_l_gameFeature)) then
+        if jt(jm_isFeature_1__hO__xFeature(!l_l_features, !l_l_gameFeature)) then
           (
             if jt(jb((jm_getColor_0(p_this) != !l_l_gameFeature))) then
               (
-                jr_discard(jm_setColor_1__hO(p_this, !l_l_gameFeature));
+                jr_discard(jm_setColor_1__hO__xOpenGLFeature(p_this, !l_l_gameFeature));
                 if (!jexc != 0LL) then
                   (
                     (!jret := 0LL; $raise JRet())
@@ -741,9 +741,9 @@ in
       );
     if jt(jb((jt(jb((!l_l_gameFeature = jgetf_OPENGL_AUTO_SELECT(!l_l_openGLFeatureFactory)))) || jt(jb((!l_l_gameFeature = jgetf_OPENGL_MINIMUM(!l_l_openGLFeatureFactory))))))) then
       (
-        if jt(jm_isFeature_1__hO(!l_l_features, !l_l_gameFeature)) then
+        if jt(jm_isFeature_1__hO__xFeature(!l_l_features, !l_l_gameFeature)) then
           (
-            jr_discard(jm_setVersionSelector_1__hO(p_this, !l_l_gameFeature));
+            jr_discard(jm_setVersionSelector_1__hO__xOpenGLFeature(p_this, !l_l_gameFeature));
             if (!jexc != 0LL) then
               (
                 (!jret := 0LL; $raise JRet())
@@ -782,7 +782,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement OpenGLConfiguration__m_setImageColor_1__pO (p_this: jl, p_p_imageColor: jl): jl = let
+implement OpenGLConfiguration__m_setImageColor_1__pO__xOpenGLFeature (p_this: jl, p_p_imageColor: jl): jl = let
   val l_l_imageColor = ref<jl>(0LL)
 in
   (
@@ -801,7 +801,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement OpenGLConfiguration__m_setColor_1__pO (p_this: jl, p_p_color: jl): jl = let
+implement OpenGLConfiguration__m_setColor_1__pO__xOpenGLFeature (p_this: jl, p_p_color: jl): jl = let
   val l_l_color = ref<jl>(0LL)
 in
   (
@@ -820,7 +820,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement OpenGLConfiguration__m_setVersionSelector_1__pO (p_this: jl, p_p_versionSelector: jl): jl = let
+implement OpenGLConfiguration__m_setVersionSelector_1__pO__xOpenGLFeature (p_this: jl, p_p_versionSelector: jl): jl = let
   val l_l_versionSelector = ref<jl>(0LL)
 in
   (
@@ -839,7 +839,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement OpenGLConfiguration__m_setType_1__pO (p_this: jl, p_p_type: jl): jl = let
+implement OpenGLConfiguration__m_setType_1__pO__xOpenGLFeature (p_this: jl, p_p_type: jl): jl = let
   val l_l_type = ref<jl>(0LL)
 in
   (

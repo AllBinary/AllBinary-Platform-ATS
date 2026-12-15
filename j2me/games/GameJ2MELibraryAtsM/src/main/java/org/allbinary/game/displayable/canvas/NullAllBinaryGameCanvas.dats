@@ -99,7 +99,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement NullAllBinaryGameCanvas__m_addCommand_1__pO (p_this: jl, p_p_cmd: jl): jl = let
+implement NullAllBinaryGameCanvas__m_addCommand_1__pO__xCommand (p_this: jl, p_p_cmd: jl): jl = let
   val l_l_cmd = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -143,7 +143,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement NullAllBinaryGameCanvas__m_removeCommand_1__pO (p_this: jl, p_p_cmd: jl): jl = let
+implement NullAllBinaryGameCanvas__m_removeCommand_1__pO__xCommand (p_this: jl, p_p_cmd: jl): jl = let
   val l_l_cmd = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -159,7 +159,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement NullAllBinaryGameCanvas__m_setCommandListener_1__pO (p_this: jl, p_p_l: jl): jl = let
+implement NullAllBinaryGameCanvas__m_setCommandListener_1__pO__xCommandListener (p_this: jl, p_p_l: jl): jl = let
   val l_l_l = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in

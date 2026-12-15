@@ -118,7 +118,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement NoHardware__m_compareTo_1__pO (p_this: jl, p_p_hardwareInterface: jl): jl = let
+implement NoHardware__m_compareTo_1__pO__xHardwareInterface (p_this: jl, p_p_hardwareInterface: jl): jl = let
   val l_l_hardwareInterface = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -130,7 +130,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement NoHardware__m_difference_1__pO (p_this: jl, p_p_hardwareInterface: jl): jl = let
+implement NoHardware__m_difference_1__pO__xHardwareInterface (p_this: jl, p_p_hardwareInterface: jl): jl = let
   val l_l_hardwareInterface = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in

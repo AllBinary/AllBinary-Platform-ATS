@@ -108,7 +108,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement TileLayerPositionIntoViewPosition__m_setTiledLayer_1__pO (p_this: jl, p_p_tiledLayer: jl): jl = let
+implement TileLayerPositionIntoViewPosition__m_setTiledLayer_1__pO__xAllBinaryTiledLayer (p_this: jl, p_p_tiledLayer: jl): jl = let
   val l_l_tiledLayer = ref<jl>(0LL)
 in
   (

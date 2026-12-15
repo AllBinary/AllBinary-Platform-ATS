@@ -97,13 +97,13 @@ in
     )
   with ~JRet() => !jret
 end
-implement ImageJ2MEScaleUtil__m_scaleArray_3__pAII (p_this: jl, p_p_images: jl, p_p_width: jl, p_p_height: jl): jl = let
+implement ImageJ2MEScaleUtil__m_scaleArray_3__pAII__xImageA_int_int (p_this: jl, p_p_images: jl, p_p_width: jl, p_p_height: jl): jl = let
   val l_l_images = ref<jl>(0LL)
   val l_l_width = ref<jl>(0LL)
   val l_l_height = ref<jl>(0LL)
   val l_l_scaledImages = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N71406 = ref<bool>(false)
+  val l_jfirst_N71433 = ref<bool>(false)
   val jret = ref<jl>(0LL)
 in
   try
@@ -118,10 +118,10 @@ in
       );
     (
       !l_l_index := jr_alen(!l_l_images);
-      !l_jfirst_N71406 := true;
+      !l_jfirst_N71433 := true;
       while (true)
         (
-          !l_jfirst_N71406 := false;
+          !l_jfirst_N71433 := false;
           if not(jt(jb((jr_predec(l_l_index) >= 0LL)))) then
             (
               $break
@@ -142,7 +142,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ImageJ2MEScaleUtil__m_scale_3__pOII (p_this: jl, p_p_image: jl, p_p_width: jl, p_p_height: jl): jl = let
+implement ImageJ2MEScaleUtil__m_scale_3__pOII__xImage_int_int (p_this: jl, p_p_image: jl, p_p_width: jl, p_p_height: jl): jl = let
   val l_l_image = ref<jl>(0LL)
   val l_l_width = ref<jl>(0LL)
   val l_l_height = ref<jl>(0LL)
@@ -154,7 +154,7 @@ in
     !l_l_image := p_p_image;
     !l_l_width := p_p_width;
     !l_l_height := p_p_height;
-    !l_l_scaledImage := jm_createImageWH_4__hOIIZ(ImageCopyUtil__s_getInstance_0(), !l_l_image, !l_l_width, !l_l_height, 1LL);
+    !l_l_scaledImage := jm_createImageWH_4__hOIIZ__xImage_int_int_boolean(ImageCopyUtil__s_getInstance_0(), !l_l_image, !l_l_width, !l_l_height, 1LL);
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

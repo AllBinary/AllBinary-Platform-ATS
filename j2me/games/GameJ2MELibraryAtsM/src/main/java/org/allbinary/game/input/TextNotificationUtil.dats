@@ -191,7 +191,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_fireEvent_1__hO(TextNotificationUtil__uget_gameNotificationEventHandler(p_this), !l_l_gameNotificationEvent));
+    jr_discard(jm_fireEvent_1__hO__xGameNotificationEvent(TextNotificationUtil__uget_gameNotificationEventHandler(p_this), !l_l_gameNotificationEvent));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

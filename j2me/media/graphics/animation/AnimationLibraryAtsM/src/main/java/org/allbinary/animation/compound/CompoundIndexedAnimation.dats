@@ -154,7 +154,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement CompoundIndexedAnimation__m_setSequence_1__pA (p_this: jl, p_p_sequence: jl): jl = let
+implement CompoundIndexedAnimation__m_setSequence_1__pA__xintA (p_this: jl, p_p_sequence: jl): jl = let
   val l_l_sequence = ref<jl>(0LL)
 in
   (
@@ -186,7 +186,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement CompoundIndexedAnimation__m_paintXY_3__pOII (p_this: jl, p_p_graphics: jl, p_p_x: jl, p_p_y: jl): jl = let
+implement CompoundIndexedAnimation__m_paintXY_3__pOII__xGraphics_int_int (p_this: jl, p_p_graphics: jl, p_p_x: jl, p_p_y: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
   val l_l_x = ref<jl>(0LL)
   val l_l_y = ref<jl>(0LL)
@@ -197,7 +197,7 @@ in
     !l_l_graphics := p_p_graphics;
     !l_l_x := p_p_x;
     !l_l_y := p_p_y;
-    jr_discard(jm_paintXY_3__hOII(jr_aget(CompoundIndexedAnimation__uget_animationInterfaceArray(p_this), jm_getIndex_0(CompoundIndexedAnimation__uget_circularIndexUtil(p_this))), !l_l_graphics, !l_l_x, !l_l_y));
+    jr_discard(jm_paintXY_3__hOII__xGraphics_int_int(jr_aget(CompoundIndexedAnimation__uget_animationInterfaceArray(p_this), jm_getIndex_0(CompoundIndexedAnimation__uget_circularIndexUtil(p_this))), !l_l_graphics, !l_l_x, !l_l_y));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -206,7 +206,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement CompoundIndexedAnimation__m_paintThreedXYZ_4__pOIII (p_this: jl, p_p_graphics: jl, p_p_x: jl, p_p_y: jl, p_p_z: jl): jl = let
+implement CompoundIndexedAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int (p_this: jl, p_p_graphics: jl, p_p_x: jl, p_p_y: jl, p_p_z: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
   val l_l_x = ref<jl>(0LL)
   val l_l_y = ref<jl>(0LL)
@@ -219,7 +219,7 @@ in
     !l_l_x := p_p_x;
     !l_l_y := p_p_y;
     !l_l_z := p_p_z;
-    jr_discard(jm_paintThreedXYZ_4__hOIII(jr_aget(CompoundIndexedAnimation__uget_animationInterfaceArray(p_this), jm_getIndex_0(CompoundIndexedAnimation__uget_circularIndexUtil(p_this))), !l_l_graphics, !l_l_x, !l_l_y, !l_l_z));
+    jr_discard(jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(jr_aget(CompoundIndexedAnimation__uget_animationInterfaceArray(p_this), jm_getIndex_0(CompoundIndexedAnimation__uget_circularIndexUtil(p_this))), !l_l_graphics, !l_l_x, !l_l_y, !l_l_z));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -325,7 +325,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement CompoundIndexedAnimation__m_setAnimationInterfaceArray_1__pA (p_this: jl, p_p_animationInterfaceArray: jl): jl = let
+implement CompoundIndexedAnimation__m_setAnimationInterfaceArray_1__pA__xAnimationA (p_this: jl, p_p_animationInterfaceArray: jl): jl = let
   val l_l_animationInterfaceArray = ref<jl>(0LL)
 in
   (
@@ -334,7 +334,7 @@ in
     0LL
   )
 end
-implement CompoundIndexedAnimation__m_set_1__pO (p_this: jl, p_p_gl: jl): jl = let
+implement CompoundIndexedAnimation__m_set_1__pO__xGL (p_this: jl, p_p_gl: jl): jl = let
   val l_l_gl = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
   val l_jfirst_N70214 = ref<bool>(false)
@@ -353,7 +353,7 @@ in
             (
               $break
             );
-          jr_discard(jm_set_1__hO(jr_aget(CompoundIndexedAnimation__uget_animationInterfaceArray(p_this), !l_l_index), !l_l_gl));
+          jr_discard(jm_set_1__hO__xGL(jr_aget(CompoundIndexedAnimation__uget_animationInterfaceArray(p_this), !l_l_index), !l_l_gl));
           if (!jexc != 0LL) then
             (
               $break

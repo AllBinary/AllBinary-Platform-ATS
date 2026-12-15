@@ -52,7 +52,7 @@ implement AnimationDamageFloaters__init_4 (p_this: jl, p_p_layerInterface: jl, p
   val l_l_dx = ref<jl>(0LL)
   val l_l_dy = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N71420 = ref<bool>(false)
+  val l_jfirst_N71435 = ref<bool>(false)
   val jret = ref<jl>(0LL)
 in
   try
@@ -70,14 +70,14 @@ in
     jr_discard(AnimationDamageFloaters__uset_animationInterfaceArray(p_this, !l_l_animationInterfaceArray));
     (
       !l_l_index := ji((jr_alen(AnimationDamageFloaters__uget_animationInterfaceArray(p_this)) - 1LL));
-      !l_jfirst_N71420 := true;
+      !l_jfirst_N71435 := true;
       while (true)
         (
-          if not(!l_jfirst_N71420) then
+          if not(!l_jfirst_N71435) then
             (
               !l_l_index := ji((!l_l_index - 1LL))
             );
-          !l_jfirst_N71420 := false;
+          !l_jfirst_N71435 := false;
           if not(jt(jb((!l_l_index >= 0LL)))) then
             (
               $break
@@ -149,13 +149,13 @@ in
     )
   with ~JRet() => !jret
 end
-implement AnimationDamageFloaters__m_paint_1__pO (p_this: jl, p_p_graphics: jl): jl = let
+implement AnimationDamageFloaters__m_paint_1__pO__xGraphics (p_this: jl, p_p_graphics: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
   val l_l_viewPosition = ref<jl>(0LL)
   val l_l_x = ref<jl>(0LL)
   val l_l_y = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N72148 = ref<bool>(false)
+  val l_jfirst_N72163 = ref<bool>(false)
   val l_l_animationInterface = ref<jl>(0LL)
   val l_l_delta = ref<jl>(0LL)
   val l_l_e = ref<jl>(0LL)
@@ -185,14 +185,14 @@ in
           );
         (
           !l_l_index := 0LL;
-          !l_jfirst_N72148 := true;
+          !l_jfirst_N72163 := true;
           while (true)
             (
-              if not(!l_jfirst_N72148) then
+              if not(!l_jfirst_N72163) then
                 (
                   !l_l_index := ji((!l_l_index + 1LL))
                 );
-              !l_jfirst_N72148 := false;
+              !l_jfirst_N72163 := false;
               if not(jt(jb((!l_l_index < jr_alen(AnimationDamageFloaters__uget_animationInterfaceArray(p_this)))))) then
                 (
                   $break
@@ -209,7 +209,7 @@ in
                     (
                       $break
                     );
-                  jr_discard(jm_paintXY_3__hOII(!l_l_animationInterface, !l_l_graphics, ji((!l_l_x + AnimationDamageFloaters__uget_dx(p_this))), ji((ji((!l_l_y - !l_l_delta)) + AnimationDamageFloaters__uget_dy(p_this)))));
+                  jr_discard(jm_paintXY_3__hOII__xGraphics_int_int(!l_l_animationInterface, !l_l_graphics, ji((!l_l_x + AnimationDamageFloaters__uget_dx(p_this))), ji((ji((!l_l_y - !l_l_delta)) + AnimationDamageFloaters__uget_dy(p_this)))));
                   if (!jexc != 0LL) then
                     (
                       $break

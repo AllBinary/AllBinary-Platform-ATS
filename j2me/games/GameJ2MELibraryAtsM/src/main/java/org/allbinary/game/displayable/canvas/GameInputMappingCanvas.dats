@@ -208,7 +208,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement GameInputMappingCanvas__m_initCommands_1__pO (p_this: jl, p_p_cmdListener: jl): jl = let
+implement GameInputMappingCanvas__m_initCommands_1__pO__xCommandListener (p_this: jl, p_p_cmdListener: jl): jl = let
   val l_l_cmdListener = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -235,7 +235,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_setCommandListener_1__hO(p_this, !l_l_cmdListener));
+    jr_discard(jm_setCommandListener_1__hO__xCommandListener(p_this, !l_l_cmdListener));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -344,7 +344,7 @@ in
           (
             $break
           );
-        jr_discard(jm_processInputMapping_2__hOO(p_this, !l_l_gameKey, !l_l_input));
+        jr_discard(jm_processInputMapping_2__hOO__xGameKey_Input(p_this, !l_l_gameKey, !l_l_input));
         if (!jexc != 0LL) then
           (
             $break
@@ -369,7 +369,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement GameInputMappingCanvas__m_processInputMapping_2__pOO (p_this: jl, p_p_gameKey: jl, p_p_input: jl): jl = let
+implement GameInputMappingCanvas__m_processInputMapping_2__pOO__xGameKey_Input (p_this: jl, p_p_gameKey: jl, p_p_input: jl): jl = let
   val l_l_gameKey = ref<jl>(0LL)
   val l_l_input = ref<jl>(0LL)
   val l_l_stringBuffer = ref<jl>(0LL)
@@ -389,7 +389,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_append_1__hS(!l_l_stringBuffer, jm_toString_1__hO(GameInputMappingCanvas__uget_stringUtil(p_this), !l_l_gameKey)));
+    jr_discard(jm_append_1__hS(!l_l_stringBuffer, jm_toString_1__hO__xGameKey(GameInputMappingCanvas__uget_stringUtil(p_this), !l_l_gameKey)));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -399,7 +399,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_append_1__hS(!l_l_stringBuffer, jm_toString_1__hO(GameInputMappingCanvas__uget_stringUtil(p_this), !l_l_input)));
+    jr_discard(jm_append_1__hS(!l_l_stringBuffer, jm_toString_1__hO__xInput(GameInputMappingCanvas__uget_stringUtil(p_this), !l_l_input)));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -411,7 +411,7 @@ in
       );
     if jt(jb((GameInputMappingCanvas__uget_selectedGameKey(p_this) != GameInputMappingCanvas__uget_NONE(p_this)))) then
       (
-        jr_discard(jm_gameActionCrud_2__hOO(p_this, !l_l_gameKey, !l_l_input));
+        jr_discard(jm_gameActionCrud_2__hOO__xGameKey_Input(p_this, !l_l_gameKey, !l_l_input));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
@@ -419,7 +419,7 @@ in
       )
     else
       (
-        jr_discard(jm_setSelectedAction_1__hO(p_this, !l_l_gameKey));
+        jr_discard(jm_setSelectedAction_1__hO__xGameKey(p_this, !l_l_gameKey));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
@@ -429,14 +429,14 @@ in
     )
   with ~JRet() => !jret
 end
-implement GameInputMappingCanvas__m_setSelectedAction_1__pO (p_this: jl, p_p_gameKey: jl): jl = let
+implement GameInputMappingCanvas__m_setSelectedAction_1__pO__xGameKey (p_this: jl, p_p_gameKey: jl): jl = let
   val l_l_gameKey = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_gameKey := p_p_gameKey;
-    jr_discard(jm_putF_3__hSOS(GameInputMappingCanvas__uget_logUtil(p_this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("Selected GameKey: ")), jm_toString_1__hO(GameInputMappingCanvas__uget_stringUtil(p_this), !l_l_gameKey))), p_this, jr_str("setSelectedAction")));
+    jr_discard(jm_putF_3__hSOS(GameInputMappingCanvas__uget_logUtil(p_this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("Selected GameKey: ")), jm_toString_1__hO__xGameKey(GameInputMappingCanvas__uget_stringUtil(p_this), !l_l_gameKey))), p_this, jr_str("setSelectedAction")));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -457,7 +457,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement GameInputMappingCanvas__m_gameActionCrud_2__pOO (p_this: jl, p_p_gameKey: jl, p_p_input: jl): jl = let
+implement GameInputMappingCanvas__m_gameActionCrud_2__pOO__xGameKey_Input (p_this: jl, p_p_gameKey: jl, p_p_input: jl): jl = let
   val l_l_gameKey = ref<jl>(0LL)
   val l_l_input = ref<jl>(0LL)
   val l_l_stringBuffer = ref<jl>(0LL)
@@ -506,14 +506,14 @@ in
           (
             (!jret := 0LL; $raise JRet())
           );
-        !l_l_isInputAlreadyMappedToSelectedAction := jm_contains_1__hO(!l_l_list, !l_l_input);
+        !l_l_isInputAlreadyMappedToSelectedAction := jm_contains_1__hO__xInput(!l_l_list, !l_l_input);
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
           );
         if jt(!l_l_isInputAlreadyMappedToSelectedAction) then
           (
-            jr_discard(jm_putF_3__hSOS(GameInputMappingCanvas__uget_logUtil(p_this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("Already Mapped Input: ")), jm_toString_1__hO(GameInputMappingCanvas__uget_stringUtil(p_this), !l_l_input))), p_this, jr_str("gameActionCrud")));
+            jr_discard(jm_putF_3__hSOS(GameInputMappingCanvas__uget_logUtil(p_this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("Already Mapped Input: ")), jm_toString_1__hO__xInput(GameInputMappingCanvas__uget_stringUtil(p_this), !l_l_input))), p_this, jr_str("gameActionCrud")));
             if (!jexc != 0LL) then
               (
                 (!jret := 0LL; $raise JRet())
@@ -532,14 +532,14 @@ in
           )
         else
           (
-            jr_discard(jm_addNewMapping_2__hOO(p_this, !l_l_gameKey, !l_l_input));
+            jr_discard(jm_addNewMapping_2__hOO__xGameKey_Input(p_this, !l_l_gameKey, !l_l_input));
             if (!jexc != 0LL) then
               (
                 (!jret := 0LL; $raise JRet())
               )
           )
       )
-    else (if jt(jm_isDelete_1__hO(GameInputMappingCanvas__uget_inputMapping(p_this), !l_l_input)) then
+    else (if jt(jm_isDelete_1__hO__xInput(GameInputMappingCanvas__uget_inputMapping(p_this), !l_l_input)) then
       (
         jr_discard(jm_deleteCurrentMapping_0(p_this));
         if (!jexc != 0LL) then
@@ -549,7 +549,7 @@ in
       )
     else
       (
-        jr_discard(jm_setSelectedAction_1__hO(p_this, !l_l_gameKey));
+        jr_discard(jm_setSelectedAction_1__hO__xGameKey(p_this, !l_l_gameKey));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
@@ -559,7 +559,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement GameInputMappingCanvas__m_addNewMapping_2__pOO (p_this: jl, p_p_gameKey: jl, p_p_input: jl): jl = let
+implement GameInputMappingCanvas__m_addNewMapping_2__pOO__xGameKey_Input (p_this: jl, p_p_gameKey: jl, p_p_input: jl): jl = let
   val l_l_gameKey = ref<jl>(0LL)
   val l_l_input = ref<jl>(0LL)
   val l_l_METHOD_NAME = ref<jl>(0LL)
@@ -577,12 +577,12 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    !l_l_isInputAlreadyMapped := jm_isMapped_1__hO(jm_getInputMapping_0(GameInputMappingCanvas__uget_inputMapping(p_this)), !l_l_input);
+    !l_l_isInputAlreadyMapped := jm_isMapped_1__hO__xInput(jm_getInputMapping_0(GameInputMappingCanvas__uget_inputMapping(p_this)), !l_l_input);
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    if jt(jb((jt(jnot(!l_l_isInputAlreadyMapped)) && jt(jnot(jm_isSystemInput_1__hO(GameInputMappingCanvas__uget_inputMapping(p_this), !l_l_input)))))) then
+    if jt(jb((jt(jnot(!l_l_isInputAlreadyMapped)) && jt(jnot(jm_isSystemInput_1__hO__xInput(GameInputMappingCanvas__uget_inputMapping(p_this), !l_l_input)))))) then
       (
         !l_l_stringBuffer := StringMaker__new_0();
         if (!jexc != 0LL) then
@@ -633,7 +633,7 @@ in
           (
             (!jret := 0LL; $raise JRet())
           );
-        jr_discard(jm_setSelectedAction_1__hO(p_this, !l_l_gameKey));
+        jr_discard(jm_setSelectedAction_1__hO__xGameKey(p_this, !l_l_gameKey));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
@@ -766,29 +766,29 @@ in
     )
   with ~JRet() => !jret
 end
-implement GameInputMappingCanvas__m_paint_1__pO (p_this: jl, p_p_graphics: jl): jl = let
+implement GameInputMappingCanvas__m_paint_1__pO__xGraphics (p_this: jl, p_p_graphics: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_graphics := p_p_graphics;
-    jr_discard(jm_paint_1__hO(GameInputMappingCanvas__uget_colorFillPaintable(p_this), !l_l_graphics));
+    jr_discard(jm_paint_1__hO__xGraphics(GameInputMappingCanvas__uget_colorFillPaintable(p_this), !l_l_graphics));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_paint_1__hO(GameInputMappingCanvas__uget_helpPaintable(p_this), !l_l_graphics));
+    jr_discard(jm_paint_1__hO__xGraphics(GameInputMappingCanvas__uget_helpPaintable(p_this), !l_l_graphics));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_paint_1__hO(GameInputMappingCanvas__uget_paintable(p_this), !l_l_graphics));
+    jr_discard(jm_paint_1__hO__xGraphics(GameInputMappingCanvas__uget_paintable(p_this), !l_l_graphics));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(GameCommandCanvas__m_paint_1__hO(p_this, !l_l_graphics));
+    jr_discard(GameCommandCanvas__m_paint_1__hO__xGraphics(p_this, !l_l_graphics));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

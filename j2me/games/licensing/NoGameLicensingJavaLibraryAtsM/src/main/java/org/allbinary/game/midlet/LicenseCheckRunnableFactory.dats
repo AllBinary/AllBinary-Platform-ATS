@@ -68,7 +68,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement LicenseCheckRunnableFactory__m_getInstance_1__pO (p_this: jl, p_p_specialDemoGameMidlet: jl): jl = let
+implement LicenseCheckRunnableFactory__m_getInstance_1__pO__xSpecialDemoGameMidlet (p_this: jl, p_p_specialDemoGameMidlet: jl): jl = let
   val l_l_specialDemoGameMidlet = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in

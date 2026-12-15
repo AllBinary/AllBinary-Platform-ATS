@@ -105,7 +105,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ShaderInitializer__m_init_3__pOAA (p_this: jl, p_p_gl: jl, p_p_shader: jl, p_p_attributeArray: jl): jl = let
+implement ShaderInitializer__m_init_3__pOAA__xGL10_ShaderA_StringA (p_this: jl, p_p_gl: jl, p_p_shader: jl, p_p_attributeArray: jl): jl = let
   val l_l_gl = ref<jl>(0LL)
   val l_l_shader = ref<jl>(0LL)
   val l_l_attributeArray = ref<jl>(0LL)

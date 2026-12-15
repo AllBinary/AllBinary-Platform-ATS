@@ -126,7 +126,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_setWaypointBehavior_1__hO(p_this, WaypointBehaviorBase__new_0()));
+    jr_discard(jm_setWaypointBehavior_1__hO__xWaypointBehaviorBase(p_this, WaypointBehaviorBase__new_0()));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -134,7 +134,7 @@ in
     jr_discard(AdvancedRTSGameLayer__uset_shakeListener(p_this, jgetf_shakeListener(!l_l_advancedRTSProperties)));
     jr_discard(AdvancedRTSGameLayer__uset_vibration(p_this, jgetf_vibration(!l_l_advancedRTSProperties)));
     jr_discard(AdvancedRTSGameLayer__uset_duration(p_this, jgetf_duration(!l_l_advancedRTSProperties)));
-    jr_discard(jm_setParentLayer_1__hO(p_this, !l_l_parentLayer));
+    jr_discard(jm_setParentLayer_1__hO__xPathFindingLayerInterface(p_this, !l_l_parentLayer));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -160,14 +160,14 @@ in
     )
   with ~JRet() => !jret
 end
-implement AdvancedRTSGameLayer__m_updateWaypointBehavior_1__pO (p_this: jl, p_p_geographicMapInterface: jl): jl = let
+implement AdvancedRTSGameLayer__m_updateWaypointBehavior_1__pO__xBasicGeographicMap (p_this: jl, p_p_geographicMapInterface: jl): jl = let
   val l_l_geographicMapInterface = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_geographicMapInterface := p_p_geographicMapInterface;
-    jr_discard(RTSLayer__m_updateWaypointBehavior_1__hO(p_this, !l_l_geographicMapInterface));
+    jr_discard(RTSLayer__m_updateWaypointBehavior_1__hO__xBasicGeographicMap(p_this, !l_l_geographicMapInterface));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -181,7 +181,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement AdvancedRTSGameLayer__m_initVisibility_1__pO (p_this: jl, p_p_rtsPlayerLayerInterface: jl): jl = let
+implement AdvancedRTSGameLayer__m_initVisibility_1__pO__xRTSPlayerLayerInterface (p_this: jl, p_p_rtsPlayerLayerInterface: jl): jl = let
   val l_l_rtsPlayerLayerInterface = ref<jl>(0LL)
   val l_l_advancedRTSPlayerLayerInterface = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -210,19 +210,19 @@ in
     )
   with ~JRet() => !jret
 end
-implement AdvancedRTSGameLayer__m_construct_1__pO (p_this: jl, p_p_rtsPlayerLayerInterface: jl): jl = let
+implement AdvancedRTSGameLayer__m_construct_1__pO__xRTSPlayerLayerInterface (p_this: jl, p_p_rtsPlayerLayerInterface: jl): jl = let
   val l_l_rtsPlayerLayerInterface = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_rtsPlayerLayerInterface := p_p_rtsPlayerLayerInterface;
-    jr_discard(RTSLayer__m_construct_1__hO(p_this, !l_l_rtsPlayerLayerInterface));
+    jr_discard(RTSLayer__m_construct_1__hO__xRTSPlayerLayerInterface(p_this, !l_l_rtsPlayerLayerInterface));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_initVisibility_1__hO(p_this, !l_l_rtsPlayerLayerInterface));
+    jr_discard(jm_initVisibility_1__hO__xRTSPlayerLayerInterface(p_this, !l_l_rtsPlayerLayerInterface));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -285,7 +285,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement AdvancedRTSGameLayer__m_setParentLayer_1__pO (p_this: jl, p_p_parentLayer: jl): jl = let
+implement AdvancedRTSGameLayer__m_setParentLayer_1__pO__xPathFindingLayerInterface (p_this: jl, p_p_parentLayer: jl): jl = let
   val l_l_parentLayer = ref<jl>(0LL)
 in
   (
@@ -304,7 +304,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement AdvancedRTSGameLayer__m_setWaypointBehavior_1__pO (p_this: jl, p_p_unitWaypointHelper: jl): jl = let
+implement AdvancedRTSGameLayer__m_setWaypointBehavior_1__pO__xWaypointBehaviorBase (p_this: jl, p_p_unitWaypointHelper: jl): jl = let
   val l_l_unitWaypointHelper = ref<jl>(0LL)
 in
   (
@@ -376,7 +376,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement AdvancedRTSGameLayer__m_buildingChase_2__pOO (p_this: jl, p_p_allbinaryLayer: jl, p_p_cellPosition: jl): jl = let
+implement AdvancedRTSGameLayer__m_buildingChase_2__pOO__xAllBinaryLayer_GeographicMapCellPosition (p_this: jl, p_p_allbinaryLayer: jl, p_p_cellPosition: jl): jl = let
   val l_l_allbinaryLayer = ref<jl>(0LL)
   val l_l_cellPosition = ref<jl>(0LL)
   val l_l_geographicMapCellPosition = ref<jl>(0LL)
@@ -395,7 +395,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    !l_l_buildingDirection := jm_getDirectionFromCellPositionToAdjacentCellPosition_2__hOO(GeographicMapDirectionUtil__s_getInstance_0(), !l_l_geographicMapCellPosition, !l_l_cellPosition);
+    !l_l_buildingDirection := jm_getDirectionFromCellPositionToAdjacentCellPosition_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition(GeographicMapDirectionUtil__s_getInstance_0(), !l_l_geographicMapCellPosition, !l_l_cellPosition);
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -605,7 +605,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_update_1__hO(AdvancedRTSGameLayer__uget_geographicMapCellPositionAreaBase(p_this), !l_l_geographicMapInterface));
+    jr_discard(jm_update_1__hO__xBasicGeographicMap(AdvancedRTSGameLayer__uget_geographicMapCellPositionAreaBase(p_this), !l_l_geographicMapInterface));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -670,7 +670,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement AdvancedRTSGameLayer__m_onDestroyed_1__pO (p_this: jl, p_p_destroyedEvent: jl): jl = let
+implement AdvancedRTSGameLayer__m_onDestroyed_1__pO__xDestroyedEvent (p_this: jl, p_p_destroyedEvent: jl): jl = let
   val l_l_destroyedEvent = ref<jl>(0LL)
   val l_l_layerInterface = ref<jl>(0LL)
   val l_l_waypoint = ref<jl>(0LL)

@@ -109,7 +109,7 @@ in
             (!jret := 0LL; $raise JRet())
           )
       );
-    jr_discard(jm_init_1__hO(p_this, !l_l_rectangle));
+    jr_discard(jm_init_1__hO__xRectangle(p_this, !l_l_rectangle));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -135,7 +135,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement BasicPopupMenuPaintable__m_updateMeasurement_1__pO (p_this: jl, p_p_graphics: jl): jl = let
+implement BasicPopupMenuPaintable__m_updateMeasurement_1__pO__xGraphics (p_this: jl, p_p_graphics: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
   val l_l_font = ref<jl>(0LL)
   val l_l_features = ref<jl>(0LL)
@@ -161,7 +161,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_updateMeasurement_2__hOS(BasicPopupMenuPaintable__uget_drawStringUtil(p_this), !l_l_graphics, BasicPopupMenuPaintable__uget_label(p_this)));
+    jr_discard(jm_updateMeasurement_2__hOS__xGraphics_String(BasicPopupMenuPaintable__uget_drawStringUtil(p_this), !l_l_graphics, BasicPopupMenuPaintable__uget_label(p_this)));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -169,7 +169,7 @@ in
     !l_l_BORDER := 0LL;
     if jt(jb((jt(J2MEUtil__s_isHTML_0()) || jt(!l_l_isOpenGL)))) then
       (
-        !l_l_BORDER := jidiv(MyFontProcessor__s_defaultCharWidth_1__hO(!l_l_font), 2LL);
+        !l_l_BORDER := jidiv(MyFontProcessor__s_defaultCharWidth_1__hO__xFont(!l_l_font), 2LL);
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
@@ -177,7 +177,7 @@ in
       )
     else (if jt(jb((jt(jb((jt(AndroidUtil__s_isAndroid_0()) || jt(J2MEUtil__s_isJ2SE_0())))) || jt(SWTUtil__sget_isSWT())))) then
       (
-        !l_l_BORDER := MyFontProcessor__s_defaultCharWidth_1__hO(!l_l_font);
+        !l_l_BORDER := MyFontProcessor__s_defaultCharWidth_1__hO__xFont(!l_l_font);
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
@@ -185,7 +185,7 @@ in
       )
     else
       (
-        !l_l_BORDER := ji((MyFontProcessor__s_defaultCharWidth_1__hO(!l_l_font) * 2LL));
+        !l_l_BORDER := ji((MyFontProcessor__s_defaultCharWidth_1__hO__xFont(!l_l_font) * 2LL));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
@@ -221,7 +221,7 @@ in
               )
           )
       );
-    jr_discard(BasicPopupMenuPaintable__uset_offset(p_this, ji(((jishr(BasicPopupMenuPaintable__uget_heightOffset(p_this), 1LL)) + (if jt(jm_isJOGL_0(SWTJOGLProcessor__s_getInstance_0())) then 4LL else 0LL)))));
+    jr_discard(BasicPopupMenuPaintable__uset_offset(p_this, ji(((jishr(BasicPopupMenuPaintable__uget_heightOffset(p_this), 1LL)) + ((if jt(jm_isJOGL_0(SWTJOGLProcessor__s_getInstance_0())) then 4LL else 0LL) : jl)))));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -235,7 +235,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement BasicPopupMenuPaintable__m_init_1__pO (p_this: jl, p_p_rectangle: jl): jl = let
+implement BasicPopupMenuPaintable__m_init_1__pO__xRectangle (p_this: jl, p_p_rectangle: jl): jl = let
   val l_l_rectangle = ref<jl>(0LL)
   val l_l_width = ref<jl>(0LL)
   val l_l_height = ref<jl>(0LL)
@@ -276,7 +276,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement BasicPopupMenuPaintable__m_paint_1__pO (p_this: jl, p_p_graphics: jl): jl = let
+implement BasicPopupMenuPaintable__m_paint_1__pO__xGraphics (p_this: jl, p_p_graphics: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
   val l_l_point = ref<jl>(0LL)
   val l_l_x = ref<jl>(0LL)
@@ -288,7 +288,7 @@ in
   try
     (
     !l_l_graphics := p_p_graphics;
-    jr_discard(jm_process_1__hO(BasicPopupMenuPaintable__uget_myFontProcessor(p_this), !l_l_graphics));
+    jr_discard(jm_process_1__hO__xGraphics(BasicPopupMenuPaintable__uget_myFontProcessor(p_this), !l_l_graphics));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -318,7 +318,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_paintXY_3__hOII(BasicPopupMenuPaintable__uget_animationInterface(p_this), !l_l_graphics, !l_l_x, !l_l_y));
+    jr_discard(jm_paintXY_3__hOII__xGraphics_int_int(BasicPopupMenuPaintable__uget_animationInterface(p_this), !l_l_graphics, !l_l_x, !l_l_y));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -328,7 +328,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_paintVerticle_5__hOSIII(BasicPopupMenuPaintable__uget_drawStringUtil(p_this), !l_l_graphics, BasicPopupMenuPaintable__uget_label(p_this), ji((!l_l_x + BasicPopupMenuPaintable__uget_BORDER(p_this))), ji((!l_l_y + BasicPopupMenuPaintable__uget_offset(p_this))), 0LL));
+    jr_discard(jm_paintVerticle_5__hOSIII__xGraphics_String_int_int_int(BasicPopupMenuPaintable__uget_drawStringUtil(p_this), !l_l_graphics, BasicPopupMenuPaintable__uget_label(p_this), ji((!l_l_x + BasicPopupMenuPaintable__uget_BORDER(p_this))), ji((!l_l_y + BasicPopupMenuPaintable__uget_offset(p_this))), 0LL));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

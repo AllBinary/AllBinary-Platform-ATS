@@ -134,21 +134,21 @@ in
     )
   with ~JRet() => !jret
 end
-implement Features__m_addDefault_1__pO (p_this: jl, p_p_gameFeature: jl): jl = let
+implement Features__m_addDefault_1__pO__xFeature (p_this: jl, p_p_gameFeature: jl): jl = let
   val l_l_gameFeature = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_gameFeature := p_p_gameFeature;
-    jr_discard(jm_add_1__hO(p_this, !l_l_gameFeature));
+    jr_discard(jm_add_1__hO__xFeature(p_this, !l_l_gameFeature));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    if jt(jnot(jm_contains_1__hO(Features__uget_defaultList(p_this), !l_l_gameFeature))) then
+    if jt(jnot(jm_contains_1__hO__xFeature(Features__uget_defaultList(p_this), !l_l_gameFeature))) then
       (
-        jr_discard(jm_add_1__hO(Features__uget_defaultList(p_this), !l_l_gameFeature));
+        jr_discard(jm_add_1__hO__xFeature(Features__uget_defaultList(p_this), !l_l_gameFeature));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
@@ -158,26 +158,26 @@ in
     )
   with ~JRet() => !jret
 end
-implement Features__m_add_1__pO (p_this: jl, p_p_gameFeature: jl): jl = let
+implement Features__m_add_1__pO__xFeature (p_this: jl, p_p_gameFeature: jl): jl = let
   val l_l_gameFeature = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_gameFeature := p_p_gameFeature;
-    if jt(jnot(jm_contains_1__hO(Features__uget_list(p_this), !l_l_gameFeature))) then
+    if jt(jnot(jm_contains_1__hO__xFeature(Features__uget_list(p_this), !l_l_gameFeature))) then
       (
         jr_discard(jm_putF_3__hSOS(Features__uget_logUtil(p_this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_toString_0(!l_l_gameFeature))), p_this, jgetf_ADD(Features__uget_commonStrings(p_this))));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
           );
-        jr_discard(jm_add_1__hO(Features__uget_list(p_this), !l_l_gameFeature));
+        jr_discard(jm_add_1__hO__xFeature(Features__uget_list(p_this), !l_l_gameFeature));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
           );
-        jr_discard(jm_fireEvent_1__hO(GameFeatureEventHandler__s_getInstance_0(), GameFeatureEvent__new_2(!l_l_gameFeature, jm_toString_0(!l_l_gameFeature))));
+        jr_discard(jm_fireEvent_1__hO__xGameFeatureEvent(GameFeatureEventHandler__s_getInstance_0(), GameFeatureEvent__new_2(!l_l_gameFeature, jm_toString_0(!l_l_gameFeature))));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
@@ -187,7 +187,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement Features__m_removeDefault_1__pO (p_this: jl, p_p_gameFeature: jl): jl = let
+implement Features__m_removeDefault_1__pO__xFeature (p_this: jl, p_p_gameFeature: jl): jl = let
   val l_l_gameFeature = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -199,12 +199,12 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_remove_1__hO(p_this, !l_l_gameFeature));
+    jr_discard(jm_remove_1__hO__xFeature(p_this, !l_l_gameFeature));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_remove_1__hO(Features__uget_defaultList(p_this), !l_l_gameFeature));
+    jr_discard(jm_remove_1__hO__xFeature(Features__uget_defaultList(p_this), !l_l_gameFeature));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -213,26 +213,26 @@ in
     )
   with ~JRet() => !jret
 end
-implement Features__m_remove_1__pO (p_this: jl, p_p_gameFeature: jl): jl = let
+implement Features__m_remove_1__pO__xFeature (p_this: jl, p_p_gameFeature: jl): jl = let
   val l_l_gameFeature = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_gameFeature := p_p_gameFeature;
-    if jt(jm_contains_1__hO(Features__uget_list(p_this), !l_l_gameFeature)) then
+    if jt(jm_contains_1__hO__xFeature(Features__uget_list(p_this), !l_l_gameFeature)) then
       (
         jr_discard(jm_putF_3__hSOS(Features__uget_logUtil(p_this), jgetf_START(Features__uget_commonStrings(p_this)), p_this, jgetf_REMOVE(Features__uget_commonStrings(p_this))));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
           );
-        jr_discard(jm_remove_1__hO(Features__uget_list(p_this), !l_l_gameFeature));
+        jr_discard(jm_remove_1__hO__xFeature(Features__uget_list(p_this), !l_l_gameFeature));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
           );
-        jr_discard(jm_fireEvent_1__hO(GameFeatureEventHandler__s_getInstance_0(), GameFeatureEvent__new_2(!l_l_gameFeature, jm_toString_0(!l_l_gameFeature))));
+        jr_discard(jm_fireEvent_1__hO__xGameFeatureEvent(GameFeatureEventHandler__s_getInstance_0(), GameFeatureEvent__new_2(!l_l_gameFeature, jm_toString_0(!l_l_gameFeature))));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
@@ -381,40 +381,40 @@ in
     )
   with ~JRet() => !jret
 end
-implement Features__m_isDefault_1__pO (p_this: jl, p_p_gameFeature: jl): jl = let
+implement Features__m_isDefault_1__pO__xFeature (p_this: jl, p_p_gameFeature: jl): jl = let
   val l_l_gameFeature = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_gameFeature := p_p_gameFeature;
-    (!jret := jm_contains_1__hO(Features__uget_defaultList(p_this), !l_l_gameFeature); $raise JRet());
+    (!jret := jm_contains_1__hO__xFeature(Features__uget_defaultList(p_this), !l_l_gameFeature); $raise JRet());
     0LL
     )
   with ~JRet() => !jret
 end
-implement Features__m_isFeature_1__pO (p_this: jl, p_p_gameFeature: jl): jl = let
+implement Features__m_isFeature_1__pO__xFeature (p_this: jl, p_p_gameFeature: jl): jl = let
   val l_l_gameFeature = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_gameFeature := p_p_gameFeature;
-    (!jret := jm_contains_1__hO(Features__uget_list(p_this), !l_l_gameFeature); $raise JRet());
+    (!jret := jm_contains_1__hO__xFeature(Features__uget_list(p_this), !l_l_gameFeature); $raise JRet());
     0LL
     )
   with ~JRet() => !jret
 end
-implement Features__m_toggle_1__pO (p_this: jl, p_p_gameFeature: jl): jl = let
+implement Features__m_toggle_1__pO__xFeature (p_this: jl, p_p_gameFeature: jl): jl = let
   val l_l_gameFeature = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_gameFeature := p_p_gameFeature;
-    if jt(jm_isFeature_1__hO(p_this, !l_l_gameFeature)) then
+    if jt(jm_isFeature_1__hO__xFeature(p_this, !l_l_gameFeature)) then
       (
-        jr_discard(jm_remove_1__hO(p_this, !l_l_gameFeature));
+        jr_discard(jm_remove_1__hO__xFeature(p_this, !l_l_gameFeature));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
@@ -422,7 +422,7 @@ in
       )
     else
       (
-        jr_discard(jm_add_1__hO(p_this, !l_l_gameFeature));
+        jr_discard(jm_add_1__hO__xFeature(p_this, !l_l_gameFeature));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())

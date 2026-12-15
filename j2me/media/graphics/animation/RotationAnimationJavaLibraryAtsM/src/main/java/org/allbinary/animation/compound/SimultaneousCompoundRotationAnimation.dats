@@ -267,7 +267,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement SimultaneousCompoundRotationAnimation__m_setSequence_1__pA (p_this: jl, p_p_sequence: jl): jl = let
+implement SimultaneousCompoundRotationAnimation__m_setSequence_1__pA__xintA (p_this: jl, p_p_sequence: jl): jl = let
   val l_l_sequence = ref<jl>(0LL)
 in
   (
@@ -285,7 +285,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement SimultaneousCompoundRotationAnimation__m_paintXY_3__pOII (p_this: jl, p_p_graphics: jl, p_p_x: jl, p_p_y: jl): jl = let
+implement SimultaneousCompoundRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int (p_this: jl, p_p_graphics: jl, p_p_x: jl, p_p_y: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
   val l_l_x = ref<jl>(0LL)
   val l_l_y = ref<jl>(0LL)
@@ -308,7 +308,7 @@ in
             (
               $break
             );
-          jr_discard(jm_paintXY_3__hOII(jr_aget(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(p_this), !l_l_index), !l_l_graphics, !l_l_x, !l_l_y));
+          jr_discard(jm_paintXY_3__hOII__xGraphics_int_int(jr_aget(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(p_this), !l_l_index), !l_l_graphics, !l_l_x, !l_l_y));
           if (!jexc != 0LL) then
             (
               $break
@@ -323,7 +323,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement SimultaneousCompoundRotationAnimation__m_paintThreedXYZ_4__pOIII (p_this: jl, p_p_graphics: jl, p_p_x: jl, p_p_y: jl, p_p_z: jl): jl = let
+implement SimultaneousCompoundRotationAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int (p_this: jl, p_p_graphics: jl, p_p_x: jl, p_p_y: jl, p_p_z: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
   val l_l_x = ref<jl>(0LL)
   val l_l_y = ref<jl>(0LL)
@@ -348,7 +348,7 @@ in
             (
               $break
             );
-          jr_discard(jm_paintThreedXYZ_4__hOIII(jr_aget(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(p_this), !l_l_index), !l_l_graphics, !l_l_x, !l_l_y, !l_l_z));
+          jr_discard(jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(jr_aget(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(p_this), !l_l_index), !l_l_graphics, !l_l_x, !l_l_y, !l_l_z));
           if (!jexc != 0LL) then
             (
               $break
@@ -363,7 +363,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement SimultaneousCompoundRotationAnimation__m_setFrameByDirection_1__pO (p_this: jl, p_p_direction: jl): jl = let
+implement SimultaneousCompoundRotationAnimation__m_setFrameByDirection_1__pO__xDirection (p_this: jl, p_p_direction: jl): jl = let
   val l_l_direction = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
   val l_jfirst_N70690 = ref<bool>(false)
@@ -382,7 +382,7 @@ in
             (
               $break
             );
-          jr_discard(jm_setFrameByDirection_1__hO(jr_aget(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(p_this), !l_l_index), !l_l_direction));
+          jr_discard(jm_setFrameByDirection_1__hO__xDirection(jr_aget(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(p_this), !l_l_index), !l_l_direction));
           if (!jexc != 0LL) then
             (
               $break
@@ -397,7 +397,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement SimultaneousCompoundRotationAnimation__m_setFrameToAngle_1__pO (p_this: jl, p_p_angle: jl): jl = let
+implement SimultaneousCompoundRotationAnimation__m_setFrameToAngle_1__pO__xAngle (p_this: jl, p_p_angle: jl): jl = let
   val l_l_angle = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
   val l_jfirst_N70873 = ref<bool>(false)
@@ -416,7 +416,7 @@ in
             (
               $break
             );
-          jr_discard(jm_setFrameToAngle_1__hO(jr_aget(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(p_this), !l_l_index), !l_l_angle));
+          jr_discard(jm_setFrameToAngle_1__hO__xAngle(jr_aget(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(p_this), !l_l_index), !l_l_angle));
           if (!jexc != 0LL) then
             (
               $break
@@ -431,7 +431,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement SimultaneousCompoundRotationAnimation__m_adjustFrameToAngle_1__pO (p_this: jl, p_p_newAngle: jl): jl = let
+implement SimultaneousCompoundRotationAnimation__m_adjustFrameToAngle_1__pO__xAngle (p_this: jl, p_p_newAngle: jl): jl = let
   val l_l_newAngle = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -501,7 +501,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement SimultaneousCompoundRotationAnimation__m_setAnimationInterfaceArray_1__pA (p_this: jl, p_p_animationInterfaceArray: jl): jl = let
+implement SimultaneousCompoundRotationAnimation__m_setAnimationInterfaceArray_1__pA__xRotationAnimationA (p_this: jl, p_p_animationInterfaceArray: jl): jl = let
   val l_l_animationInterfaceArray = ref<jl>(0LL)
 in
   (
@@ -510,7 +510,7 @@ in
     0LL
   )
 end
-implement SimultaneousCompoundRotationAnimation__m_set_1__pO (p_this: jl, p_p_gl: jl): jl = let
+implement SimultaneousCompoundRotationAnimation__m_set_1__pO__xGL (p_this: jl, p_p_gl: jl): jl = let
   val l_l_gl = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
   val l_jfirst_N71547 = ref<bool>(false)
@@ -529,7 +529,7 @@ in
             (
               $break
             );
-          jr_discard(jm_set_1__hO(jr_aget(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(p_this), !l_l_index), !l_l_gl));
+          jr_discard(jm_set_1__hO__xGL(jr_aget(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(p_this), !l_l_index), !l_l_gl));
           if (!jexc != 0LL) then
             (
               $break

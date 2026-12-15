@@ -95,7 +95,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement RaceTrackPickupLayer__m_setTiledLayer_1__pO (p_this: jl, p_p_tiledLayer: jl): jl = let
+implement RaceTrackPickupLayer__m_setTiledLayer_1__pO__xAllBinaryTiledLayer (p_this: jl, p_p_tiledLayer: jl): jl = let
   val l_l_tiledLayer = ref<jl>(0LL)
   val l_l_viewPosition = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -108,12 +108,12 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_setTiledLayer_1__hO(!l_l_viewPosition, !l_l_tiledLayer));
+    jr_discard(jm_setTiledLayer_1__hO__xAllBinaryTiledLayer(!l_l_viewPosition, !l_l_tiledLayer));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_addListener_1__hO(RaceTrackPickupLayer__uget_viewPositionEventHandler(p_this), p_this));
+    jr_discard(jm_addListener_1__hO__xAllBinaryLayer(RaceTrackPickupLayer__uget_viewPositionEventHandler(p_this), p_this));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

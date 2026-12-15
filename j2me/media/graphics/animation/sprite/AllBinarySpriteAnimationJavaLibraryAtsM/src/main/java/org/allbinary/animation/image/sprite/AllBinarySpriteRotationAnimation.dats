@@ -118,7 +118,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement AllBinarySpriteRotationAnimation__m_setFrameByDirection_1__pO (p_this: jl, p_p_direction: jl): jl = let
+implement AllBinarySpriteRotationAnimation__m_setFrameByDirection_1__pO__xDirection (p_this: jl, p_p_direction: jl): jl = let
   val l_l_direction = ref<jl>(0LL)
   val l_l_angle = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -126,12 +126,12 @@ in
   try
     (
     !l_l_direction := p_p_direction;
-    !l_l_angle := jm_getFrameAngle_1__hO(AllBinarySpriteRotationAnimation__uget_directionUtil(p_this), !l_l_direction);
+    !l_l_angle := jm_getFrameAngle_1__hO__xDirection(AllBinarySpriteRotationAnimation__uget_directionUtil(p_this), !l_l_direction);
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_adjustFrameToAngle_1__hO(p_this, !l_l_angle));
+    jr_discard(jm_adjustFrameToAngle_1__hO__xAngle(p_this, !l_l_angle));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -140,14 +140,14 @@ in
     )
   with ~JRet() => !jret
 end
-implement AllBinarySpriteRotationAnimation__m_setFrameToAngle_1__pO (p_this: jl, p_p_angle: jl): jl = let
+implement AllBinarySpriteRotationAnimation__m_setFrameToAngle_1__pO__xAngle (p_this: jl, p_p_angle: jl): jl = let
   val l_l_angle = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_angle := p_p_angle;
-    jr_discard(jm_adjustFrameToAngle_1__hO(p_this, !l_l_angle));
+    jr_discard(jm_adjustFrameToAngle_1__hO__xAngle(p_this, !l_l_angle));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -177,7 +177,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement AllBinarySpriteRotationAnimation__m_adjustFrameToAngle_1__pO (p_this: jl, p_p_angle: jl): jl = let
+implement AllBinarySpriteRotationAnimation__m_adjustFrameToAngle_1__pO__xAngle (p_this: jl, p_p_angle: jl): jl = let
   val l_l_angle = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in

@@ -112,7 +112,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_setDefaultValue_1__hO(p_this, !l_l_defaultValue));
+    jr_discard(jm_setDefaultValue_1__hO__xInteger(p_this, !l_l_defaultValue));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -122,12 +122,12 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_setMinValue_1__hO(p_this, !l_l_minValue));
+    jr_discard(jm_setMinValue_1__hO__xInteger(p_this, !l_l_minValue));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_setMaxValue_1__hO(p_this, !l_l_maxValue));
+    jr_discard(jm_setMaxValue_1__hO__xInteger(p_this, !l_l_maxValue));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -158,7 +158,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement GameConfiguration__m_setValue_1__pO (p_this: jl, p_p_value: jl): jl = let
+implement GameConfiguration__m_setValue_1__pO__xInteger (p_this: jl, p_p_value: jl): jl = let
   val l_l_value = ref<jl>(0LL)
   val l_l_oldValue = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -170,7 +170,7 @@ in
       (
         !l_l_oldValue := GameConfiguration__uget_value(p_this);
         jr_discard(GameConfiguration__uset_value(p_this, !l_l_value));
-        jr_discard(jm_fireEvent_1__hO(GameFeatureEventHandler__s_getInstance_0(), GameFeatureEvent__new_2(p_this, jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), GameConfiguration__uget_name(p_this)), jr_str(" value: from: ")), jm_intValue_0(!l_l_oldValue)), jr_str(" to ")), jm_intValue_0(GameConfiguration__uget_value(p_this)))))));
+        jr_discard(jm_fireEvent_1__hO__xGameFeatureEvent(GameFeatureEventHandler__s_getInstance_0(), GameFeatureEvent__new_2(p_this, jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), GameConfiguration__uget_name(p_this)), jr_str(" value: from: ")), jm_intValue_0(!l_l_oldValue)), jr_str(" to ")), jm_intValue_0(GameConfiguration__uget_value(p_this)))))));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
@@ -190,7 +190,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement GameConfiguration__m_setMaxValue_1__pO (p_this: jl, p_p_maxValue: jl): jl = let
+implement GameConfiguration__m_setMaxValue_1__pO__xInteger (p_this: jl, p_p_maxValue: jl): jl = let
   val l_l_maxValue = ref<jl>(0LL)
 in
   (
@@ -209,7 +209,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement GameConfiguration__m_setMinValue_1__pO (p_this: jl, p_p_minValue: jl): jl = let
+implement GameConfiguration__m_setMinValue_1__pO__xInteger (p_this: jl, p_p_minValue: jl): jl = let
   val l_l_minValue = ref<jl>(0LL)
 in
   (
@@ -247,7 +247,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement GameConfiguration__m_setDefaultValue_1__pO (p_this: jl, p_p_defaultValue: jl): jl = let
+implement GameConfiguration__m_setDefaultValue_1__pO__xInteger (p_this: jl, p_p_defaultValue: jl): jl = let
   val l_l_defaultValue = ref<jl>(0LL)
 in
   (
@@ -356,7 +356,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement GameConfiguration__m_setModifiable_1__pO (p_this: jl, p_p_modifiable: jl): jl = let
+implement GameConfiguration__m_setModifiable_1__pO__xBoolean (p_this: jl, p_p_modifiable: jl): jl = let
   val l_l_modifiable = ref<jl>(0LL)
 in
   (

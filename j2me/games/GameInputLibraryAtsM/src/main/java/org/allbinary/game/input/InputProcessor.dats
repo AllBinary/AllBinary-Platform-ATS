@@ -87,7 +87,7 @@ in
     0LL
   )
 end
-implement InputProcessor__m_keyReleasedByDevice_3__pOII (p_this: jl, p_p_canvas: jl, p_p_keyCode: jl, p_p_deviceId: jl): jl = let
+implement InputProcessor__m_keyReleasedByDevice_3__pOII__xCanvas_int_int (p_this: jl, p_p_canvas: jl, p_p_keyCode: jl, p_p_deviceId: jl): jl = let
   val l_l_canvas = ref<jl>(0LL)
   val l_l_keyCode = ref<jl>(0LL)
   val l_l_deviceId = ref<jl>(0LL)

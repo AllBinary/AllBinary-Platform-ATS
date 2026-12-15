@@ -105,7 +105,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_putF_3__hSOS(!l_l_logUtil, jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str("PropertyInitUtil: ")), !l_l_value)), !l_l_logUtil, jgetf_CONSTRUCTOR(!l_l_commonStrings)));
+    jr_discard(jm_putF_3__hSOS__xString_LogUtil_String(!l_l_logUtil, jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str("PropertyInitUtil: ")), !l_l_value)), !l_l_logUtil, jgetf_CONSTRUCTOR(!l_l_commonStrings)));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

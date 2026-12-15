@@ -360,7 +360,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement Health__m_addListener_1__pO (p_this: jl, p_p_healthGraphic: jl): jl = let
+implement Health__m_addListener_1__pO__xHealthListenerInterface (p_this: jl, p_p_healthGraphic: jl): jl = let
   val l_l_healthGraphic = ref<jl>(0LL)
 in
   (

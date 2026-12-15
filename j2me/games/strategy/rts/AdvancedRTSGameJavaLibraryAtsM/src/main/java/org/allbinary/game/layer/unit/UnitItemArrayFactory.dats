@@ -103,7 +103,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement UnitItemArrayFactory__m_createFlagItem_2__pOO (p_this: jl, p_p_flagResources: jl, p_p_layerInterfaceFactoryInterface: jl): jl = let
+implement UnitItemArrayFactory__m_createFlagItem_2__pOO__xFlagGameResources_LayerInterfaceFactoryInterface (p_this: jl, p_p_flagResources: jl, p_p_layerInterfaceFactoryInterface: jl): jl = let
   val l_l_flagResources = ref<jl>(0LL)
   val l_l_layerInterfaceFactoryInterface = ref<jl>(0LL)
   val l_l_name = ref<jl>(0LL)
@@ -128,12 +128,12 @@ in
             (!jret := 0LL; $raise JRet())
           )
       );
-    (!jret := jm_createNamedFlagItem_3__hOSO(p_this, !l_l_flagResources, !l_l_name, !l_l_layerInterfaceFactoryInterface); $raise JRet());
+    (!jret := jm_createNamedFlagItem_3__hOSO__xFlagGameResources_String_LayerInterfaceFactoryInterface(p_this, !l_l_flagResources, !l_l_name, !l_l_layerInterfaceFactoryInterface); $raise JRet());
     0LL
     )
   with ~JRet() => !jret
 end
-implement UnitItemArrayFactory__m_createNamedFlagItem_3__pOSO (p_this: jl, p_p_flagResources: jl, p_p_name: jl, p_p_layerInterfaceFactoryInterface: jl): jl = let
+implement UnitItemArrayFactory__m_createNamedFlagItem_3__pOSO__xFlagGameResources_String_LayerInterfaceFactoryInterface (p_this: jl, p_p_flagResources: jl, p_p_name: jl, p_p_layerInterfaceFactoryInterface: jl): jl = let
   val l_l_flagResources = ref<jl>(0LL)
   val l_l_name = ref<jl>(0LL)
   val l_l_layerInterfaceFactoryInterface = ref<jl>(0LL)
@@ -187,10 +187,10 @@ in
     )
   with ~JRet() => !jret
 end
-implement UnitItemArrayFactory__m_indexOf_1__pO (p_this: jl, p_p_basicGameResources: jl): jl = let
+implement UnitItemArrayFactory__m_indexOf_1__pO__xBasicGameResources (p_this: jl, p_p_basicGameResources: jl): jl = let
   val l_l_basicGameResources = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N78789 = ref<bool>(false)
+  val l_jfirst_N79033 = ref<bool>(false)
   val jret = ref<jl>(0LL)
 in
   try
@@ -198,14 +198,14 @@ in
     !l_l_basicGameResources := p_p_basicGameResources;
     (
       !l_l_index := ji((jr_alen(UnitItemArrayFactory__uget_resources(p_this)) - 1LL));
-      !l_jfirst_N78789 := true;
+      !l_jfirst_N79033 := true;
       while (true)
         (
-          if not(!l_jfirst_N78789) then
+          if not(!l_jfirst_N79033) then
             (
               !l_l_index := ji((!l_l_index - 1LL))
             );
-          !l_jfirst_N78789 := false;
+          !l_jfirst_N79033 := false;
           if not(jt(jb((!l_l_index >= 0LL)))) then
             (
               $break

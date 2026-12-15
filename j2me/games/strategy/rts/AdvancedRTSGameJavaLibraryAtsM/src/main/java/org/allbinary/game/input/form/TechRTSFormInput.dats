@@ -91,7 +91,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement TechRTSFormInput__m_setAllBinaryGameLayerManager_1__pO (p_this: jl, p_p_allBinaryGameLayerManager: jl): jl = let
+implement TechRTSFormInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager (p_this: jl, p_p_allBinaryGameLayerManager: jl): jl = let
   val l_l_allBinaryGameLayerManager = ref<jl>(0LL)
   val l_l_geographicMapCompositeInterface = ref<jl>(0LL)
   val l_l_geographicMapInterface = ref<jl>(0LL)
@@ -100,7 +100,7 @@ in
   try
     (
     !l_l_allBinaryGameLayerManager := p_p_allBinaryGameLayerManager;
-    jr_discard(RTSFormInput__m_setAllBinaryGameLayerManager_1__hO(p_this, !l_l_allBinaryGameLayerManager));
+    jr_discard(RTSFormInput__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(p_this, !l_l_allBinaryGameLayerManager));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -120,7 +120,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement TechRTSFormInput__m_processGameSpecific_5__pOOOOI (p_this: jl, p_p_associatedRtsLayer: jl, p_p_rtsPlayerLayerInterface: jl, p_p_layerManager: jl, p_p_item: jl, p_p_itemIndex: jl): jl = let
+implement TechRTSFormInput__m_processGameSpecific_5__pOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int (p_this: jl, p_p_associatedRtsLayer: jl, p_p_rtsPlayerLayerInterface: jl, p_p_layerManager: jl, p_p_item: jl, p_p_itemIndex: jl): jl = let
   val l_l_associatedRtsLayer = ref<jl>(0LL)
   val l_l_rtsPlayerLayerInterface = ref<jl>(0LL)
   val l_l_layerManager = ref<jl>(0LL)
@@ -141,7 +141,7 @@ in
     !l_l_layerManager := p_p_layerManager;
     !l_l_item := p_p_item;
     !l_l_itemIndex := p_p_itemIndex;
-    jr_discard(RTSFormInput__m_process_1__hO(p_this, !l_l_layerManager));
+    jr_discard(RTSFormInput__m_process_1__hO__xAllBinaryLayerManager(p_this, !l_l_layerManager));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

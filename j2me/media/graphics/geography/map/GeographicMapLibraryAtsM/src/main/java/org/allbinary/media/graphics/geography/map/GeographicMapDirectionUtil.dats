@@ -116,7 +116,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement GeographicMapDirectionUtil__m_getDirectionFromCellPositionToAdjacentCellPosition_2__pOO (p_this: jl, p_p_fromGeographicMapCellPosition: jl, p_p_toGeographicMapCellPosition: jl): jl = let
+implement GeographicMapDirectionUtil__m_getDirectionFromCellPositionToAdjacentCellPosition_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition (p_this: jl, p_p_fromGeographicMapCellPosition: jl, p_p_toGeographicMapCellPosition: jl): jl = let
   val l_l_fromGeographicMapCellPosition = ref<jl>(0LL)
   val l_l_toGeographicMapCellPosition = ref<jl>(0LL)
   val l_l_fromColumn = ref<jl>(0LL)
@@ -188,7 +188,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement GeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToAdjacentCellPosition_2__pOO (p_this: jl, p_p_fromGeographicMapCellPosition: jl, p_p_toGeographicMapCellPosition: jl): jl = let
+implement GeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToAdjacentCellPosition_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition (p_this: jl, p_p_fromGeographicMapCellPosition: jl, p_p_toGeographicMapCellPosition: jl): jl = let
   val l_l_fromGeographicMapCellPosition = ref<jl>(0LL)
   val l_l_toGeographicMapCellPosition = ref<jl>(0LL)
   val l_l_fromColumn = ref<jl>(0LL)
@@ -285,7 +285,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement GeographicMapDirectionUtil__m_getDirectionFromCellPositionToCellPosition_2__pOO (p_this: jl, p_p_fromGeographicMapCellPosition: jl, p_p_toGeographicMapCellPosition: jl): jl = let
+implement GeographicMapDirectionUtil__m_getDirectionFromCellPositionToCellPosition_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition (p_this: jl, p_p_fromGeographicMapCellPosition: jl, p_p_toGeographicMapCellPosition: jl): jl = let
   val l_l_fromGeographicMapCellPosition = ref<jl>(0LL)
   val l_l_toGeographicMapCellPosition = ref<jl>(0LL)
   val l_l_fromColumn = ref<jl>(0LL)
@@ -347,7 +347,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    !l_l_string := jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(!l_l_stringMaker, CellPosition__s_toStringCellPosition_1__hO(!l_l_fromGeographicMapCellPosition)), jr_str(" == ")), CellPosition__s_toStringCellPosition_1__hO(!l_l_toGeographicMapCellPosition)));
+    !l_l_string := jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(!l_l_stringMaker, CellPosition__s_toStringCellPosition_1__hO__xGeographicMapCellPosition(!l_l_fromGeographicMapCellPosition)), jr_str(" == ")), CellPosition__s_toStringCellPosition_1__hO__xGeographicMapCellPosition(!l_l_toGeographicMapCellPosition)));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -366,7 +366,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement GeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToCellPosition_2__pOO (p_this: jl, p_p_fromGeographicMapCellPosition: jl, p_p_toGeographicMapCellPosition: jl): jl = let
+implement GeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToCellPosition_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition (p_this: jl, p_p_fromGeographicMapCellPosition: jl, p_p_toGeographicMapCellPosition: jl): jl = let
   val l_l_fromGeographicMapCellPosition = ref<jl>(0LL)
   val l_l_toGeographicMapCellPosition = ref<jl>(0LL)
   val l_l_fromColumn = ref<jl>(0LL)
@@ -461,7 +461,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_append_1__hS(!l_l_stringBuffer, CellPosition__s_toStringCellPosition_1__hO(!l_l_fromGeographicMapCellPosition)));
+    jr_discard(jm_append_1__hS(!l_l_stringBuffer, CellPosition__s_toStringCellPosition_1__hO__xGeographicMapCellPosition(!l_l_fromGeographicMapCellPosition)));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -471,7 +471,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_append_1__hS(!l_l_stringBuffer, CellPosition__s_toStringCellPosition_1__hO(!l_l_toGeographicMapCellPosition)));
+    jr_discard(jm_append_1__hS(!l_l_stringBuffer, CellPosition__s_toStringCellPosition_1__hO__xGeographicMapCellPosition(!l_l_toGeographicMapCellPosition)));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

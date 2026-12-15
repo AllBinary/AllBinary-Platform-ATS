@@ -97,7 +97,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ImageToRotationImageArrayUtil__m_generate_3__pOII (p_this: jl, p_p_image: jl, p_p_angleIncrement: jl, p_p_totalAngle: jl): jl = let
+implement ImageToRotationImageArrayUtil__m_generate_3__pOII__xImage_int_int (p_this: jl, p_p_image: jl, p_p_angleIncrement: jl, p_p_totalAngle: jl): jl = let
   val l_l_image = ref<jl>(0LL)
   val l_l_angleIncrement = ref<jl>(0LL)
   val l_l_totalAngle = ref<jl>(0LL)
@@ -105,7 +105,7 @@ implement ImageToRotationImageArrayUtil__m_generate_3__pOII (p_this: jl, p_p_ima
   val l_l_totalFrames = ref<jl>(0LL)
   val l_l_imageArray = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N70815 = ref<bool>(false)
+  val l_jfirst_N70842 = ref<bool>(false)
   val jret = ref<jl>(0LL)
 in
   try
@@ -131,19 +131,19 @@ in
       );
     (
       !l_l_index := 1LL;
-      !l_jfirst_N70815 := true;
+      !l_jfirst_N70842 := true;
       while (true)
         (
-          if not(!l_jfirst_N70815) then
+          if not(!l_jfirst_N70842) then
             (
               !l_l_index := ji((!l_l_index + 1LL))
             );
-          !l_jfirst_N70815 := false;
+          !l_jfirst_N70842 := false;
           if not(jt(jb((!l_l_index < !l_l_totalFrames)))) then
             (
               $break
             );
-          jr_discard(jr_aset(!l_l_imageArray, !l_l_index, jm_createRotatedImage_2__hOI(!l_l_imageRotationUtil, !l_l_image, ji((!l_l_index * !l_l_angleIncrement)))));
+          jr_discard(jr_aset(!l_l_imageArray, !l_l_index, jm_createRotatedImage_2__hOI__xImage_int(!l_l_imageRotationUtil, !l_l_image, ji((!l_l_index * !l_l_angleIncrement)))));
           if (!jexc != 0LL) then
             (
               $break

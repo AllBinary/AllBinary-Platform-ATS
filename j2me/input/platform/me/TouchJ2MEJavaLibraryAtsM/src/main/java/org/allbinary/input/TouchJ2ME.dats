@@ -73,7 +73,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_addListenerInterface_1__hO(!l_l_motionGesturesHandler, GameMotionGestureListener__new_1(MotionGestureReceiveInterfaceFactory__s_getInstance_0())));
+    jr_discard(jm_addListenerInterface_1__hO__xGameMotionGestureListener(!l_l_motionGesturesHandler, GameMotionGestureListener__new_1(MotionGestureReceiveInterfaceFactory__s_getInstance_0())));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

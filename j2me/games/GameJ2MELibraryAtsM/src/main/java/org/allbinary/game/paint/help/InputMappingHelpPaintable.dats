@@ -199,7 +199,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement InputMappingHelpPaintable__m_updateMeasurement_1__pO (p_this: jl, p_p_graphics: jl): jl = let
+implement InputMappingHelpPaintable__m_updateMeasurement_1__pO__xGraphics (p_this: jl, p_p_graphics: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
   val l_l_font = ref<jl>(0LL)
   val l_l_updateMyFontProperties = ref<jl>(0LL)
@@ -296,7 +296,7 @@ in
             (
               $break
             );
-          !l_l_keyMappings := jm_get_1__hO(p_this, !l_l_list);
+          !l_l_keyMappings := jm_get_1__hO__xBasicArrayList(p_this, !l_l_list);
           if (!jexc != 0LL) then
             (
               $break
@@ -431,7 +431,7 @@ in
         (!jret := 0LL; $raise JRet())
       );
     jr_discard(InputMappingHelpPaintable__uset_updateMyFontProperties(p_this, !l_l_updateMyFontProperties));
-    jr_discard(HelpPaintable__m_updateMeasurement_1__hO(p_this, !l_l_graphics));
+    jr_discard(HelpPaintable__m_updateMeasurement_1__hO__xGraphics(p_this, !l_l_graphics));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -440,7 +440,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement InputMappingHelpPaintable__m_update_2__pOO (p_this: jl, p_p_selectedGameKey: jl, p_p_selectedInput: jl): jl = let
+implement InputMappingHelpPaintable__m_update_2__pOO__xGameKey_Input (p_this: jl, p_p_selectedGameKey: jl, p_p_selectedInput: jl): jl = let
   val l_l_selectedGameKey = ref<jl>(0LL)
   val l_l_selectedInput = ref<jl>(0LL)
   val l_l_stringMaker = ref<jl>(0LL)
@@ -470,7 +470,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_putF_3__hSOS(InputMappingHelpPaintable__uget_logUtil(p_this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(!l_l_stringMaker, jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jr_str("selected GameKey: ")), jm_toString_1__hO(InputMappingHelpPaintable__uget_stringUtil(p_this), !l_l_selectedGameKey)), jr_str(" Input: ")), jm_toString_1__hO(InputMappingHelpPaintable__uget_stringUtil(p_this), !l_l_selectedInput))), p_this, jgetf_UPDATE(InputMappingHelpPaintable__uget_commonStrings(p_this))));
+    jr_discard(jm_putF_3__hSOS(InputMappingHelpPaintable__uget_logUtil(p_this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(!l_l_stringMaker, jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jr_str("selected GameKey: ")), jm_toString_1__hO__xGameKey(InputMappingHelpPaintable__uget_stringUtil(p_this), !l_l_selectedGameKey)), jr_str(" Input: ")), jm_toString_1__hO__xInput(InputMappingHelpPaintable__uget_stringUtil(p_this), !l_l_selectedInput))), p_this, jgetf_UPDATE(InputMappingHelpPaintable__uget_commonStrings(p_this))));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -528,7 +528,7 @@ in
             (
               $break
             );
-          !l_l_list := jm_getMappedInput_1__hO(jm_getInputMapping_0(!l_l_gameKeyMapping), !l_l_gameKey);
+          !l_l_list := jm_getMappedInput_1__hO__xGameKey(jm_getInputMapping_0(!l_l_gameKeyMapping), !l_l_gameKey);
           if (!jexc != 0LL) then
             (
               $break
@@ -575,7 +575,7 @@ in
                 (
                   $break
                 );
-              jr_discard(jm_putF_3__hSOS(InputMappingHelpPaintable__uget_logUtil(p_this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(!l_l_stringMaker, jr_str("Found: selected GameKey: ")), jm_toString_1__hO(InputMappingHelpPaintable__uget_stringUtil(p_this), !l_l_selectedGameKey))), p_this, jgetf_UPDATE(InputMappingHelpPaintable__uget_commonStrings(p_this))));
+              jr_discard(jm_putF_3__hSOS(InputMappingHelpPaintable__uget_logUtil(p_this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(!l_l_stringMaker, jr_str("Found: selected GameKey: ")), jm_toString_1__hO__xGameKey(InputMappingHelpPaintable__uget_stringUtil(p_this), !l_l_selectedGameKey))), p_this, jgetf_UPDATE(InputMappingHelpPaintable__uget_commonStrings(p_this))));
               if (!jexc != 0LL) then
                 (
                   $break
@@ -585,7 +585,7 @@ in
                 (
                   $break
                 );
-              !l_l_indexOfSelectedInput := jm_indexOf_1__hO(!l_l_list, !l_l_selectedInput);
+              !l_l_indexOfSelectedInput := jm_indexOf_1__hO__xInput(!l_l_list, !l_l_selectedInput);
               if (!jexc != 0LL) then
                 (
                   $break
@@ -597,7 +597,7 @@ in
                     (
                       $break
                     );
-                  jr_discard(jm_putF_3__hSOS(InputMappingHelpPaintable__uget_logUtil(p_this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(!l_l_stringMaker, jr_str("Found: selected Input: ")), jm_toString_1__hO(InputMappingHelpPaintable__uget_stringUtil(p_this), !l_l_selectedInput))), p_this, jgetf_UPDATE(InputMappingHelpPaintable__uget_commonStrings(p_this))));
+                  jr_discard(jm_putF_3__hSOS(InputMappingHelpPaintable__uget_logUtil(p_this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(!l_l_stringMaker, jr_str("Found: selected Input: ")), jm_toString_1__hO__xInput(InputMappingHelpPaintable__uget_stringUtil(p_this), !l_l_selectedInput))), p_this, jgetf_UPDATE(InputMappingHelpPaintable__uget_commonStrings(p_this))));
                   if (!jexc != 0LL) then
                     (
                       $break
@@ -646,7 +646,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement InputMappingHelpPaintable__m_get_1__pO (p_this: jl, p_p_keyList: jl): jl = let
+implement InputMappingHelpPaintable__m_get_1__pO__xBasicArrayList (p_this: jl, p_p_keyList: jl): jl = let
   val l_l_keyList = ref<jl>(0LL)
   val l_l_stringBuffer = ref<jl>(0LL)
   val l_l_key = ref<jl>(0LL)
@@ -734,7 +734,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement InputMappingHelpPaintable__m_paint_1__pO (p_this: jl, p_p_graphics: jl): jl = let
+implement InputMappingHelpPaintable__m_paint_1__pO__xGraphics (p_this: jl, p_p_graphics: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
   val l_l_halfWidth = ref<jl>(0LL)
   val l_l_inputInfo = ref<jl>(0LL)
@@ -756,7 +756,7 @@ in
   try
     (
     !l_l_graphics := p_p_graphics;
-    jr_discard(jm_process_1__hO(InputMappingHelpPaintable__uget_myFontProcessor(p_this), !l_l_graphics));
+    jr_discard(jm_process_1__hO__xGraphics(InputMappingHelpPaintable__uget_myFontProcessor(p_this), !l_l_graphics));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

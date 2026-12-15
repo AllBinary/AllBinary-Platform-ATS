@@ -115,7 +115,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement BasicArrayListUtil__m_getRandom_1__pO (p_this: jl, p_p_list: jl): jl = let
+implement BasicArrayListUtil__m_getRandom_1__pO__xBasicArrayList (p_this: jl, p_p_list: jl): jl = let
   val l_l_list = ref<jl>(0LL)
   val l_l_i_random = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -123,7 +123,7 @@ in
   try
     (
     !l_l_list := p_p_list;
-    !l_l_i_random := jm_getRandomIndex_1__hO(p_this, !l_l_list);
+    !l_l_i_random := jm_getRandomIndex_1__hO__xBasicArrayList(p_this, !l_l_list);
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -133,7 +133,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement BasicArrayListUtil__m_getRandomIndex_1__pO (p_this: jl, p_p_list: jl): jl = let
+implement BasicArrayListUtil__m_getRandomIndex_1__pO__xBasicArrayList (p_this: jl, p_p_list: jl): jl = let
   val l_l_list = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -145,7 +145,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement BasicArrayListUtil__m_reverse_1__pO (p_this: jl, p_p_list: jl): jl = let
+implement BasicArrayListUtil__m_reverse_1__pO__xBasicArrayList (p_this: jl, p_p_list: jl): jl = let
   val l_l_list = ref<jl>(0LL)
   val l_l_lastMinusOneIndex = ref<jl>(0LL)
   val l_l_temp = ref<jl>(0LL)
@@ -191,7 +191,7 @@ in
             (
               $break
             );
-          jr_discard(jm_addAt_2__hIO(!l_l_list, ji((!l_l_secondSwapIndex + 1LL)), !l_l_temp));
+          jr_discard(jm_addAt_2__hIO__xint_Any(!l_l_list, ji((!l_l_secondSwapIndex + 1LL)), !l_l_temp));
           if (!jexc != 0LL) then
             (
               $break
@@ -206,7 +206,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement BasicArrayListUtil__m_log_1__pO (p_this: jl, p_p_list: jl): jl = let
+implement BasicArrayListUtil__m_log_1__pO__xBasicArrayList (p_this: jl, p_p_list: jl): jl = let
   val l_l_list = ref<jl>(0LL)
   val l_l_S_LABEL = ref<jl>(0LL)
   val l_l_size = ref<jl>(0LL)
@@ -355,7 +355,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_reverse_1__hO(BasicArrayListUtil__s_getInstance_0(), !l_l_list));
+    jr_discard(jm_reverse_1__hO__xBasicArrayList(BasicArrayListUtil__s_getInstance_0(), !l_l_list));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

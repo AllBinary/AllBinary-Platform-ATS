@@ -105,7 +105,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement BasicGameResources__m_init_2__pSA (p_this: jl, p_p_ROOT: jl, p_p_SIZE: jl): jl = let
+implement BasicGameResources__m_init_2__pSA__xString_StringA (p_this: jl, p_p_ROOT: jl, p_p_SIZE: jl): jl = let
   val l_l_ROOT = ref<jl>(0LL)
   val l_l_SIZE = ref<jl>(0LL)
   val l_l_scale = ref<jl>(0LL)

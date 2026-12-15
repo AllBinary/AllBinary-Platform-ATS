@@ -120,7 +120,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement BasicGeographicMap__m_getCellPosition_2__pIO (p_this: jl, p_p_direction: jl, p_p_oldGeographicMapCellPosition: jl): jl = let
+implement BasicGeographicMap__m_getCellPosition_2__pIO__xint_GeographicMapCellPosition (p_this: jl, p_p_direction: jl, p_p_oldGeographicMapCellPosition: jl): jl = let
   val l_l_direction = ref<jl>(0LL)
   val l_l_oldGeographicMapCellPosition = ref<jl>(0LL)
   val l_jcont_N69613 = ref<bool>(false)
@@ -169,7 +169,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement BasicGeographicMap__m_getCellPositionNoThrow_2__pIO (p_this: jl, p_p_direction: jl, p_p_oldGeographicMapCellPosition: jl): jl = let
+implement BasicGeographicMap__m_getCellPositionNoThrow_2__pIO__xint_GeographicMapCellPosition (p_this: jl, p_p_direction: jl, p_p_oldGeographicMapCellPosition: jl): jl = let
   val l_l_direction = ref<jl>(0LL)
   val l_l_oldGeographicMapCellPosition = ref<jl>(0LL)
   val l_jcont_N70084 = ref<bool>(false)
@@ -193,7 +193,32 @@ in
             else
               (
                 (!jret := SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION(); $raise JRet())
+              );
+            if jt(jb((ji((jm_getColumn_0(!l_l_oldGeographicMapCellPosition) + 1LL)) < jm_getColumns_0(jm_getAllBinaryTiledLayer_0(p_this))))) then
+              (
+                (!jret := jm_getAt_2__hII(BasicGeographicMap__uget_geographicMapCellPositionFactory(p_this), ji((jm_getColumn_0(!l_l_oldGeographicMapCellPosition) + 1LL)), jm_getRow_0(!l_l_oldGeographicMapCellPosition)); $raise JRet())
               )
+            else
+              (
+                (!jret := SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION(); $raise JRet())
+              );
+            if jt(jb((ji((jm_getRow_0(!l_l_oldGeographicMapCellPosition) - 1LL)) >= 0LL))) then
+              (
+                (!jret := jm_getAt_2__hII(BasicGeographicMap__uget_geographicMapCellPositionFactory(p_this), jm_getColumn_0(!l_l_oldGeographicMapCellPosition), ji((jm_getRow_0(!l_l_oldGeographicMapCellPosition) - 1LL))); $raise JRet())
+              )
+            else
+              (
+                (!jret := SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION(); $raise JRet())
+              );
+            if jt(jb((ji((jm_getRow_0(!l_l_oldGeographicMapCellPosition) + 1LL)) < jm_getRows_0(jm_getAllBinaryTiledLayer_0(p_this))))) then
+              (
+                (!jret := jm_getAt_2__hII(BasicGeographicMap__uget_geographicMapCellPositionFactory(p_this), jm_getColumn_0(!l_l_oldGeographicMapCellPosition), ji((jm_getRow_0(!l_l_oldGeographicMapCellPosition) + 1LL))); $raise JRet())
+              )
+            else
+              (
+                (!jret := SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION(); $raise JRet())
+              );
+            (!jret := SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION(); $raise JRet())
           )
         else (if (!l_jswitch_N70084 = 1LL) then
           (
@@ -204,7 +229,24 @@ in
             else
               (
                 (!jret := SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION(); $raise JRet())
+              );
+            if jt(jb((ji((jm_getRow_0(!l_l_oldGeographicMapCellPosition) - 1LL)) >= 0LL))) then
+              (
+                (!jret := jm_getAt_2__hII(BasicGeographicMap__uget_geographicMapCellPositionFactory(p_this), jm_getColumn_0(!l_l_oldGeographicMapCellPosition), ji((jm_getRow_0(!l_l_oldGeographicMapCellPosition) - 1LL))); $raise JRet())
               )
+            else
+              (
+                (!jret := SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION(); $raise JRet())
+              );
+            if jt(jb((ji((jm_getRow_0(!l_l_oldGeographicMapCellPosition) + 1LL)) < jm_getRows_0(jm_getAllBinaryTiledLayer_0(p_this))))) then
+              (
+                (!jret := jm_getAt_2__hII(BasicGeographicMap__uget_geographicMapCellPositionFactory(p_this), jm_getColumn_0(!l_l_oldGeographicMapCellPosition), ji((jm_getRow_0(!l_l_oldGeographicMapCellPosition) + 1LL))); $raise JRet())
+              )
+            else
+              (
+                (!jret := SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION(); $raise JRet())
+              );
+            (!jret := SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION(); $raise JRet())
           )
         else (if (!l_jswitch_N70084 = 2LL) then
           (
@@ -215,7 +257,16 @@ in
             else
               (
                 (!jret := SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION(); $raise JRet())
+              );
+            if jt(jb((ji((jm_getRow_0(!l_l_oldGeographicMapCellPosition) + 1LL)) < jm_getRows_0(jm_getAllBinaryTiledLayer_0(p_this))))) then
+              (
+                (!jret := jm_getAt_2__hII(BasicGeographicMap__uget_geographicMapCellPositionFactory(p_this), jm_getColumn_0(!l_l_oldGeographicMapCellPosition), ji((jm_getRow_0(!l_l_oldGeographicMapCellPosition) + 1LL))); $raise JRet())
               )
+            else
+              (
+                (!jret := SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION(); $raise JRet())
+              );
+            (!jret := SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION(); $raise JRet())
           )
         else (if (!l_jswitch_N70084 = 3LL) then
           (
@@ -226,7 +277,8 @@ in
             else
               (
                 (!jret := SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION(); $raise JRet())
-              )
+              );
+            (!jret := SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION(); $raise JRet())
           )
         else
           (
@@ -242,7 +294,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement BasicGeographicMap__m_isOfFourDirections_2__pOO (p_this: jl, p_p_oldGeographicMapCellPosition: jl, p_p_newGeographicMapCellPosition: jl): jl = let
+implement BasicGeographicMap__m_isOfFourDirections_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition (p_this: jl, p_p_oldGeographicMapCellPosition: jl, p_p_newGeographicMapCellPosition: jl): jl = let
   val l_l_oldGeographicMapCellPosition = ref<jl>(0LL)
   val l_l_newGeographicMapCellPosition = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
@@ -267,7 +319,7 @@ in
             (
               $break
             );
-          if jt(jb((!l_l_newGeographicMapCellPosition = jm_getCellPositionNoThrow_2__hIO(p_this, !l_l_index, !l_l_oldGeographicMapCellPosition)))) then
+          if jt(jb((!l_l_newGeographicMapCellPosition = jm_getCellPositionNoThrow_2__hIO__xint_GeographicMapCellPosition(p_this, !l_l_index, !l_l_oldGeographicMapCellPosition)))) then
             (
               (!jret := 1LL; $raise JRet())
             )
@@ -368,7 +420,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement BasicGeographicMap__m_isOnMap_1__pO (p_this: jl, p_p_geographicMapCellPosition: jl): jl = let
+implement BasicGeographicMap__m_isOnMap_1__pO__xGeographicMapCellPosition (p_this: jl, p_p_geographicMapCellPosition: jl): jl = let
   val l_l_geographicMapCellPosition = ref<jl>(0LL)
   val l_l_allBinaryTiledLayer = ref<jl>(0LL)
   val l_l_i_column = ref<jl>(0LL)
@@ -405,7 +457,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement BasicGeographicMap__m_getCellPositionAtNoThrow_5__pIIIIO (p_this: jl, p_p_x: jl, p_p_y: jl, p_p_x2: jl, p_p_y2: jl, p_p_geographicMapCellPositionList: jl): jl = let
+implement BasicGeographicMap__m_getCellPositionAtNoThrow_5__pIIIIO__xint_int_int_int_BasicArrayList (p_this: jl, p_p_x: jl, p_p_y: jl, p_p_x2: jl, p_p_y2: jl, p_p_geographicMapCellPositionList: jl): jl = let
   val l_l_x = ref<jl>(0LL)
   val l_l_y = ref<jl>(0LL)
   val l_l_x2 = ref<jl>(0LL)
@@ -512,7 +564,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement BasicGeographicMap__m_getCellPositionsAt_3__pOAA (p_this: jl, p_p_layer: jl, p_p_currentCellPositionArray: jl, p_p_cellPositionArray: jl): jl = let
+implement BasicGeographicMap__m_getCellPositionsAt_3__pOAA__xLayer_GeographicMapCellPositionAA_GeographicMapCellPositionAA (p_this: jl, p_p_layer: jl, p_p_currentCellPositionArray: jl, p_p_cellPositionArray: jl): jl = let
   val l_l_layer = ref<jl>(0LL)
   val l_l_currentCellPositionArray = ref<jl>(0LL)
   val l_l_cellPositionArray = ref<jl>(0LL)
@@ -622,7 +674,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    (!jret := jm_getCellTypeAt_1__hO(p_this, !l_l_cellPosition); $raise JRet());
+    (!jret := jm_getCellTypeAt_1__hO__xGeographicMapCellPosition(p_this, !l_l_cellPosition); $raise JRet());
     0LL
     )
   with ~JRet() => !jret
@@ -713,14 +765,14 @@ in
     )
   with ~JRet() => !jret
 end
-implement BasicGeographicMap__m_getCellTypeAt_1__pO (p_this: jl, p_p_cellPosition: jl): jl = let
+implement BasicGeographicMap__m_getCellTypeAt_1__pO__xGeographicMapCellPosition (p_this: jl, p_p_cellPosition: jl): jl = let
   val l_l_cellPosition = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_cellPosition := p_p_cellPosition;
-    (!jret := SimpleGeographicMap__m_getCellTypeAt_1__hO(p_this, !l_l_cellPosition); $raise JRet());
+    (!jret := SimpleGeographicMap__m_getCellTypeAt_1__hO__xGeographicMapCellPosition(p_this, !l_l_cellPosition); $raise JRet());
     0LL
     )
   with ~JRet() => !jret

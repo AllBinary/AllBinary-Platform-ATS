@@ -117,7 +117,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement RaceTrackDropCellPositionGenerator__m_isDropAllowedAt_1__pO (p_this: jl, p_p_geographicMapCellPosition: jl): jl = let
+implement RaceTrackDropCellPositionGenerator__m_isDropAllowedAt_1__pO__xGeographicMapCellPosition (p_this: jl, p_p_geographicMapCellPosition: jl): jl = let
   val l_l_geographicMapCellPosition = ref<jl>(0LL)
   val l_l_raceTrackGeographicMapCellType = ref<jl>(0LL)
   val l_l_raceTrackGeographicMapCellTypeFactory = ref<jl>(0LL)
@@ -126,7 +126,7 @@ in
   try
     (
     !l_l_geographicMapCellPosition := p_p_geographicMapCellPosition;
-    !l_l_raceTrackGeographicMapCellType := jm_getCellTypeAt_1__hO(RaceTrackDropCellPositionGenerator__uget_raceTrackGeographicMap(p_this), !l_l_geographicMapCellPosition);
+    !l_l_raceTrackGeographicMapCellType := jm_getCellTypeAt_1__hO__xGeographicMapCellPosition(RaceTrackDropCellPositionGenerator__uget_raceTrackGeographicMap(p_this), !l_l_geographicMapCellPosition);
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -141,7 +141,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement RaceTrackDropCellPositionGenerator__m_update_2__pOO (p_this: jl, p_p_allBinaryGameLayerManager: jl, p_p_geographicMapInterface: jl): jl = let
+implement RaceTrackDropCellPositionGenerator__m_update_2__pOO__xAllBinaryGameLayerManager_BasicGeographicMap (p_this: jl, p_p_allBinaryGameLayerManager: jl, p_p_geographicMapInterface: jl): jl = let
   val l_l_allBinaryGameLayerManager = ref<jl>(0LL)
   val l_l_geographicMapInterface = ref<jl>(0LL)
   val l_l_baseRaceTrackGeographicMap = ref<jl>(0LL)
@@ -213,12 +213,12 @@ in
             );
           !l_l_total := 0LL;
           !l_l_ahead := !l_l_index;
-          while (jt(jm_isDropAllowedAt_1__hO(p_this, jm_get_1__hI(!l_l_trackedList, !l_l_ahead))))
+          while (jt(jm_isDropAllowedAt_1__hO__xGeographicMapCellPosition(p_this, jm_get_1__hI(!l_l_trackedList, !l_l_ahead))))
             (
               !l_l_total := ji((!l_l_total + 1LL));
               if jt(jb((!l_l_total > RaceTrackDropCellPositionGenerator__uget_STRAIGHTAWAY(p_this)))) then
                 (
-                  jr_discard(jm_add_1__hO(RaceTrackDropCellPositionGenerator__uget_list(p_this), !l_l_geographicMapCellPosition));
+                  jr_discard(jm_add_1__hO__xGeographicMapCellPosition(RaceTrackDropCellPositionGenerator__uget_list(p_this), !l_l_geographicMapCellPosition));
                   if (!jexc != 0LL) then
                     (
                       $break
@@ -260,7 +260,7 @@ in
             (
               $break
             );
-          jr_discard(jm_drop_2__hOI(p_this, !l_l_allBinaryGameLayerManager, !l_l_index_2));
+          jr_discard(jm_drop_2__hOI__xAllBinaryGameLayerManager_int(p_this, !l_l_allBinaryGameLayerManager, !l_l_index_2));
           if (!jexc != 0LL) then
             (
               $break
@@ -275,7 +275,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement RaceTrackDropCellPositionGenerator__m_processTick_1__pO (p_this: jl, p_p_allBinaryLayerManager: jl): jl = let
+implement RaceTrackDropCellPositionGenerator__m_processTick_1__pO__xAllBinaryLayerManager (p_this: jl, p_p_allBinaryLayerManager: jl): jl = let
   val l_l_allBinaryLayerManager = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -290,7 +290,7 @@ in
           (
             (!jret := 0LL; $raise JRet())
           );
-        jr_discard(jm_drop_2__hOI(p_this, !l_l_allBinaryLayerManager, !l_l_index));
+        jr_discard(jm_drop_2__hOI__xAllBinaryLayerManager_int(p_this, !l_l_allBinaryLayerManager, !l_l_index));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
@@ -300,7 +300,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement RaceTrackDropCellPositionGenerator__m_drop_2__pOI (p_this: jl, p_p_allBinaryLayerManager: jl, p_p_index: jl): jl = let
+implement RaceTrackDropCellPositionGenerator__m_drop_2__pOI__xAllBinaryLayerManager_int (p_this: jl, p_p_allBinaryLayerManager: jl, p_p_index: jl): jl = let
   val l_l_allBinaryLayerManager = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
   val jret = ref<jl>(0LL)

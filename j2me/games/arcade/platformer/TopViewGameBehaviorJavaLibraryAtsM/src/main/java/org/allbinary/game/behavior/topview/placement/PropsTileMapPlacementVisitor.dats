@@ -82,7 +82,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement PropsTileMapPlacementVisitor__m_visit_2__pOA (p_this: jl, p_p_lastMap: jl, p_p_mapData: jl): jl = let
+implement PropsTileMapPlacementVisitor__m_visit_2__pOA__xTiledMap_intAA (p_this: jl, p_p_lastMap: jl, p_p_mapData: jl): jl = let
   val l_l_lastMap = ref<jl>(0LL)
   val l_l_mapData = ref<jl>(0LL)
   val l_l_layerIndex = ref<jl>(0LL)
@@ -91,9 +91,9 @@ implement PropsTileMapPlacementVisitor__m_visit_2__pOA (p_this: jl, p_p_lastMap:
   val l_l_size = ref<jl>(0LL)
   val l_l_size2 = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N70340 = ref<bool>(false)
+  val l_jfirst_N70367 = ref<bool>(false)
   val l_l_index2 = ref<jl>(0LL)
-  val l_jfirst_N70348 = ref<bool>(false)
+  val l_jfirst_N70375 = ref<bool>(false)
   val l_l_randomInt = ref<jl>(0LL)
   val l_l_randomInt_2 = ref<jl>(0LL)
   val l_l_randomInt_3 = ref<jl>(0LL)
@@ -122,28 +122,28 @@ in
       );
     (
       !l_l_index := 0LL;
-      !l_jfirst_N70340 := true;
+      !l_jfirst_N70367 := true;
       while (true)
         (
-          if not(!l_jfirst_N70340) then
+          if not(!l_jfirst_N70367) then
             (
               !l_l_index := ji((!l_l_index + 1LL))
             );
-          !l_jfirst_N70340 := false;
+          !l_jfirst_N70367 := false;
           if not(jt(jb((!l_l_index < !l_l_size)))) then
             (
               $break
             );
           (
             !l_l_index2 := 0LL;
-            !l_jfirst_N70348 := true;
+            !l_jfirst_N70375 := true;
             while (true)
               (
-                if not(!l_jfirst_N70348) then
+                if not(!l_jfirst_N70375) then
                   (
                     !l_l_index2 := ji((!l_l_index2 + 1LL))
                   );
-                !l_jfirst_N70348 := false;
+                !l_jfirst_N70375 := false;
                 if not(jt(jb((!l_l_index2 < !l_l_size2)))) then
                   (
                     $break
@@ -284,7 +284,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement PropsTileMapPlacementVisitor__m_visit2_4__pAAII (p_this: jl, p_p_mapArray: jl, p_p_mapData: jl, p_p_index: jl, p_p_index2: jl): jl = let
+implement PropsTileMapPlacementVisitor__m_visit2_4__pAAII__xintAA_intAA_int_int (p_this: jl, p_p_mapArray: jl, p_p_mapData: jl, p_p_index: jl, p_p_index2: jl): jl = let
   val l_l_mapArray = ref<jl>(0LL)
   val l_l_mapData = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
@@ -294,11 +294,11 @@ implement PropsTileMapPlacementVisitor__m_visit2_4__pAAII (p_this: jl, p_p_mapAr
   val l_l_countY = ref<jl>(0LL)
   val l_l_index3 = ref<jl>(0LL)
   val l_l_index4 = ref<jl>(0LL)
-  val l_jfirst_N71962 = ref<bool>(false)
+  val l_jfirst_N71989 = ref<bool>(false)
   val l_l_index5 = ref<jl>(0LL)
-  val l_jfirst_N72182 = ref<bool>(false)
+  val l_jfirst_N72209 = ref<bool>(false)
   val l_l_index6 = ref<jl>(0LL)
-  val l_jfirst_N72190 = ref<bool>(false)
+  val l_jfirst_N72217 = ref<bool>(false)
   val l_l_x = ref<jl>(0LL)
   val l_l_y = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -319,14 +319,14 @@ in
     !l_l_index3 := ji((!l_l_index - 1LL));
     (
       !l_l_index4 := ji((!l_l_index2 - 1LL));
-      !l_jfirst_N71962 := true;
+      !l_jfirst_N71989 := true;
       while (true)
         (
-          if not(!l_jfirst_N71962) then
+          if not(!l_jfirst_N71989) then
             (
               !l_l_index4 := ji((!l_l_index4 - 1LL))
             );
-          !l_jfirst_N71962 := false;
+          !l_jfirst_N71989 := false;
           if not(jt(jb((!l_l_index4 > 0LL)))) then
             (
               $break
@@ -342,28 +342,28 @@ in
                 (
                   (
                     !l_l_index5 := ji((!l_l_index3 + 1LL));
-                    !l_jfirst_N72182 := true;
+                    !l_jfirst_N72209 := true;
                     while (true)
                       (
-                        if not(!l_jfirst_N72182) then
+                        if not(!l_jfirst_N72209) then
                           (
                             !l_l_index5 := ji((!l_l_index5 + 1LL))
                           );
-                        !l_jfirst_N72182 := false;
+                        !l_jfirst_N72209 := false;
                         if not(jt(jb((!l_l_index5 < ji((!l_l_index - 1LL)))))) then
                           (
                             $break
                           );
                         (
                           !l_l_index6 := ji((!l_l_index4 + 1LL));
-                          !l_jfirst_N72190 := true;
+                          !l_jfirst_N72217 := true;
                           while (true)
                             (
-                              if not(!l_jfirst_N72190) then
+                              if not(!l_jfirst_N72217) then
                                 (
                                   !l_l_index6 := ji((!l_l_index6 + 1LL))
                                 );
-                              !l_jfirst_N72190 := false;
+                              !l_jfirst_N72217 := false;
                               if not(jt(jb((!l_l_index6 < ji((!l_l_index2 - 1LL)))))) then
                                 (
                                   $break

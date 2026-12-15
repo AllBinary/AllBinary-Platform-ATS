@@ -82,7 +82,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement LurchAI__m_processAI_1__pO (p_this: jl, p_p_allBinaryLayerManager: jl): jl = let
+implement LurchAI__m_processAI_1__pO__xAllBinaryLayerManager (p_this: jl, p_p_allBinaryLayerManager: jl): jl = let
   val l_l_allBinaryLayerManager = ref<jl>(0LL)
   val l_l_ownerLayerInterface = ref<jl>(0LL)
   val l_l_x = ref<jl>(0LL)

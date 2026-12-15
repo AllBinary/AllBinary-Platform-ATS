@@ -127,21 +127,21 @@ in
 end
 implement WeaponLayerArrayLayerCircularStaticPool__m_init_0 (p_this: jl): jl = let
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N72117 = ref<bool>(false)
+  val l_jfirst_N72132 = ref<bool>(false)
   val jret = ref<jl>(0LL)
 in
   try
     (
     (
       !l_l_index := 0LL;
-      !l_jfirst_N72117 := true;
+      !l_jfirst_N72132 := true;
       while (true)
         (
-          if not(!l_jfirst_N72117) then
+          if not(!l_jfirst_N72132) then
             (
               !l_l_index := ji((!l_l_index + 1LL))
             );
-          !l_jfirst_N72117 := false;
+          !l_jfirst_N72132 := false;
           if not(jt(jb((!l_l_index < WeaponLayerArrayLayerCircularStaticPool__uget_MAX(p_this))))) then
             (
               $break

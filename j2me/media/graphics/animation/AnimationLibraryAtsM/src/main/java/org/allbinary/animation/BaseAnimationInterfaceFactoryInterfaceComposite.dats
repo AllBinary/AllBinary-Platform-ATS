@@ -95,7 +95,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement BaseAnimationInterfaceFactoryInterfaceComposite__m_setBasicAnimationInterfaceFactoryInterfaceArray_1__pA (p_this: jl, p_p_basicAnimationInterfaceFactoryInterfaceArray: jl): jl = let
+implement BaseAnimationInterfaceFactoryInterfaceComposite__m_setBasicAnimationInterfaceFactoryInterfaceArray_1__pA__xBasicAnimationInterfaceFactoryInterfaceA (p_this: jl, p_p_basicAnimationInterfaceFactoryInterfaceArray: jl): jl = let
   val l_l_basicAnimationInterfaceFactoryInterfaceArray = ref<jl>(0LL)
 in
   (
@@ -104,7 +104,7 @@ in
     0LL
   )
 end
-implement BaseAnimationInterfaceFactoryInterfaceComposite__m_setInitialScale_1__pO (p_this: jl, p_p_scaleProperties: jl): jl = let
+implement BaseAnimationInterfaceFactoryInterfaceComposite__m_setInitialScale_1__pO__xScaleProperties (p_this: jl, p_p_scaleProperties: jl): jl = let
   val l_l_scaleProperties = ref<jl>(0LL)
 in
   (

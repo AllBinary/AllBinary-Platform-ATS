@@ -71,7 +71,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement SourceCollisionHelper__m_isCollidable_1__pO (p_this: jl, p_p_layerInterface: jl): jl = let
+implement SourceCollisionHelper__m_isCollidable_1__pO__xCollidableCompositeLayer (p_this: jl, p_p_layerInterface: jl): jl = let
   val l_l_layerInterface = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in

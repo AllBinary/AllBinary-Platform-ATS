@@ -113,7 +113,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_addListener_1__hO(MineLayer__uget_viewPositionEventHandler(p_this), p_this));
+    jr_discard(jm_addListener_1__hO__xAllBinaryLayer(MineLayer__uget_viewPositionEventHandler(p_this), p_this));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

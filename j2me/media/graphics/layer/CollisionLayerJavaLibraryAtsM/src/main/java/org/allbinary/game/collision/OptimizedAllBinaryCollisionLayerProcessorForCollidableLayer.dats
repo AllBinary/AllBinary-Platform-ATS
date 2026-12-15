@@ -69,7 +69,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_processAt_3__pOOI (p_this: jl, p_p_allBinaryLayerManager: jl, p_p_layerInterface: jl, p_p_startIndex: jl): jl = let
+implement OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_processAt_3__pOOI__xAllBinaryLayerManager_AllBinaryLayer_int (p_this: jl, p_p_allBinaryLayerManager: jl, p_p_layerInterface: jl, p_p_startIndex: jl): jl = let
   val l_l_allBinaryLayerManager = ref<jl>(0LL)
   val l_l_layerInterface = ref<jl>(0LL)
   val l_l_startIndex = ref<jl>(0LL)
@@ -80,7 +80,7 @@ implement OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_process
   val l_l_collidableInterfaceCompositeInterface2 = ref<jl>(0LL)
   val l_l_collidableBase2 = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N70569 = ref<bool>(false)
+  val l_jfirst_N70584 = ref<bool>(false)
   val jret = ref<jl>(0LL)
 in
   try
@@ -94,7 +94,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    if jt(jm_isCollidable_1__hO(!l_l_collidableBase, !l_l_collidableInterfaceCompositeInterface)) then
+    if jt(jm_isCollidable_1__hO__xCollidableCompositeLayer(!l_l_collidableBase, !l_l_collidableInterfaceCompositeInterface)) then
       (
         !l_l_layerManager := jm_getLayerManager_0(p_this);
         if (!jexc != 0LL) then
@@ -110,14 +110,14 @@ in
         !l_l_collidableBase2 := 0LL;
         (
           !l_l_index := ji((!l_l_startIndex + 1LL));
-          !l_jfirst_N70569 := true;
+          !l_jfirst_N70584 := true;
           while (true)
             (
-              if not(!l_jfirst_N70569) then
+              if not(!l_jfirst_N70584) then
                 (
                   !l_l_index := ji((!l_l_index + 1LL))
                 );
-              !l_jfirst_N70569 := false;
+              !l_jfirst_N70584 := false;
               if not(jt(jb((!l_l_index < !l_l_size)))) then
                 (
                   $break
@@ -132,14 +132,14 @@ in
                 (
                   $break
                 );
-              if jt(jb((jt(jm_isCollidable_1__hO(!l_l_collidableBase2, !l_l_collidableInterfaceCompositeInterface)) && jt(jm_isCollision_2__hOO(!l_l_collidableBase, !l_l_collidableInterfaceCompositeInterface, !l_l_collidableInterfaceCompositeInterface2))))) then
+              if jt(jb((jt(jm_isCollidable_1__hO__xCollidableCompositeLayer(!l_l_collidableBase2, !l_l_collidableInterfaceCompositeInterface)) && jt(jm_isCollision_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(!l_l_collidableBase, !l_l_collidableInterfaceCompositeInterface, !l_l_collidableInterfaceCompositeInterface2))))) then
                 (
-                  jr_discard(jm_collide_2__hOO(!l_l_collidableBase, !l_l_collidableInterfaceCompositeInterface, !l_l_collidableInterfaceCompositeInterface2));
+                  jr_discard(jm_collide_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(!l_l_collidableBase, !l_l_collidableInterfaceCompositeInterface, !l_l_collidableInterfaceCompositeInterface2));
                   if (!jexc != 0LL) then
                     (
                       $break
                     );
-                  jr_discard(jm_collide_2__hOO(!l_l_collidableBase2, !l_l_collidableInterfaceCompositeInterface2, !l_l_collidableInterfaceCompositeInterface));
+                  jr_discard(jm_collide_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(!l_l_collidableBase2, !l_l_collidableInterfaceCompositeInterface2, !l_l_collidableInterfaceCompositeInterface));
                   if (!jexc != 0LL) then
                     (
                       $break
@@ -156,7 +156,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_isProcessorLayer_1__pO (p_this: jl, p_p_layerInterface: jl): jl = let
+implement OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_isProcessorLayer_1__pO__xAllBinaryLayer (p_this: jl, p_p_layerInterface: jl): jl = let
   val l_l_layerInterface = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in

@@ -111,7 +111,7 @@ in
                 (
                   $break
                 );
-              jr_discard(jm_add_1__hO(BasicGeographicMapExtractedPathCacheFactory__uget_list(p_this), BasicArrayListS__new_1(!l_l_maxPaths)));
+              jr_discard(jm_add_1__hO__xBasicArrayListS(BasicGeographicMapExtractedPathCacheFactory__uget_list(p_this), BasicArrayListS__new_1(!l_l_maxPaths)));
               if (!jexc != 0LL) then
                 (
                   $break
@@ -146,7 +146,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement BasicGeographicMapExtractedPathCacheFactory__m_release_1__pO (p_this: jl, p_p_list: jl): jl = let
+implement BasicGeographicMapExtractedPathCacheFactory__m_release_1__pO__xBasicArrayList (p_this: jl, p_p_list: jl): jl = let
   val l_l_list = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -158,7 +158,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_add_1__hO(BasicGeographicMapExtractedPathCacheFactory__uget_list(p_this), !l_l_list));
+    jr_discard(jm_add_1__hO__xBasicArrayList(BasicGeographicMapExtractedPathCacheFactory__uget_list(p_this), !l_l_list));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

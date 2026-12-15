@@ -92,7 +92,7 @@
         </dependency>
         -->
 
-        <!-- Ats: AndroidUtil of J2MEForJ2MEJavaLibraryAts is used by a dependency (an optional dependency of a dependency is not transitive, and the Ats check of a module requires every file of its dependencies) -->
+        <!-- ATS: AndroidUtil of J2MEForJ2MEJavaLibraryAts is used by a dependency (an optional dependency of a dependency is not transitive, and the ATS check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>J2MEForJ2MEJavaLibraryAts</artifactId>
@@ -101,7 +101,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- Ats: Features of GameConfigurationJavaLibraryAts is used by a dependency (an optional dependency of a dependency is not transitive, and the Ats check of a module requires every file of its dependencies) -->
+        <!-- ATS: Features of GameConfigurationJavaLibraryAts is used by a dependency (an optional dependency of a dependency is not transitive, and the ATS check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>GameConfigurationJavaLibraryAts</artifactId>
@@ -110,7 +110,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- Ats: HardwareFactory of NoHardwareJavaLibraryAts is used by a dependency (an optional dependency of a dependency is not transitive, and the Ats check of a module requires every file of its dependencies) -->
+        <!-- ATS: HardwareFactory of NoHardwareJavaLibraryAts is used by a dependency (an optional dependency of a dependency is not transitive, and the ATS check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>NoHardwareJavaLibraryAts</artifactId>
@@ -119,7 +119,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- Ats: LogFormatUtil of LogJ2MEJavaLibraryAts is used by a dependency (an optional dependency of a dependency is not transitive, and the Ats check of a module requires every file of its dependencies) -->
+        <!-- ATS: LogFormatUtil of LogJ2MEJavaLibraryAts is used by a dependency (an optional dependency of a dependency is not transitive, and the ATS check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>LogJ2MEJavaLibraryAts</artifactId>
@@ -128,7 +128,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- Ats: Memory of ApplicationStatisticsJ2MELibraryAts is used by a dependency (an optional dependency of a dependency is not transitive, and the Ats check of a module requires every file of its dependencies) -->
+        <!-- ATS: Memory of ApplicationStatisticsJ2MELibraryAts is used by a dependency (an optional dependency of a dependency is not transitive, and the ATS check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>ApplicationStatisticsJ2MELibraryAts</artifactId>
@@ -137,7 +137,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- Ats: OpenGLFeatureUtil of OpenGLNoneOtherJavaLibraryAts is used by a dependency (an optional dependency of a dependency is not transitive, and the Ats check of a module requires every file of its dependencies) -->
+        <!-- ATS: OpenGLFeatureUtil of OpenGLNoneOtherJavaLibraryAts is used by a dependency (an optional dependency of a dependency is not transitive, and the ATS check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>OpenGLNoneOtherJavaLibraryAts</artifactId>
@@ -146,7 +146,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- Ats: OperatingSystemFactory of NoSystemJavaLibraryAts is used by a dependency (an optional dependency of a dependency is not transitive, and the Ats check of a module requires every file of its dependencies) -->
+        <!-- ATS: OperatingSystemFactory of NoSystemJavaLibraryAts is used by a dependency (an optional dependency of a dependency is not transitive, and the ATS check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>NoSystemJavaLibraryAts</artifactId>
@@ -155,7 +155,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- Ats: ThreadObjectUtil of ThreadJ2MELibraryAts is used by a dependency (an optional dependency of a dependency is not transitive, and the Ats check of a module requires every file of its dependencies) -->
+        <!-- ATS: ThreadObjectUtil of ThreadJ2MELibraryAts is used by a dependency (an optional dependency of a dependency is not transitive, and the ATS check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>ThreadJ2MELibraryAts</artifactId>
@@ -164,7 +164,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- Ats: ABCustomGaugeItem of NullCustomUIPreJavaLibraryAts is used by a dependency (an optional dependency of a dependency is not transitive, and the Ats check of a module requires every file of its dependencies) -->
+        <!-- ATS: ABCustomGaugeItem of NullCustomUIPreJavaLibraryAts is used by a dependency (an optional dependency of a dependency is not transitive, and the ATS check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>NullCustomUIPreJavaLibraryAts</artifactId>
@@ -173,7 +173,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- Ats: ImageCache of ImageCacheJ2MEJavaLibraryAts is used by a dependency (an optional dependency of a dependency is not transitive, and the Ats check of a module requires every file of its dependencies) -->
+        <!-- ATS: ImageCache of ImageCacheJ2MEJavaLibraryAts is used by a dependency (an optional dependency of a dependency is not transitive, and the ATS check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>ImageCacheJ2MEJavaLibraryAts</artifactId>
@@ -182,7 +182,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- Ats: KeyValuePersistance of GameConfigurationJ2MEJavaLibraryAts is used by a dependency (an optional dependency of a dependency is not transitive, and the Ats check of a module requires every file of its dependencies) -->
+        <!-- ATS: KeyValuePersistance of GameConfigurationJ2MEJavaLibraryAts is used by a dependency (an optional dependency of a dependency is not transitive, and the ATS check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>GameConfigurationJ2MEJavaLibraryAts</artifactId>
@@ -191,7 +191,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- Ats: MIDPUtil of J2MEOnlyJavaLibraryAts is used by a dependency (an optional dependency of a dependency is not transitive, and the Ats check of a module requires every file of its dependencies) -->
+        <!-- ATS: MIDPUtil of J2MEOnlyJavaLibraryAts is used by a dependency (an optional dependency of a dependency is not transitive, and the ATS check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>J2MEOnlyJavaLibraryAts</artifactId>
@@ -200,7 +200,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- Ats: MultiPlayerGameFeatureFactory of TempJavaLibraryAts is used by a dependency (an optional dependency of a dependency is not transitive, and the Ats check of a module requires every file of its dependencies) -->
+        <!-- ATS: MultiPlayerGameFeatureFactory of TempJavaLibraryAts is used by a dependency (an optional dependency of a dependency is not transitive, and the ATS check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>TempJavaLibraryAts</artifactId>
@@ -209,7 +209,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- Ats: TouchJ2ME of TouchJ2MENoneJavaLibraryAts is used by a dependency (an optional dependency of a dependency is not transitive, and the Ats check of a module requires every file of its dependencies) -->
+        <!-- ATS: TouchJ2ME of TouchJ2MENoneJavaLibraryAts is used by a dependency (an optional dependency of a dependency is not transitive, and the ATS check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>TouchJ2MENoneJavaLibraryAts</artifactId>
@@ -218,7 +218,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- Ats: GDResources of GameResourceNoneJavaLibraryAts is used by a dependency (an optional dependency of a dependency is not transitive, and the Ats check of a module requires every file of its dependencies) -->
+        <!-- ATS: GDResources of GameResourceNoneJavaLibraryAts is used by a dependency (an optional dependency of a dependency is not transitive, and the ATS check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary.game</groupId>
             <artifactId>GameResourceNoneJavaLibraryAts</artifactId>
@@ -227,7 +227,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- Ats: ResourceUtil of PCResourceLibraryAts is used by a dependency (an optional dependency of a dependency is not transitive, and the Ats check of a module requires every file of its dependencies) -->
+        <!-- ATS: ResourceUtil of PCResourceLibraryAts is used by a dependency (an optional dependency of a dependency is not transitive, and the ATS check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>PCResourceLibraryAts</artifactId>

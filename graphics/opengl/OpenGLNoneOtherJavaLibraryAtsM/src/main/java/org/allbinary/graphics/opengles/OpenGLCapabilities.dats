@@ -171,7 +171,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement OpenGLCapabilities__m_initCapabilities_1__pO (p_this: jl, p_p_gl: jl): jl = let
+implement OpenGLCapabilities__m_initCapabilities_1__pO__xAny (p_this: jl, p_p_gl: jl): jl = let
   val l_l_gl = ref<jl>(0LL)
 in
   (

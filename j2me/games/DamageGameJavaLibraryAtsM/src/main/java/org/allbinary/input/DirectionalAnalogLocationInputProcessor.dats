@@ -171,7 +171,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement DirectionalAnalogLocationInputProcessor__m_process_2__pOO (p_this: jl, p_p_allbinaryLayerManager: jl, p_p_analogLocationInput: jl): jl = let
+implement DirectionalAnalogLocationInputProcessor__m_process_2__pOO__xAllBinaryLayerManager_AnalogLocationInput (p_this: jl, p_p_allbinaryLayerManager: jl, p_p_analogLocationInput: jl): jl = let
   val l_l_allbinaryLayerManager = ref<jl>(0LL)
   val l_l_analogLocationInput = ref<jl>(0LL)
   val l_l_customGPoint = ref<jl>(0LL)

@@ -111,7 +111,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement IndependentVectorExplosionRotationAnimationFactory__m_getInstanceAnimation_1__pO (p_this: jl, p_p_animationInterface: jl): jl = let
+implement IndependentVectorExplosionRotationAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation (p_this: jl, p_p_animationInterface: jl): jl = let
   val l_l_animationInterface = ref<jl>(0LL)
   val l_l_frame = ref<jl>(0LL)
   val l_l_rotationAnimationInterface = ref<jl>(0LL)

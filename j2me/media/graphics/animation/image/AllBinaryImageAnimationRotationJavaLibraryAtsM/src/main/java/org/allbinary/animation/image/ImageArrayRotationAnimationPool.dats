@@ -99,7 +99,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ImageArrayRotationAnimationPool__m_remove_1__pO (p_this: jl, p_p_key: jl): jl = let
+implement ImageArrayRotationAnimationPool__m_remove_1__pO__xAny (p_this: jl, p_p_key: jl): jl = let
   val l_l_key = ref<jl>(0LL)
   val l_l_cacheableInterface = ref<jl>(0LL)
   val l_l_allBinaryImageRotationAnimationInfo = ref<jl>(0LL)
@@ -109,7 +109,7 @@ in
   try
     (
     !l_l_key := p_p_key;
-    !l_l_cacheableInterface := BasicArrayListResetablePool__m_remove_1__hO(p_this, !l_l_key);
+    !l_l_cacheableInterface := BasicArrayListResetablePool__m_remove_1__hO__xAny(p_this, !l_l_key);
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

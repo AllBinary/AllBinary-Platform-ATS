@@ -105,7 +105,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement CommandUriAction__m_add_2__pOS (p_this: jl, p_p_command: jl, p_p_url: jl): jl = let
+implement CommandUriAction__m_add_2__pOS__xCommand_String (p_this: jl, p_p_command: jl, p_p_url: jl): jl = let
   val l_l_command = ref<jl>(0LL)
   val l_l_url = ref<jl>(0LL)
 in
@@ -115,7 +115,7 @@ in
     0LL
   )
 end
-implement CommandUriAction__m_process_1__pO (p_this: jl, p_p_command: jl): jl = let
+implement CommandUriAction__m_process_1__pO__xCommand (p_this: jl, p_p_command: jl): jl = let
   val l_l_command = ref<jl>(0LL)
 in
   (

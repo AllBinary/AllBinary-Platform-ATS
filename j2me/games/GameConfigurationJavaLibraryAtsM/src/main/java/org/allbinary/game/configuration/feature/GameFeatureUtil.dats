@@ -125,7 +125,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement GameFeatureUtil__m_setDefault_1__pO (p_this: jl, p_p_choiceGroup: jl): jl = let
+implement GameFeatureUtil__m_setDefault_1__pO__xChoiceGroup (p_this: jl, p_p_choiceGroup: jl): jl = let
   val l_l_choiceGroup = ref<jl>(0LL)
   val l_l_stringBuffer = ref<jl>(0LL)
   val l_l_METHOD_NAME = ref<jl>(0LL)
@@ -135,7 +135,7 @@ implement GameFeatureUtil__m_setDefault_1__pO (p_this: jl, p_p_choiceGroup: jl):
   val l_l_total = ref<jl>(0LL)
   val l_l_features = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N75207 = ref<bool>(false)
+  val l_jfirst_N75258 = ref<bool>(false)
   val l_l_isSelected = ref<jl>(0LL)
   val l_l_selectedChoiceLabel = ref<jl>(0LL)
   val l_l_gameFeature = ref<jl>(0LL)
@@ -184,14 +184,14 @@ in
       );
     (
       !l_l_index := 0LL;
-      !l_jfirst_N75207 := true;
+      !l_jfirst_N75258 := true;
       while (true)
         (
-          if not(!l_jfirst_N75207) then
+          if not(!l_jfirst_N75258) then
             (
               !l_l_index := ji((!l_l_index + 1LL))
             );
-          !l_jfirst_N75207 := false;
+          !l_jfirst_N75258 := false;
           if not(jt(jb((!l_l_index < jr_alen(!l_l_selectedArray_return))))) then
             (
               $break
@@ -241,9 +241,9 @@ in
             (
               $break
             );
-          if jt(jm_isDefault_1__hO(!l_l_features, !l_l_gameFeature)) then
+          if jt(jm_isDefault_1__hO__xFeature(!l_l_features, !l_l_gameFeature)) then
             (
-              jr_discard(jm_add_1__hO(!l_l_features, !l_l_gameFeature));
+              jr_discard(jm_add_1__hO__xFeature(!l_l_features, !l_l_gameFeature));
               if (!jexc != 0LL) then
                 (
                   $break
@@ -256,7 +256,7 @@ in
             )
           else
             (
-              jr_discard(jm_remove_1__hO(!l_l_features, !l_l_gameFeature));
+              jr_discard(jm_remove_1__hO__xFeature(!l_l_features, !l_l_gameFeature));
               if (!jexc != 0LL) then
                 (
                   $break
@@ -277,7 +277,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement GameFeatureUtil__m_updateMultiple_1__pO (p_this: jl, p_p_choiceGroup: jl): jl = let
+implement GameFeatureUtil__m_updateMultiple_1__pO__xChoiceGroup (p_this: jl, p_p_choiceGroup: jl): jl = let
   val l_l_choiceGroup = ref<jl>(0LL)
   val l_l_stringBuffer = ref<jl>(0LL)
   val l_l_METHOD_NAME = ref<jl>(0LL)
@@ -287,7 +287,7 @@ implement GameFeatureUtil__m_updateMultiple_1__pO (p_this: jl, p_p_choiceGroup: 
   val l_l_total = ref<jl>(0LL)
   val l_l_features = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N76309 = ref<bool>(false)
+  val l_jfirst_N76360 = ref<bool>(false)
   val l_l_isSelected = ref<jl>(0LL)
   val l_l_selectedChoiceLabel = ref<jl>(0LL)
   val l_l_gameFeature = ref<jl>(0LL)
@@ -336,14 +336,14 @@ in
       );
     (
       !l_l_index := 0LL;
-      !l_jfirst_N76309 := true;
+      !l_jfirst_N76360 := true;
       while (true)
         (
-          if not(!l_jfirst_N76309) then
+          if not(!l_jfirst_N76360) then
             (
               !l_l_index := ji((!l_l_index + 1LL))
             );
-          !l_jfirst_N76309 := false;
+          !l_jfirst_N76360 := false;
           if not(jt(jb((!l_l_index < jr_alen(!l_l_selectedArray_return))))) then
             (
               $break
@@ -393,17 +393,17 @@ in
             (
               $break
             );
-          if jt(jb((jt(jnot(!l_l_isSelected)) && jt(jm_isFeature_1__hO(!l_l_features, !l_l_gameFeature))))) then
+          if jt(jb((jt(jnot(!l_l_isSelected)) && jt(jm_isFeature_1__hO__xFeature(!l_l_features, !l_l_gameFeature))))) then
             (
-              jr_discard(jm_remove_1__hO(!l_l_features, !l_l_gameFeature));
+              jr_discard(jm_remove_1__hO__xFeature(!l_l_features, !l_l_gameFeature));
               if (!jexc != 0LL) then
                 (
                   $break
                 )
             )
-          else (if jt(jb((jt(!l_l_isSelected) && jt(jnot(jm_isFeature_1__hO(!l_l_features, !l_l_gameFeature)))))) then
+          else (if jt(jb((jt(!l_l_isSelected) && jt(jnot(jm_isFeature_1__hO__xFeature(!l_l_features, !l_l_gameFeature)))))) then
             (
-              jr_discard(jm_add_1__hO(!l_l_features, !l_l_gameFeature));
+              jr_discard(jm_add_1__hO__xFeature(!l_l_features, !l_l_gameFeature));
               if (!jexc != 0LL) then
                 (
                   $break
@@ -419,7 +419,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement GameFeatureUtil__m_updateExclusiveForChoiceGroup_1__pO (p_this: jl, p_p_choiceGroup: jl): jl = let
+implement GameFeatureUtil__m_updateExclusiveForChoiceGroup_1__pO__xChoiceGroup (p_this: jl, p_p_choiceGroup: jl): jl = let
   val l_l_choiceGroup = ref<jl>(0LL)
   val l_l_stringBuffer = ref<jl>(0LL)
   val l_l_METHOD_NAME = ref<jl>(0LL)
@@ -428,7 +428,7 @@ implement GameFeatureUtil__m_updateExclusiveForChoiceGroup_1__pO (p_this: jl, p_
   val l_l_selectedArray_return = ref<jl>(0LL)
   val l_l_total = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N77365 = ref<bool>(false)
+  val l_jfirst_N77416 = ref<bool>(false)
   val l_l_isSelected = ref<jl>(0LL)
   val l_l_selectedChoiceLabel = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -471,14 +471,14 @@ in
       );
     (
       !l_l_index := 0LL;
-      !l_jfirst_N77365 := true;
+      !l_jfirst_N77416 := true;
       while (true)
         (
-          if not(!l_jfirst_N77365) then
+          if not(!l_jfirst_N77416) then
             (
               !l_l_index := ji((!l_l_index + 1LL))
             );
-          !l_jfirst_N77365 := false;
+          !l_jfirst_N77416 := false;
           if not(jt(jb((!l_l_index < jr_alen(!l_l_selectedArray_return))))) then
             (
               $break
@@ -556,9 +556,9 @@ in
         (!jret := 0LL; $raise JRet())
       );
     !l_l_name := 0LL;
-    while (jt(jm_hasMoreElements_1__hO(GameFeatureUtil__uget_enumerationUtil(p_this), !l_l_enumeration)))
+    while (jt(jm_hasMoreElements_1__hO__xEnumeration(GameFeatureUtil__uget_enumerationUtil(p_this), !l_l_enumeration)))
       (
-        !l_l_name := jm_nextElement_1__hO(GameFeatureUtil__uget_enumerationUtil(p_this), !l_l_enumeration);
+        !l_l_name := jm_nextElement_1__hO__xEnumeration(GameFeatureUtil__uget_enumerationUtil(p_this), !l_l_enumeration);
         if (!jexc != 0LL) then
           (
             $break
@@ -586,7 +586,7 @@ implement GameFeatureUtil__m_updateExclusive_1__pS (p_this: jl, p_p_selectedChoi
   val l_l_anyType = ref<jl>(0LL)
   val l_l_size = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N78590 = ref<bool>(false)
+  val l_jfirst_N78641 = ref<bool>(false)
   val jret = ref<jl>(0LL)
 in
   try
@@ -607,7 +607,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    !l_l_objectArray := jm_getKeysAsArray_1__hO(HashtableUtil__s_getInstance_0(), !l_l_hashtable);
+    !l_l_objectArray := jm_getKeysAsArray_1__hO__xABHashtable(HashtableUtil__s_getInstance_0(), !l_l_hashtable);
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -617,14 +617,14 @@ in
     !l_l_size := jr_alen(!l_l_objectArray);
     (
       !l_l_index := 0LL;
-      !l_jfirst_N78590 := true;
+      !l_jfirst_N78641 := true;
       while (true)
         (
-          if not(!l_jfirst_N78590) then
+          if not(!l_jfirst_N78641) then
             (
               !l_l_index := ji((!l_l_index + 1LL))
             );
-          !l_jfirst_N78590 := false;
+          !l_jfirst_N78641 := false;
           if not(jt(jb((!l_l_index < !l_l_size)))) then
             (
               $break
@@ -634,12 +634,12 @@ in
             (
               $break
             );
-          !l_l_basicArrayList := jm_get_1__hO(!l_l_hashtable, !l_l_anyType);
+          !l_l_basicArrayList := jm_get_1__hO__xAny(!l_l_hashtable, !l_l_anyType);
           if (!jexc != 0LL) then
             (
               $break
             );
-          jr_discard(jm_updateExclusiveList_2__hOO(p_this, !l_l_gameFeature, !l_l_basicArrayList));
+          jr_discard(jm_updateExclusiveList_2__hOO__xFeature_BasicArrayList(p_this, !l_l_gameFeature, !l_l_basicArrayList));
           if (!jexc != 0LL) then
             (
               $break
@@ -654,28 +654,28 @@ in
     )
   with ~JRet() => !jret
 end
-implement GameFeatureUtil__m_updateExclusiveList_2__pOO (p_this: jl, p_p_gameFeature: jl, p_p_list: jl): jl = let
+implement GameFeatureUtil__m_updateExclusiveList_2__pOO__xFeature_BasicArrayList (p_this: jl, p_p_gameFeature: jl, p_p_list: jl): jl = let
   val l_l_gameFeature = ref<jl>(0LL)
   val l_l_list = ref<jl>(0LL)
   val l_l_features = ref<jl>(0LL)
   val l_l_addIndex = ref<jl>(0LL)
   val l_l_size = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N79033 = ref<bool>(false)
+  val l_jfirst_N79084 = ref<bool>(false)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_gameFeature := p_p_gameFeature;
     !l_l_list := p_p_list;
-    if jt(jm_contains_1__hO(!l_l_list, !l_l_gameFeature)) then
+    if jt(jm_contains_1__hO__xFeature(!l_l_list, !l_l_gameFeature)) then
       (
         !l_l_features := Features__s_getInstance_0();
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
           );
-        !l_l_addIndex := jm_indexOf_1__hO(!l_l_list, !l_l_gameFeature);
+        !l_l_addIndex := jm_indexOf_1__hO__xFeature(!l_l_list, !l_l_gameFeature);
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
@@ -687,21 +687,21 @@ in
           );
         (
           !l_l_index := 0LL;
-          !l_jfirst_N79033 := true;
+          !l_jfirst_N79084 := true;
           while (true)
             (
-              if not(!l_jfirst_N79033) then
+              if not(!l_jfirst_N79084) then
                 (
                   !l_l_index := ji((!l_l_index + 1LL))
                 );
-              !l_jfirst_N79033 := false;
+              !l_jfirst_N79084 := false;
               if not(jt(jb((!l_l_index < !l_l_size)))) then
                 (
                   $break
                 );
               if jt(jb((!l_l_addIndex != !l_l_index))) then
                 (
-                  jr_discard(jm_remove_1__hO(!l_l_features, jr_aget(jgetf_objectArray(!l_l_list), !l_l_index)));
+                  jr_discard(jm_remove_1__hO__xFeature(!l_l_features, jr_aget(jgetf_objectArray(!l_l_list), !l_l_index)));
                   if (!jexc != 0LL) then
                     (
                       $break
@@ -709,7 +709,7 @@ in
                 )
               else
                 (
-                  jr_discard(jm_add_1__hO(!l_l_features, jr_aget(jgetf_objectArray(!l_l_list), !l_l_index)));
+                  jr_discard(jm_add_1__hO__xFeature(!l_l_features, jr_aget(jgetf_objectArray(!l_l_list), !l_l_index)));
                   if (!jexc != 0LL) then
                     (
                       $break

@@ -161,7 +161,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement BasicPlatormGeographicMapCellType__m_isType_1__pO (p_this: jl, p_p_type: jl): jl = let
+implement BasicPlatormGeographicMapCellType__m_isType_1__pO__xGeographicMapCellType (p_this: jl, p_p_type: jl): jl = let
   val l_l_type = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in

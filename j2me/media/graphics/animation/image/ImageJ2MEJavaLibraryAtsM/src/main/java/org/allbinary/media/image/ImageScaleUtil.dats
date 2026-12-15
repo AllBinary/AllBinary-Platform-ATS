@@ -97,7 +97,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ImageScaleUtil__m_createImage2_7__pOODDDDZ (p_this: jl, p_p_imageCache: jl, p_p_originalImage: jl, p_p_scaleNominatorX: jl, p_p_scaleDenominatorX: jl, p_p_scaleNominatorY: jl, p_p_scaleDenominatorY: jl, p_p_cached: jl): jl = let
+implement ImageScaleUtil__m_createImage2_7__pOODDDDZ__xImageCache_Image_float_float_float_float_boolean (p_this: jl, p_p_imageCache: jl, p_p_originalImage: jl, p_p_scaleNominatorX: jl, p_p_scaleDenominatorX: jl, p_p_scaleNominatorY: jl, p_p_scaleDenominatorY: jl, p_p_cached: jl): jl = let
   val l_l_imageCache = ref<jl>(0LL)
   val l_l_originalImage = ref<jl>(0LL)
   val l_l_scaleNominatorX = ref<jl>(0LL)
@@ -116,12 +116,12 @@ in
     !l_l_scaleNominatorY := p_p_scaleNominatorY;
     !l_l_scaleDenominatorY := p_p_scaleDenominatorY;
     !l_l_cached := p_p_cached;
-    (!jret := jm_createImage3_8__hOODDDDZZ(p_this, !l_l_imageCache, !l_l_originalImage, !l_l_scaleNominatorX, !l_l_scaleDenominatorX, !l_l_scaleNominatorY, !l_l_scaleDenominatorY, !l_l_cached, 1LL); $raise JRet());
+    (!jret := jm_createImage3_8__hOODDDDZZ__xImageCache_Image_float_float_float_float_boolean_boolean(p_this, !l_l_imageCache, !l_l_originalImage, !l_l_scaleNominatorX, !l_l_scaleDenominatorX, !l_l_scaleNominatorY, !l_l_scaleDenominatorY, !l_l_cached, 1LL); $raise JRet());
     0LL
     )
   with ~JRet() => !jret
 end
-implement ImageScaleUtil__m_createImage3_8__pOODDDDZZ (p_this: jl, p_p_imageCache: jl, p_p_originalImage: jl, p_p_scaleNominatorX: jl, p_p_scaleDenominatorX: jl, p_p_scaleNominatorY: jl, p_p_scaleDenominatorY: jl, p_p_cached: jl, p_p_mutable: jl): jl = let
+implement ImageScaleUtil__m_createImage3_8__pOODDDDZZ__xImageCache_Image_float_float_float_float_boolean_boolean (p_this: jl, p_p_imageCache: jl, p_p_originalImage: jl, p_p_scaleNominatorX: jl, p_p_scaleDenominatorX: jl, p_p_scaleNominatorY: jl, p_p_scaleDenominatorY: jl, p_p_cached: jl, p_p_mutable: jl): jl = let
   val l_l_imageCache = ref<jl>(0LL)
   val l_l_originalImage = ref<jl>(0LL)
   val l_l_scaleNominatorX = ref<jl>(0LL)

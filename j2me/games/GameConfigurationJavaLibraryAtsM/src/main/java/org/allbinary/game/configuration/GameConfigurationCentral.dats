@@ -200,7 +200,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement GameConfigurationCentral__m_load_1__pO (p_this: jl, p_p_abeClientInformation: jl): jl = let
+implement GameConfigurationCentral__m_load_1__pO__xAbeClientInformationInterface (p_this: jl, p_p_abeClientInformation: jl): jl = let
   val l_l_abeClientInformation = ref<jl>(0LL)
   val l_l_commonStrings = ref<jl>(0LL)
   val l_l_smallIntegerSingletonFactory = ref<jl>(0LL)
@@ -237,7 +237,7 @@ in
           (
             $break
           );
-        jr_discard(jm_loadAll_1__hO(!l_l_keyValuePersistance, !l_l_abeClientInformation));
+        jr_discard(jm_loadAll_1__hO__xAbeClientInformationInterface(!l_l_keyValuePersistance, !l_l_abeClientInformation));
         if (!jexc != 0LL) then
           (
             $break
@@ -259,7 +259,7 @@ in
               (
                 $break
               );
-            !l_l_value := jm_get_1__hO(!l_l_hashtable, !l_l_anyType);
+            !l_l_value := jm_get_1__hO__xAny(!l_l_hashtable, !l_l_anyType);
             if (!jexc != 0LL) then
               (
                 $break

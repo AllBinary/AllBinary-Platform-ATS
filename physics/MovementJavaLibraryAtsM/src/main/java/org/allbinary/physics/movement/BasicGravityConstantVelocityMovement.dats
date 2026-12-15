@@ -80,14 +80,14 @@ in
     )
   with ~JRet() => !jret
 end
-implement BasicGravityConstantVelocityMovement__m_process_1__pO (p_this: jl, p_p_layer: jl): jl = let
+implement BasicGravityConstantVelocityMovement__m_process_1__pO__xAllBinaryGameLayer (p_this: jl, p_p_layer: jl): jl = let
   val l_l_layer = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_layer := p_p_layer;
-    jr_discard(BasicConstantVelocityMovement__m_process_1__hO(p_this, !l_l_layer));
+    jr_discard(BasicConstantVelocityMovement__m_process_1__hO__xAllBinaryGameLayer(p_this, !l_l_layer));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

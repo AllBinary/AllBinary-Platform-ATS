@@ -106,7 +106,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement GameOptionsFormFactory__m_init_4__pOSOO (p_this: jl, p_p_commandListener: jl, p_p_title: jl, p_p_backgrounBasicColor: jl, p_p_foregroundBasicColor: jl): jl = let
+implement GameOptionsFormFactory__m_init_4__pOSOO__xCommandListener_String_BasicColor_BasicColor (p_this: jl, p_p_commandListener: jl, p_p_title: jl, p_p_backgrounBasicColor: jl, p_p_foregroundBasicColor: jl): jl = let
   val l_l_commandListener = ref<jl>(0LL)
   val l_l_title = ref<jl>(0LL)
   val l_l_backgrounBasicColor = ref<jl>(0LL)

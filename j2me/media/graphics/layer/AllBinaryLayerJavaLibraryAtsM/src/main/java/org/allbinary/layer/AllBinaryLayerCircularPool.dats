@@ -69,7 +69,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__pOI (p_this: jl, p_p_allbinaryLayerFactoryInterface: jl, p_p_total: jl): jl = let
+implement AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__pOI__xAllBinaryLayerFactoryInterface_int (p_this: jl, p_p_allbinaryLayerFactoryInterface: jl, p_p_total: jl): jl = let
   val l_l_allbinaryLayerFactoryInterface = ref<jl>(0LL)
   val l_l_total = ref<jl>(0LL)
   val l_l_localIndex = ref<jl>(0LL)

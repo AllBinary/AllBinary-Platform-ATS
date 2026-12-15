@@ -121,7 +121,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement VectorExplosionGenerator__m_createList_3__pOIO (p_this: jl, p_p_list: jl, p_p_howMuch: jl, p_p_type: jl): jl = let
+implement VectorExplosionGenerator__m_createList_3__pOIO__xBasicArrayList_int_VectorExplosionType (p_this: jl, p_p_list: jl, p_p_howMuch: jl, p_p_type: jl): jl = let
   val l_l_list = ref<jl>(0LL)
   val l_l_howMuch = ref<jl>(0LL)
   val l_l_type = ref<jl>(0LL)
@@ -188,7 +188,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement VectorExplosionGenerator__m_getInstance_3__pAIO (p_this: jl, p_p_points: jl, p_p_howMuch: jl, p_p_type: jl): jl = let
+implement VectorExplosionGenerator__m_getInstance_3__pAIO__xintAA_int_VectorExplosionType (p_this: jl, p_p_points: jl, p_p_howMuch: jl, p_p_type: jl): jl = let
   val l_l_points = ref<jl>(0LL)
   val l_l_howMuch = ref<jl>(0LL)
   val l_l_type = ref<jl>(0LL)
@@ -212,7 +212,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    !l_l_newPoints := jm_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__hOI(VectorExplosionGenerator__uget_vectorAnimationUtil(p_this), !l_l_pointsBasicArrayList, jm_size_0(!l_l_tempBasicArrayList));
+    !l_l_newPoints := jm_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__hOI__xBasicArrayList_int(VectorExplosionGenerator__uget_vectorAnimationUtil(p_this), !l_l_pointsBasicArrayList, jm_size_0(!l_l_tempBasicArrayList));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -222,7 +222,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement VectorExplosionGenerator__m_getInstanceStartFrame_4__pAIOZ (p_this: jl, p_p_points: jl, p_p_howMuch: jl, p_p_type: jl, p_p_startFrame: jl): jl = let
+implement VectorExplosionGenerator__m_getInstanceStartFrame_4__pAIOZ__xintAA_int_VectorExplosionType_boolean (p_this: jl, p_p_points: jl, p_p_howMuch: jl, p_p_type: jl, p_p_startFrame: jl): jl = let
   val l_l_points = ref<jl>(0LL)
   val l_l_howMuch = ref<jl>(0LL)
   val l_l_type = ref<jl>(0LL)
@@ -267,7 +267,7 @@ in
               (
                 $break
               );
-            jr_discard(jm_add_1__hO(!l_l_pointsBasicArrayList, !l_l_pointBasicArrayList));
+            jr_discard(jm_add_1__hO__xBasicArrayList(!l_l_pointsBasicArrayList, !l_l_pointBasicArrayList));
             if (!jexc != 0LL) then
               (
                 $break
@@ -307,7 +307,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement VectorExplosionGenerator__m_createListFromPoints_4__pOAIO (p_this: jl, p_p_tempBasicArrayList: jl, p_p_points: jl, p_p_howMuch: jl, p_p_type: jl): jl = let
+implement VectorExplosionGenerator__m_createListFromPoints_4__pOAIO__xBasicArrayList_intAA_int_VectorExplosionType (p_this: jl, p_p_tempBasicArrayList: jl, p_p_points: jl, p_p_howMuch: jl, p_p_type: jl): jl = let
   val l_l_tempBasicArrayList = ref<jl>(0LL)
   val l_l_points = ref<jl>(0LL)
   val l_l_howMuch = ref<jl>(0LL)
@@ -357,14 +357,14 @@ in
           (
             $break
           );
-        !l_l_sectionBasicArrayList := RandomTranslation__s_getInstance_2__hOI(!l_l_sectionBasicArrayList, !l_l_howMuch);
+        !l_l_sectionBasicArrayList := RandomTranslation__s_getInstance_2__hOI__xBasicArrayList_int(!l_l_sectionBasicArrayList, !l_l_howMuch);
         if (!jexc != 0LL) then
           (
             $break
           );
         if jt(jb((!l_l_type = VectorExplosionGenerator__uget_ROTATION(p_this)))) then
           (
-            !l_l_sectionBasicArrayList := jm_getInstanceList_2__hOI(VectorExplosionGenerator__uget_randomRotationFactory(p_this), !l_l_sectionBasicArrayList, !l_l_howMuch);
+            !l_l_sectionBasicArrayList := jm_getInstanceList_2__hOI__xBasicArrayList_int(VectorExplosionGenerator__uget_randomRotationFactory(p_this), !l_l_sectionBasicArrayList, !l_l_howMuch);
             if (!jexc != 0LL) then
               (
                 $break
@@ -423,7 +423,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement VectorExplosionGenerator__m_createPointsBasicArrayList_1__pA (p_this: jl, p_p_points: jl): jl = let
+implement VectorExplosionGenerator__m_createPointsBasicArrayList_1__pA__xintAA (p_this: jl, p_p_points: jl): jl = let
   val l_l_points = ref<jl>(0LL)
   val l_l_firstPointBasicArrayList = ref<jl>(0LL)
   val l_l_pointFactory = ref<jl>(0LL)

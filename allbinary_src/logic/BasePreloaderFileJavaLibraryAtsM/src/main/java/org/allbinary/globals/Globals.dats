@@ -106,7 +106,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement Globals__m_init_2__pOS (p_this: jl, p_p_classLoader: jl, p_p_pathString: jl): jl = let
+implement Globals__m_init_2__pOS__xClassLoader_String (p_this: jl, p_p_classLoader: jl, p_p_pathString: jl): jl = let
   val l_l_classLoader = ref<jl>(0LL)
   val l_l_pathString = ref<jl>(0LL)
   val l_l_commonStrings = ref<jl>(0LL)
@@ -134,12 +134,12 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(URLGLOBALS__s_init_1__hO(!l_l_appUrlGlobals));
+    jr_discard(URLGLOBALS__s_init_1__hO__xAppUrlGlobals(!l_l_appUrlGlobals));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(WebappClassLoaderInfo__s_setLoader_1__hO(!l_l_classLoader));
+    jr_discard(WebappClassLoaderInfo__s_setLoader_1__hO__xClassLoader(!l_l_classLoader));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

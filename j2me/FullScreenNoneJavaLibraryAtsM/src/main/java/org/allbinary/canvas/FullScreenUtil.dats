@@ -96,7 +96,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement FullScreenUtil__m_initOnRun_2__pOO (p_this: jl, p_p_fullScreenInterface: jl, p_p_commandListener: jl): jl = let
+implement FullScreenUtil__m_initOnRun_2__pOO__xCanvas_CommandListener (p_this: jl, p_p_fullScreenInterface: jl, p_p_commandListener: jl): jl = let
   val l_l_fullScreenInterface = ref<jl>(0LL)
   val l_l_commandListener = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -107,7 +107,7 @@ in
     !l_l_commandListener := p_p_commandListener;
     if jt(jb((!l_l_commandListener != 0LL))) then
       (
-        jr_discard(jm_init_1__hO(p_this, !l_l_fullScreenInterface));
+        jr_discard(jm_init_1__hO__xCanvas(p_this, !l_l_fullScreenInterface));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
@@ -117,7 +117,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement FullScreenUtil__m_init_1__pO (p_this: jl, p_p_fullScreenInterface: jl): jl = let
+implement FullScreenUtil__m_init_1__pO__xCanvas (p_this: jl, p_p_fullScreenInterface: jl): jl = let
   val l_l_fullScreenInterface = ref<jl>(0LL)
 in
   (
@@ -153,7 +153,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement FullScreenUtil__m_isScreenChangeCanvas_1__pO (p_this: jl, p_p_fullScreenInterface: jl): jl = let
+implement FullScreenUtil__m_isScreenChangeCanvas_1__pO__xCanvas (p_this: jl, p_p_fullScreenInterface: jl): jl = let
   val l_l_fullScreenInterface = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in

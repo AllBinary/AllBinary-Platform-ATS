@@ -94,7 +94,7 @@ in
           (
             (!jret := 0LL; $raise JRet())
           );
-        jr_discard(jm_add_2__hSO(GameFeatureChoiceGroups__s_getMultipleInstance_0(), jr_str("OpenGL (Complete Restart)"), !l_l_openGLMultipleList));
+        jr_discard(jm_add_2__hSO__xString_BasicArrayList(GameFeatureChoiceGroups__s_getMultipleInstance_0(), jr_str("OpenGL (Complete Restart)"), !l_l_openGLMultipleList));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
@@ -114,7 +114,7 @@ in
           (
             (!jret := 0LL; $raise JRet())
           );
-        jr_discard(jm_add_2__hSO(GameFeatureChoiceGroups__s_getExclusiveInstance_0(), jr_str("OpenGL Version Selector"), !l_l_openGLVersionSelectorMultipleList));
+        jr_discard(jm_add_2__hSO__xString_BasicArrayList(GameFeatureChoiceGroups__s_getExclusiveInstance_0(), jr_str("OpenGL Version Selector"), !l_l_openGLVersionSelectorMultipleList));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
@@ -134,7 +134,7 @@ in
           (
             (!jret := 0LL; $raise JRet())
           );
-        jr_discard(jm_add_2__hSO(GameFeatureChoiceGroups__s_getExclusiveInstance_0(), jr_str("OpenGL Image Color RGBA"), !l_l_openGLImageColorMultipleList));
+        jr_discard(jm_add_2__hSO__xString_BasicArrayList(GameFeatureChoiceGroups__s_getExclusiveInstance_0(), jr_str("OpenGL Image Color RGBA"), !l_l_openGLImageColorMultipleList));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())

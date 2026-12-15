@@ -165,7 +165,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_initCommands_1__hO(p_this, !l_l_cmdListener));
+    jr_discard(jm_initCommands_1__hO__xCommandListener(p_this, !l_l_cmdListener));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -222,7 +222,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement GameCommandCanvas__m_updateMeasurement_1__pO (p_this: jl, p_p_graphics: jl): jl = let
+implement GameCommandCanvas__m_updateMeasurement_1__pO__xGraphics (p_this: jl, p_p_graphics: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
   val l_l_font = ref<jl>(0LL)
   val l_l_rectangle = ref<jl>(0LL)
@@ -239,7 +239,7 @@ in
           (
             $break
           );
-        jr_discard(jm_putF_3__hSOS(GameCommandCanvas__uget_logUtil(p_this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START(GameCommandCanvas__uget_commonStrings(p_this))), jgetf_FD_WIDTH(GameCommandCanvas__uget_canvasStrings(p_this))), MyFontProcessor__s_defaultCharWidth_1__hO(!l_l_font)), jgetf_FD_HEIGHT(GameCommandCanvas__uget_canvasStrings(p_this))), jm_getHeight_0(!l_l_font))), p_this, jgetf_UPDATE_MEASUREMENT(GameCommandCanvas__uget_canvasStrings(p_this))));
+        jr_discard(jm_putF_3__hSOS(GameCommandCanvas__uget_logUtil(p_this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START(GameCommandCanvas__uget_commonStrings(p_this))), jgetf_FD_WIDTH(GameCommandCanvas__uget_canvasStrings(p_this))), MyFontProcessor__s_defaultCharWidth_1__hO__xFont(!l_l_font)), jgetf_FD_HEIGHT(GameCommandCanvas__uget_canvasStrings(p_this))), jm_getHeight_0(!l_l_font))), p_this, jgetf_UPDATE_MEASUREMENT(GameCommandCanvas__uget_canvasStrings(p_this))));
         if (!jexc != 0LL) then
           (
             $break
@@ -289,7 +289,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement GameCommandCanvas__m_onEvent_1__pO (p_this: jl, p_p_eventObject: jl): jl = let
+implement GameCommandCanvas__m_onEvent_1__pO__xAllBinaryEventObject (p_this: jl, p_p_eventObject: jl): jl = let
   val l_l_eventObject = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -305,7 +305,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement GameCommandCanvas__m_onDisplayChangeEvent_1__pO (p_this: jl, p_p_displayChangeEvent: jl): jl = let
+implement GameCommandCanvas__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent (p_this: jl, p_p_displayChangeEvent: jl): jl = let
   val l_l_displayChangeEvent = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -322,7 +322,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement GameCommandCanvas__m_initCommands_1__pO (p_this: jl, p_p_cmdListener: jl): jl = let
+implement GameCommandCanvas__m_initCommands_1__pO__xCommandListener (p_this: jl, p_p_cmdListener: jl): jl = let
   val l_l_cmdListener = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -339,7 +339,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_setCommandListener_1__hO(p_this, !l_l_cmdListener));
+    jr_discard(jm_setCommandListener_1__hO__xCommandListener(p_this, !l_l_cmdListener));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -362,7 +362,7 @@ in
     jr_discard(GameCommandCanvas__uset_menuForm(p_this, !l_l_form));
     if jt(jb((!l_l_form != ScrollSelectionFormNoneFactory__s_getInstance_0()))) then
       (
-        jr_discard(jm_setMenuInputProcessor_1__hO(p_this, ImmediateCommandFormInputProcessor__new_4(BasicArrayListD__new_0(), (~1LL), p_this, !l_l_form)));
+        jr_discard(jm_setMenuInputProcessor_1__hO__xImmediateCommandFormInputProcessor(p_this, ImmediateCommandFormInputProcessor__new_4(BasicArrayListD__new_0(), (~1LL), p_this, !l_l_form)));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
@@ -656,12 +656,12 @@ in
               (
                 $break
               );
-            jr_discard(jm_fireEvent_1__hO(GameCommandCanvas__uget_downGameKeyEventHandler(p_this), !l_l_gameKeyEvent));
+            jr_discard(jm_fireEvent_1__hO__xGameKeyEvent(GameCommandCanvas__uget_downGameKeyEventHandler(p_this), !l_l_gameKeyEvent));
             if (!jexc != 0LL) then
               (
                 $break
               );
-            jr_discard(jm_fireEvent_1__hO(jm_getInstanceForDevice_1__hI(GameCommandCanvas__uget_downGameKeyEventHandler(p_this), !l_l_deviceId), !l_l_gameKeyEvent));
+            jr_discard(jm_fireEvent_1__hO__xGameKeyEvent(jm_getInstanceForDevice_1__hI(GameCommandCanvas__uget_downGameKeyEventHandler(p_this), !l_l_deviceId), !l_l_gameKeyEvent));
             if (!jexc != 0LL) then
               (
                 $break
@@ -723,12 +723,12 @@ in
               (
                 $break
               );
-            jr_discard(jm_fireEvent_1__hO(GameCommandCanvas__uget_upGameKeyEventHandler(p_this), !l_l_gameKeyEvent));
+            jr_discard(jm_fireEvent_1__hO__xGameKeyEvent(GameCommandCanvas__uget_upGameKeyEventHandler(p_this), !l_l_gameKeyEvent));
             if (!jexc != 0LL) then
               (
                 $break
               );
-            jr_discard(jm_fireEvent_1__hO(jm_getInstanceForDevice_1__hI(GameCommandCanvas__uget_upGameKeyEventHandler(p_this), !l_l_deviceId), !l_l_gameKeyEvent));
+            jr_discard(jm_fireEvent_1__hO__xGameKeyEvent(jm_getInstanceForDevice_1__hI(GameCommandCanvas__uget_upGameKeyEventHandler(p_this), !l_l_deviceId), !l_l_gameKeyEvent));
             if (!jexc != 0LL) then
               (
                 $break
@@ -762,19 +762,19 @@ in
     )
   with ~JRet() => !jret
 end
-implement GameCommandCanvas__m_paint_1__pO (p_this: jl, p_p_graphics: jl): jl = let
+implement GameCommandCanvas__m_paint_1__pO__xGraphics (p_this: jl, p_p_graphics: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_graphics := p_p_graphics;
-    jr_discard(jm_process_1__hO(GameCommandCanvas__uget_myFontProcessor(p_this), !l_l_graphics));
+    jr_discard(jm_process_1__hO__xGraphics(GameCommandCanvas__uget_myFontProcessor(p_this), !l_l_graphics));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_paint_1__hO(GameCommandCanvas__uget_menuPaintable(p_this), !l_l_graphics));
+    jr_discard(jm_paint_1__hO__xGraphics(GameCommandCanvas__uget_menuPaintable(p_this), !l_l_graphics));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -788,7 +788,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement GameCommandCanvas__m_setMenuInputProcessor_1__pO (p_this: jl, p_p_menuInputProcessor: jl): jl = let
+implement GameCommandCanvas__m_setMenuInputProcessor_1__pO__xBasicMenuInputProcessor (p_this: jl, p_p_menuInputProcessor: jl): jl = let
   val l_l_menuInputProcessor = ref<jl>(0LL)
 in
   (

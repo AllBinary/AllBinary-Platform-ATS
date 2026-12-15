@@ -98,7 +98,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement HighScoresPaintable__m_updateMeasurement_1__pO (p_this: jl, p_p_graphics: jl): jl = let
+implement HighScoresPaintable__m_updateMeasurement_1__pO__xGraphics (p_this: jl, p_p_graphics: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
   val l_l_font = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -125,7 +125,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement HighScoresPaintable__m_onEvent_1__pO (p_this: jl, p_p_eventObject: jl): jl = let
+implement HighScoresPaintable__m_onEvent_1__pO__xAllBinaryEventObject (p_this: jl, p_p_eventObject: jl): jl = let
   val l_l_eventObject = ref<jl>(0LL)
   val l_l_colorChangeEvent = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -143,7 +143,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement HighScoresPaintable__m_paint_1__pO (p_this: jl, p_p_graphics: jl): jl = let
+implement HighScoresPaintable__m_paint_1__pO__xGraphics (p_this: jl, p_p_graphics: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
   val l_l_width = ref<jl>(0LL)
   val l_l_height = ref<jl>(0LL)
@@ -164,7 +164,7 @@ in
   try
     (
     !l_l_graphics := p_p_graphics;
-    jr_discard(jm_process_1__hO(HighScoresPaintable__uget_myFontProcessor(p_this), !l_l_graphics));
+    jr_discard(jm_process_1__hO__xGraphics(HighScoresPaintable__uget_myFontProcessor(p_this), !l_l_graphics));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -285,7 +285,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement HighScoresPaintable__m_setBasicColorP_1__pO (p_this: jl, p_p_basicColor: jl): jl = let
+implement HighScoresPaintable__m_setBasicColorP_1__pO__xBasicColor (p_this: jl, p_p_basicColor: jl): jl = let
   val l_l_basicColor = ref<jl>(0LL)
 in
   (
@@ -304,7 +304,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement HighScoresPaintable__m_setHighScores_1__pO (p_this: jl, p_p_highScores: jl): jl = let
+implement HighScoresPaintable__m_setHighScores_1__pO__xHighScores (p_this: jl, p_p_highScores: jl): jl = let
   val l_l_highScores = ref<jl>(0LL)
 in
   (

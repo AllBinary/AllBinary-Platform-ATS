@@ -96,7 +96,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_setTiledLayer_1__hO(!l_l_viewPosition, !l_l_tiledLayer));
+    jr_discard(jm_setTiledLayer_1__hO__xAllBinaryTiledLayer(!l_l_viewPosition, !l_l_tiledLayer));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

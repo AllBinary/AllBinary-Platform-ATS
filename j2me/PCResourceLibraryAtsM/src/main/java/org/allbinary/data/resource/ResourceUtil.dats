@@ -128,7 +128,7 @@ in
     0LL
   )
 end
-implement ResourceUtil__m_setClassLoader_1__pO (p_this: jl, p_p_classLoader: jl): jl = let
+implement ResourceUtil__m_setClassLoader_1__pO__xClassLoader (p_this: jl, p_p_classLoader: jl): jl = let
   val l_l_classLoader = ref<jl>(0LL)
 in
   (
@@ -205,7 +205,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ResourceUtil__m_addResource_2__pSO (p_this: jl, p_p_resource: jl, p_p_value: jl): jl = let
+implement ResourceUtil__m_addResource_2__pSO__xString_Integer (p_this: jl, p_p_resource: jl, p_p_value: jl): jl = let
   val l_l_resource = ref<jl>(0LL)
   val l_l_value = ref<jl>(0LL)
 in

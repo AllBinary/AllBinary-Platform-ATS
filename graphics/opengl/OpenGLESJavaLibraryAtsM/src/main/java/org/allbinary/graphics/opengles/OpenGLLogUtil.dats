@@ -101,7 +101,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement OpenGLLogUtil__m_logError_1__pO (p_this: jl, p_p_gl: jl): jl = let
+implement OpenGLLogUtil__m_logError_1__pO__xGL10 (p_this: jl, p_p_gl: jl): jl = let
   val l_l_gl = ref<jl>(0LL)
   val l_l_error = ref<jl>(0LL)
   val l_l_stringBuffer = ref<jl>(0LL)
@@ -177,7 +177,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement OpenGLLogUtil__m_logError_2__pOO (p_this: jl, p_p_gl: jl, p_p_image: jl): jl = let
+implement OpenGLLogUtil__m_logError_2__pOO__xGL10_Image (p_this: jl, p_p_gl: jl, p_p_image: jl): jl = let
   val l_l_gl = ref<jl>(0LL)
   val l_l_image = ref<jl>(0LL)
   val l_l_error = ref<jl>(0LL)

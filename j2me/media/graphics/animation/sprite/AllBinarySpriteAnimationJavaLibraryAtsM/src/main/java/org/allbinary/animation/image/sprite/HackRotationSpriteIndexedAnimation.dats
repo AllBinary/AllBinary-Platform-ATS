@@ -90,7 +90,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement HackRotationSpriteIndexedAnimation__m_paintFrame_4__pOIII (p_this: jl, p_p_g: jl, p_p_frame: jl, p_p_x: jl, p_p_y: jl): jl = let
+implement HackRotationSpriteIndexedAnimation__m_paintFrame_4__pOIII__xGraphics_int_int_int (p_this: jl, p_p_g: jl, p_p_frame: jl, p_p_x: jl, p_p_y: jl): jl = let
   val l_l_g = ref<jl>(0LL)
   val l_l_frame = ref<jl>(0LL)
   val l_l_x = ref<jl>(0LL)
@@ -108,7 +108,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_paintXY_3__hOII(p_this, !l_l_g, !l_l_x, !l_l_y));
+    jr_discard(jm_paintXY_3__hOII__xGraphics_int_int(p_this, !l_l_g, !l_l_x, !l_l_y));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -117,7 +117,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement HackRotationSpriteIndexedAnimation__m_paintXY_3__pOII (p_this: jl, p_p_g: jl, p_p_x: jl, p_p_y: jl): jl = let
+implement HackRotationSpriteIndexedAnimation__m_paintXY_3__pOII__xGraphics_int_int (p_this: jl, p_p_g: jl, p_p_x: jl, p_p_y: jl): jl = let
   val l_l_g = ref<jl>(0LL)
   val l_l_x = ref<jl>(0LL)
   val l_l_y = ref<jl>(0LL)
@@ -133,7 +133,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_paint_1__hO(p_this, !l_l_g));
+    jr_discard(jm_paint_1__hO__xGraphics(p_this, !l_l_g));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -142,14 +142,14 @@ in
     )
   with ~JRet() => !jret
 end
-implement HackRotationSpriteIndexedAnimation__m_paint_1__pO (p_this: jl, p_p_g: jl): jl = let
+implement HackRotationSpriteIndexedAnimation__m_paint_1__pO__xGraphics (p_this: jl, p_p_g: jl): jl = let
   val l_l_g = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_g := p_p_g;
-    jr_discard(jm_paint_1__hO(HackRotationSpriteIndexedAnimation__uget_sprite(p_this), !l_l_g));
+    jr_discard(jm_paint_1__hO__xGraphics(HackRotationSpriteIndexedAnimation__uget_sprite(p_this), !l_l_g));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -222,7 +222,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement HackRotationSpriteIndexedAnimation__m_setSequence_1__pA (p_this: jl, p_p_sequence: jl): jl = let
+implement HackRotationSpriteIndexedAnimation__m_setSequence_1__pA__xintA (p_this: jl, p_p_sequence: jl): jl = let
   val l_l_sequence = ref<jl>(0LL)
 in
   (

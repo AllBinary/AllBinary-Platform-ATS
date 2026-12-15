@@ -59,7 +59,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement OpenGLBitmap__m_getPixels_7__pAIIIIII (p_this: jl, p_p_pixels: jl, p_p_offset: jl, p_p_stride: jl, p_p_x: jl, p_p_y: jl, p_p_width: jl, p_p_height: jl): jl = let
+implement OpenGLBitmap__m_getPixels_7__pAIIIIII__xintA_int_int_int_int_int_int (p_this: jl, p_p_pixels: jl, p_p_offset: jl, p_p_stride: jl, p_p_x: jl, p_p_y: jl, p_p_width: jl, p_p_height: jl): jl = let
   val l_l_pixels = ref<jl>(0LL)
   val l_l_offset = ref<jl>(0LL)
   val l_l_stride = ref<jl>(0LL)
@@ -79,7 +79,7 @@ in
     0LL
   )
 end
-implement OpenGLBitmap__m_setPixels_7__pAIIIIII (p_this: jl, p_p_pixels: jl, p_p_offset: jl, p_p_stride: jl, p_p_x: jl, p_p_y: jl, p_p_width: jl, p_p_height: jl): jl = let
+implement OpenGLBitmap__m_setPixels_7__pAIIIIII__xintA_int_int_int_int_int_int (p_this: jl, p_p_pixels: jl, p_p_offset: jl, p_p_stride: jl, p_p_x: jl, p_p_y: jl, p_p_width: jl, p_p_height: jl): jl = let
   val l_l_pixels = ref<jl>(0LL)
   val l_l_offset = ref<jl>(0LL)
   val l_l_stride = ref<jl>(0LL)

@@ -463,7 +463,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement NullVehicleLayer__m_setRotationAnimationInterface_1__pO (p_this: jl, p_p_animationInterface: jl): jl = let
+implement NullVehicleLayer__m_setRotationAnimationInterface_1__pO__xRotationAnimation (p_this: jl, p_p_animationInterface: jl): jl = let
   val l_l_animationInterface = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -563,7 +563,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement NullVehicleLayer__m_setGeographicMapCellHistoryArray_1__pA (p_this: jl, p_p_geographicMapCellHistory: jl): jl = let
+implement NullVehicleLayer__m_setGeographicMapCellHistoryArray_1__pA__xGeographicMapCellHistoryA (p_this: jl, p_p_geographicMapCellHistory: jl): jl = let
   val l_l_geographicMapCellHistory = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -579,7 +579,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement NullVehicleLayer__m_paint_1__pO (p_this: jl, p_p_graphics: jl): jl = let
+implement NullVehicleLayer__m_paint_1__pO__xGraphics (p_this: jl, p_p_graphics: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
 in
   (
@@ -587,7 +587,7 @@ in
     0LL
   )
 end
-implement NullVehicleLayer__m_paintThreed_1__pO (p_this: jl, p_p_graphics: jl): jl = let
+implement NullVehicleLayer__m_paintThreed_1__pO__xGraphics (p_this: jl, p_p_graphics: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
 in
   (

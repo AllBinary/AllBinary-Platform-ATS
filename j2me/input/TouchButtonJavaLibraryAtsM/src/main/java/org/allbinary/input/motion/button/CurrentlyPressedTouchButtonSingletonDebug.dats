@@ -145,7 +145,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement CurrentlyPressedTouchButtonSingletonDebug__m_appendTouchButtonInput_2__pSO (p_this: jl, p_p_append: jl, p_p_touchButtonInput: jl): jl = let
+implement CurrentlyPressedTouchButtonSingletonDebug__m_appendTouchButtonInput_2__pSO__xString_TouchButtonInput (p_this: jl, p_p_append: jl, p_p_touchButtonInput: jl): jl = let
   val l_l_append = ref<jl>(0LL)
   val l_l_touchButtonInput = ref<jl>(0LL)
   val l_l_stringBuffer = ref<jl>(0LL)
@@ -247,14 +247,14 @@ in
     )
   with ~JRet() => !jret
 end
-implement CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFired_1__pO (p_this: jl, p_p_touchButtonInput: jl): jl = let
+implement CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFired_1__pO__xTouchButtonInput (p_this: jl, p_p_touchButtonInput: jl): jl = let
   val l_l_touchButtonInput = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_touchButtonInput := p_p_touchButtonInput;
-    jr_discard(jm_appendTouchButtonInput_2__hSO(p_this, CurrentlyPressedTouchButtonSingletonDebug__uget_RELEASED_AND_FIRED(p_this), !l_l_touchButtonInput));
+    jr_discard(jm_appendTouchButtonInput_2__hSO__xString_TouchButtonInput(p_this, CurrentlyPressedTouchButtonSingletonDebug__uget_RELEASED_AND_FIRED(p_this), !l_l_touchButtonInput));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -263,14 +263,14 @@ in
     )
   with ~JRet() => !jret
 end
-implement CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFired2_1__pO (p_this: jl, p_p_touchButtonInput: jl): jl = let
+implement CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFired2_1__pO__xTouchButtonInput (p_this: jl, p_p_touchButtonInput: jl): jl = let
   val l_l_touchButtonInput = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_touchButtonInput := p_p_touchButtonInput;
-    jr_discard(jm_appendTouchButtonInput_2__hSO(p_this, CurrentlyPressedTouchButtonSingletonDebug__uget_RELEASED_AND_FIRED_2(p_this), !l_l_touchButtonInput));
+    jr_discard(jm_appendTouchButtonInput_2__hSO__xString_TouchButtonInput(p_this, CurrentlyPressedTouchButtonSingletonDebug__uget_RELEASED_AND_FIRED_2(p_this), !l_l_touchButtonInput));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -279,14 +279,14 @@ in
     )
   with ~JRet() => !jret
 end
-implement CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFiredAssociated_1__pO (p_this: jl, p_p_touchButtonInput: jl): jl = let
+implement CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFiredAssociated_1__pO__xTouchButtonInput (p_this: jl, p_p_touchButtonInput: jl): jl = let
   val l_l_touchButtonInput = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_touchButtonInput := p_p_touchButtonInput;
-    jr_discard(jm_appendTouchButtonInput_2__hSO(p_this, CurrentlyPressedTouchButtonSingletonDebug__uget_ASSOCIATED_RELEASED_AND_FIRED(p_this), !l_l_touchButtonInput));
+    jr_discard(jm_appendTouchButtonInput_2__hSO__xString_TouchButtonInput(p_this, CurrentlyPressedTouchButtonSingletonDebug__uget_ASSOCIATED_RELEASED_AND_FIRED(p_this), !l_l_touchButtonInput));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -295,14 +295,14 @@ in
     )
   with ~JRet() => !jret
 end
-implement CurrentlyPressedTouchButtonSingletonDebug__m_pressedAndFired_1__pO (p_this: jl, p_p_touchButtonInput: jl): jl = let
+implement CurrentlyPressedTouchButtonSingletonDebug__m_pressedAndFired_1__pO__xTouchButtonInput (p_this: jl, p_p_touchButtonInput: jl): jl = let
   val l_l_touchButtonInput = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_touchButtonInput := p_p_touchButtonInput;
-    jr_discard(jm_appendTouchButtonInput_2__hSO(p_this, CurrentlyPressedTouchButtonSingletonDebug__uget_PRESSED_AND_FIRED(p_this), !l_l_touchButtonInput));
+    jr_discard(jm_appendTouchButtonInput_2__hSO__xString_TouchButtonInput(p_this, CurrentlyPressedTouchButtonSingletonDebug__uget_PRESSED_AND_FIRED(p_this), !l_l_touchButtonInput));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -311,14 +311,14 @@ in
     )
   with ~JRet() => !jret
 end
-implement CurrentlyPressedTouchButtonSingletonDebug__m_pressedAndNotFired_1__pO (p_this: jl, p_p_touchButtonInput: jl): jl = let
+implement CurrentlyPressedTouchButtonSingletonDebug__m_pressedAndNotFired_1__pO__xTouchButtonInput (p_this: jl, p_p_touchButtonInput: jl): jl = let
   val l_l_touchButtonInput = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_touchButtonInput := p_p_touchButtonInput;
-    jr_discard(jm_appendTouchButtonInput_2__hSO(p_this, CurrentlyPressedTouchButtonSingletonDebug__uget_PRESSED_AND_NOT_FIRED(p_this), !l_l_touchButtonInput));
+    jr_discard(jm_appendTouchButtonInput_2__hSO__xString_TouchButtonInput(p_this, CurrentlyPressedTouchButtonSingletonDebug__uget_PRESSED_AND_NOT_FIRED(p_this), !l_l_touchButtonInput));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -355,7 +355,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement CurrentlyPressedTouchButtonSingletonDebug__m_remove_1__pO (p_this: jl, p_p_touchButtonInput: jl): jl = let
+implement CurrentlyPressedTouchButtonSingletonDebug__m_remove_1__pO__xTouchButtonInput (p_this: jl, p_p_touchButtonInput: jl): jl = let
   val l_l_touchButtonInput = ref<jl>(0LL)
   val l_l_isRemoved = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -363,7 +363,7 @@ in
   try
     (
     !l_l_touchButtonInput := p_p_touchButtonInput;
-    !l_l_isRemoved := CurrentlyPressedTouchButtonSingleton__m_remove_1__hO(p_this, !l_l_touchButtonInput);
+    !l_l_isRemoved := CurrentlyPressedTouchButtonSingleton__m_remove_1__hO__xTouchButtonInput(p_this, !l_l_touchButtonInput);
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -383,14 +383,14 @@ in
     )
   with ~JRet() => !jret
 end
-implement CurrentlyPressedTouchButtonSingletonDebug__m_add_1__pO (p_this: jl, p_p_touchButtonInput: jl): jl = let
+implement CurrentlyPressedTouchButtonSingletonDebug__m_add_1__pO__xTouchButtonInput (p_this: jl, p_p_touchButtonInput: jl): jl = let
   val l_l_touchButtonInput = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_touchButtonInput := p_p_touchButtonInput;
-    jr_discard(CurrentlyPressedTouchButtonSingleton__m_add_1__hO(p_this, !l_l_touchButtonInput));
+    jr_discard(CurrentlyPressedTouchButtonSingleton__m_add_1__hO__xTouchButtonInput(p_this, !l_l_touchButtonInput));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

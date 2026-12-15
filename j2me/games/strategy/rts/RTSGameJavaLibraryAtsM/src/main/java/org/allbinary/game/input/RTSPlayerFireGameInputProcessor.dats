@@ -71,7 +71,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement RTSPlayerFireGameInputProcessor__m_processEvent_2__pOO (p_this: jl, p_p_allbinaryLayerManager: jl, p_p_gameKeyEvent: jl): jl = let
+implement RTSPlayerFireGameInputProcessor__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent (p_this: jl, p_p_allbinaryLayerManager: jl, p_p_gameKeyEvent: jl): jl = let
   val l_l_allbinaryLayerManager = ref<jl>(0LL)
   val l_l_gameKeyEvent = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -80,7 +80,7 @@ in
     (
     !l_l_allbinaryLayerManager := p_p_allbinaryLayerManager;
     !l_l_gameKeyEvent := p_p_gameKeyEvent;
-    jr_discard(jm_addForRemoval_1__hO(RTSPlayerFireGameInputProcessor__uget_rtsPlayerGameInput(p_this), !l_l_gameKeyEvent));
+    jr_discard(jm_addForRemoval_1__hO__xGameKeyEvent(RTSPlayerFireGameInputProcessor__uget_rtsPlayerGameInput(p_this), !l_l_gameKeyEvent));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

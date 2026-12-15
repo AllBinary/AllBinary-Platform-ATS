@@ -111,7 +111,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement NoHighScoresFactory__m_fetchHighScores_2__pOO (p_this: jl, p_p_gameInfo: jl, p_p_highScoresResultsListener: jl): jl = let
+implement NoHighScoresFactory__m_fetchHighScores_2__pOO__xGameInfo_HighScoresResultsListener (p_this: jl, p_p_gameInfo: jl, p_p_highScoresResultsListener: jl): jl = let
   val l_l_gameInfo = ref<jl>(0LL)
   val l_l_highScoresResultsListener = ref<jl>(0LL)
   val jret = ref<jl>(0LL)

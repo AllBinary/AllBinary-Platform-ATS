@@ -112,7 +112,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement StringMaker__m_appendCharArray_3__pAII (p_this: jl, p_p_charArray: jl, p_p_start: jl, p_p_end: jl): jl = let
+implement StringMaker__m_appendCharArray_3__pAII__xcharA_int_int (p_this: jl, p_p_charArray: jl, p_p_start: jl, p_p_end: jl): jl = let
   val l_l_charArray = ref<jl>(0LL)
   val l_l_start = ref<jl>(0LL)
   val l_l_end = ref<jl>(0LL)
@@ -367,7 +367,7 @@ in
     (
     !l_l_value := p_p_value;
     !l_l_value2 := p_p_value2;
-    (!jret := (if jt((jb((!l_l_value <= !l_l_value2)))) then !l_l_value else !l_l_value2); $raise JRet());
+    (!jret := ((if jt((jb((!l_l_value <= !l_l_value2)))) then !l_l_value else !l_l_value2) : jl); $raise JRet());
     0LL
     )
   with ~JRet() => !jret

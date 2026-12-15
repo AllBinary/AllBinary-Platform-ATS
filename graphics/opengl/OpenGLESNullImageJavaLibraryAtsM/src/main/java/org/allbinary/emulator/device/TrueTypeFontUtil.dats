@@ -138,7 +138,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement TrueTypeFontUtil__m_getFontBitmap_4__pSIIO (p_this: jl, p_p_filename: jl, p_p_fontSize: jl, p_p_cellSize: jl, p_p_basicColor: jl): jl = let
+implement TrueTypeFontUtil__m_getFontBitmap_4__pSIIO__xString_int_int_BasicColor (p_this: jl, p_p_filename: jl, p_p_fontSize: jl, p_p_cellSize: jl, p_p_basicColor: jl): jl = let
   val l_l_filename = ref<jl>(0LL)
   val l_l_fontSize = ref<jl>(0LL)
   val l_l_cellSize = ref<jl>(0LL)
@@ -166,7 +166,7 @@ in
     0LL
   )
 end
-implement TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO (p_this: jl, p_p_gl: jl, p_p_filename: jl, p_p_cellSize: jl, p_p_basicColor: jl): jl = let
+implement TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO__xGL10_String_int_BasicColor (p_this: jl, p_p_gl: jl, p_p_filename: jl, p_p_cellSize: jl, p_p_basicColor: jl): jl = let
   val l_l_gl = ref<jl>(0LL)
   val l_l_filename = ref<jl>(0LL)
   val l_l_cellSize = ref<jl>(0LL)

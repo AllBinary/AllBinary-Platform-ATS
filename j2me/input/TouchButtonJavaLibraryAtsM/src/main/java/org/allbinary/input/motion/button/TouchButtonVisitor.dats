@@ -68,7 +68,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement TouchButtonVisitor__m_process_2__pOS (p_this: jl, p_p_touchButtonInput: jl, p_p_string: jl): jl = let
+implement TouchButtonVisitor__m_process_2__pOS__xTouchButtonInput_String (p_this: jl, p_p_touchButtonInput: jl, p_p_string: jl): jl = let
   val l_l_touchButtonInput = ref<jl>(0LL)
   val l_l_string = ref<jl>(0LL)
 in

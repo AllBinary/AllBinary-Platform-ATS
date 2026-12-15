@@ -149,7 +149,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement HighScoreNamePersistanceSingleton__m_deleteAll_2__pOO (p_this: jl, p_p_abeClientInformation: jl, p_p_gameInfo: jl): jl = let
+implement HighScoreNamePersistanceSingleton__m_deleteAll_2__pOO__xAbeClientInformationInterface_GameInfo (p_this: jl, p_p_abeClientInformation: jl, p_p_gameInfo: jl): jl = let
   val l_l_abeClientInformation = ref<jl>(0LL)
   val l_l_gameInfo = ref<jl>(0LL)
   val l_l_size = ref<jl>(0LL)
@@ -186,7 +186,7 @@ in
             (
               $break
             );
-          jr_discard(jm_delete_3__hOOI(p_this, !l_l_abeClientInformation, !l_l_gameInfo, jm_intValue_0(!l_l_integer)));
+          jr_discard(jm_delete_3__hOOI__xAbeClientInformationInterface_GameInfo_int(p_this, !l_l_abeClientInformation, !l_l_gameInfo, jm_intValue_0(!l_l_integer)));
           if (!jexc != 0LL) then
             (
               $break
@@ -206,19 +206,19 @@ in
     )
   with ~JRet() => !jret
 end
-implement HighScoreNamePersistanceSingleton__m_getRecordId_1__pO (p_this: jl, p_p_abeClientInformation: jl): jl = let
+implement HighScoreNamePersistanceSingleton__m_getRecordId_1__pO__xAbeClientInformationInterface (p_this: jl, p_p_abeClientInformation: jl): jl = let
   val l_l_abeClientInformation = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_abeClientInformation := p_p_abeClientInformation;
-    (!jret := jm_getRecordId_2__hOS(HighScoreNamePersistanceSingleton__uget_platformRecordIdUtil(p_this), !l_l_abeClientInformation, HighScoreNamePersistanceSingleton__uget_RECORD_ID(p_this)); $raise JRet());
+    (!jret := jm_getRecordId_2__hOS__xAbeClientInformationInterface_String(HighScoreNamePersistanceSingleton__uget_platformRecordIdUtil(p_this), !l_l_abeClientInformation, HighScoreNamePersistanceSingleton__uget_RECORD_ID(p_this)); $raise JRet());
     0LL
     )
   with ~JRet() => !jret
 end
-implement HighScoreNamePersistanceSingleton__m_delete_3__pOOI (p_this: jl, p_p_abeClientInformation: jl, p_p_gameInfo: jl, p_p_deleteId: jl): jl = let
+implement HighScoreNamePersistanceSingleton__m_delete_3__pOOI__xAbeClientInformationInterface_GameInfo_int (p_this: jl, p_p_abeClientInformation: jl, p_p_gameInfo: jl, p_p_deleteId: jl): jl = let
   val l_l_abeClientInformation = ref<jl>(0LL)
   val l_l_gameInfo = ref<jl>(0LL)
   val l_l_deleteId = ref<jl>(0LL)
@@ -240,7 +240,7 @@ in
           (
             $break
           );
-        !l_l_recordStore := RecordStore__s_openRecordStore_2__hOZ(jm_getRecordId_1__hO(p_this, !l_l_abeClientInformation), 1LL);
+        !l_l_recordStore := RecordStore__s_openRecordStore_2__hOZ(jm_getRecordId_1__hO__xAbeClientInformationInterface(p_this, !l_l_abeClientInformation), 1LL);
         if (!jexc != 0LL) then
           (
             $break
@@ -301,7 +301,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement HighScoreNamePersistanceSingleton__m_load_2__pOO (p_this: jl, p_p_abeClientInformation: jl, p_p_gameInfo: jl): jl = let
+implement HighScoreNamePersistanceSingleton__m_load_2__pOO__xAbeClientInformationInterface_GameInfo (p_this: jl, p_p_abeClientInformation: jl, p_p_gameInfo: jl): jl = let
   val l_l_abeClientInformation = ref<jl>(0LL)
   val l_l_gameInfo = ref<jl>(0LL)
   val l_l_recordStore = ref<jl>(0LL)
@@ -327,7 +327,7 @@ in
         if jt(jb((HighScoreNamePersistanceSingleton__uget_name(p_this) = jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())))) then
           (
             !l_l_LOADING_ID := jr_str("Loading id: ");
-            !l_l_recordStore := RecordStore__s_openRecordStore_2__hOZ(jm_getRecordId_1__hO(p_this, !l_l_abeClientInformation), 1LL);
+            !l_l_recordStore := RecordStore__s_openRecordStore_2__hOZ(jm_getRecordId_1__hO__xAbeClientInformationInterface(p_this, !l_l_abeClientInformation), 1LL);
             if (!jexc != 0LL) then
               (
                 $break
@@ -357,7 +357,7 @@ in
                   (
                     $break
                   );
-                !l_l_recordAsBytes := jm_getRecord_2__hOI(HighScoreNamePersistanceSingleton__uget_tsUtil(p_this), !l_l_recordStore, !l_l_id);
+                !l_l_recordAsBytes := jm_getRecord_2__hOI__xRecordStore_int(HighScoreNamePersistanceSingleton__uget_tsUtil(p_this), !l_l_recordStore, !l_l_id);
                 if (!jexc != 0LL) then
                   (
                     $break
@@ -401,7 +401,7 @@ in
       (
         !l_l_e := !jexc;
         !jexc := 0LL;
-        jr_discard(jm_save_3__hOOS(p_this, !l_l_abeClientInformation, !l_l_gameInfo, HighScoreNamePersistanceSingleton__uget_name(p_this)));
+        jr_discard(jm_save_3__hOOS__xAbeClientInformationInterface_GameInfo_String(p_this, !l_l_abeClientInformation, !l_l_gameInfo, HighScoreNamePersistanceSingleton__uget_name(p_this)));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
@@ -460,7 +460,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement HighScoreNamePersistanceSingleton__m_save_3__pOOS (p_this: jl, p_p_abeClientInformation: jl, p_p_gameInfo: jl, p_p_name: jl): jl = let
+implement HighScoreNamePersistanceSingleton__m_save_3__pOOS__xAbeClientInformationInterface_GameInfo_String (p_this: jl, p_p_abeClientInformation: jl, p_p_gameInfo: jl, p_p_name: jl): jl = let
   val l_l_abeClientInformation = ref<jl>(0LL)
   val l_l_gameInfo = ref<jl>(0LL)
   val l_l_name = ref<jl>(0LL)
@@ -486,7 +486,7 @@ in
           (
             $break
           );
-        !l_l_recordStore := RecordStore__s_openRecordStore_2__hOZ(jm_getRecordId_1__hO(p_this, !l_l_abeClientInformation), 1LL);
+        !l_l_recordStore := RecordStore__s_openRecordStore_2__hOZ(jm_getRecordId_1__hO__xAbeClientInformationInterface(p_this, !l_l_abeClientInformation), 1LL);
         if (!jexc != 0LL) then
           (
             $break

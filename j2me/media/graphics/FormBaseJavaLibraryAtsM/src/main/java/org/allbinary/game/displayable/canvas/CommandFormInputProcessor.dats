@@ -202,7 +202,7 @@ in
       )
     else
       (
-        jr_discard(jm_runTask_1__hO(PrimaryThreadPool__s_getInstance_0(), CommandRunnable__new_2(p_this, !l_l_command)));
+        jr_discard(jm_runTask_1__hO__xCommandRunnable(PrimaryThreadPool__s_getInstance_0(), CommandRunnable__new_2(p_this, !l_l_command)));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
@@ -227,7 +227,7 @@ implement CommandFormInputProcessor__m_processInputList_0 (p_this: jl): jl = let
   val l_l_key = ref<jl>(0LL)
   val l_l_gameKeyEvent = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N83522 = ref<bool>(false)
+  val l_jfirst_N83635 = ref<bool>(false)
   val l_l_e = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -254,14 +254,14 @@ in
         !l_l_gameKeyEvent := 0LL;
         (
           !l_l_index := 0LL;
-          !l_jfirst_N83522 := true;
+          !l_jfirst_N83635 := true;
           while (true)
             (
-              if not(!l_jfirst_N83522) then
+              if not(!l_jfirst_N83635) then
                 (
                   !l_l_index := ji((!l_l_index + 1LL))
                 );
-              !l_jfirst_N83522 := false;
+              !l_jfirst_N83635 := false;
               if not(jt(jb((!l_l_index < !l_l_size)))) then
                 (
                   $break
@@ -342,7 +342,7 @@ in
           (
             (!jret := 0LL; $raise JRet())
           );
-        jr_discard(jm_processMotionInput_1__hO(p_this, !l_l_motionGestureEvent));
+        jr_discard(jm_processMotionInput_1__hO__xMotionGestureEvent(p_this, !l_l_motionGestureEvent));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
@@ -358,7 +358,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement CommandFormInputProcessor__m_processMotionInput_1__pO (p_this: jl, p_p_motionGestureEvent: jl): jl = let
+implement CommandFormInputProcessor__m_processMotionInput_1__pO__xMotionGestureEvent (p_this: jl, p_p_motionGestureEvent: jl): jl = let
   val l_l_motionGestureEvent = ref<jl>(0LL)
   val l_l_touchMotionGestureFactory = ref<jl>(0LL)
   val l_l_motionGestureInput = ref<jl>(0LL)
@@ -386,9 +386,9 @@ in
           (
             (!jret := 0LL; $raise JRet())
           );
-        if jt(jm_isInForm_1__hO(CommandFormInputProcessor__uget_form(p_this), !l_l_point)) then
+        if jt(jm_isInForm_1__hO__xGPoint(CommandFormInputProcessor__uget_form(p_this), !l_l_point)) then
           (
-            !l_l_index := jm_getSelectedIndexForPoint_1__hO(CommandFormInputProcessor__uget_form(p_this), !l_l_point);
+            !l_l_index := jm_getSelectedIndexForPoint_1__hO__xGPoint(CommandFormInputProcessor__uget_form(p_this), !l_l_point);
             if (!jexc != 0LL) then
               (
                 (!jret := 0LL; $raise JRet())

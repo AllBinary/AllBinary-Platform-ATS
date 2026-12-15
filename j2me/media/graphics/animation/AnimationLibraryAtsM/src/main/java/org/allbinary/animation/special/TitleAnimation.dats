@@ -201,7 +201,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement TitleAnimation__m_setSequence_1__pA (p_this: jl, p_p_sequence: jl): jl = let
+implement TitleAnimation__m_setSequence_1__pA__xintA (p_this: jl, p_p_sequence: jl): jl = let
   val l_l_sequence = ref<jl>(0LL)
 in
   (
@@ -352,7 +352,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement TitleAnimation__m_paintFrameXY_4__pOIII (p_this: jl, p_p_graphics: jl, p_p_frame: jl, p_p_x: jl, p_p_y: jl): jl = let
+implement TitleAnimation__m_paintFrameXY_4__pOIII__xGraphics_int_int_int (p_this: jl, p_p_graphics: jl, p_p_frame: jl, p_p_x: jl, p_p_y: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
   val l_l_frame = ref<jl>(0LL)
   val l_l_x = ref<jl>(0LL)
@@ -370,7 +370,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_paintXY_3__hOII(p_this, !l_l_graphics, !l_l_x, !l_l_y));
+    jr_discard(jm_paintXY_3__hOII__xGraphics_int_int(p_this, !l_l_graphics, !l_l_x, !l_l_y));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -379,7 +379,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement TitleAnimation__m_paintXY_3__pOII (p_this: jl, p_p_graphics: jl, p_p_ax: jl, p_p_ay: jl): jl = let
+implement TitleAnimation__m_paintXY_3__pOII__xGraphics_int_int (p_this: jl, p_p_graphics: jl, p_p_ax: jl, p_p_ay: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
   val l_l_ax = ref<jl>(0LL)
   val l_l_ay = ref<jl>(0LL)
@@ -438,7 +438,7 @@ in
                   $break
                 )
             );
-          jr_discard(jm_paintXY_3__hOII(jr_aget(TitleAnimation__uget_animationInterfaceArray(p_this), !l_l_index), !l_l_graphics, !l_l_deltaX, !l_l_deltaY));
+          jr_discard(jm_paintXY_3__hOII__xGraphics_int_int(jr_aget(TitleAnimation__uget_animationInterfaceArray(p_this), !l_l_index), !l_l_graphics, !l_l_deltaX, !l_l_deltaY));
           if (!jexc != 0LL) then
             (
               $break

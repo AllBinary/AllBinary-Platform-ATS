@@ -96,7 +96,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement AnalogInputBuilder__m_disable_2__pAO (p_this: jl, p_p_inputProcessorArray: jl, p_p_collidableDestroyableDamageableLayer: jl): jl = let
+implement AnalogInputBuilder__m_disable_2__pAO__xGameInputProcessorA_CollidableDestroyableDamageableLayer (p_this: jl, p_p_inputProcessorArray: jl, p_p_collidableDestroyableDamageableLayer: jl): jl = let
   val l_l_inputProcessorArray = ref<jl>(0LL)
   val l_l_collidableDestroyableDamageableLayer = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -139,7 +139,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement AnalogInputBuilder__m_enable_2__pAO (p_this: jl, p_p_inputProcessorArray: jl, p_p_collidableDestroyableDamageableLayer: jl): jl = let
+implement AnalogInputBuilder__m_enable_2__pAO__xGameInputProcessorA_CollidableDestroyableDamageableLayer (p_this: jl, p_p_inputProcessorArray: jl, p_p_collidableDestroyableDamageableLayer: jl): jl = let
   val l_l_inputProcessorArray = ref<jl>(0LL)
   val l_l_collidableDestroyableDamageableLayer = ref<jl>(0LL)
   val jret = ref<jl>(0LL)

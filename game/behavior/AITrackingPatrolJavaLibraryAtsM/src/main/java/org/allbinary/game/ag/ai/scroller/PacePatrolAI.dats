@@ -94,7 +94,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement PacePatrolAI__m_processAI_1__pO (p_this: jl, p_p_allBinaryLayerManager: jl): jl = let
+implement PacePatrolAI__m_processAI_1__pO__xAllBinaryLayerManager (p_this: jl, p_p_allBinaryLayerManager: jl): jl = let
   val l_l_allBinaryLayerManager = ref<jl>(0LL)
   val l_l_direction = ref<jl>(0LL)
   val l_l_directionFactory = ref<jl>(0LL)
@@ -177,7 +177,7 @@ implement PacePatrolAI__m_setFiringDirectionForTargetIfInRange_0 (p_this: jl): j
   val l_l_directionCompositeInterface = ref<jl>(0LL)
   val l_l_size = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N79276 = ref<bool>(false)
+  val l_jfirst_N79412 = ref<bool>(false)
   val l_l_x = ref<jl>(0LL)
   val l_l_y = ref<jl>(0LL)
   val l_l_yDistance = ref<jl>(0LL)
@@ -209,14 +209,14 @@ in
       );
     (
       !l_l_index := 0LL;
-      !l_jfirst_N79276 := true;
+      !l_jfirst_N79412 := true;
       while (true)
         (
-          if not(!l_jfirst_N79276) then
+          if not(!l_jfirst_N79412) then
             (
               !l_l_index := ji((!l_l_index + 1LL))
             );
-          !l_jfirst_N79276 := false;
+          !l_jfirst_N79412 := false;
           if not(jt(jb((!l_l_index < !l_l_size)))) then
             (
               $break
@@ -297,7 +297,7 @@ in
     0LL
   )
 end
-implement PacePatrolAI__m_onEvent_1__pO (p_this: jl, p_p_eventObject: jl): jl = let
+implement PacePatrolAI__m_onEvent_1__pO__xAllBinaryEventObject (p_this: jl, p_p_eventObject: jl): jl = let
   val l_l_eventObject = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -313,7 +313,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement PacePatrolAI__m_onMovement_1__pO (p_this: jl, p_p_trackingEvent: jl): jl = let
+implement PacePatrolAI__m_onMovement_1__pO__xTrackingEvent (p_this: jl, p_p_trackingEvent: jl): jl = let
   val l_l_trackingEvent = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -325,7 +325,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_add_1__hO(PacePatrolAI__uget_trackingList(p_this), !l_l_trackingEvent));
+    jr_discard(jm_add_1__hO__xTrackingEvent(PacePatrolAI__uget_trackingList(p_this), !l_l_trackingEvent));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

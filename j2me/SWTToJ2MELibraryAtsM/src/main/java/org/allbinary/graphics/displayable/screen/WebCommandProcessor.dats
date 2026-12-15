@@ -115,7 +115,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement WebCommandProcessor__m_process_3__pOOO (p_this: jl, p_p_midletCommandListener: jl, p_p_command: jl, p_p_canvas: jl): jl = let
+implement WebCommandProcessor__m_process_3__pOOO__xCommandListener_Command_Canvas (p_this: jl, p_p_midletCommandListener: jl, p_p_command: jl, p_p_canvas: jl): jl = let
   val l_l_midletCommandListener = ref<jl>(0LL)
   val l_l_command = ref<jl>(0LL)
   val l_l_canvas = ref<jl>(0LL)
@@ -132,7 +132,7 @@ in
       (
         if jt(jb((jt(Desktop__s_isDesktopSupported_0()) && jt(jm_isSupported_1__hU(Desktop__s_getDesktop_0(), jgetf_BROWSE(Desktop__sget_Action())))))) then
           (
-            jr_discard(jm_browse_1__hO(Desktop__s_getDesktop_0(), URI__new_1(jm_removeAt_1__hI(WebCommandProcessor__uget_list(p_this), 0LL))));
+            jr_discard(jm_browse_1__hO__xURI(Desktop__s_getDesktop_0(), URI__new_1(jm_removeAt_1__hI(WebCommandProcessor__uget_list(p_this), 0LL))));
             if (!jexc != 0LL) then
               (
                 $break

@@ -125,7 +125,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement PressStartMenuPaintable__m_updateMeasurement_1__pO (p_this: jl, p_p_graphics: jl): jl = let
+implement PressStartMenuPaintable__m_updateMeasurement_1__pO__xGraphics (p_this: jl, p_p_graphics: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
   val l_l_font = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -143,7 +143,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(PressStartMenuPaintable__uset_line(p_this, ji(((ji((4LL * MyFontProcessor__s_defaultCharWidth_1__hO(!l_l_font)))) + (jishr(jm_getHeight_0(!l_l_font), 1LL))))));
+    jr_discard(PressStartMenuPaintable__uset_line(p_this, ji(((ji((4LL * MyFontProcessor__s_defaultCharWidth_1__hO__xFont(!l_l_font)))) + (jishr(jm_getHeight_0(!l_l_font), 1LL))))));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -157,7 +157,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement PressStartMenuPaintable__m_paint_1__pO (p_this: jl, p_p_graphics: jl): jl = let
+implement PressStartMenuPaintable__m_paint_1__pO__xGraphics (p_this: jl, p_p_graphics: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -185,7 +185,7 @@ in
       );
     if jt(jm_isFlash_0(p_this)) then
       (
-        jr_discard(jm_process_1__hO(PressStartMenuPaintable__uget_myFontProcessor(p_this), !l_l_graphics));
+        jr_discard(jm_process_1__hO__xGraphics(PressStartMenuPaintable__uget_myFontProcessor(p_this), !l_l_graphics));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())

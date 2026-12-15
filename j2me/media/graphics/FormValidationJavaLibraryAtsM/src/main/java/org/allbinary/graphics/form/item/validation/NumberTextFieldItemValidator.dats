@@ -82,7 +82,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement NumberTextFieldItemValidator__m_isNumberValid_1__pO (p_this: jl, p_p_value: jl): jl = let
+implement NumberTextFieldItemValidator__m_isNumberValid_1__pO__xInteger (p_this: jl, p_p_value: jl): jl = let
   val l_l_value = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -94,7 +94,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement NumberTextFieldItemValidator__m_toNumberVector_1__pO (p_this: jl, p_p_value: jl): jl = let
+implement NumberTextFieldItemValidator__m_toNumberVector_1__pO__xInteger (p_this: jl, p_p_value: jl): jl = let
   val l_l_value = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in

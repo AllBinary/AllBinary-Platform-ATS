@@ -79,7 +79,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement OnDemandLoader__m_init_3__pOIS (p_this: jl, p_p_imageCache: jl, p_p_level: jl, p_p_loadingString: jl): jl = let
+implement OnDemandLoader__m_init_3__pOIS__xImageCache_int_String (p_this: jl, p_p_imageCache: jl, p_p_level: jl, p_p_loadingString: jl): jl = let
   val l_l_imageCache = ref<jl>(0LL)
   val l_l_level = ref<jl>(0LL)
   val l_l_loadingString = ref<jl>(0LL)
@@ -103,7 +103,7 @@ in
           (
             (!jret := 0LL; $raise JRet())
           );
-        jr_discard(jm_initAll_2__hOS(p_this, !l_l_imageCache, !l_l_loadingString));
+        jr_discard(jm_initAll_2__hOS__xImageCache_String(p_this, !l_l_imageCache, !l_l_loadingString));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
@@ -116,7 +116,7 @@ in
           (
             (!jret := 0LL; $raise JRet())
           );
-        jr_discard(jm_initLevel_4__hOOIS(p_this, !l_l_layerPlacementInterfaceBasicArrayListFactoryInterface, !l_l_imageCache, !l_l_level, !l_l_loadingString));
+        jr_discard(jm_initLevel_4__hOOIS__xLayerPlacementInterfaceBasicArrayListFactoryInterface_ImageCache_int_String(p_this, !l_l_layerPlacementInterfaceBasicArrayListFactoryInterface, !l_l_imageCache, !l_l_level, !l_l_loadingString));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
@@ -126,14 +126,14 @@ in
     )
   with ~JRet() => !jret
 end
-implement OnDemandLoader__m_initAll_2__pOS (p_this: jl, p_p_imageCache: jl, p_p_loadingString: jl): jl = let
+implement OnDemandLoader__m_initAll_2__pOS__xImageCache_String (p_this: jl, p_p_imageCache: jl, p_p_loadingString: jl): jl = let
   val l_l_imageCache = ref<jl>(0LL)
   val l_l_loadingString = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
   val l_l_portion = ref<jl>(0LL)
   val l_l_onDemandResources = ref<jl>(0LL)
   val l_l_onDemandIndex = ref<jl>(0LL)
-  val l_jfirst_N70714 = ref<bool>(false)
+  val l_jfirst_N70819 = ref<bool>(false)
   val jret = ref<jl>(0LL)
 in
   try
@@ -145,10 +145,10 @@ in
     !l_l_onDemandResources := 0LL;
     (
       !l_l_onDemandIndex := jm_size_0(OnDemandLoader__uget_onDemandResourcesFactory(p_this));
-      !l_jfirst_N70714 := true;
+      !l_jfirst_N70819 := true;
       while (true)
         (
-          !l_jfirst_N70714 := false;
+          !l_jfirst_N70819 := false;
           if not(jt(jb((jr_predec(l_l_onDemandIndex) >= 0LL)))) then
             (
               $break
@@ -176,7 +176,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement OnDemandLoader__m_initLevel_4__pOOIS (p_this: jl, p_p_layerPlacementInterfaceBasicArrayListFactoryInterface: jl, p_p_imageCache: jl, p_p_level: jl, p_p_loadingString: jl): jl = let
+implement OnDemandLoader__m_initLevel_4__pOOIS__xLayerPlacementInterfaceBasicArrayListFactoryInterface_ImageCache_int_String (p_this: jl, p_p_layerPlacementInterfaceBasicArrayListFactoryInterface: jl, p_p_imageCache: jl, p_p_level: jl, p_p_loadingString: jl): jl = let
   val l_l_layerPlacementInterfaceBasicArrayListFactoryInterface = ref<jl>(0LL)
   val l_l_imageCache = ref<jl>(0LL)
   val l_l_level = ref<jl>(0LL)
@@ -187,7 +187,7 @@ implement OnDemandLoader__m_initLevel_4__pOOIS (p_this: jl, p_p_layerPlacementIn
   val l_l_onDemandArray = ref<jl>(0LL)
   val l_l_onDemandResources = ref<jl>(0LL)
   val l_l_onDemandIndex = ref<jl>(0LL)
-  val l_jfirst_N71338 = ref<bool>(false)
+  val l_jfirst_N71443 = ref<bool>(false)
   val jret = ref<jl>(0LL)
 in
   try
@@ -216,10 +216,10 @@ in
     !l_l_onDemandResources := 0LL;
     (
       !l_l_onDemandIndex := jr_alen(!l_l_onDemandArray);
-      !l_jfirst_N71338 := true;
+      !l_jfirst_N71443 := true;
       while (true)
         (
-          !l_jfirst_N71338 := false;
+          !l_jfirst_N71443 := false;
           if not(jt(jb((jr_predec(l_l_onDemandIndex) >= 0LL)))) then
             (
               $break

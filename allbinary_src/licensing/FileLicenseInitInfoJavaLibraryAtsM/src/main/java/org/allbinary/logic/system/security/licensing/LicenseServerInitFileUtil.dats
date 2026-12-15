@@ -151,7 +151,7 @@ implement LicenseServerInitFileUtil__m_write_0 (p_this: jl): jl = let
   val l_l_b = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
   val l_l_e = ref<jl>(0LL)
-  val l_jsave_N71670 = ref<jl>(0LL)
+  val l_jsave_N72461 = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
@@ -236,16 +236,16 @@ in
           )
       );
     (
-      !l_jsave_N71670 := !jexc;
+      !l_jsave_N72461 := !jexc;
       !jexc := 0LL;
-      jr_discard(jm_close_1__hO(StreamUtil__s_getInstance_0(), !l_l_fileOutputStream));
+      jr_discard(jm_close_1__hO__xOutputStream(StreamUtil__s_getInstance_0(), !l_l_fileOutputStream));
       if (!jexc != 0LL) then
         (
           (!jret := 0LL; $raise JRet())
         );
       if (!jexc = 0LL) then
         (
-          !jexc := !l_jsave_N71670
+          !jexc := !l_jsave_N72461
         )
     );
     if (!jexc != 0LL) then

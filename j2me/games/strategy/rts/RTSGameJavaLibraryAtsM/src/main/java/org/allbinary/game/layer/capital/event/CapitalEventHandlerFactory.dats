@@ -34,7 +34,7 @@ in
 end
 implement CapitalEventHandlerFactory__clinit (): jl = let
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N67645 = ref<bool>(false)
+  val l_jfirst_N68855 = ref<bool>(false)
   val jret = ref<jl>(0LL)
 in
   try
@@ -48,14 +48,14 @@ in
     !CapitalEventHandlerFactory__sv_capitalEventHandlerArray := jr_newArray(10LL);
     (
       !l_l_index := ji((jr_alen(CapitalEventHandlerFactory__sget_capitalEventHandlerArray()) - 1LL));
-      !l_jfirst_N67645 := true;
+      !l_jfirst_N68855 := true;
       while (true)
         (
-          if not(!l_jfirst_N67645) then
+          if not(!l_jfirst_N68855) then
             (
               !l_l_index := ji((!l_l_index - 1LL))
             );
-          !l_jfirst_N67645 := false;
+          !l_jfirst_N68855 := false;
           if not(jt(jb((!l_l_index >= 0LL)))) then
             (
               $break
@@ -133,7 +133,7 @@ in
 end
 implement CapitalEventHandlerFactory__s_removeAll_0 (): jl = let
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N67944 = ref<bool>(false)
+  val l_jfirst_N69154 = ref<bool>(false)
   val jret = ref<jl>(0LL)
 in
   try
@@ -141,14 +141,14 @@ in
     jr_discard(CapitalEventHandlerFactory__clinit());
     (
       !l_l_index := ji((jr_alen(CapitalEventHandlerFactory__sget_capitalEventHandlerArray()) - 1LL));
-      !l_jfirst_N67944 := true;
+      !l_jfirst_N69154 := true;
       while (true)
         (
-          if not(!l_jfirst_N67944) then
+          if not(!l_jfirst_N69154) then
             (
               !l_l_index := ji((!l_l_index - 1LL))
             );
-          !l_jfirst_N67944 := false;
+          !l_jfirst_N69154 := false;
           if not(jt(jb((!l_l_index >= 0LL)))) then
             (
               $break

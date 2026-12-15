@@ -143,7 +143,7 @@ in
               (
                 $break
               );
-            jr_discard(jm_append_1__hS(!l_l_stringBuffer, jm_toString_1__hO(StringUtil__s_getInstance_0(), !l_l_eventListenerInterface)));
+            jr_discard(jm_append_1__hS(!l_l_stringBuffer, jm_toString_1__hO__xEventListenerInterface(StringUtil__s_getInstance_0(), !l_l_eventListenerInterface)));
             if (!jexc != 0LL) then
               (
                 $break
@@ -194,16 +194,16 @@ in
     )
   with ~JRet() => !jret
 end
-implement BasicEventHandler__m_addListenerSingleThreaded_1__pO (p_this: jl, p_p_eventListenerInterface: jl): jl = let
+implement BasicEventHandler__m_addListenerSingleThreaded_1__pO__xEventListenerInterface (p_this: jl, p_p_eventListenerInterface: jl): jl = let
   val l_l_eventListenerInterface = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_eventListenerInterface := p_p_eventListenerInterface;
-    if jt(jnot(jm_contains_1__hO(BasicEventHandler__uget_eventListenerInterfaceList(p_this), !l_l_eventListenerInterface))) then
+    if jt(jnot(jm_contains_1__hO__xEventListenerInterface(BasicEventHandler__uget_eventListenerInterfaceList(p_this), !l_l_eventListenerInterface))) then
       (
-        jr_discard(jm_add_1__hO(BasicEventHandler__uget_eventListenerInterfaceList(p_this), !l_l_eventListenerInterface));
+        jr_discard(jm_add_1__hO__xEventListenerInterface(BasicEventHandler__uget_eventListenerInterfaceList(p_this), !l_l_eventListenerInterface));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
@@ -213,16 +213,16 @@ in
     )
   with ~JRet() => !jret
 end
-implement BasicEventHandler__m_addListenerInterface_1__pO (p_this: jl, p_p_eventListenerInterface: jl): jl = let
+implement BasicEventHandler__m_addListenerInterface_1__pO__xEventListenerInterface (p_this: jl, p_p_eventListenerInterface: jl): jl = let
   val l_l_eventListenerInterface = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_eventListenerInterface := p_p_eventListenerInterface;
-    if jt(jnot(jm_contains_1__hO(BasicEventHandler__uget_eventListenerInterfaceList(p_this), !l_l_eventListenerInterface))) then
+    if jt(jnot(jm_contains_1__hO__xEventListenerInterface(BasicEventHandler__uget_eventListenerInterfaceList(p_this), !l_l_eventListenerInterface))) then
       (
-        jr_discard(jm_add_1__hO(BasicEventHandler__uget_eventListenerInterfaceList(p_this), !l_l_eventListenerInterface));
+        jr_discard(jm_add_1__hO__xEventListenerInterface(BasicEventHandler__uget_eventListenerInterfaceList(p_this), !l_l_eventListenerInterface));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
@@ -232,14 +232,14 @@ in
     )
   with ~JRet() => !jret
 end
-implement BasicEventHandler__m_removeListenerSingleThreaded_1__pO (p_this: jl, p_p_eventListenerInterface: jl): jl = let
+implement BasicEventHandler__m_removeListenerSingleThreaded_1__pO__xEventListenerInterface (p_this: jl, p_p_eventListenerInterface: jl): jl = let
   val l_l_eventListenerInterface = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_eventListenerInterface := p_p_eventListenerInterface;
-    jr_discard(jm_remove_1__hO(BasicEventHandler__uget_eventListenerInterfaceList(p_this), !l_l_eventListenerInterface));
+    jr_discard(jm_remove_1__hO__xEventListenerInterface(BasicEventHandler__uget_eventListenerInterfaceList(p_this), !l_l_eventListenerInterface));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -248,14 +248,14 @@ in
     )
   with ~JRet() => !jret
 end
-implement BasicEventHandler__m_removeListener_1__pO (p_this: jl, p_p_eventListenerInterface: jl): jl = let
+implement BasicEventHandler__m_removeListener_1__pO__xEventListenerInterface (p_this: jl, p_p_eventListenerInterface: jl): jl = let
   val l_l_eventListenerInterface = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_eventListenerInterface := p_p_eventListenerInterface;
-    jr_discard(jm_remove_1__hO(BasicEventHandler__uget_eventListenerInterfaceList(p_this), !l_l_eventListenerInterface));
+    jr_discard(jm_remove_1__hO__xEventListenerInterface(BasicEventHandler__uget_eventListenerInterfaceList(p_this), !l_l_eventListenerInterface));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -264,7 +264,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement BasicEventHandler__m_fireEvent_1__pO (p_this: jl, p_p_eventObject: jl): jl = let
+implement BasicEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject (p_this: jl, p_p_eventObject: jl): jl = let
   val l_l_eventObject = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
   val l_l_eventListenerInterface = ref<jl>(0LL)
@@ -286,7 +286,7 @@ in
               (
                 $break
               );
-            jr_discard(jm_process_2__hOO(p_this, !l_l_eventObject, !l_l_eventListenerInterface));
+            jr_discard(jm_process_2__hOO__xAllBinaryEventObject_EventListenerInterface(p_this, !l_l_eventObject, !l_l_eventListenerInterface));
             if (!jexc != 0LL) then
               (
                 $break
@@ -322,7 +322,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement BasicEventHandler__m_process_2__pOO (p_this: jl, p_p_eventObject: jl, p_p_eventListenerInterface: jl): jl = let
+implement BasicEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface (p_this: jl, p_p_eventObject: jl, p_p_eventListenerInterface: jl): jl = let
   val l_l_eventObject = ref<jl>(0LL)
   val l_l_eventListenerInterface = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -331,7 +331,7 @@ in
     (
     !l_l_eventObject := p_p_eventObject;
     !l_l_eventListenerInterface := p_p_eventListenerInterface;
-    jr_discard(jm_onEvent_1__hO(!l_l_eventListenerInterface, !l_l_eventObject));
+    jr_discard(jm_onEvent_1__hO__xAllBinaryEventObject(!l_l_eventListenerInterface, !l_l_eventObject));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

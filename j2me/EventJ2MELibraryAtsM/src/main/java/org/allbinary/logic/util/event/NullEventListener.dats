@@ -85,7 +85,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement NullEventListener__m_onEvent_1__pO (p_this: jl, p_p_eventObject: jl): jl = let
+implement NullEventListener__m_onEvent_1__pO__xAllBinaryEventObject (p_this: jl, p_p_eventObject: jl): jl = let
   val l_l_eventObject = ref<jl>(0LL)
 in
   (

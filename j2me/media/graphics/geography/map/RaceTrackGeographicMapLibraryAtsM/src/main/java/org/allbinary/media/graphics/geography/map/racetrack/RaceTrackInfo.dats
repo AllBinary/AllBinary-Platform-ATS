@@ -104,7 +104,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement RaceTrackInfo__m_setId_1__pO (p_this: jl, p_p_id: jl): jl = let
+implement RaceTrackInfo__m_setId_1__pO__xInteger (p_this: jl, p_p_id: jl): jl = let
   val l_l_id = ref<jl>(0LL)
 in
   (
@@ -199,7 +199,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement RaceTrackInfo__m_setForegroundBasicColor_1__pO (p_this: jl, p_p_foregroundBasicColor: jl): jl = let
+implement RaceTrackInfo__m_setForegroundBasicColor_1__pO__xBasicColor (p_this: jl, p_p_foregroundBasicColor: jl): jl = let
   val l_l_foregroundBasicColor = ref<jl>(0LL)
 in
   (
@@ -218,7 +218,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement RaceTrackInfo__m_setBackgroundBasicColor_1__pO (p_this: jl, p_p_backgroundBasicColor: jl): jl = let
+implement RaceTrackInfo__m_setBackgroundBasicColor_1__pO__xBasicColor (p_this: jl, p_p_backgroundBasicColor: jl): jl = let
   val l_l_backgroundBasicColor = ref<jl>(0LL)
 in
   (
@@ -237,7 +237,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement RaceTrackInfo__m_setRaceTrackFrictionProperties_1__pO (p_this: jl, p_p_raceTrackFrictionProperties: jl): jl = let
+implement RaceTrackInfo__m_setRaceTrackFrictionProperties_1__pO__xRaceTrackFrictionProperties (p_this: jl, p_p_raceTrackFrictionProperties: jl): jl = let
   val l_l_raceTrackFrictionProperties = ref<jl>(0LL)
 in
   (

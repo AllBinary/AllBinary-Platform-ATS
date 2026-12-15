@@ -626,7 +626,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_putF_3__hOOS(DisplayInfoSingleton__uget_logUtil(p_this), jm_toStringAppend_1__hO(p_this, !l_l_stringMaker), p_this, DisplayInfoSingleton__uget_FIRE_METHOD_NAME(p_this)));
+    jr_discard(jm_putF_3__hOOS(DisplayInfoSingleton__uget_logUtil(p_this), jm_toStringAppend_1__hO__xStringMaker(p_this, !l_l_stringMaker), p_this, DisplayInfoSingleton__uget_FIRE_METHOD_NAME(p_this)));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -735,7 +735,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement DisplayInfoSingleton__m_update_2__pOS (p_this: jl, p_p_displayable: jl, p_p_reason: jl): jl = let
+implement DisplayInfoSingleton__m_update_2__pOS__xDisplayable_String (p_this: jl, p_p_displayable: jl, p_p_reason: jl): jl = let
   val l_l_displayable = ref<jl>(0LL)
   val l_l_reason = ref<jl>(0LL)
   val l_l_aLastWidth = ref<jl>(0LL)
@@ -966,12 +966,12 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    (!jret := jm_toStringAppend_1__hO(p_this, !l_l_stringBuffer); $raise JRet());
+    (!jret := jm_toStringAppend_1__hO__xStringMaker(p_this, !l_l_stringBuffer); $raise JRet());
     0LL
     )
   with ~JRet() => !jret
 end
-implement DisplayInfoSingleton__m_toStringAppend_1__pO (p_this: jl, p_p_stringBuffer: jl): jl = let
+implement DisplayInfoSingleton__m_toStringAppend_1__pO__xStringMaker (p_this: jl, p_p_stringBuffer: jl): jl = let
   val l_l_stringBuffer = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -1103,7 +1103,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_append_1(!l_l_stringBuffer, jr_strOf((if jt(jm_isPortrait_0(p_this)) then DisplayInfoSingleton__uget_PORTRAIT(p_this) else DisplayInfoSingleton__uget_LANDSCAPE(p_this)))));
+    jr_discard(jm_append_1(!l_l_stringBuffer, jr_strOf(((if jt(jm_isPortrait_0(p_this)) then DisplayInfoSingleton__uget_PORTRAIT(p_this) else DisplayInfoSingleton__uget_LANDSCAPE(p_this)) : jl))));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -1246,7 +1246,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement DisplayInfoSingleton__m_setScalableListener_1__pO (p_this: jl, p_p_scalableListener: jl): jl = let
+implement DisplayInfoSingleton__m_setScalableListener_1__pO__xBaseScalable (p_this: jl, p_p_scalableListener: jl): jl = let
   val l_l_scalableListener = ref<jl>(0LL)
 in
   (

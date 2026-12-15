@@ -81,7 +81,7 @@ in
       );
     if jt(jm_isFeature_1__hU(Features__s_getInstance_0(), jgetf_ORIENTATION_SENSORS(!l_l_sensorFeatureFactory))) then
       (
-        jr_discard(jm_setCompleteMotionGestureInputEventListener_1__hO(AccelerometerSensorFactory__s_getInstance_0(), SingleKeyPressGameKeyFromMotionGestureEventListener__new_0()));
+        jr_discard(jm_setCompleteMotionGestureInputEventListener_1__hO__xSingleKeyPressGameKeyFromMotionGestureEventListener(AccelerometerSensorFactory__s_getInstance_0(), SingleKeyPressGameKeyFromMotionGestureEventListener__new_0()));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
@@ -89,7 +89,7 @@ in
       )
     else (if jt(jm_isFeature_1__hU(Features__s_getInstance_0(), jgetf_SIMULATED_ORIENTATION_SENSORS(!l_l_sensorFeatureFactory))) then
       (
-        jr_discard(jm_setCompleteMotionGestureInputEventListener_1__hO(AccelerometerSensorFactory__s_getInstance_0(), SingleKeyPressGameKeyFromMotionGestureEventListener__new_0()));
+        jr_discard(jm_setCompleteMotionGestureInputEventListener_1__hO__xSingleKeyPressGameKeyFromMotionGestureEventListener(AccelerometerSensorFactory__s_getInstance_0(), SingleKeyPressGameKeyFromMotionGestureEventListener__new_0()));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())

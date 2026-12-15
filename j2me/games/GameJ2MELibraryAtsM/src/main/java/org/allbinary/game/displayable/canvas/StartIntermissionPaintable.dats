@@ -117,7 +117,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_setBasicColorP_1__hO(p_this, !l_l_basicColor));
+    jr_discard(jm_setBasicColorP_1__hO__xBasicColor(p_this, !l_l_basicColor));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -154,7 +154,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement StartIntermissionPaintable__m_updateMeasurement_1__pO (p_this: jl, p_p_graphics: jl): jl = let
+implement StartIntermissionPaintable__m_updateMeasurement_1__pO__xGraphics (p_this: jl, p_p_graphics: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
   val l_l_font = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -181,19 +181,19 @@ in
     )
   with ~JRet() => !jret
 end
-implement StartIntermissionPaintable__m_paint_1__pO (p_this: jl, p_p_graphics: jl): jl = let
+implement StartIntermissionPaintable__m_paint_1__pO__xGraphics (p_this: jl, p_p_graphics: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
   val l_l_existingFont = ref<jl>(0LL)
   val l_l_displayInfo = ref<jl>(0LL)
   val l_l_beginWidth = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N83722 = ref<bool>(false)
+  val l_jfirst_N83800 = ref<bool>(false)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_graphics := p_p_graphics;
-    jr_discard(jm_process_1__hO(StartIntermissionPaintable__uget_myFontProcessor(p_this), !l_l_graphics));
+    jr_discard(jm_process_1__hO__xGraphics(StartIntermissionPaintable__uget_myFontProcessor(p_this), !l_l_graphics));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -221,14 +221,14 @@ in
     !l_l_beginWidth := 0LL;
     (
       !l_l_index := ji((jr_alen(StartIntermissionPaintable__uget_lineYOffsetArray(p_this)) - 1LL));
-      !l_jfirst_N83722 := true;
+      !l_jfirst_N83800 := true;
       while (true)
         (
-          if not(!l_jfirst_N83722) then
+          if not(!l_jfirst_N83800) then
             (
               !l_l_index := ji((!l_l_index - 1LL))
             );
-          !l_jfirst_N83722 := false;
+          !l_jfirst_N83800 := false;
           if not(jt(jb((!l_l_index >= 0LL)))) then
             (
               $break
@@ -258,7 +258,7 @@ in
         (!jret := 0LL; $raise JRet())
       );
     jr_discard(StartIntermissionPaintable__uset_hasChanged(p_this, 0LL));
-    jr_discard(jm_setFont_2__hOO(StartIntermissionPaintable__uget_fontDebugFactory(p_this), !l_l_existingFont, !l_l_graphics));
+    jr_discard(jm_setFont_2__hOO__xFont_Graphics(StartIntermissionPaintable__uget_fontDebugFactory(p_this), !l_l_existingFont, !l_l_graphics));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -270,7 +270,7 @@ end
 implement StartIntermissionPaintable__m_update_0 (p_this: jl): jl = let
   val l_l_level = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N84468 = ref<bool>(false)
+  val l_jfirst_N84546 = ref<bool>(false)
   val jret = ref<jl>(0LL)
 in
   try
@@ -287,14 +287,14 @@ in
       );
     (
       !l_l_index := ji((jr_alen(StartIntermissionPaintable__uget_stringArray(p_this)) - 1LL));
-      !l_jfirst_N84468 := true;
+      !l_jfirst_N84546 := true;
       while (true)
         (
-          if not(!l_jfirst_N84468) then
+          if not(!l_jfirst_N84546) then
             (
               !l_l_index := ji((!l_l_index - 1LL))
             );
-          !l_jfirst_N84468 := false;
+          !l_jfirst_N84546 := false;
           if not(jt(jb((!l_l_index >= 1LL)))) then
             (
               $break
@@ -314,7 +314,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement StartIntermissionPaintable__m_setBasicColorP_1__pO (p_this: jl, p_p_basicColor: jl): jl = let
+implement StartIntermissionPaintable__m_setBasicColorP_1__pO__xBasicColor (p_this: jl, p_p_basicColor: jl): jl = let
   val l_l_basicColor = ref<jl>(0LL)
 in
   (

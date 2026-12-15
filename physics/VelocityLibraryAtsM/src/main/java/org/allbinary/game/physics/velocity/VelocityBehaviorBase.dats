@@ -68,7 +68,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement VelocityBehaviorBase__m_reduce_3__pOII (p_this: jl, p_p_velocityProperties: jl, p_p_nominator: jl, p_p_denominator: jl): jl = let
+implement VelocityBehaviorBase__m_reduce_3__pOII__xBasicVelocityProperties_int_int (p_this: jl, p_p_velocityProperties: jl, p_p_nominator: jl, p_p_denominator: jl): jl = let
   val l_l_velocityProperties = ref<jl>(0LL)
   val l_l_nominator = ref<jl>(0LL)
   val l_l_denominator = ref<jl>(0LL)
@@ -80,7 +80,7 @@ in
     0LL
   )
 end
-implement VelocityBehaviorBase__m_reduceX_3__pOII (p_this: jl, p_p_velocityProperties: jl, p_p_nominator: jl, p_p_denominator: jl): jl = let
+implement VelocityBehaviorBase__m_reduceX_3__pOII__xBasicVelocityProperties_int_int (p_this: jl, p_p_velocityProperties: jl, p_p_nominator: jl, p_p_denominator: jl): jl = let
   val l_l_velocityProperties = ref<jl>(0LL)
   val l_l_nominator = ref<jl>(0LL)
   val l_l_denominator = ref<jl>(0LL)
@@ -92,7 +92,7 @@ in
     0LL
   )
 end
-implement VelocityBehaviorBase__m_reduceY_3__pOII (p_this: jl, p_p_velocityProperties: jl, p_p_nominator: jl, p_p_denominator: jl): jl = let
+implement VelocityBehaviorBase__m_reduceY_3__pOII__xBasicVelocityProperties_int_int (p_this: jl, p_p_velocityProperties: jl, p_p_nominator: jl, p_p_denominator: jl): jl = let
   val l_l_velocityProperties = ref<jl>(0LL)
   val l_l_nominator = ref<jl>(0LL)
   val l_l_denominator = ref<jl>(0LL)

@@ -213,7 +213,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement SpriteIndexedAnimationFactory__m_getInstanceAnimation_1__pO (p_this: jl, p_p_animationInterface: jl): jl = let
+implement SpriteIndexedAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation (p_this: jl, p_p_animationInterface: jl): jl = let
   val l_l_animationInterface = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in

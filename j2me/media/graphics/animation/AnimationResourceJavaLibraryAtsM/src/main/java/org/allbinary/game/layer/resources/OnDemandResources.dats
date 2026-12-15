@@ -107,7 +107,7 @@ in
     0LL
   )
 end
-implement OnDemandResources__m_initAt_5__pOOISI (p_this: jl, p_p_imageCache: jl, p_p_resourceAnimationInterfaceFactoryInterfaceFactory: jl, p_p_portion: jl, p_p_loadingString: jl, p_p_index: jl): jl = let
+implement OnDemandResources__m_initAt_5__pOOISI__xImageCache_BaseResourceAnimationInterfaceFactoryInterfaceFactory_int_String_int (p_this: jl, p_p_imageCache: jl, p_p_resourceAnimationInterfaceFactoryInterfaceFactory: jl, p_p_portion: jl, p_p_loadingString: jl, p_p_index: jl): jl = let
   val l_l_imageCache = ref<jl>(0LL)
   val l_l_resourceAnimationInterfaceFactoryInterfaceFactory = ref<jl>(0LL)
   val l_l_portion = ref<jl>(0LL)

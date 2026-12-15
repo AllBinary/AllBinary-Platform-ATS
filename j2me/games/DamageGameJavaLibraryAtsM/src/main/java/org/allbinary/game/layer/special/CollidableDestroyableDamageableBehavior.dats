@@ -80,7 +80,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement CollidableDestroyableDamageableBehavior__m_isCollision_2__pOO (p_this: jl, p_p_ownerLayer: jl, p_p_collisionLayer: jl): jl = let
+implement CollidableDestroyableDamageableBehavior__m_isCollision_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer (p_this: jl, p_p_ownerLayer: jl, p_p_collisionLayer: jl): jl = let
   val l_l_ownerLayer = ref<jl>(0LL)
   val l_l_collisionLayer = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -91,14 +91,14 @@ in
     !l_l_collisionLayer := p_p_collisionLayer;
     if jt(jb((jr_aget(jm_getGroupInterface_0(!l_l_ownerLayer), 0LL) != jr_aget(jm_getGroupInterface_0(!l_l_collisionLayer), 0LL)))) then
       (
-        (!jret := CollidableBaseBehavior__m_isCollision_2__hOO(p_this, !l_l_ownerLayer, !l_l_collisionLayer); $raise JRet())
+        (!jret := CollidableBaseBehavior__m_isCollision_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(p_this, !l_l_ownerLayer, !l_l_collisionLayer); $raise JRet())
       );
     (!jret := 0LL; $raise JRet());
     0LL
     )
   with ~JRet() => !jret
 end
-implement CollidableDestroyableDamageableBehavior__m_collide_2__pOO (p_this: jl, p_p_ownerLayer: jl, p_p_collidableInterfaceCompositeInterface: jl): jl = let
+implement CollidableDestroyableDamageableBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer (p_this: jl, p_p_ownerLayer: jl, p_p_collidableInterfaceCompositeInterface: jl): jl = let
   val l_l_ownerLayer = ref<jl>(0LL)
   val l_l_collidableInterfaceCompositeInterface = ref<jl>(0LL)
   val l_l_ownerCollidableDestroyableDamageableLayer = ref<jl>(0LL)
@@ -120,7 +120,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement CollidableDestroyableDamageableBehavior__m_isCollisionInterface_2__pOO (p_this: jl, p_p_ownerLayer: jl, p_p_collidableInterfaceCompositeInterface: jl): jl = let
+implement CollidableDestroyableDamageableBehavior__m_isCollisionInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface (p_this: jl, p_p_ownerLayer: jl, p_p_collidableInterfaceCompositeInterface: jl): jl = let
   val l_l_ownerLayer = ref<jl>(0LL)
   val l_l_collidableInterfaceCompositeInterface = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -139,7 +139,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement CollidableDestroyableDamageableBehavior__m_collideInterface_2__pOO (p_this: jl, p_p_ownerLayer: jl, p_p_collidableInterfaceCompositeInterface: jl): jl = let
+implement CollidableDestroyableDamageableBehavior__m_collideInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface (p_this: jl, p_p_ownerLayer: jl, p_p_collidableInterfaceCompositeInterface: jl): jl = let
   val l_l_ownerLayer = ref<jl>(0LL)
   val l_l_collidableInterfaceCompositeInterface = ref<jl>(0LL)
   val jret = ref<jl>(0LL)

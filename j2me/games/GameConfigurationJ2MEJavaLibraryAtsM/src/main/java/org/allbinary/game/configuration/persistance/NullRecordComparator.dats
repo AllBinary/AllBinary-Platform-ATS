@@ -85,7 +85,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement NullRecordComparator__m_compare_2__pAA (p_this: jl, p_p_rec1: jl, p_p_rec2: jl): jl = let
+implement NullRecordComparator__m_compare_2__pAA__xbyteA_byteA (p_this: jl, p_p_rec1: jl, p_p_rec2: jl): jl = let
   val l_l_rec1 = ref<jl>(0LL)
   val l_l_rec2 = ref<jl>(0LL)
   val jret = ref<jl>(0LL)

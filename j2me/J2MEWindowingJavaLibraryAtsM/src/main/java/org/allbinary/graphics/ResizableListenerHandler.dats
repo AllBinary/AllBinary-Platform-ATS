@@ -96,7 +96,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ResizableListenerHandler__m_setListener_1__pO (p_this: jl, p_p_resizableListenerInterface: jl): jl = let
+implement ResizableListenerHandler__m_setListener_1__pO__xResizableListenerInterface (p_this: jl, p_p_resizableListenerInterface: jl): jl = let
   val l_l_resizableListenerInterface = ref<jl>(0LL)
 in
   (

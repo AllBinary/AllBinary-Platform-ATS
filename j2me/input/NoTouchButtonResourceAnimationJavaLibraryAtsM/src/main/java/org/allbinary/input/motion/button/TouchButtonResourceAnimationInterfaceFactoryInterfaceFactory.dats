@@ -98,7 +98,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI (p_this: jl, p_p_imageCache: jl, p_p_level: jl): jl = let
+implement TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI__xImageCache_int (p_this: jl, p_p_imageCache: jl, p_p_level: jl): jl = let
   val l_l_imageCache = ref<jl>(0LL)
   val l_l_level = ref<jl>(0LL)
   val jret = ref<jl>(0LL)

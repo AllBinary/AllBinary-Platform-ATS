@@ -59,12 +59,12 @@ in
         (!jret := 0LL; $raise JRet())
       );
     jr_discard(Line__uset_p2(p_this, Line__uget_p1(p_this)));
-    jr_discard(jm_setP1_1__hO(p_this, !l_l_p1));
+    jr_discard(jm_setP1_1__hO__xGPoint(p_this, !l_l_p1));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_setP2_1__hO(p_this, !l_l_p2));
+    jr_discard(jm_setP2_1__hO__xGPoint(p_this, !l_l_p2));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -159,7 +159,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement Line__m_setP1_1__pO (p_this: jl, p_p_p1: jl): jl = let
+implement Line__m_setP1_1__pO__xGPoint (p_this: jl, p_p_p1: jl): jl = let
   val l_l_p1 = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -176,7 +176,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement Line__m_setP2_1__pO (p_this: jl, p_p_p2: jl): jl = let
+implement Line__m_setP2_1__pO__xGPoint (p_this: jl, p_p_p2: jl): jl = let
   val l_l_p2 = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in

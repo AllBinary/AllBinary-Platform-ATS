@@ -129,7 +129,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement LicenseInitInfoUtil__m_write_1__pO (p_this: jl, p_p_initData: jl): jl = let
+implement LicenseInitInfoUtil__m_write_1__pO__xLicenseInitInfo (p_this: jl, p_p_initData: jl): jl = let
   val l_l_initData = ref<jl>(0LL)
 in
   (

@@ -234,7 +234,7 @@ in
               (
                 $break
               );
-            jr_discard(jm_putL_1__hO(OperatingSystemFactory__uget_logUtil(p_this), !l_l_log));
+            jr_discard(jm_putL_1__hO__xLog(OperatingSystemFactory__uget_logUtil(p_this), !l_l_log));
             if (!jexc != 0LL) then
               (
                 $break

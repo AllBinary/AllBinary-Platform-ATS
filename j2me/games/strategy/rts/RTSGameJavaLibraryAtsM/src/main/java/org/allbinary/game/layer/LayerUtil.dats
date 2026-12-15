@@ -122,7 +122,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_append_1__hS(!l_l_stringBuffer, jm_toString_1__hO(StringUtil__s_getInstance_0(), !l_l_hashtable)));
+    jr_discard(jm_append_1__hS(!l_l_stringBuffer, jm_toString_1__hO__xABHashtable(StringUtil__s_getInstance_0(), !l_l_hashtable)));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

@@ -48,7 +48,7 @@ in
     !l_l_animationInterface := p_p_animationInterface;
     !l_l_width := p_p_width;
     !l_l_height := p_p_height;
-    jr_discard(SingletonAnimationInterfaceFactory__init_1(p_this, ImageAnimation__new_2(jm_getInstanceWH_3__hIIO(AnimationFrameToImageUtil__s_getInstance_0(), !l_l_width, !l_l_height, !l_l_animationInterface), AnimationBehavior__s_getInstance_0())));
+    jr_discard(SingletonAnimationInterfaceFactory__init_1(p_this, ImageAnimation__new_2(jm_getInstanceWH_3__hIIO__xint_int_Animation(AnimationFrameToImageUtil__s_getInstance_0(), !l_l_width, !l_l_height, !l_l_animationInterface), AnimationBehavior__s_getInstance_0())));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

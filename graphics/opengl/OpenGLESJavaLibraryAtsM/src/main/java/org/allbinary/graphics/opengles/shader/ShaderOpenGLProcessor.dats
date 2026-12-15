@@ -55,7 +55,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ShaderOpenGLProcessor__m_process0_1__pO (p_this: jl, p_p_gl: jl): jl = let
+implement ShaderOpenGLProcessor__m_process0_1__pO__xGL10 (p_this: jl, p_p_gl: jl): jl = let
   val l_l_gl = ref<jl>(0LL)
 in
   (
@@ -63,7 +63,7 @@ in
     0LL
   )
 end
-implement ShaderOpenGLProcessor__m_process1_1__pO (p_this: jl, p_p_gl: jl): jl = let
+implement ShaderOpenGLProcessor__m_process1_1__pO__xGL10 (p_this: jl, p_p_gl: jl): jl = let
   val l_l_gl = ref<jl>(0LL)
 in
   (
@@ -71,7 +71,7 @@ in
     0LL
   )
 end
-implement ShaderOpenGLProcessor__m_process_1__pO (p_this: jl, p_p_gl: jl): jl = let
+implement ShaderOpenGLProcessor__m_process_1__pO__xGL10 (p_this: jl, p_p_gl: jl): jl = let
   val l_l_gl = ref<jl>(0LL)
 in
   (
@@ -79,7 +79,7 @@ in
     0LL
   )
 end
-implement ShaderOpenGLProcessor__m_process2_1__pO (p_this: jl, p_p_gl: jl): jl = let
+implement ShaderOpenGLProcessor__m_process2_1__pO__xGL10 (p_this: jl, p_p_gl: jl): jl = let
   val l_l_gl = ref<jl>(0LL)
 in
   (
@@ -87,7 +87,7 @@ in
     0LL
   )
 end
-implement ShaderOpenGLProcessor__m_process3_1__pO (p_this: jl, p_p_gl: jl): jl = let
+implement ShaderOpenGLProcessor__m_process3_1__pO__xGL10 (p_this: jl, p_p_gl: jl): jl = let
   val l_l_gl = ref<jl>(0LL)
 in
   (

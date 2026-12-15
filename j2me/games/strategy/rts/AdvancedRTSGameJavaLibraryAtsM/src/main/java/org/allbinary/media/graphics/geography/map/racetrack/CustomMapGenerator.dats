@@ -115,9 +115,9 @@ implement CustomMapGenerator__m_copyMapIntoCustomMap_0 (p_this: jl): jl = let
   val l_l_mapArray = ref<jl>(0LL)
   val l_l_startIndex2 = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N77438 = ref<bool>(false)
+  val l_jfirst_N77453 = ref<bool>(false)
   val l_l_index2 = ref<jl>(0LL)
-  val l_jfirst_N77446 = ref<bool>(false)
+  val l_jfirst_N77461 = ref<bool>(false)
   val jret = ref<jl>(0LL)
 in
   try
@@ -134,28 +134,28 @@ in
       );
     (
       !l_l_index := ji((jr_alen(!l_l_mapArray) - 1LL));
-      !l_jfirst_N77438 := true;
+      !l_jfirst_N77453 := true;
       while (true)
         (
-          if not(!l_jfirst_N77438) then
+          if not(!l_jfirst_N77453) then
             (
               !l_l_index := ji((!l_l_index - 1LL))
             );
-          !l_jfirst_N77438 := false;
+          !l_jfirst_N77453 := false;
           if not(jt(jb((!l_l_index >= 0LL)))) then
             (
               $break
             );
           (
             !l_l_index2 := !l_l_startIndex2;
-            !l_jfirst_N77446 := true;
+            !l_jfirst_N77461 := true;
             while (true)
               (
-                if not(!l_jfirst_N77446) then
+                if not(!l_jfirst_N77461) then
                   (
                     !l_l_index2 := ji((!l_l_index2 - 1LL))
                   );
-                !l_jfirst_N77446 := false;
+                !l_jfirst_N77461 := false;
                 if not(jt(jb((!l_l_index2 >= 0LL)))) then
                   (
                     $break
@@ -212,9 +212,9 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    if jt(jm_isCellPositionWithDrop_1__hO(CustomMapGenerator__uget_dropCellPositionHistory(p_this), !l_l_cellPosition)) then
+    if jt(jm_isCellPositionWithDrop_1__hO__xCellPosition(CustomMapGenerator__uget_dropCellPositionHistory(p_this), !l_l_cellPosition)) then
       (
-        !l_l_layer := jm_getLayerInterface_1__hO(CustomMapGenerator__uget_dropCellPositionHistory(p_this), !l_l_cellPosition);
+        !l_l_layer := jm_getLayerInterface_1__hO__xCellPosition(CustomMapGenerator__uget_dropCellPositionHistory(p_this), !l_l_cellPosition);
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())

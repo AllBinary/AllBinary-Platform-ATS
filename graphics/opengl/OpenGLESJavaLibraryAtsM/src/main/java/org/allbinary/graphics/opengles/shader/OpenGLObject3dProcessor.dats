@@ -63,7 +63,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement OpenGLObject3dProcessor__m_process_2__pOO (p_this: jl, p_p_gl: jl, p_p_object3d: jl): jl = let
+implement OpenGLObject3dProcessor__m_process_2__pOO__xGL10_Any (p_this: jl, p_p_gl: jl, p_p_object3d: jl): jl = let
   val l_l_gl = ref<jl>(0LL)
   val l_l_object3d = ref<jl>(0LL)
 in
@@ -73,7 +73,7 @@ in
     0LL
   )
 end
-implement OpenGLObject3dProcessor__m_process_3__pOOI (p_this: jl, p_p_gl: jl, p_p_object3d: jl, p_p_index: jl): jl = let
+implement OpenGLObject3dProcessor__m_process_3__pOOI__xGL10_Any_int (p_this: jl, p_p_gl: jl, p_p_object3d: jl, p_p_index: jl): jl = let
   val l_l_gl = ref<jl>(0LL)
   val l_l_object3d = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)

@@ -142,7 +142,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement InputMapping__m_remove_2__pOO (p_this: jl, p_p_input: jl, p_p_mappedToInput: jl): jl = let
+implement InputMapping__m_remove_2__pOO__xInput_Input (p_this: jl, p_p_input: jl, p_p_mappedToInput: jl): jl = let
   val l_l_input = ref<jl>(0LL)
   val l_l_mappedToInput = ref<jl>(0LL)
   val l_l_stringBuffer = ref<jl>(0LL)
@@ -169,7 +169,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_append_1__hS(!l_l_stringBuffer, jm_toString_1__hO(!l_l_stringUtil, !l_l_input)));
+    jr_discard(jm_append_1__hS(!l_l_stringBuffer, jm_toString_1__hO__xInput(!l_l_stringUtil, !l_l_input)));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -179,7 +179,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_append_1__hS(!l_l_stringBuffer, jm_toString_1__hO(!l_l_stringUtil, !l_l_mappedToInput)));
+    jr_discard(jm_append_1__hS(!l_l_stringBuffer, jm_toString_1__hO__xInput(!l_l_stringUtil, !l_l_mappedToInput)));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -189,19 +189,19 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    !l_l_list := jm_getMappedInput_1__hO(p_this, !l_l_input);
+    !l_l_list := jm_getMappedInput_1__hO__xInput(p_this, !l_l_input);
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    if jt(jm_contains_1__hO(!l_l_list, !l_l_mappedToInput)) then
+    if jt(jm_contains_1__hO__xInput(!l_l_list, !l_l_mappedToInput)) then
       (
-        jr_discard(jm_remove_1__hO(!l_l_list, !l_l_mappedToInput));
+        jr_discard(jm_remove_1__hO__xInput(!l_l_list, !l_l_mappedToInput));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
           );
-        jr_discard(jm_remove_1__hO(InputMapping__uget_mappedList(p_this), !l_l_mappedToInput));
+        jr_discard(jm_remove_1__hO__xInput(InputMapping__uget_mappedList(p_this), !l_l_mappedToInput));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
@@ -216,7 +216,7 @@ in
           (
             (!jret := 0LL; $raise JRet())
           );
-        jr_discard(jm_append_1__hS(!l_l_stringBuffer, jm_toString_1__hO(!l_l_stringUtil, !l_l_input)));
+        jr_discard(jm_append_1__hS(!l_l_stringBuffer, jm_toString_1__hO__xInput(!l_l_stringUtil, !l_l_input)));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
@@ -226,7 +226,7 @@ in
           (
             (!jret := 0LL; $raise JRet())
           );
-        jr_discard(jm_append_1__hS(!l_l_stringBuffer, jm_toString_1__hO(!l_l_stringUtil, !l_l_mappedToInput)));
+        jr_discard(jm_append_1__hS(!l_l_stringBuffer, jm_toString_1__hO__xInput(!l_l_stringUtil, !l_l_mappedToInput)));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
@@ -249,7 +249,7 @@ in
           (
             (!jret := 0LL; $raise JRet())
           );
-        jr_discard(jm_append_1__hS(!l_l_stringBuffer, jm_toString_1__hO(!l_l_stringUtil, !l_l_input)));
+        jr_discard(jm_append_1__hS(!l_l_stringBuffer, jm_toString_1__hO__xInput(!l_l_stringUtil, !l_l_input)));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
@@ -259,7 +259,7 @@ in
           (
             (!jret := 0LL; $raise JRet())
           );
-        jr_discard(jm_append_1__hS(!l_l_stringBuffer, jm_toString_1__hO(!l_l_stringUtil, !l_l_mappedToInput)));
+        jr_discard(jm_append_1__hS(!l_l_stringBuffer, jm_toString_1__hO__xInput(!l_l_stringUtil, !l_l_mappedToInput)));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
@@ -274,7 +274,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement InputMapping__m_addMapping_1__pO (p_this: jl, p_p_inputToGameKeyMapping: jl): jl = let
+implement InputMapping__m_addMapping_1__pO__xInputToGameKeyMapping (p_this: jl, p_p_inputToGameKeyMapping: jl): jl = let
   val l_l_inputToGameKeyMapping = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -290,7 +290,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement InputMapping__m_add_2__pOO (p_this: jl, p_p_input: jl, p_p_mappedToInput: jl): jl = let
+implement InputMapping__m_add_2__pOO__xInput_Input (p_this: jl, p_p_input: jl, p_p_mappedToInput: jl): jl = let
   val l_l_input = ref<jl>(0LL)
   val l_l_mappedToInput = ref<jl>(0LL)
   val l_l_list = ref<jl>(0LL)
@@ -300,19 +300,19 @@ in
     (
     !l_l_input := p_p_input;
     !l_l_mappedToInput := p_p_mappedToInput;
-    !l_l_list := jm_getMappedInput_1__hO(p_this, !l_l_input);
+    !l_l_list := jm_getMappedInput_1__hO__xInput(p_this, !l_l_input);
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    if jt(jnot(jm_contains_1__hO(!l_l_list, !l_l_mappedToInput))) then
+    if jt(jnot(jm_contains_1__hO__xInput(!l_l_list, !l_l_mappedToInput))) then
       (
-        jr_discard(jm_add_1__hO(!l_l_list, !l_l_mappedToInput));
+        jr_discard(jm_add_1__hO__xInput(!l_l_list, !l_l_mappedToInput));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
           );
-        jr_discard(jm_add_1__hO(InputMapping__uget_mappedList(p_this), !l_l_mappedToInput));
+        jr_discard(jm_add_1__hO__xInput(InputMapping__uget_mappedList(p_this), !l_l_mappedToInput));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
@@ -322,19 +322,19 @@ in
     )
   with ~JRet() => !jret
 end
-implement InputMapping__m_isMapped_1__pO (p_this: jl, p_p_input: jl): jl = let
+implement InputMapping__m_isMapped_1__pO__xInput (p_this: jl, p_p_input: jl): jl = let
   val l_l_input = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_input := p_p_input;
-    (!jret := jm_contains_1__hO(InputMapping__uget_mappedList(p_this), !l_l_input); $raise JRet());
+    (!jret := jm_contains_1__hO__xInput(InputMapping__uget_mappedList(p_this), !l_l_input); $raise JRet());
     0LL
     )
   with ~JRet() => !jret
 end
-implement InputMapping__m_getMappedInput_1__pO (p_this: jl, p_p_id: jl): jl = let
+implement InputMapping__m_getMappedInput_1__pO__xInput (p_this: jl, p_p_id: jl): jl = let
   val l_l_id = ref<jl>(0LL)
   val l_l_mappingInputCanBeNullList = ref<jl>(0LL)
   val l_l_list = ref<jl>(0LL)
@@ -343,7 +343,7 @@ in
   try
     (
     !l_l_id := p_p_id;
-    !l_l_mappingInputCanBeNullList := jm_get_1__hO(InputMapping__uget_hashtable(p_this), !l_l_id);
+    !l_l_mappingInputCanBeNullList := jm_get_1__hO__xInput(InputMapping__uget_hashtable(p_this), !l_l_id);
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -355,7 +355,7 @@ in
           (
             (!jret := 0LL; $raise JRet())
           );
-        jr_discard(jm_put_2__hOO(InputMapping__uget_hashtable(p_this), !l_l_id, !l_l_list));
+        jr_discard(jm_put_2__hOO__xInput_BasicArrayList(InputMapping__uget_hashtable(p_this), !l_l_id, !l_l_list));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())

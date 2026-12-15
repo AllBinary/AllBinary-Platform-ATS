@@ -126,7 +126,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement LayerCollisionUtil__m_isCollision_2__pOO (p_this: jl, p_p_myLayer: jl, p_p_myLayer2: jl): jl = let
+implement LayerCollisionUtil__m_isCollision_2__pOO__xAllBinaryLayer_AllBinaryLayer (p_this: jl, p_p_myLayer: jl, p_p_myLayer2: jl): jl = let
   val l_l_myLayer = ref<jl>(0LL)
   val l_l_myLayer2 = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -135,7 +135,7 @@ in
     (
     !l_l_myLayer := p_p_myLayer;
     !l_l_myLayer2 := p_p_myLayer2;
-    (!jret := jm_isCollision_2__hOO(LayerCollisionUtil__uget_collisionProcessor(p_this), !l_l_myLayer, !l_l_myLayer2); $raise JRet());
+    (!jret := jm_isCollision_2__hOO__xAllBinaryLayer_AllBinaryLayer(LayerCollisionUtil__uget_collisionProcessor(p_this), !l_l_myLayer, !l_l_myLayer2); $raise JRet());
     0LL
     )
   with ~JRet() => !jret

@@ -96,7 +96,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement PreResourceImageUtil__m_encapsulate_1__pO (p_this: jl, p_p_image: jl): jl = let
+implement PreResourceImageUtil__m_encapsulate_1__pO__xImage (p_this: jl, p_p_image: jl): jl = let
   val l_l_image = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -108,7 +108,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement PreResourceImageUtil__m_updateGL_2__pOO (p_this: jl, p_p_gl: jl, p_p_image: jl): jl = let
+implement PreResourceImageUtil__m_updateGL_2__pOO__xGL_Image (p_this: jl, p_p_gl: jl, p_p_image: jl): jl = let
   val l_l_gl = ref<jl>(0LL)
   val l_l_image = ref<jl>(0LL)
 in
@@ -118,7 +118,7 @@ in
     0LL
   )
 end
-implement PreResourceImageUtil__m_update_2__pOO (p_this: jl, p_p_graphics: jl, p_p_image: jl): jl = let
+implement PreResourceImageUtil__m_update_2__pOO__xGraphics_Image (p_this: jl, p_p_graphics: jl, p_p_image: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
   val l_l_image = ref<jl>(0LL)
 in

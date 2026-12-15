@@ -144,7 +144,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement RaceTrackData__m_setMapArray_1__pA (p_this: jl, p_p_mapArray: jl): jl = let
+implement RaceTrackData__m_setMapArray_1__pA__xintAA (p_this: jl, p_p_mapArray: jl): jl = let
   val l_l_mapArray = ref<jl>(0LL)
 in
   (
@@ -163,7 +163,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement RaceTrackData__m_setCellTypeIdToGeographicMapCellTypeArray_1__pA (p_this: jl, p_p_cellTypeIdToGeographicMapCellTypeArray: jl): jl = let
+implement RaceTrackData__m_setCellTypeIdToGeographicMapCellTypeArray_1__pA__xintA (p_this: jl, p_p_cellTypeIdToGeographicMapCellTypeArray: jl): jl = let
   val l_l_cellTypeIdToGeographicMapCellTypeArray = ref<jl>(0LL)
 in
   (
@@ -230,7 +230,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement RaceTrackData__m_setOverPassGeographicMapCellPositionArray_1__pA (p_this: jl, p_p_overPassGeographicMapCellPositionArray: jl): jl = let
+implement RaceTrackData__m_setOverPassGeographicMapCellPositionArray_1__pA__xCellPositionA (p_this: jl, p_p_overPassGeographicMapCellPositionArray: jl): jl = let
   val l_l_overPassGeographicMapCellPositionArray = ref<jl>(0LL)
 in
   (
@@ -249,7 +249,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement RaceTrackData__m_setTileSetImage_1__pO (p_this: jl, p_p_tileSetImage: jl): jl = let
+implement RaceTrackData__m_setTileSetImage_1__pO__xImage (p_this: jl, p_p_tileSetImage: jl): jl = let
   val l_l_tileSetImage = ref<jl>(0LL)
 in
   (
@@ -268,7 +268,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement RaceTrackData__m_setMiniTileSetImage_1__pO (p_this: jl, p_p_miniTileSetImage: jl): jl = let
+implement RaceTrackData__m_setMiniTileSetImage_1__pO__xImage (p_this: jl, p_p_miniTileSetImage: jl): jl = let
   val l_l_miniTileSetImage = ref<jl>(0LL)
 in
   (
@@ -315,7 +315,7 @@ in
     0LL
   )
 end
-implement RaceTrackData__m_setId_1__pO (p_this: jl, p_p_id: jl): jl = let
+implement RaceTrackData__m_setId_1__pO__xInteger (p_this: jl, p_p_id: jl): jl = let
   val l_l_id = ref<jl>(0LL)
 in
   (

@@ -196,7 +196,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement CurrentDisplayableFactory__m_setMyCanvas_1__pO (p_this: jl, p_p_displayable: jl): jl = let
+implement CurrentDisplayableFactory__m_setMyCanvas_1__pO__xMyCanvas (p_this: jl, p_p_displayable: jl): jl = let
   val l_l_displayable = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -205,9 +205,9 @@ in
     !l_l_displayable := p_p_displayable;
     if jt(jb(jisa(jclass(CurrentDisplayableFactory__uget_displayable(p_this)), jcid_MyCanvas))) then
       (
-        if jt(jm_hasChild_1__hO(!l_l_displayable, CurrentDisplayableFactory__uget_displayable(p_this))) then
+        if jt(jm_hasChild_1__hO__xMyCanvas(!l_l_displayable, CurrentDisplayableFactory__uget_displayable(p_this))) then
           (
-            jr_discard(PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("Child Displayable is already set for: ")), jm_toString_1__hO(CurrentDisplayableFactory__uget_stringUtil(p_this), !l_l_displayable))), p_this, CurrentDisplayableFactory__uget_SET_DISPLAYABLE(p_this)));
+            jr_discard(PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("Child Displayable is already set for: ")), jm_toString_1__hO__xMyCanvas(CurrentDisplayableFactory__uget_stringUtil(p_this), !l_l_displayable))), p_this, CurrentDisplayableFactory__uget_SET_DISPLAYABLE(p_this)));
             if (!jexc != 0LL) then
               (
                 (!jret := 0LL; $raise JRet())
@@ -215,7 +215,7 @@ in
             (!jret := 0LL; $raise JRet())
           )
       );
-    jr_discard(jm_setDisplayable_1__hO(p_this, !l_l_displayable));
+    jr_discard(jm_setDisplayable_1__hO__xMyCanvas(p_this, !l_l_displayable));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -224,7 +224,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement CurrentDisplayableFactory__m_setDisplayable_1__pO (p_this: jl, p_p_displayable: jl): jl = let
+implement CurrentDisplayableFactory__m_setDisplayable_1__pO__xDisplayable (p_this: jl, p_p_displayable: jl): jl = let
   val l_l_displayable = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -232,7 +232,7 @@ in
     (
     !l_l_displayable := p_p_displayable;
     jr_discard(CurrentDisplayableFactory__uset_displayable(p_this, !l_l_displayable));
-    jr_discard(jm_setOpenGlReadydisplayable_1__hO(p_this, !l_l_displayable));
+    jr_discard(jm_setOpenGlReadydisplayable_1__hO__xDisplayable(p_this, !l_l_displayable));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -241,7 +241,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement CurrentDisplayableFactory__m_setOpenGlReadydisplayable_1__pO (p_this: jl, p_p_openGlReadydisplayable: jl): jl = let
+implement CurrentDisplayableFactory__m_setOpenGlReadydisplayable_1__pO__xDisplayable (p_this: jl, p_p_openGlReadydisplayable: jl): jl = let
   val l_l_openGlReadydisplayable = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -268,14 +268,14 @@ in
     )
   with ~JRet() => !jret
 end
-implement CurrentDisplayableFactory__m_setRunnable_1__pO (p_this: jl, p_p_runnable: jl): jl = let
+implement CurrentDisplayableFactory__m_setRunnable_1__pO__xGameRunnable (p_this: jl, p_p_runnable: jl): jl = let
   val l_l_runnable = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_runnable := p_p_runnable;
-    jr_discard(PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), CurrentDisplayableFactory__uget_RUNNABLE(p_this)), jm_toString_1__hO(CurrentDisplayableFactory__uget_stringUtil(p_this), !l_l_runnable))), p_this, CurrentDisplayableFactory__uget_SET_RUNNABLE(p_this)));
+    jr_discard(PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), CurrentDisplayableFactory__uget_RUNNABLE(p_this)), jm_toString_1__hO__xGameRunnable(CurrentDisplayableFactory__uget_stringUtil(p_this), !l_l_runnable))), p_this, CurrentDisplayableFactory__uget_SET_RUNNABLE(p_this)));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -291,7 +291,7 @@ in
       )
     else
       (
-        jr_discard(PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), CurrentDisplayableFactory__uget_RUNNABLE_WAS_ALREADY_IN_USE(p_this)), jm_toString_1__hO(CurrentDisplayableFactory__uget_stringUtil(p_this), !l_l_runnable))), p_this, CurrentDisplayableFactory__uget_SET_RUNNABLE(p_this)));
+        jr_discard(PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), CurrentDisplayableFactory__uget_RUNNABLE_WAS_ALREADY_IN_USE(p_this)), jm_toString_1__hO__xGameRunnable(CurrentDisplayableFactory__uget_stringUtil(p_this), !l_l_runnable))), p_this, CurrentDisplayableFactory__uget_SET_RUNNABLE(p_this)));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
@@ -426,14 +426,14 @@ in
     )
   with ~JRet() => !jret
 end
-implement CurrentDisplayableFactory__m_setUsedRunnable_1__pO (p_this: jl, p_p_usedRunnable: jl): jl = let
+implement CurrentDisplayableFactory__m_setUsedRunnable_1__pO__xGameRunnable (p_this: jl, p_p_usedRunnable: jl): jl = let
   val l_l_usedRunnable = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_usedRunnable := p_p_usedRunnable;
-    jr_discard(PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), CurrentDisplayableFactory__uget_RUNNABLE(p_this)), jm_toString_1__hO(CurrentDisplayableFactory__uget_stringUtil(p_this), CurrentDisplayableFactory__uget_runnable(p_this))), jgetf_COLON_SEP(CommonSeps__s_getInstance_0())), jm_toString_1__hO(CurrentDisplayableFactory__uget_stringUtil(p_this), !l_l_usedRunnable))), p_this, CurrentDisplayableFactory__uget_SET_USED_RUNNABLE(p_this)));
+    jr_discard(PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), CurrentDisplayableFactory__uget_RUNNABLE(p_this)), jm_toString_1__hO(CurrentDisplayableFactory__uget_stringUtil(p_this), CurrentDisplayableFactory__uget_runnable(p_this))), jgetf_COLON_SEP(CommonSeps__s_getInstance_0())), jm_toString_1__hO__xGameRunnable(CurrentDisplayableFactory__uget_stringUtil(p_this), !l_l_usedRunnable))), p_this, CurrentDisplayableFactory__uget_SET_USED_RUNNABLE(p_this)));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

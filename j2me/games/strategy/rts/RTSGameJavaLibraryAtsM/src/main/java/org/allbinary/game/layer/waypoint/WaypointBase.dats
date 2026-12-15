@@ -113,7 +113,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement WaypointBase__m_setAllBinaryGameLayerManager_1__pO (p_this: jl, p_p_allBinaryGameLayerManager: jl): jl = let
+implement WaypointBase__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager (p_this: jl, p_p_allBinaryGameLayerManager: jl): jl = let
   val l_l_allBinaryGameLayerManager = ref<jl>(0LL)
 in
   (
@@ -132,7 +132,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement WaypointBase__m_onEvent_1__pO (p_this: jl, p_p_eventObject: jl): jl = let
+implement WaypointBase__m_onEvent_1__pO__xAllBinaryEventObject (p_this: jl, p_p_eventObject: jl): jl = let
   val l_l_eventObject = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -148,7 +148,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement WaypointBase__m_getPathFindingInfo_1__pO (p_this: jl, p_p_geographicMapCellPosition: jl): jl = let
+implement WaypointBase__m_getPathFindingInfo_1__pO__xGeographicMapCellPosition (p_this: jl, p_p_geographicMapCellPosition: jl): jl = let
   val l_l_geographicMapCellPosition = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -164,7 +164,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement WaypointBase__m_getPathsList_3__pOOO (p_this: jl, p_p_geographicMapCellPosition: jl, p_p_pathFindingInfo: jl, p_p_multipassState: jl): jl = let
+implement WaypointBase__m_getPathsList_3__pOOO__xGeographicMapCellPosition_PathFindingInfo_MultipassState (p_this: jl, p_p_geographicMapCellPosition: jl, p_p_pathFindingInfo: jl, p_p_multipassState: jl): jl = let
   val l_l_geographicMapCellPosition = ref<jl>(0LL)
   val l_l_pathFindingInfo = ref<jl>(0LL)
   val l_l_multipassState = ref<jl>(0LL)
@@ -184,7 +184,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement WaypointBase__m_getPathsListRunnable_1__pO (p_this: jl, p_p_geographicMapCellPosition: jl): jl = let
+implement WaypointBase__m_getPathsListRunnable_1__pO__xGeographicMapCellPosition (p_this: jl, p_p_geographicMapCellPosition: jl): jl = let
   val l_l_geographicMapCellPosition = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -200,7 +200,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement WaypointBase__m_getPathsListFromCacheOnly_1__pO (p_this: jl, p_p_geographicMapCellPosition: jl): jl = let
+implement WaypointBase__m_getPathsListFromCacheOnly_1__pO__xGeographicMapCellPosition (p_this: jl, p_p_geographicMapCellPosition: jl): jl = let
   val l_l_geographicMapCellPosition = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -216,7 +216,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement WaypointBase__m_visit_1__pO (p_this: jl, p_p_unitLayer: jl): jl = let
+implement WaypointBase__m_visit_1__pO__xPathFindingLayerInterface (p_this: jl, p_p_unitLayer: jl): jl = let
   val l_l_unitLayer = ref<jl>(0LL)
 in
   (

@@ -97,7 +97,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement PopupMenuInputProcessor__m_init_1__pO (p_this: jl, p_p_rectangle: jl): jl = let
+implement PopupMenuInputProcessor__m_init_1__pO__xRectangle (p_this: jl, p_p_rectangle: jl): jl = let
   val l_l_rectangle = ref<jl>(0LL)
 in
   (
@@ -140,7 +140,7 @@ implement PopupMenuInputProcessor__m_processInputList_0 (p_this: jl): jl = let
   val l_l_key = ref<jl>(0LL)
   val l_l_gameKeyEvent = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N82819 = ref<bool>(false)
+  val l_jfirst_N82909 = ref<bool>(false)
   val l_l_e = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -167,14 +167,14 @@ in
         !l_l_gameKeyEvent := 0LL;
         (
           !l_l_index := 0LL;
-          !l_jfirst_N82819 := true;
+          !l_jfirst_N82909 := true;
           while (true)
             (
-              if not(!l_jfirst_N82819) then
+              if not(!l_jfirst_N82909) then
                 (
                   !l_l_index := ji((!l_l_index + 1LL))
                 );
-              !l_jfirst_N82819 := false;
+              !l_jfirst_N82909 := false;
               if not(jt(jb((!l_l_index < !l_l_size)))) then
                 (
                   $break
@@ -255,7 +255,7 @@ in
           (
             (!jret := 0LL; $raise JRet())
           );
-        jr_discard(jm_processMotionInput_1__hO(p_this, !l_l_motionGestureEvent));
+        jr_discard(jm_processMotionInput_1__hO__xMotionGestureEvent(p_this, !l_l_motionGestureEvent));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
@@ -271,7 +271,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement PopupMenuInputProcessor__m_processMotionInput_1__pO (p_this: jl, p_p_motionGestureEvent: jl): jl = let
+implement PopupMenuInputProcessor__m_processMotionInput_1__pO__xMotionGestureEvent (p_this: jl, p_p_motionGestureEvent: jl): jl = let
   val l_l_motionGestureEvent = ref<jl>(0LL)
   val l_l_touchMotionGestureFactory = ref<jl>(0LL)
   val l_l_motionGestureInput = ref<jl>(0LL)

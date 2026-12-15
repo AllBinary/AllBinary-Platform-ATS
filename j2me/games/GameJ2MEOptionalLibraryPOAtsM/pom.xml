@@ -63,7 +63,7 @@
         <module>../../../../workats/j2me/media/graphics/FormJSEJavaLibraryAtsM</module>
         -->
 
-        <!--<module>../../media/sound/J2SEMediaMIDPMinimalJavaLibraryAtsM</module>-->
+        <module>../../media/sound/J2SEMediaMIDPMinimalJavaLibraryAtsM</module>
 <!--        <module>../../media/sound/NotDeviceSpecificMIDP2JavaLibraryAtsM</module>-->
         <!--<module>../../media/sound/MediaMIDP2ForHTMLJavaLibraryAtsM</module>-->
 

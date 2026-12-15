@@ -96,7 +96,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement RTSLayerLogHelper__m_setClosestGeographicMapCellHistory_2__pOO (p_this: jl, p_p_associatedAdvancedRTSGameLayer: jl, p_p_pathsList: jl): jl = let
+implement RTSLayerLogHelper__m_setClosestGeographicMapCellHistory_2__pOO__xPathFindingLayerInterface_BasicArrayList (p_this: jl, p_p_associatedAdvancedRTSGameLayer: jl, p_p_pathsList: jl): jl = let
   val l_l_associatedAdvancedRTSGameLayer = ref<jl>(0LL)
   val l_l_pathsList = ref<jl>(0LL)
 in
@@ -106,7 +106,7 @@ in
     0LL
   )
 end
-implement RTSLayerLogHelper__m_trackTo_5__pOOIIS (p_this: jl, p_p_associatedAdvancedRTSGameLayer: jl, p_p_nextUnvisitedPathGeographicMapCellPosition: jl, p_p_dx: jl, p_p_dy: jl, p_p_reason: jl): jl = let
+implement RTSLayerLogHelper__m_trackTo_5__pOOIIS__xPathFindingLayerInterface_GeographicMapCellPosition_int_int_String (p_this: jl, p_p_associatedAdvancedRTSGameLayer: jl, p_p_nextUnvisitedPathGeographicMapCellPosition: jl, p_p_dx: jl, p_p_dy: jl, p_p_reason: jl): jl = let
   val l_l_associatedAdvancedRTSGameLayer = ref<jl>(0LL)
   val l_l_nextUnvisitedPathGeographicMapCellPosition = ref<jl>(0LL)
   val l_l_dx = ref<jl>(0LL)
@@ -122,7 +122,7 @@ in
     0LL
   )
 end
-implement RTSLayerLogHelper__m_turnTo_8__pOIIOIOZI (p_this: jl, p_p_associatedAdvancedRTSGameLayer: jl, p_p_dx: jl, p_p_dy: jl, p_p_angleInfo: jl, p_p_angle: jl, p_p_movementAngle: jl, p_p_evading: jl, p_p_targetAngle: jl): jl = let
+implement RTSLayerLogHelper__m_turnTo_8__pOIIOIOZI__xPathFindingLayerInterface_int_int_AngleInfo_int_NamedAngle_boolean_int (p_this: jl, p_p_associatedAdvancedRTSGameLayer: jl, p_p_dx: jl, p_p_dy: jl, p_p_angleInfo: jl, p_p_angle: jl, p_p_movementAngle: jl, p_p_evading: jl, p_p_targetAngle: jl): jl = let
   val l_l_associatedAdvancedRTSGameLayer = ref<jl>(0LL)
   val l_l_dx = ref<jl>(0LL)
   val l_l_dy = ref<jl>(0LL)
@@ -144,7 +144,7 @@ in
     0LL
   )
 end
-implement RTSLayerLogHelper__m_doneMoving_1__pO (p_this: jl, p_p_associatedAdvancedRTSGameLayer: jl): jl = let
+implement RTSLayerLogHelper__m_doneMoving_1__pO__xPathFindingLayerInterface (p_this: jl, p_p_associatedAdvancedRTSGameLayer: jl): jl = let
   val l_l_associatedAdvancedRTSGameLayer = ref<jl>(0LL)
 in
   (
@@ -152,7 +152,7 @@ in
     0LL
   )
 end
-implement RTSLayerLogHelper__m_closeEnough_1__pO (p_this: jl, p_p_associatedAdvancedRTSGameLayer: jl): jl = let
+implement RTSLayerLogHelper__m_closeEnough_1__pO__xPathFindingLayerInterface (p_this: jl, p_p_associatedAdvancedRTSGameLayer: jl): jl = let
   val l_l_associatedAdvancedRTSGameLayer = ref<jl>(0LL)
 in
   (
@@ -160,7 +160,7 @@ in
     0LL
   )
 end
-implement RTSLayerLogHelper__m_movingLeft_1__pO (p_this: jl, p_p_associatedAdvancedRTSGameLayer: jl): jl = let
+implement RTSLayerLogHelper__m_movingLeft_1__pO__xPathFindingLayerInterface (p_this: jl, p_p_associatedAdvancedRTSGameLayer: jl): jl = let
   val l_l_associatedAdvancedRTSGameLayer = ref<jl>(0LL)
 in
   (
@@ -168,7 +168,7 @@ in
     0LL
   )
 end
-implement RTSLayerLogHelper__m_movingRight_1__pO (p_this: jl, p_p_associatedAdvancedRTSGameLayer: jl): jl = let
+implement RTSLayerLogHelper__m_movingRight_1__pO__xPathFindingLayerInterface (p_this: jl, p_p_associatedAdvancedRTSGameLayer: jl): jl = let
   val l_l_associatedAdvancedRTSGameLayer = ref<jl>(0LL)
 in
   (
@@ -176,7 +176,7 @@ in
     0LL
   )
 end
-implement RTSLayerLogHelper__m_movingUp_1__pO (p_this: jl, p_p_associatedAdvancedRTSGameLayer: jl): jl = let
+implement RTSLayerLogHelper__m_movingUp_1__pO__xPathFindingLayerInterface (p_this: jl, p_p_associatedAdvancedRTSGameLayer: jl): jl = let
   val l_l_associatedAdvancedRTSGameLayer = ref<jl>(0LL)
 in
   (
@@ -184,7 +184,7 @@ in
     0LL
   )
 end
-implement RTSLayerLogHelper__m_movingDown_1__pO (p_this: jl, p_p_associatedAdvancedRTSGameLayer: jl): jl = let
+implement RTSLayerLogHelper__m_movingDown_1__pO__xPathFindingLayerInterface (p_this: jl, p_p_associatedAdvancedRTSGameLayer: jl): jl = let
   val l_l_associatedAdvancedRTSGameLayer = ref<jl>(0LL)
 in
   (
@@ -192,7 +192,7 @@ in
     0LL
   )
 end
-implement RTSLayerLogHelper__m_currentMoveEnded_1__pO (p_this: jl, p_p_associatedAdvancedRTSGameLayer: jl): jl = let
+implement RTSLayerLogHelper__m_currentMoveEnded_1__pO__xPathFindingLayerInterface (p_this: jl, p_p_associatedAdvancedRTSGameLayer: jl): jl = let
   val l_l_associatedAdvancedRTSGameLayer = ref<jl>(0LL)
 in
   (
@@ -200,7 +200,7 @@ in
     0LL
   )
 end
-implement RTSLayerLogHelper__m_evade_1__pO (p_this: jl, p_p_associatedAdvancedRTSGameLayer: jl): jl = let
+implement RTSLayerLogHelper__m_evade_1__pO__xPathFindingLayerInterface (p_this: jl, p_p_associatedAdvancedRTSGameLayer: jl): jl = let
   val l_l_associatedAdvancedRTSGameLayer = ref<jl>(0LL)
 in
   (
@@ -208,7 +208,7 @@ in
     0LL
   )
 end
-implement RTSLayerLogHelper__m_rotateLeft_1__pO (p_this: jl, p_p_associatedAdvancedRTSGameLayer: jl): jl = let
+implement RTSLayerLogHelper__m_rotateLeft_1__pO__xPathFindingLayerInterface (p_this: jl, p_p_associatedAdvancedRTSGameLayer: jl): jl = let
   val l_l_associatedAdvancedRTSGameLayer = ref<jl>(0LL)
 in
   (
@@ -216,7 +216,7 @@ in
     0LL
   )
 end
-implement RTSLayerLogHelper__m_rotateRight_1__pO (p_this: jl, p_p_associatedAdvancedRTSGameLayer: jl): jl = let
+implement RTSLayerLogHelper__m_rotateRight_1__pO__xPathFindingLayerInterface (p_this: jl, p_p_associatedAdvancedRTSGameLayer: jl): jl = let
   val l_l_associatedAdvancedRTSGameLayer = ref<jl>(0LL)
 in
   (
@@ -224,7 +224,7 @@ in
     0LL
   )
 end
-implement RTSLayerLogHelper__m_handle_2__pOO (p_this: jl, p_p_associatedAdvancedRTSGameLayer: jl, p_p_movementAngle: jl): jl = let
+implement RTSLayerLogHelper__m_handle_2__pOO__xPathFindingLayerInterface_NamedAngle (p_this: jl, p_p_associatedAdvancedRTSGameLayer: jl, p_p_movementAngle: jl): jl = let
   val l_l_associatedAdvancedRTSGameLayer = ref<jl>(0LL)
   val l_l_movementAngle = ref<jl>(0LL)
 in
@@ -234,7 +234,7 @@ in
     0LL
   )
 end
-implement RTSLayerLogHelper__m_noRotation_1__pO (p_this: jl, p_p_associatedAdvancedRTSGameLayer: jl): jl = let
+implement RTSLayerLogHelper__m_noRotation_1__pO__xPathFindingLayerInterface (p_this: jl, p_p_associatedAdvancedRTSGameLayer: jl): jl = let
   val l_l_associatedAdvancedRTSGameLayer = ref<jl>(0LL)
 in
   (
@@ -242,7 +242,7 @@ in
     0LL
   )
 end
-implement RTSLayerLogHelper__m_notOnPath_4__pOOOO (p_this: jl, p_p_associatedAdvancedRTSGameLayer: jl, p_p_geographicMapCellHistory: jl, p_p_currentGeographicMapCellPosition: jl, p_p_pathList: jl): jl = let
+implement RTSLayerLogHelper__m_notOnPath_4__pOOOO__xPathFindingLayerInterface_GeographicMapCellHistory_GeographicMapCellPosition_BasicArrayList (p_this: jl, p_p_associatedAdvancedRTSGameLayer: jl, p_p_geographicMapCellHistory: jl, p_p_currentGeographicMapCellPosition: jl, p_p_pathList: jl): jl = let
   val l_l_associatedAdvancedRTSGameLayer = ref<jl>(0LL)
   val l_l_geographicMapCellHistory = ref<jl>(0LL)
   val l_l_currentGeographicMapCellPosition = ref<jl>(0LL)

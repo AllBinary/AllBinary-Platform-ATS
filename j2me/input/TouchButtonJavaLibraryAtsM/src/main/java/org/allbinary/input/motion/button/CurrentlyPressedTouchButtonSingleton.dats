@@ -128,14 +128,14 @@ in
     )
   with ~JRet() => !jret
 end
-implement CurrentlyPressedTouchButtonSingleton__m_remove_1__pO (p_this: jl, p_p_touchButtonInput: jl): jl = let
+implement CurrentlyPressedTouchButtonSingleton__m_remove_1__pO__xTouchButtonInput (p_this: jl, p_p_touchButtonInput: jl): jl = let
   val l_l_touchButtonInput = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_touchButtonInput := p_p_touchButtonInput;
-    (!jret := jm_remove_1__hO(CurrentlyPressedTouchButtonSingleton__uget_list(p_this), !l_l_touchButtonInput); $raise JRet());
+    (!jret := jm_remove_1__hO__xTouchButtonInput(CurrentlyPressedTouchButtonSingleton__uget_list(p_this), !l_l_touchButtonInput); $raise JRet());
     0LL
     )
   with ~JRet() => !jret
@@ -152,26 +152,26 @@ in
     )
   with ~JRet() => !jret
 end
-implement CurrentlyPressedTouchButtonSingleton__m_contains_1__pO (p_this: jl, p_p_touchButtonInput: jl): jl = let
+implement CurrentlyPressedTouchButtonSingleton__m_contains_1__pO__xTouchButtonInput (p_this: jl, p_p_touchButtonInput: jl): jl = let
   val l_l_touchButtonInput = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_touchButtonInput := p_p_touchButtonInput;
-    (!jret := jm_contains_1__hO(CurrentlyPressedTouchButtonSingleton__uget_list(p_this), !l_l_touchButtonInput); $raise JRet());
+    (!jret := jm_contains_1__hO__xTouchButtonInput(CurrentlyPressedTouchButtonSingleton__uget_list(p_this), !l_l_touchButtonInput); $raise JRet());
     0LL
     )
   with ~JRet() => !jret
 end
-implement CurrentlyPressedTouchButtonSingleton__m_add_1__pO (p_this: jl, p_p_touchButtonInput: jl): jl = let
+implement CurrentlyPressedTouchButtonSingleton__m_add_1__pO__xTouchButtonInput (p_this: jl, p_p_touchButtonInput: jl): jl = let
   val l_l_touchButtonInput = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_touchButtonInput := p_p_touchButtonInput;
-    jr_discard(jm_add_1__hO(CurrentlyPressedTouchButtonSingleton__uget_list(p_this), !l_l_touchButtonInput));
+    jr_discard(jm_add_1__hO__xTouchButtonInput(CurrentlyPressedTouchButtonSingleton__uget_list(p_this), !l_l_touchButtonInput));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

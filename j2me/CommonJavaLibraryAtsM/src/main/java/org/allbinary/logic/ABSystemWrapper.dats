@@ -96,7 +96,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ABSystemWrapper__m_arraycopy_5__pOIOII (p_this: jl, p_p_src: jl, p_p_srcPos: jl, p_p_dest: jl, p_p_destPos: jl, p_p_length: jl): jl = let
+implement ABSystemWrapper__m_arraycopy_5__pOIOII__xAny_int_Any_int_int (p_this: jl, p_p_src: jl, p_p_srcPos: jl, p_p_dest: jl, p_p_destPos: jl, p_p_length: jl): jl = let
   val l_l_src = ref<jl>(0LL)
   val l_l_srcPos = ref<jl>(0LL)
   val l_l_dest = ref<jl>(0LL)

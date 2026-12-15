@@ -69,7 +69,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement OpenGLESGraphics__m_updateGL_1__pO (p_this: jl, p_p_gl: jl): jl = let
+implement OpenGLESGraphics__m_updateGL_1__pO__xGL (p_this: jl, p_p_gl: jl): jl = let
   val l_l_gl = ref<jl>(0LL)
 in
   (
@@ -77,7 +77,7 @@ in
     0LL
   )
 end
-implement OpenGLESGraphics__m_set_1__pO (p_this: jl, p_p_gl: jl): jl = let
+implement OpenGLESGraphics__m_set_1__pO__xGL (p_this: jl, p_p_gl: jl): jl = let
   val l_l_gl = ref<jl>(0LL)
 in
   (
@@ -119,7 +119,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement OpenGLESGraphics__m_setFontDebug_2__pOO (p_this: jl, p_p_font: jl, p_p_fontDebug: jl): jl = let
+implement OpenGLESGraphics__m_setFontDebug_2__pOO__xFont_FontDebugBase (p_this: jl, p_p_font: jl, p_p_fontDebug: jl): jl = let
   val l_l_font = ref<jl>(0LL)
   val l_l_fontDebug = ref<jl>(0LL)
   val jret = ref<jl>(0LL)

@@ -140,7 +140,7 @@ in
           (
             $break
           );
-        jr_discard(jm_fireEventForGameKeyEvent_1__hO(FormInputProcessor__uget_downKeyEventHandler(p_this), !l_l_gameKeyEvent));
+        jr_discard(jm_fireEventForGameKeyEvent_1__hO__xGameKeyEvent(FormInputProcessor__uget_downKeyEventHandler(p_this), !l_l_gameKeyEvent));
         if (!jexc != 0LL) then
           (
             $break
@@ -165,7 +165,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement FormInputProcessor__m_keyReleasedByDevice_3__pOII (p_this: jl, p_p_canvas: jl, p_p_keyCode: jl, p_p_deviceId: jl): jl = let
+implement FormInputProcessor__m_keyReleasedByDevice_3__pOII__xCanvas_int_int (p_this: jl, p_p_canvas: jl, p_p_keyCode: jl, p_p_deviceId: jl): jl = let
   val l_l_canvas = ref<jl>(0LL)
   val l_l_keyCode = ref<jl>(0LL)
   val l_l_deviceId = ref<jl>(0LL)
@@ -188,7 +188,7 @@ in
           (
             $break
           );
-        if jt(jm_isEnter_1__hO(FormInputProcessor__uget_platformKeyFactory(p_this), !l_l_input)) then
+        if jt(jm_isEnter_1__hO__xInput(FormInputProcessor__uget_platformKeyFactory(p_this), !l_l_input)) then
           (
             jr_discard(PreLogUtil__s_put_3__hSOU(jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_KEY_CODE_LABEL(FormInputProcessor__uget_inputFactory(p_this))), !l_l_keyCode), jgetf_SPACE(CommonSeps__s_getInstance_0())), jgetf_DEVICE_ID_LABEL(FormInputProcessor__uget_inputFactory(p_this))), !l_l_deviceId)), p_this, jgetf_KEY_RELEASED(FormInputProcessor__uget_gameInputStrings(p_this))));
             if (!jexc != 0LL) then
@@ -201,17 +201,17 @@ in
                 $break
               );
             !l_l_gameKeyEventSourceInterface := !l_l_canvas;
-            !l_l_gameKeyEvent := jm_getInstanceForInput_2__hOO(FormInputProcessor__uget_gameKeyEventFactory(p_this), !l_l_gameKeyEventSourceInterface, !l_l_gameKey);
+            !l_l_gameKeyEvent := jm_getInstanceForInput_2__hOO__xGameKeyEventSourceInterface_GameKey(FormInputProcessor__uget_gameKeyEventFactory(p_this), !l_l_gameKeyEventSourceInterface, !l_l_gameKey);
             if (!jexc != 0LL) then
               (
                 $break
               );
-            jr_discard(jm_fireEvent_1__hO(FormInputProcessor__uget_upGameKeyEventHandler(p_this), !l_l_gameKeyEvent));
+            jr_discard(jm_fireEvent_1__hO__xGameKeyEvent(FormInputProcessor__uget_upGameKeyEventHandler(p_this), !l_l_gameKeyEvent));
             if (!jexc != 0LL) then
               (
                 $break
               );
-            jr_discard(jm_fireEvent_1__hO(jm_getInstanceForDevice_1__hI(FormInputProcessor__uget_upGameKeyEventHandler(p_this), !l_l_deviceId), !l_l_gameKeyEvent));
+            jr_discard(jm_fireEvent_1__hO__xGameKeyEvent(jm_getInstanceForDevice_1__hI(FormInputProcessor__uget_upGameKeyEventHandler(p_this), !l_l_deviceId), !l_l_gameKeyEvent));
             if (!jexc != 0LL) then
               (
                 $break

@@ -115,7 +115,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement RTSLayer2SelectedLogHelper__m_steeringUp_1__pO (p_this: jl, p_p_pathFindingLayerInterface: jl): jl = let
+implement RTSLayer2SelectedLogHelper__m_steeringUp_1__pO__xPathFindingLayerInterface (p_this: jl, p_p_pathFindingLayerInterface: jl): jl = let
   val l_l_pathFindingLayerInterface = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -131,7 +131,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement RTSLayer2SelectedLogHelper__m_steeringFireOrStop_1__pO (p_this: jl, p_p_pathFindingLayerInterface: jl): jl = let
+implement RTSLayer2SelectedLogHelper__m_steeringFireOrStop_1__pO__xPathFindingLayerInterface (p_this: jl, p_p_pathFindingLayerInterface: jl): jl = let
   val l_l_pathFindingLayerInterface = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -147,7 +147,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement RTSLayer2SelectedLogHelper__m_buildingAbove_1__pO (p_this: jl, p_p_pathFindingLayerInterface: jl): jl = let
+implement RTSLayer2SelectedLogHelper__m_buildingAbove_1__pO__xPathFindingLayerInterface (p_this: jl, p_p_pathFindingLayerInterface: jl): jl = let
   val l_l_pathFindingLayerInterface = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -163,7 +163,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement RTSLayer2SelectedLogHelper__m_buildingChaseLeft_2__pOI (p_this: jl, p_p_pathFindingLayerInterface: jl, p_p_angle: jl): jl = let
+implement RTSLayer2SelectedLogHelper__m_buildingChaseLeft_2__pOI__xPathFindingLayerInterface_int (p_this: jl, p_p_pathFindingLayerInterface: jl, p_p_angle: jl): jl = let
   val l_l_pathFindingLayerInterface = ref<jl>(0LL)
   val l_l_angle = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -181,7 +181,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement RTSLayer2SelectedLogHelper__m_buildingChaseRight_2__pOI (p_this: jl, p_p_pathFindingLayerInterface: jl, p_p_angle: jl): jl = let
+implement RTSLayer2SelectedLogHelper__m_buildingChaseRight_2__pOI__xPathFindingLayerInterface_int (p_this: jl, p_p_pathFindingLayerInterface: jl, p_p_angle: jl): jl = let
   val l_l_pathFindingLayerInterface = ref<jl>(0LL)
   val l_l_angle = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -199,7 +199,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement RTSLayer2SelectedLogHelper__m_buildingDown_1__pO (p_this: jl, p_p_pathFindingLayerInterface: jl): jl = let
+implement RTSLayer2SelectedLogHelper__m_buildingDown_1__pO__xPathFindingLayerInterface (p_this: jl, p_p_pathFindingLayerInterface: jl): jl = let
   val l_l_pathFindingLayerInterface = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -215,7 +215,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement RTSLayer2SelectedLogHelper__m_buildingChaseDown_2__pOI (p_this: jl, p_p_pathFindingLayerInterface: jl, p_p_angle: jl): jl = let
+implement RTSLayer2SelectedLogHelper__m_buildingChaseDown_2__pOI__xPathFindingLayerInterface_int (p_this: jl, p_p_pathFindingLayerInterface: jl, p_p_angle: jl): jl = let
   val l_l_pathFindingLayerInterface = ref<jl>(0LL)
   val l_l_angle = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -233,7 +233,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement RTSLayer2SelectedLogHelper__m_buildingChaseUp_2__pOI (p_this: jl, p_p_pathFindingLayerInterface: jl, p_p_angle: jl): jl = let
+implement RTSLayer2SelectedLogHelper__m_buildingChaseUp_2__pOI__xPathFindingLayerInterface_int (p_this: jl, p_p_pathFindingLayerInterface: jl, p_p_angle: jl): jl = let
   val l_l_pathFindingLayerInterface = ref<jl>(0LL)
   val l_l_angle = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -251,7 +251,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement RTSLayer2SelectedLogHelper__m_buildingLeft_1__pO (p_this: jl, p_p_pathFindingLayerInterface: jl): jl = let
+implement RTSLayer2SelectedLogHelper__m_buildingLeft_1__pO__xPathFindingLayerInterface (p_this: jl, p_p_pathFindingLayerInterface: jl): jl = let
   val l_l_pathFindingLayerInterface = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -267,7 +267,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement RTSLayer2SelectedLogHelper__m_buildingRight_1__pO (p_this: jl, p_p_pathFindingLayerInterface: jl): jl = let
+implement RTSLayer2SelectedLogHelper__m_buildingRight_1__pO__xPathFindingLayerInterface (p_this: jl, p_p_pathFindingLayerInterface: jl): jl = let
   val l_l_pathFindingLayerInterface = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in

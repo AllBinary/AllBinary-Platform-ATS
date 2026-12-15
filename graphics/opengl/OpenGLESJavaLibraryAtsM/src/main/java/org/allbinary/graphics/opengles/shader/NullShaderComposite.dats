@@ -155,7 +155,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement NullShaderComposite_1__m_init_1__pO (p_this: jl, p_p_gl: jl): jl = let
+implement NullShaderComposite_1__m_init_1__pO__xGL10 (p_this: jl, p_p_gl: jl): jl = let
   val l_l_gl = ref<jl>(0LL)
 in
   (

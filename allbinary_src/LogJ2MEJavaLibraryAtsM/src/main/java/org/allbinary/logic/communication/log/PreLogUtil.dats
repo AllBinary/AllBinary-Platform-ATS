@@ -136,7 +136,7 @@ in
             (!jret := 0LL; $raise JRet())
           )
       );
-    !l_l_message := jm_get_4__hSSSO(LogFormatUtil__s_getInstance_0(), !l_l_className, !l_l_functionName, !l_l_specialMessage, !l_l_exception);
+    !l_l_message := jm_get_4__hSSSO__xString_String_String_Any(LogFormatUtil__s_getInstance_0(), !l_l_className, !l_l_functionName, !l_l_specialMessage, !l_l_exception);
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -191,7 +191,7 @@ in
     !l_l_className := p_p_className;
     !l_l_functionName := p_p_functionName;
     !l_l_exception := p_p_exception;
-    !l_l_message := jm_get_4__hSSSO(LogFormatUtil__s_getInstance_0(), !l_l_className, !l_l_functionName, !l_l_specialMessage, !l_l_exception);
+    !l_l_message := jm_get_4__hSSSO__xString_String_String_Any(LogFormatUtil__s_getInstance_0(), !l_l_className, !l_l_functionName, !l_l_specialMessage, !l_l_exception);
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

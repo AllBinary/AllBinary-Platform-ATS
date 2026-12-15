@@ -68,7 +68,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement PathFinderGraphVisitorBase__m_visit_3__pOOO (p_this: jl, p_p_graph: jl, p_p_startPathFindingNodeList: jl, p_p_endPathFindingNodeList: jl): jl = let
+implement PathFinderGraphVisitorBase__m_visit_3__pOOO__xAny_BasicArrayList_BasicArrayList (p_this: jl, p_p_graph: jl, p_p_startPathFindingNodeList: jl, p_p_endPathFindingNodeList: jl): jl = let
   val l_l_graph = ref<jl>(0LL)
   val l_l_startPathFindingNodeList = ref<jl>(0LL)
   val l_l_endPathFindingNodeList = ref<jl>(0LL)
@@ -88,7 +88,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement PathFinderGraphVisitorBase__m_fixPath_3__pOOO (p_this: jl, p_p_startPathFindingNodeList: jl, p_p_endPathFindingNodeList: jl, p_p_pathList: jl): jl = let
+implement PathFinderGraphVisitorBase__m_fixPath_3__pOOO__xBasicArrayList_BasicArrayList_BasicArrayList (p_this: jl, p_p_startPathFindingNodeList: jl, p_p_endPathFindingNodeList: jl, p_p_pathList: jl): jl = let
   val l_l_startPathFindingNodeList = ref<jl>(0LL)
   val l_l_endPathFindingNodeList = ref<jl>(0LL)
   val l_l_pathList = ref<jl>(0LL)
@@ -108,7 +108,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement PathFinderGraphVisitorBase__m_isValid_1__pO (p_this: jl, p_p_graphPath: jl): jl = let
+implement PathFinderGraphVisitorBase__m_isValid_1__pO__xAny (p_this: jl, p_p_graphPath: jl): jl = let
   val l_l_graphPath = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -124,7 +124,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement PathFinderGraphVisitorBase__m_getInvalidReason_1__pO (p_this: jl, p_p_graphPath: jl): jl = let
+implement PathFinderGraphVisitorBase__m_getInvalidReason_1__pO__xAny (p_this: jl, p_p_graphPath: jl): jl = let
   val l_l_graphPath = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in

@@ -176,7 +176,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement PersistentInputMapping__m_setDefault_1__pO (p_this: jl, p_p_abeClientInformation: jl): jl = let
+implement PersistentInputMapping__m_setDefault_1__pO__xAbeClientInformationInterface (p_this: jl, p_p_abeClientInformation: jl): jl = let
   val l_l_abeClientInformation = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -193,7 +193,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_save_1__hO(p_this, !l_l_abeClientInformation));
+    jr_discard(jm_save_1__hO__xAbeClientInformationInterface(p_this, !l_l_abeClientInformation));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -202,19 +202,19 @@ in
     )
   with ~JRet() => !jret
 end
-implement PersistentInputMapping__m_update_1__pO (p_this: jl, p_p_abeClientInformation: jl): jl = let
+implement PersistentInputMapping__m_update_1__pO__xAbeClientInformationInterface (p_this: jl, p_p_abeClientInformation: jl): jl = let
   val l_l_abeClientInformation = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_abeClientInformation := p_p_abeClientInformation;
-    jr_discard(jm_deleteAll_1__hO(PersistentInputMapping__uget_inputPersistance(p_this), !l_l_abeClientInformation));
+    jr_discard(jm_deleteAll_1__hO__xAbeClientInformationInterface(PersistentInputMapping__uget_inputPersistance(p_this), !l_l_abeClientInformation));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_save_1__hO(p_this, !l_l_abeClientInformation));
+    jr_discard(jm_save_1__hO__xAbeClientInformationInterface(p_this, !l_l_abeClientInformation));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -223,7 +223,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement PersistentInputMapping__m_save_1__pO (p_this: jl, p_p_abeClientInformation: jl): jl = let
+implement PersistentInputMapping__m_save_1__pO__xAbeClientInformationInterface (p_this: jl, p_p_abeClientInformation: jl): jl = let
   val l_l_abeClientInformation = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -252,7 +252,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement PersistentInputMapping__m_init_1__pO (p_this: jl, p_p_abeClientInformation: jl): jl = let
+implement PersistentInputMapping__m_init_1__pO__xAbeClientInformationInterface (p_this: jl, p_p_abeClientInformation: jl): jl = let
   val l_l_abeClientInformation = ref<jl>(0LL)
   val l_l_e = ref<jl>(0LL)
   val l_l_list = ref<jl>(0LL)
@@ -263,7 +263,7 @@ implement PersistentInputMapping__m_init_1__pO (p_this: jl, p_p_abeClientInforma
   val l_l_mappedToInput = ref<jl>(0LL)
   val l_l_gameActionInput = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N72051 = ref<bool>(false)
+  val l_jfirst_N72094 = ref<bool>(false)
   val l_l_stringBuffer = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -277,7 +277,7 @@ in
       );
     while (true)
       (
-        jr_discard(jm_loadAll_1__hO(PersistentInputMapping__uget_inputPersistance(p_this), !l_l_abeClientInformation));
+        jr_discard(jm_loadAll_1__hO__xAbeClientInformationInterface(PersistentInputMapping__uget_inputPersistance(p_this), !l_l_abeClientInformation));
         if (!jexc != 0LL) then
           (
             $break
@@ -293,17 +293,17 @@ in
           (
             (!jret := 0LL; $raise JRet())
           );
-        jr_discard(jm_deleteRecoreStore_1__hO(PersistentInputMapping__uget_inputPersistance(p_this), !l_l_abeClientInformation));
+        jr_discard(jm_deleteRecoreStore_1__hO__xAbeClientInformationInterface(PersistentInputMapping__uget_inputPersistance(p_this), !l_l_abeClientInformation));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
           );
-        jr_discard(jm_setDefault_1__hO(p_this, !l_l_abeClientInformation));
+        jr_discard(jm_setDefault_1__hO__xAbeClientInformationInterface(p_this, !l_l_abeClientInformation));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
           );
-        jr_discard(jm_loadAll_1__hO(PersistentInputMapping__uget_inputPersistance(p_this), !l_l_abeClientInformation));
+        jr_discard(jm_loadAll_1__hO__xAbeClientInformationInterface(PersistentInputMapping__uget_inputPersistance(p_this), !l_l_abeClientInformation));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
@@ -330,14 +330,14 @@ in
     !l_l_gameActionInput := 0LL;
     (
       !l_l_index := 0LL;
-      !l_jfirst_N72051 := true;
+      !l_jfirst_N72094 := true;
       while (true)
         (
-          if not(!l_jfirst_N72051) then
+          if not(!l_jfirst_N72094) then
             (
               !l_l_index := ji((!l_l_index + 1LL))
             );
-          !l_jfirst_N72051 := false;
+          !l_jfirst_N72094 := false;
           if not(jt(jb((!l_l_index < !l_l_size)))) then
             (
               $break
@@ -352,20 +352,20 @@ in
             (
               $break
             );
-          while (jt(jm_hasMoreElements_1__hO(PersistentInputMapping__uget_enumerationUtil(p_this), !l_l_enumeration)))
+          while (jt(jm_hasMoreElements_1__hO__xEnumeration(PersistentInputMapping__uget_enumerationUtil(p_this), !l_l_enumeration)))
             (
-              !l_l_mappedToInput := jm_nextElement_1__hO(PersistentInputMapping__uget_enumerationUtil(p_this), !l_l_enumeration);
+              !l_l_mappedToInput := jm_nextElement_1__hO__xEnumeration(PersistentInputMapping__uget_enumerationUtil(p_this), !l_l_enumeration);
               if (!jexc != 0LL) then
                 (
                   $break
                 );
-              !l_l_gameActionInput := jm_get_1__hO(!l_l_hashtable, !l_l_mappedToInput);
+              !l_l_gameActionInput := jm_get_1__hO__xInput(!l_l_hashtable, !l_l_mappedToInput);
               if (!jexc != 0LL) then
                 (
                   $break
                 );
               !l_l_totalMappedTo := ji((!l_l_totalMappedTo + 1LL));
-              jr_discard(jm_add_2__hOO(jm_getInputMapping_0(p_this), !l_l_gameActionInput, !l_l_mappedToInput));
+              jr_discard(jm_add_2__hOO__xInput_Input(jm_getInputMapping_0(p_this), !l_l_gameActionInput, !l_l_mappedToInput));
               if (!jexc != 0LL) then
                 (
                   $break
@@ -415,7 +415,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement PersistentInputMapping__m_setInputMappingEventListenerInterface_1__pO (p_this: jl, p_p_inputMappingEventListenerInterface: jl): jl = let
+implement PersistentInputMapping__m_setInputMappingEventListenerInterface_1__pO__xInputMappingEventListenerInterface (p_this: jl, p_p_inputMappingEventListenerInterface: jl): jl = let
   val l_l_inputMappingEventListenerInterface = ref<jl>(0LL)
 in
   (
@@ -444,7 +444,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement PersistentInputMapping__m_isDelete_1__pO (p_this: jl, p_p_input: jl): jl = let
+implement PersistentInputMapping__m_isDelete_1__pO__xInput (p_this: jl, p_p_input: jl): jl = let
   val l_l_input = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -460,7 +460,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement PersistentInputMapping__m_isSystemInput_1__pO (p_this: jl, p_p_input: jl): jl = let
+implement PersistentInputMapping__m_isSystemInput_1__pO__xInput (p_this: jl, p_p_input: jl): jl = let
   val l_l_input = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in

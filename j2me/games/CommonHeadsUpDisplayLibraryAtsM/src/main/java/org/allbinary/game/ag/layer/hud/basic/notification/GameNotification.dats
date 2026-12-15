@@ -104,7 +104,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement GameNotification__m_add_3__pSOO (p_this: jl, p_p_string: jl, p_p_seconds: jl, p_p_basicColor: jl): jl = let
+implement GameNotification__m_add_3__pSOO__xString_Integer_BasicColor (p_this: jl, p_p_string: jl, p_p_seconds: jl, p_p_basicColor: jl): jl = let
   val l_l_string = ref<jl>(0LL)
   val l_l_seconds = ref<jl>(0LL)
   val l_l_basicColor = ref<jl>(0LL)
@@ -122,12 +122,12 @@ in
           (
             (!jret := 0LL; $raise JRet())
           );
-        jr_discard(jm_add_1__hO(GameNotification__uget_timeList(p_this), !l_l_seconds));
+        jr_discard(jm_add_1__hO__xInteger(GameNotification__uget_timeList(p_this), !l_l_seconds));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
           );
-        jr_discard(jm_add_1__hO(GameNotification__uget_colorList(p_this), !l_l_basicColor));
+        jr_discard(jm_add_1__hO__xBasicColor(GameNotification__uget_colorList(p_this), !l_l_basicColor));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())

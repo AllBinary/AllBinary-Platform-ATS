@@ -51,7 +51,7 @@ in
         (!jret := 0LL; $raise JRet())
       );
     jr_discard(BufferedLineReader__initFields(p_this));
-    jr_discard(BufferedLineReader__uset_tmpIn(p_this, BufferedReader__new_1(FileReader__new_1(AbFileNativeUtil__s_get_1__hO(!l_l_file)))));
+    jr_discard(BufferedLineReader__uset_tmpIn(p_this, BufferedReader__new_1(FileReader__new_1(AbFileNativeUtil__s_get_1__hO__xAbFile(!l_l_file)))));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

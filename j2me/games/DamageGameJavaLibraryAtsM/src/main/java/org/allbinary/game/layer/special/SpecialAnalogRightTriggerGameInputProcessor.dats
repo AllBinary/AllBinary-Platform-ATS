@@ -71,7 +71,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement SpecialAnalogRightTriggerGameInputProcessor__m_processAnalog_3__pOOI (p_this: jl, p_p_allbinaryLayerManager: jl, p_p_gameKeyEvent: jl, p_p_yAnalogValue: jl): jl = let
+implement SpecialAnalogRightTriggerGameInputProcessor__m_processAnalog_3__pOOI__xAllBinaryLayerManager_GameKeyEvent_int (p_this: jl, p_p_allbinaryLayerManager: jl, p_p_gameKeyEvent: jl, p_p_yAnalogValue: jl): jl = let
   val l_l_allbinaryLayerManager = ref<jl>(0LL)
   val l_l_gameKeyEvent = ref<jl>(0LL)
   val l_l_yAnalogValue = ref<jl>(0LL)
@@ -82,7 +82,7 @@ in
     !l_l_allbinaryLayerManager := p_p_allbinaryLayerManager;
     !l_l_gameKeyEvent := p_p_gameKeyEvent;
     !l_l_yAnalogValue := p_p_yAnalogValue;
-    jr_discard(jm_rightTrigger_3__hOOI(SpecialAnalogRightTriggerGameInputProcessor__uget_collidableDestroyableDamageableLayer(p_this), !l_l_allbinaryLayerManager, !l_l_gameKeyEvent, !l_l_yAnalogValue));
+    jr_discard(jm_rightTrigger_3__hOOI__xAllBinaryLayerManager_GameKeyEvent_int(SpecialAnalogRightTriggerGameInputProcessor__uget_collidableDestroyableDamageableLayer(p_this), !l_l_allbinaryLayerManager, !l_l_gameKeyEvent, !l_l_yAnalogValue));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

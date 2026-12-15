@@ -136,7 +136,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement TouchButtonFactory__m_toggle_2__pZO (p_this: jl, p_p_save: jl, p_p_list: jl): jl = let
+implement TouchButtonFactory__m_toggle_2__pZO__xboolean_BasicArrayList (p_this: jl, p_p_save: jl, p_p_list: jl): jl = let
   val l_l_save = ref<jl>(0LL)
   val l_l_list = ref<jl>(0LL)
 in
@@ -173,7 +173,7 @@ in
     0LL
   )
 end
-implement TouchButtonFactory__m_setList_1__pO (p_this: jl, p_p_list: jl): jl = let
+implement TouchButtonFactory__m_setList_1__pO__xBasicArrayList (p_this: jl, p_p_list: jl): jl = let
   val l_l_list = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in

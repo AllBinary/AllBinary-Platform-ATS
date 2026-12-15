@@ -99,14 +99,14 @@ in
     )
   with ~JRet() => !jret
 end
-implement PlayerComposite__m_addPlayerListener_1__pO (p_this: jl, p_p_playerListener: jl): jl = let
+implement PlayerComposite__m_addPlayerListener_1__pO__xPlayerListener (p_this: jl, p_p_playerListener: jl): jl = let
   val l_l_playerListener = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_playerListener := p_p_playerListener;
-    jr_discard(jm_addPlayerListener_1__hO(PlayerComposite__uget_player(p_this), !l_l_playerListener));
+    jr_discard(jm_addPlayerListener_1__hO__xPlayerListener(PlayerComposite__uget_player(p_this), !l_l_playerListener));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -115,14 +115,14 @@ in
     )
   with ~JRet() => !jret
 end
-implement PlayerComposite__m_removePlayerListener_1__pO (p_this: jl, p_p_playerListener: jl): jl = let
+implement PlayerComposite__m_removePlayerListener_1__pO__xPlayerListener (p_this: jl, p_p_playerListener: jl): jl = let
   val l_l_playerListener = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_playerListener := p_p_playerListener;
-    jr_discard(jm_removePlayerListener_1__hO(PlayerComposite__uget_player(p_this), !l_l_playerListener));
+    jr_discard(jm_removePlayerListener_1__hO__xPlayerListener(PlayerComposite__uget_player(p_this), !l_l_playerListener));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

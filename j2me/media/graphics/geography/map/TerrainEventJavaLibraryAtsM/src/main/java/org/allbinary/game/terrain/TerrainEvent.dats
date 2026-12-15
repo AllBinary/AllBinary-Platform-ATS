@@ -126,7 +126,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement TerrainEvent__m_setBasicTerrainInfo_1__pO (p_this: jl, p_p_basicTerrainInfo: jl): jl = let
+implement TerrainEvent__m_setBasicTerrainInfo_1__pO__xBasicTerrainInfo (p_this: jl, p_p_basicTerrainInfo: jl): jl = let
   val l_l_basicTerrainInfo = ref<jl>(0LL)
 in
   (
@@ -135,7 +135,7 @@ in
     0LL
   )
 end
-implement TerrainEvent__m_setBasicTerrainInfoForCircularStaticPool_1__pO (p_this: jl, p_p_basicTerrainInfo: jl): jl = let
+implement TerrainEvent__m_setBasicTerrainInfoForCircularStaticPool_1__pO__xBasicTerrainInfo (p_this: jl, p_p_basicTerrainInfo: jl): jl = let
   val l_l_basicTerrainInfo = ref<jl>(0LL)
 in
   (

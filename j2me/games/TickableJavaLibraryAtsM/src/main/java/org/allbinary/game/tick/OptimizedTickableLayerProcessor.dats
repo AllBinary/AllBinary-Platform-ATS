@@ -69,7 +69,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement OptimizedTickableLayerProcessor__m_processAt_3__pOOI (p_this: jl, p_p_allBinaryLayerManager: jl, p_p_layerInterface: jl, p_p_index: jl): jl = let
+implement OptimizedTickableLayerProcessor__m_processAt_3__pOOI__xAllBinaryLayerManager_AllBinaryLayer_int (p_this: jl, p_p_allBinaryLayerManager: jl, p_p_layerInterface: jl, p_p_index: jl): jl = let
   val l_l_allBinaryLayerManager = ref<jl>(0LL)
   val l_l_layerInterface = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
@@ -82,7 +82,7 @@ in
     !l_l_layerInterface := p_p_layerInterface;
     !l_l_index := p_p_index;
     !l_l_tickableInterface := !l_l_layerInterface;
-    jr_discard(jm_processTick_1__hO(!l_l_tickableInterface, !l_l_allBinaryLayerManager));
+    jr_discard(jm_processTick_1__hO__xAllBinaryLayerManager(!l_l_tickableInterface, !l_l_allBinaryLayerManager));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -91,7 +91,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement OptimizedTickableLayerProcessor__m_isProcessorLayer_1__pO (p_this: jl, p_p_layerInterface: jl): jl = let
+implement OptimizedTickableLayerProcessor__m_isProcessorLayer_1__pO__xAllBinaryLayer (p_this: jl, p_p_layerInterface: jl): jl = let
   val l_l_layerInterface = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in

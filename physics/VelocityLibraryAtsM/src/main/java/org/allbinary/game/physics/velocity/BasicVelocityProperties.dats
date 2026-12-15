@@ -157,7 +157,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement BasicVelocityProperties__m_setVelocityWithBigDecimalAndDirection_3__pOOO (p_this: jl, p_p_magnitudeBasicDecimal: jl, p_p_direction: jl, p_p_otherDirection: jl): jl = let
+implement BasicVelocityProperties__m_setVelocityWithBigDecimalAndDirection_3__pOOO__xBasicDecimal_Direction_Direction (p_this: jl, p_p_magnitudeBasicDecimal: jl, p_p_direction: jl, p_p_otherDirection: jl): jl = let
   val l_l_magnitudeBasicDecimal = ref<jl>(0LL)
   val l_l_direction = ref<jl>(0LL)
   val l_l_otherDirection = ref<jl>(0LL)
@@ -170,17 +170,17 @@ in
     !l_l_magnitudeBasicDecimal := p_p_magnitudeBasicDecimal;
     !l_l_direction := p_p_direction;
     !l_l_otherDirection := p_p_otherDirection;
-    !l_l_angle := jm_getAngle_1__hO(BasicVelocityProperties__uget_directionUtil(p_this), !l_l_direction);
+    !l_l_angle := jm_getAngle_1__hO__xDirection(BasicVelocityProperties__uget_directionUtil(p_this), !l_l_direction);
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    !l_l_otherAngle := jm_getAngle_1__hO(BasicVelocityProperties__uget_directionUtil(p_this), !l_l_otherDirection);
+    !l_l_otherAngle := jm_getAngle_1__hO__xDirection(BasicVelocityProperties__uget_directionUtil(p_this), !l_l_otherDirection);
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_setVelocityWithBigDecimal_3__hOOO(p_this, !l_l_magnitudeBasicDecimal, !l_l_angle, !l_l_otherAngle));
+    jr_discard(jm_setVelocityWithBigDecimal_3__hOOO__xBasicDecimal_Angle_Angle(p_this, !l_l_magnitudeBasicDecimal, !l_l_angle, !l_l_otherAngle));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -189,7 +189,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement BasicVelocityProperties__m_setVelocityWithDirection_3__pLOO (p_this: jl, p_p_magnitude: jl, p_p_direction: jl, p_p_otherDirection: jl): jl = let
+implement BasicVelocityProperties__m_setVelocityWithDirection_3__pLOO__xlong_Direction_Direction (p_this: jl, p_p_magnitude: jl, p_p_direction: jl, p_p_otherDirection: jl): jl = let
   val l_l_magnitude = ref<jl>(0LL)
   val l_l_direction = ref<jl>(0LL)
   val l_l_otherDirection = ref<jl>(0LL)
@@ -202,17 +202,17 @@ in
     !l_l_magnitude := p_p_magnitude;
     !l_l_direction := p_p_direction;
     !l_l_otherDirection := p_p_otherDirection;
-    !l_l_angle := jm_getAngle_1__hO(BasicVelocityProperties__uget_directionUtil(p_this), !l_l_direction);
+    !l_l_angle := jm_getAngle_1__hO__xDirection(BasicVelocityProperties__uget_directionUtil(p_this), !l_l_direction);
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    !l_l_otherAngle := jm_getAngle_1__hO(BasicVelocityProperties__uget_directionUtil(p_this), !l_l_otherDirection);
+    !l_l_otherAngle := jm_getAngle_1__hO__xDirection(BasicVelocityProperties__uget_directionUtil(p_this), !l_l_otherDirection);
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_setVelocity_3__hLOO(p_this, !l_l_magnitude, !l_l_angle, !l_l_otherAngle));
+    jr_discard(jm_setVelocity_3__hLOO__xlong_Angle_Angle(p_this, !l_l_magnitude, !l_l_angle, !l_l_otherAngle));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -221,7 +221,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement BasicVelocityProperties__m_addVelocityWithBigDecimalAndDirection_3__pOOO (p_this: jl, p_p_magnitudeBasicDecimal: jl, p_p_direction: jl, p_p_otherDirection: jl): jl = let
+implement BasicVelocityProperties__m_addVelocityWithBigDecimalAndDirection_3__pOOO__xBasicDecimal_Direction_Direction (p_this: jl, p_p_magnitudeBasicDecimal: jl, p_p_direction: jl, p_p_otherDirection: jl): jl = let
   val l_l_magnitudeBasicDecimal = ref<jl>(0LL)
   val l_l_direction = ref<jl>(0LL)
   val l_l_otherDirection = ref<jl>(0LL)
@@ -234,17 +234,17 @@ in
     !l_l_magnitudeBasicDecimal := p_p_magnitudeBasicDecimal;
     !l_l_direction := p_p_direction;
     !l_l_otherDirection := p_p_otherDirection;
-    !l_l_angle := jm_getAngle_1__hO(BasicVelocityProperties__uget_directionUtil(p_this), !l_l_direction);
+    !l_l_angle := jm_getAngle_1__hO__xDirection(BasicVelocityProperties__uget_directionUtil(p_this), !l_l_direction);
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    !l_l_otherAngle := jm_getAngle_1__hO(BasicVelocityProperties__uget_directionUtil(p_this), !l_l_otherDirection);
+    !l_l_otherAngle := jm_getAngle_1__hO__xDirection(BasicVelocityProperties__uget_directionUtil(p_this), !l_l_otherDirection);
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_addVelocityWithBigDecimal_3__hOOO(p_this, !l_l_magnitudeBasicDecimal, !l_l_angle, !l_l_otherAngle));
+    jr_discard(jm_addVelocityWithBigDecimal_3__hOOO__xBasicDecimal_Angle_Angle(p_this, !l_l_magnitudeBasicDecimal, !l_l_angle, !l_l_otherAngle));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -253,7 +253,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement BasicVelocityProperties__m_addVelocityWithDirection_3__pLOO (p_this: jl, p_p_magnitude: jl, p_p_direction: jl, p_p_otherDirection: jl): jl = let
+implement BasicVelocityProperties__m_addVelocityWithDirection_3__pLOO__xlong_Direction_Direction (p_this: jl, p_p_magnitude: jl, p_p_direction: jl, p_p_otherDirection: jl): jl = let
   val l_l_magnitude = ref<jl>(0LL)
   val l_l_direction = ref<jl>(0LL)
   val l_l_otherDirection = ref<jl>(0LL)
@@ -266,17 +266,17 @@ in
     !l_l_magnitude := p_p_magnitude;
     !l_l_direction := p_p_direction;
     !l_l_otherDirection := p_p_otherDirection;
-    !l_l_angle := jm_getAngle_1__hO(BasicVelocityProperties__uget_directionUtil(p_this), !l_l_direction);
+    !l_l_angle := jm_getAngle_1__hO__xDirection(BasicVelocityProperties__uget_directionUtil(p_this), !l_l_direction);
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    !l_l_otherAngle := jm_getAngle_1__hO(BasicVelocityProperties__uget_directionUtil(p_this), !l_l_otherDirection);
+    !l_l_otherAngle := jm_getAngle_1__hO__xDirection(BasicVelocityProperties__uget_directionUtil(p_this), !l_l_otherDirection);
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_addVelocity_3__hLOO(p_this, !l_l_magnitude, !l_l_angle, !l_l_otherAngle));
+    jr_discard(jm_addVelocity_3__hLOO__xlong_Angle_Angle(p_this, !l_l_magnitude, !l_l_angle, !l_l_otherAngle));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -285,7 +285,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement BasicVelocityProperties__m_setVelocityWithBigDecimal_3__pOOO (p_this: jl, p_p_magnitudeBasicDecimal: jl, p_p_angle: jl, p_p_otherAngle: jl): jl = let
+implement BasicVelocityProperties__m_setVelocityWithBigDecimal_3__pOOO__xBasicDecimal_Angle_Angle (p_this: jl, p_p_magnitudeBasicDecimal: jl, p_p_angle: jl, p_p_otherAngle: jl): jl = let
   val l_l_magnitudeBasicDecimal = ref<jl>(0LL)
   val l_l_angle = ref<jl>(0LL)
   val l_l_otherAngle = ref<jl>(0LL)
@@ -302,7 +302,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_setVelocity_3__hLOO(p_this, !l_l_magnitude, !l_l_angle, !l_l_otherAngle));
+    jr_discard(jm_setVelocity_3__hLOO__xlong_Angle_Angle(p_this, !l_l_magnitude, !l_l_angle, !l_l_otherAngle));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -311,7 +311,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement BasicVelocityProperties__m_addVelocityWithBigDecimal_3__pOOO (p_this: jl, p_p_magnitudeBasicDecimal: jl, p_p_angle: jl, p_p_otherAngle: jl): jl = let
+implement BasicVelocityProperties__m_addVelocityWithBigDecimal_3__pOOO__xBasicDecimal_Angle_Angle (p_this: jl, p_p_magnitudeBasicDecimal: jl, p_p_angle: jl, p_p_otherAngle: jl): jl = let
   val l_l_magnitudeBasicDecimal = ref<jl>(0LL)
   val l_l_angle = ref<jl>(0LL)
   val l_l_otherAngle = ref<jl>(0LL)
@@ -328,7 +328,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_addVelocity_3__hLOO(p_this, !l_l_magnitude, !l_l_angle, !l_l_otherAngle));
+    jr_discard(jm_addVelocity_3__hLOO__xlong_Angle_Angle(p_this, !l_l_magnitude, !l_l_angle, !l_l_otherAngle));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -337,7 +337,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement BasicVelocityProperties__m_setVelocity_3__pLOO (p_this: jl, p_p_magnitude: jl, p_p_angle: jl, p_p_otherAngle: jl): jl = let
+implement BasicVelocityProperties__m_setVelocity_3__pLOO__xlong_Angle_Angle (p_this: jl, p_p_magnitude: jl, p_p_angle: jl, p_p_otherAngle: jl): jl = let
   val l_l_magnitude = ref<jl>(0LL)
   val l_l_angle = ref<jl>(0LL)
   val l_l_otherAngle = ref<jl>(0LL)
@@ -357,7 +357,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement BasicVelocityProperties__m_addVelocity_3__pLOO (p_this: jl, p_p_magnitude: jl, p_p_angle: jl, p_p_otherAngle: jl): jl = let
+implement BasicVelocityProperties__m_addVelocity_3__pLOO__xlong_Angle_Angle (p_this: jl, p_p_magnitude: jl, p_p_angle: jl, p_p_otherAngle: jl): jl = let
   val l_l_magnitude = ref<jl>(0LL)
   val l_l_angle = ref<jl>(0LL)
   val l_l_otherAngle = ref<jl>(0LL)

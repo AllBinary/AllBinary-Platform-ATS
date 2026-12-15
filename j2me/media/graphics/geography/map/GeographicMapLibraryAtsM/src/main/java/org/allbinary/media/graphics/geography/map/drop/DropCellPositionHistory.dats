@@ -115,7 +115,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement DropCellPositionHistory__m_add_2__pOO (p_this: jl, p_p_cellPosition: jl, p_p_layerInterface: jl): jl = let
+implement DropCellPositionHistory__m_add_2__pOO__xCellPosition_AllBinaryLayer (p_this: jl, p_p_cellPosition: jl, p_p_layerInterface: jl): jl = let
   val l_l_cellPosition = ref<jl>(0LL)
   val l_l_layerInterface = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -124,12 +124,12 @@ in
     (
     !l_l_cellPosition := p_p_cellPosition;
     !l_l_layerInterface := p_p_layerInterface;
-    jr_discard(jm_add_1__hO(DropCellPositionHistory__uget_positionList(p_this), !l_l_cellPosition));
+    jr_discard(jm_add_1__hO__xCellPosition(DropCellPositionHistory__uget_positionList(p_this), !l_l_cellPosition));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_add_1__hO(DropCellPositionHistory__uget_layerList(p_this), !l_l_layerInterface));
+    jr_discard(jm_add_1__hO__xAllBinaryLayer(DropCellPositionHistory__uget_layerList(p_this), !l_l_layerInterface));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -138,11 +138,11 @@ in
     )
   with ~JRet() => !jret
 end
-implement DropCellPositionHistory__m_addAll_2__pOO (p_this: jl, p_p_list: jl, p_p_layerInterface: jl): jl = let
+implement DropCellPositionHistory__m_addAll_2__pOO__xBasicArrayList_AllBinaryLayer (p_this: jl, p_p_list: jl, p_p_layerInterface: jl): jl = let
   val l_l_list = ref<jl>(0LL)
   val l_l_layerInterface = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N69148 = ref<bool>(false)
+  val l_jfirst_N69163 = ref<bool>(false)
   val jret = ref<jl>(0LL)
 in
   try
@@ -151,19 +151,19 @@ in
     !l_l_layerInterface := p_p_layerInterface;
     (
       !l_l_index := ji((jm_size_0(!l_l_list) - 1LL));
-      !l_jfirst_N69148 := true;
+      !l_jfirst_N69163 := true;
       while (true)
         (
-          if not(!l_jfirst_N69148) then
+          if not(!l_jfirst_N69163) then
             (
               !l_l_index := ji((!l_l_index - 1LL))
             );
-          !l_jfirst_N69148 := false;
+          !l_jfirst_N69163 := false;
           if not(jt(jb((!l_l_index >= 0LL)))) then
             (
               $break
             );
-          jr_discard(jm_add_2__hOO(p_this, jm_get_1__hI(!l_l_list, !l_l_index), !l_l_layerInterface));
+          jr_discard(jm_add_2__hOO__xCellPosition_AllBinaryLayer(p_this, jm_get_1__hI(!l_l_list, !l_l_index), !l_l_layerInterface));
           if (!jexc != 0LL) then
             (
               $break
@@ -178,7 +178,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement DropCellPositionHistory__m_remove_1__pO (p_this: jl, p_p_cellPosition: jl): jl = let
+implement DropCellPositionHistory__m_remove_1__pO__xCellPosition (p_this: jl, p_p_cellPosition: jl): jl = let
   val l_l_cellPosition = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -186,7 +186,7 @@ in
   try
     (
     !l_l_cellPosition := p_p_cellPosition;
-    !l_l_index := jm_indexOf_1__hO(DropCellPositionHistory__uget_positionList(p_this), !l_l_cellPosition);
+    !l_l_index := jm_indexOf_1__hO__xCellPosition(DropCellPositionHistory__uget_positionList(p_this), !l_l_cellPosition);
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -208,7 +208,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement DropCellPositionHistory__m_removeAll_1__pO (p_this: jl, p_p_layerInterface: jl): jl = let
+implement DropCellPositionHistory__m_removeAll_1__pO__xAllBinaryLayer (p_this: jl, p_p_layerInterface: jl): jl = let
   val l_l_layerInterface = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -219,7 +219,7 @@ in
     !l_l_index := 0LL;
     while (jt(jb((!l_l_index != (~1LL)))))
       (
-        !l_l_index := jm_indexOf_1__hO(DropCellPositionHistory__uget_layerList(p_this), !l_l_layerInterface);
+        !l_l_index := jm_indexOf_1__hO__xAllBinaryLayer(DropCellPositionHistory__uget_layerList(p_this), !l_l_layerInterface);
         if (!jexc != 0LL) then
           (
             $break
@@ -265,22 +265,22 @@ in
     )
   with ~JRet() => !jret
 end
-implement DropCellPositionHistory__m_isCellPositionWithDrop_1__pO (p_this: jl, p_p_cellPosition: jl): jl = let
+implement DropCellPositionHistory__m_isCellPositionWithDrop_1__pO__xCellPosition (p_this: jl, p_p_cellPosition: jl): jl = let
   val l_l_cellPosition = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_cellPosition := p_p_cellPosition;
-    (!jret := jm_contains_1__hO(DropCellPositionHistory__uget_positionList(p_this), !l_l_cellPosition); $raise JRet());
+    (!jret := jm_contains_1__hO__xCellPosition(DropCellPositionHistory__uget_positionList(p_this), !l_l_cellPosition); $raise JRet());
     0LL
     )
   with ~JRet() => !jret
 end
-implement DropCellPositionHistory__m_anyCellPositionWithDrop_1__pO (p_this: jl, p_p_list: jl): jl = let
+implement DropCellPositionHistory__m_anyCellPositionWithDrop_1__pO__xBasicArrayList (p_this: jl, p_p_list: jl): jl = let
   val l_l_list = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N69994 = ref<bool>(false)
+  val l_jfirst_N70009 = ref<bool>(false)
   val jret = ref<jl>(0LL)
 in
   try
@@ -288,19 +288,19 @@ in
     !l_l_list := p_p_list;
     (
       !l_l_index := ji((jm_size_0(!l_l_list) - 1LL));
-      !l_jfirst_N69994 := true;
+      !l_jfirst_N70009 := true;
       while (true)
         (
-          if not(!l_jfirst_N69994) then
+          if not(!l_jfirst_N70009) then
             (
               !l_l_index := ji((!l_l_index - 1LL))
             );
-          !l_jfirst_N69994 := false;
+          !l_jfirst_N70009 := false;
           if not(jt(jb((!l_l_index >= 0LL)))) then
             (
               $break
             );
-          if jt(jm_isCellPositionWithDrop_1__hO(p_this, jm_get_1__hI(!l_l_list, !l_l_index))) then
+          if jt(jm_isCellPositionWithDrop_1__hO__xCellPosition(p_this, jm_get_1__hI(!l_l_list, !l_l_index))) then
             (
               (!jret := 1LL; $raise JRet())
             )
@@ -315,11 +315,11 @@ in
     )
   with ~JRet() => !jret
 end
-implement DropCellPositionHistory__m_getCellPositionWithDrop_1__pO (p_this: jl, p_p_list: jl): jl = let
+implement DropCellPositionHistory__m_getCellPositionWithDrop_1__pO__xBasicArrayList (p_this: jl, p_p_list: jl): jl = let
   val l_l_list = ref<jl>(0LL)
   val l_l_cellPosition = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N70245 = ref<bool>(false)
+  val l_jfirst_N70260 = ref<bool>(false)
   val jret = ref<jl>(0LL)
 in
   try
@@ -328,14 +328,14 @@ in
     !l_l_cellPosition := 0LL;
     (
       !l_l_index := ji((jm_size_0(!l_l_list) - 1LL));
-      !l_jfirst_N70245 := true;
+      !l_jfirst_N70260 := true;
       while (true)
         (
-          if not(!l_jfirst_N70245) then
+          if not(!l_jfirst_N70260) then
             (
               !l_l_index := ji((!l_l_index - 1LL))
             );
-          !l_jfirst_N70245 := false;
+          !l_jfirst_N70260 := false;
           if not(jt(jb((!l_l_index >= 0LL)))) then
             (
               $break
@@ -345,7 +345,7 @@ in
             (
               $break
             );
-          if jt(jm_isCellPositionWithDrop_1__hO(p_this, !l_l_cellPosition)) then
+          if jt(jm_isCellPositionWithDrop_1__hO__xCellPosition(p_this, !l_l_cellPosition)) then
             (
               (!jret := !l_l_cellPosition; $raise JRet())
             )
@@ -360,7 +360,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement DropCellPositionHistory__m_getLayerInterface_1__pO (p_this: jl, p_p_cellPosition: jl): jl = let
+implement DropCellPositionHistory__m_getLayerInterface_1__pO__xCellPosition (p_this: jl, p_p_cellPosition: jl): jl = let
   val l_l_cellPosition = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -368,7 +368,7 @@ in
   try
     (
     !l_l_cellPosition := p_p_cellPosition;
-    !l_l_index := jm_indexOf_1__hO(DropCellPositionHistory__uget_positionList(p_this), !l_l_cellPosition);
+    !l_l_index := jm_indexOf_1__hO__xCellPosition(DropCellPositionHistory__uget_positionList(p_this), !l_l_cellPosition);
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

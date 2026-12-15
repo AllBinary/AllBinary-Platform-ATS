@@ -77,7 +77,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement TouchButtonsListBuilder__m_addList_1__pO (p_this: jl, p_p_list: jl): jl = let
+implement TouchButtonsListBuilder__m_addList_1__pO__xBasicArrayList (p_this: jl, p_p_list: jl): jl = let
   val l_l_list = ref<jl>(0LL)
   val l_l_size = ref<jl>(0LL)
   val l_l_baseTouchInput = ref<jl>(0LL)
@@ -128,14 +128,14 @@ in
     )
   with ~JRet() => !jret
 end
-implement TouchButtonsListBuilder__m_add_1__pO (p_this: jl, p_p_baseTouchInput: jl): jl = let
+implement TouchButtonsListBuilder__m_add_1__pO__xBaseTouchInput (p_this: jl, p_p_baseTouchInput: jl): jl = let
   val l_l_baseTouchInput = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_baseTouchInput := p_p_baseTouchInput;
-    jr_discard(jm_add_1__hO(TouchButtonsListBuilder__uget_baseTouchInputList(p_this), !l_l_baseTouchInput));
+    jr_discard(jm_add_1__hO__xBaseTouchInput(TouchButtonsListBuilder__uget_baseTouchInputList(p_this), !l_l_baseTouchInput));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

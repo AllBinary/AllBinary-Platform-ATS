@@ -71,7 +71,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement NullCommandListener__m_commandAction_2__pOO (p_this: jl, p_p_c: jl, p_p_d: jl): jl = let
+implement NullCommandListener__m_commandAction_2__pOO__xCommand_Displayable (p_this: jl, p_p_c: jl, p_p_d: jl): jl = let
   val l_l_c = ref<jl>(0LL)
   val l_l_d = ref<jl>(0LL)
 in

@@ -96,7 +96,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement BaseMenuBehavior__m_onDisplayChangeEvent_2__pOO (p_this: jl, p_p_allBinaryGameCanvas: jl, p_p_displayChangeEvent: jl): jl = let
+implement BaseMenuBehavior__m_onDisplayChangeEvent_2__pOO__xAllBinaryGameCanvas_DisplayChangeEvent (p_this: jl, p_p_allBinaryGameCanvas: jl, p_p_displayChangeEvent: jl): jl = let
   val l_l_allBinaryGameCanvas = ref<jl>(0LL)
   val l_l_displayChangeEvent = ref<jl>(0LL)
 in
@@ -106,7 +106,7 @@ in
     0LL
   )
 end
-implement BaseMenuBehavior__m_initSpecialPaint_1__pO (p_this: jl, p_p_allBinaryGameCanvas: jl): jl = let
+implement BaseMenuBehavior__m_initSpecialPaint_1__pO__xAllBinaryGameCanvas (p_this: jl, p_p_allBinaryGameCanvas: jl): jl = let
   val l_l_allBinaryGameCanvas = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -122,7 +122,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement BaseMenuBehavior__m_initMenu_1__pO (p_this: jl, p_p_allBinaryGameCanvas: jl): jl = let
+implement BaseMenuBehavior__m_initMenu_1__pO__xAllBinaryGameCanvas (p_this: jl, p_p_allBinaryGameCanvas: jl): jl = let
   val l_l_allBinaryGameCanvas = ref<jl>(0LL)
 in
   (
@@ -130,7 +130,7 @@ in
     0LL
   )
 end
-implement BaseMenuBehavior__m_updateMenu_1__pO (p_this: jl, p_p_allBinaryGameCanvas: jl): jl = let
+implement BaseMenuBehavior__m_updateMenu_1__pO__xAllBinaryGameCanvas (p_this: jl, p_p_allBinaryGameCanvas: jl): jl = let
   val l_l_allBinaryGameCanvas = ref<jl>(0LL)
 in
   (
@@ -138,7 +138,7 @@ in
     0LL
   )
 end
-implement BaseMenuBehavior__m_popupMenu_1__pO (p_this: jl, p_p_allBinaryGameCanvas: jl): jl = let
+implement BaseMenuBehavior__m_popupMenu_1__pO__xAllBinaryGameCanvas (p_this: jl, p_p_allBinaryGameCanvas: jl): jl = let
   val l_l_allBinaryGameCanvas = ref<jl>(0LL)
 in
   (
@@ -146,7 +146,7 @@ in
     0LL
   )
 end
-implement BaseMenuBehavior__m_closeMenu_1__pO (p_this: jl, p_p_allBinaryGameCanvas: jl): jl = let
+implement BaseMenuBehavior__m_closeMenu_1__pO__xAllBinaryGameCanvas (p_this: jl, p_p_allBinaryGameCanvas: jl): jl = let
   val l_l_allBinaryGameCanvas = ref<jl>(0LL)
 in
   (

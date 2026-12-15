@@ -68,7 +68,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement OpenGLVUtilBase__m_glTexEnvix_4__pOIII (p_this: jl, p_p_gl: jl, p_p_target: jl, p_p_pname: jl, p_p_param: jl): jl = let
+implement OpenGLVUtilBase__m_glTexEnvix_4__pOIII__xGL10_int_int_int (p_this: jl, p_p_gl: jl, p_p_target: jl, p_p_pname: jl, p_p_param: jl): jl = let
   val l_l_gl = ref<jl>(0LL)
   val l_l_target = ref<jl>(0LL)
   val l_l_pname = ref<jl>(0LL)
@@ -82,7 +82,7 @@ in
     0LL
   )
 end
-implement OpenGLVUtilBase__m_glTexParameterix_4__pOIII (p_this: jl, p_p_gl: jl, p_p_target: jl, p_p_pname: jl, p_p_param: jl): jl = let
+implement OpenGLVUtilBase__m_glTexParameterix_4__pOIII__xGL10_int_int_int (p_this: jl, p_p_gl: jl, p_p_target: jl, p_p_pname: jl, p_p_param: jl): jl = let
   val l_l_gl = ref<jl>(0LL)
   val l_l_target = ref<jl>(0LL)
   val l_l_pname = ref<jl>(0LL)
@@ -96,7 +96,7 @@ in
     0LL
   )
 end
-implement OpenGLVUtilBase__m_glGenerateMipmap_4__pOIIZ (p_this: jl, p_p_gl: jl, p_p_textureId: jl, p_p_target: jl, p_p_generateMipMap: jl): jl = let
+implement OpenGLVUtilBase__m_glGenerateMipmap_4__pOIIZ__xGL10_int_int_boolean (p_this: jl, p_p_gl: jl, p_p_textureId: jl, p_p_target: jl, p_p_generateMipMap: jl): jl = let
   val l_l_gl = ref<jl>(0LL)
   val l_l_textureId = ref<jl>(0LL)
   val l_l_target = ref<jl>(0LL)

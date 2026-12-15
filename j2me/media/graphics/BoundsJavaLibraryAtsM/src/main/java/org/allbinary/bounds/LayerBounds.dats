@@ -91,7 +91,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement LayerBounds__m_visit_1__pO (p_this: jl, p_p_boundsVisitorInterface: jl): jl = let
+implement LayerBounds__m_visit_1__pO__xBoundsVisitorInterface (p_this: jl, p_p_boundsVisitorInterface: jl): jl = let
   val l_l_boundsVisitorInterface = ref<jl>(0LL)
 in
   (
@@ -99,7 +99,7 @@ in
     0LL
   )
 end
-implement LayerBounds__m_onEvent_1__pO (p_this: jl, p_p_eventObject: jl): jl = let
+implement LayerBounds__m_onEvent_1__pO__xAllBinaryEventObject (p_this: jl, p_p_eventObject: jl): jl = let
   val l_l_eventObject = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -115,7 +115,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement LayerBounds__m_onBoundsChangeEvent_1__pO (p_this: jl, p_p_boundsChangeEvent: jl): jl = let
+implement LayerBounds__m_onBoundsChangeEvent_1__pO__xBoundsChangeEvent (p_this: jl, p_p_boundsChangeEvent: jl): jl = let
   val l_l_boundsChangeEvent = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in

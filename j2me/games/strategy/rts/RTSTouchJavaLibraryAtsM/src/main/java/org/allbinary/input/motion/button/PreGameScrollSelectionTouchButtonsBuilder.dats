@@ -132,17 +132,17 @@ in
           (
             $break
           );
-        jr_discard(jm_add_1__hO(!l_l_list, !l_l_LEFT));
+        jr_discard(jm_add_1__hO__xTouchButton(!l_l_list, !l_l_LEFT));
         if (!jexc != 0LL) then
           (
             $break
           );
-        jr_discard(jm_add_1__hO(!l_l_list, !l_l_RIGHT));
+        jr_discard(jm_add_1__hO__xTouchButton(!l_l_list, !l_l_RIGHT));
         if (!jexc != 0LL) then
           (
             $break
           );
-        jr_discard(jm_add_1__hO(!l_l_list, !l_l_START));
+        jr_discard(jm_add_1__hO__xTouchButton(!l_l_list, !l_l_START));
         if (!jexc != 0LL) then
           (
             $break

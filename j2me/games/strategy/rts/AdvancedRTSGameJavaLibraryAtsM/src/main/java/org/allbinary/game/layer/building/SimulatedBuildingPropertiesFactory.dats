@@ -96,7 +96,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement SimulatedBuildingPropertiesFactory__m_getEfficiencyPerLevel_1__pO (p_this: jl, p_p_buildingLayer: jl): jl = let
+implement SimulatedBuildingPropertiesFactory__m_getEfficiencyPerLevel_1__pO__xBuildingLayer (p_this: jl, p_p_buildingLayer: jl): jl = let
   val l_l_buildingLayer = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -108,7 +108,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement SimulatedBuildingPropertiesFactory__m_getDamageFloaters_1__pO (p_this: jl, p_p_buildingLayer: jl): jl = let
+implement SimulatedBuildingPropertiesFactory__m_getDamageFloaters_1__pO__xBuildingLayer (p_this: jl, p_p_buildingLayer: jl): jl = let
   val l_l_buildingLayer = ref<jl>(0LL)
   val l_l_damageFloaters = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -127,7 +127,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement SimulatedBuildingPropertiesFactory__m_getHealthBar_1__pO (p_this: jl, p_p_buildingLayer: jl): jl = let
+implement SimulatedBuildingPropertiesFactory__m_getHealthBar_1__pO__xBuildingLayer (p_this: jl, p_p_buildingLayer: jl): jl = let
   val l_l_buildingLayer = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -149,7 +149,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement SimulatedBuildingPropertiesFactory__m_getTrackingEvent_1__pO (p_this: jl, p_p_buildingLayer: jl): jl = let
+implement SimulatedBuildingPropertiesFactory__m_getTrackingEvent_1__pO__xBuildingLayer (p_this: jl, p_p_buildingLayer: jl): jl = let
   val l_l_buildingLayer = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in

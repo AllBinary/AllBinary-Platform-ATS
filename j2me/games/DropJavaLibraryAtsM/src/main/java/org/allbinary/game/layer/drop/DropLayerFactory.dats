@@ -145,14 +145,14 @@ in
     )
   with ~JRet() => !jret
 end
-implement DropLayerFactory__m_add_1__pO (p_this: jl, p_p_layerInterfaceFactoryInterface: jl): jl = let
+implement DropLayerFactory__m_add_1__pO__xPickedUpLayerInterfaceFactoryInterface (p_this: jl, p_p_layerInterfaceFactoryInterface: jl): jl = let
   val l_l_layerInterfaceFactoryInterface = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_layerInterfaceFactoryInterface := p_p_layerInterfaceFactoryInterface;
-    jr_discard(jm_add_1__hO(DropLayerFactory__uget_list(p_this), !l_l_layerInterfaceFactoryInterface));
+    jr_discard(jm_add_1__hO__xPickedUpLayerInterfaceFactoryInterface(DropLayerFactory__uget_list(p_this), !l_l_layerInterfaceFactoryInterface));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

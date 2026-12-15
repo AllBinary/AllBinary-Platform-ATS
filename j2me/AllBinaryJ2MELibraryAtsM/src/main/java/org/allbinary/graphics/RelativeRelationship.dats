@@ -147,7 +147,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement RelativeRelationship__m_setTypesAllowedList_1__pO (p_this: jl, p_p_typesAllowedList: jl): jl = let
+implement RelativeRelationship__m_setTypesAllowedList_1__pO__xBasicArrayList (p_this: jl, p_p_typesAllowedList: jl): jl = let
   val l_l_typesAllowedList = ref<jl>(0LL)
 in
   (

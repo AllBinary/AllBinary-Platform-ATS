@@ -116,7 +116,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement KeySpecFactory__m_getInstance_2__pSA (p_this: jl, p_p_algorithm: jl, p_p_keyData: jl): jl = let
+implement KeySpecFactory__m_getInstance_2__pSA__xString_byteA (p_this: jl, p_p_algorithm: jl, p_p_keyData: jl): jl = let
   val l_l_algorithm = ref<jl>(0LL)
   val l_l_keyData = ref<jl>(0LL)
   val l_l_tsUtil = ref<jl>(0LL)

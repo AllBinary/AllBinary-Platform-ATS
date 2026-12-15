@@ -77,11 +77,11 @@ in
     )
   with ~JRet() => !jret
 end
-implement ArrayAI__m_processAI_1__pO (p_this: jl, p_p_allBinaryLayerManager: jl): jl = let
+implement ArrayAI__m_processAI_1__pO__xAllBinaryLayerManager (p_this: jl, p_p_allBinaryLayerManager: jl): jl = let
   val l_l_allBinaryLayerManager = ref<jl>(0LL)
   val l_l_size = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N70194 = ref<bool>(false)
+  val l_jfirst_N70209 = ref<bool>(false)
   val jret = ref<jl>(0LL)
 in
   try
@@ -90,19 +90,19 @@ in
     !l_l_size := jr_alen(ArrayAI__uget_artificialIntelligenceInterfaceArray(p_this));
     (
       !l_l_index := 0LL;
-      !l_jfirst_N70194 := true;
+      !l_jfirst_N70209 := true;
       while (true)
         (
-          if not(!l_jfirst_N70194) then
+          if not(!l_jfirst_N70209) then
             (
               !l_l_index := ji((!l_l_index + 1LL))
             );
-          !l_jfirst_N70194 := false;
+          !l_jfirst_N70209 := false;
           if not(jt(jb((!l_l_index < !l_l_size)))) then
             (
               $break
             );
-          jr_discard(jm_processAI_1__hO(jr_aget(ArrayAI__uget_artificialIntelligenceInterfaceArray(p_this), !l_l_index), !l_l_allBinaryLayerManager));
+          jr_discard(jm_processAI_1__hO__xAllBinaryLayerManager(jr_aget(ArrayAI__uget_artificialIntelligenceInterfaceArray(p_this), !l_l_index), !l_l_allBinaryLayerManager));
           if (!jexc != 0LL) then
             (
               $break

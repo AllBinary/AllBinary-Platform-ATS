@@ -196,7 +196,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement GameKeyEventFactory__m_getInstanceForKey_2__pOI (p_this: jl, p_p_anyType: jl, p_p_key: jl): jl = let
+implement GameKeyEventFactory__m_getInstanceForKey_2__pOI__xGameKeyEventSourceInterface_int (p_this: jl, p_p_anyType: jl, p_p_key: jl): jl = let
   val l_l_anyType = ref<jl>(0LL)
   val l_l_key = ref<jl>(0LL)
   val l_l_gameKeyEvent = ref<jl>(0LL)
@@ -216,7 +216,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement GameKeyEventFactory__m_getInstanceForInput_2__pOO (p_this: jl, p_p_anyType: jl, p_p_input: jl): jl = let
+implement GameKeyEventFactory__m_getInstanceForInput_2__pOO__xGameKeyEventSourceInterface_Input (p_this: jl, p_p_anyType: jl, p_p_input: jl): jl = let
   val l_l_anyType = ref<jl>(0LL)
   val l_l_input = ref<jl>(0LL)
   val l_l_gameKeyEvent = ref<jl>(0LL)

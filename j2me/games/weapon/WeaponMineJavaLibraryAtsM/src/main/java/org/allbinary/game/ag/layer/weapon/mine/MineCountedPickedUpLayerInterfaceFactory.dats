@@ -141,7 +141,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement MineCountedPickedUpLayerInterfaceFactory__m_getNextInstance_4__pOIII (p_this: jl, p_p_hashtable: jl, p_p_x: jl, p_p_y: jl, p_p_z: jl): jl = let
+implement MineCountedPickedUpLayerInterfaceFactory__m_getNextInstance_4__pOIII__xABHashtable_int_int_int (p_this: jl, p_p_hashtable: jl, p_p_x: jl, p_p_y: jl, p_p_z: jl): jl = let
   val l_l_hashtable = ref<jl>(0LL)
   val l_l_x = ref<jl>(0LL)
   val l_l_y = ref<jl>(0LL)
@@ -157,12 +157,12 @@ in
     !l_l_x := p_p_x;
     !l_l_y := p_p_y;
     !l_l_z := p_p_z;
-    !l_l_sourceLayerInterface := jm_get_1__hO(!l_l_hashtable, jm_getAt_1__hI(MineCountedPickedUpLayerInterfaceFactory__uget_smallIntegerSingletonFactory(p_this), 0LL));
+    !l_l_sourceLayerInterface := jm_get_1__hO__xAny(!l_l_hashtable, jm_getAt_1__hI(MineCountedPickedUpLayerInterfaceFactory__uget_smallIntegerSingletonFactory(p_this), 0LL));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    !l_l_angle := jm_get_1__hO(!l_l_hashtable, jm_getAt_1__hI(MineCountedPickedUpLayerInterfaceFactory__uget_smallIntegerSingletonFactory(p_this), 1LL));
+    !l_l_angle := jm_get_1__hO__xAny(!l_l_hashtable, jm_getAt_1__hI(MineCountedPickedUpLayerInterfaceFactory__uget_smallIntegerSingletonFactory(p_this), 1LL));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

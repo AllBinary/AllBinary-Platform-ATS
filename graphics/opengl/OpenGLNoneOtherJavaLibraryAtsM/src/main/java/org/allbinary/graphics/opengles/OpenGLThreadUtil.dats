@@ -82,7 +82,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement OpenGLThreadUtil__m_set_1__pO (p_this: jl, p_p_glSurfaceView: jl): jl = let
+implement OpenGLThreadUtil__m_set_1__pO__xAny (p_this: jl, p_p_glSurfaceView: jl): jl = let
   val l_l_glSurfaceView = ref<jl>(0LL)
 in
   (

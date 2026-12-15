@@ -69,7 +69,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement NoCacheableFactory__m_getInstance_1__pO (p_this: jl, p_p_key: jl): jl = let
+implement NoCacheableFactory__m_getInstance_1__pO__xAny (p_this: jl, p_p_key: jl): jl = let
   val l_l_key = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in

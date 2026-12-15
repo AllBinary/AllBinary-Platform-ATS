@@ -96,7 +96,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement DataOutputStreamFactory__m_getInstanceForAbFile_1__pO (p_this: jl, p_p_file: jl): jl = let
+implement DataOutputStreamFactory__m_getInstanceForAbFile_1__pO__xAbFile (p_this: jl, p_p_file: jl): jl = let
   val l_l_file = ref<jl>(0LL)
   val l_l_idFileOutputStream = ref<jl>(0LL)
   val l_l_idOutData = ref<jl>(0LL)
@@ -105,7 +105,7 @@ in
   try
     (
     !l_l_file := p_p_file;
-    !l_l_idFileOutputStream := AbFileOutputStream__s_createFromAbFile_1__hO(!l_l_file);
+    !l_l_idFileOutputStream := AbFileOutputStream__s_createFromAbFile_1__hO__xAbFile(!l_l_file);
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

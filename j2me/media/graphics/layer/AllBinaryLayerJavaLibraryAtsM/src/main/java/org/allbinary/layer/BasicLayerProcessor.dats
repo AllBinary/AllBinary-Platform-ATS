@@ -100,16 +100,16 @@ in
     )
   with ~JRet() => !jret
 end
-implement BasicLayerProcessor__m_add_1__pO (p_this: jl, p_p_layerInterface: jl): jl = let
+implement BasicLayerProcessor__m_add_1__pO__xAllBinaryLayer (p_this: jl, p_p_layerInterface: jl): jl = let
   val l_l_layerInterface = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_layerInterface := p_p_layerInterface;
-    if jt(jnot(jm_contains_1__hO(BasicLayerProcessor__uget_list(p_this), !l_l_layerInterface))) then
+    if jt(jnot(jm_contains_1__hO__xAllBinaryLayer(BasicLayerProcessor__uget_list(p_this), !l_l_layerInterface))) then
       (
-        jr_discard(jm_add_1__hO(BasicLayerProcessor__uget_list(p_this), !l_l_layerInterface));
+        jr_discard(jm_add_1__hO__xAllBinaryLayer(BasicLayerProcessor__uget_list(p_this), !l_l_layerInterface));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
@@ -119,7 +119,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement BasicLayerProcessor__m_process_1__pO (p_this: jl, p_p_allBinaryLayerManager: jl): jl = let
+implement BasicLayerProcessor__m_process_1__pO__xAllBinaryLayerManager (p_this: jl, p_p_allBinaryLayerManager: jl): jl = let
   val l_l_allBinaryLayerManager = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in

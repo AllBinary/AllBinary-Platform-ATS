@@ -92,7 +92,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement BuildingAdvancedRTSFormInput__m_setAllBinaryGameLayerManager_1__pO (p_this: jl, p_p_allBinaryGameLayerManager: jl): jl = let
+implement BuildingAdvancedRTSFormInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager (p_this: jl, p_p_allBinaryGameLayerManager: jl): jl = let
   val l_l_allBinaryGameLayerManager = ref<jl>(0LL)
   val l_l_geographicMapCompositeInterface = ref<jl>(0LL)
   val l_l_geographicMapInterface = ref<jl>(0LL)
@@ -101,7 +101,7 @@ in
   try
     (
     !l_l_allBinaryGameLayerManager := p_p_allBinaryGameLayerManager;
-    jr_discard(BuildingRTSFormInput__m_setAllBinaryGameLayerManager_1__hO(p_this, !l_l_allBinaryGameLayerManager));
+    jr_discard(BuildingRTSFormInput__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(p_this, !l_l_allBinaryGameLayerManager));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -138,7 +138,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement BuildingAdvancedRTSFormInput__m_isBuildAttemptValid_2__pOO (p_this: jl, p_p_rtsPlayerLayerInterface: jl, p_p_layerInterface: jl): jl = let
+implement BuildingAdvancedRTSFormInput__m_isBuildAttemptValid_2__pOO__xRTSPlayerLayerInterface_RTSLayer (p_this: jl, p_p_rtsPlayerLayerInterface: jl, p_p_layerInterface: jl): jl = let
   val l_l_rtsPlayerLayerInterface = ref<jl>(0LL)
   val l_l_layerInterface = ref<jl>(0LL)
   val l_l_advancedRTSPlayerLayerInterface = ref<jl>(0LL)
@@ -178,12 +178,12 @@ in
           );
         (!jret := 0LL; $raise JRet())
       );
-    (!jret := BuildingRTSFormInput__m_isBuildAttemptValid_2__hOO(p_this, !l_l_rtsPlayerLayerInterface, !l_l_layerInterface); $raise JRet());
+    (!jret := BuildingRTSFormInput__m_isBuildAttemptValid_2__hOO__xRTSPlayerLayerInterface_RTSLayer(p_this, !l_l_rtsPlayerLayerInterface, !l_l_layerInterface); $raise JRet());
     0LL
     )
   with ~JRet() => !jret
 end
-implement BuildingAdvancedRTSFormInput__m_add_3__pOOO (p_this: jl, p_p_rtsPlayerLayerInterface: jl, p_p_layerManager: jl, p_p_layerInterface: jl): jl = let
+implement BuildingAdvancedRTSFormInput__m_add_3__pOOO__xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer (p_this: jl, p_p_rtsPlayerLayerInterface: jl, p_p_layerManager: jl, p_p_layerInterface: jl): jl = let
   val l_l_rtsPlayerLayerInterface = ref<jl>(0LL)
   val l_l_layerManager = ref<jl>(0LL)
   val l_l_layerInterface = ref<jl>(0LL)
@@ -194,7 +194,7 @@ in
     !l_l_rtsPlayerLayerInterface := p_p_rtsPlayerLayerInterface;
     !l_l_layerManager := p_p_layerManager;
     !l_l_layerInterface := p_p_layerInterface;
-    jr_discard(jm_setRtsLayer_1__hO(BuildingAdvancedRTSFormInput__uget_BUILD_BUILDING_RTS_LAYER_EVENT(p_this), !l_l_layerInterface));
+    jr_discard(jm_setRtsLayer_1__hO__xRTSLayer(BuildingAdvancedRTSFormInput__uget_BUILD_BUILDING_RTS_LAYER_EVENT(p_this), !l_l_layerInterface));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -212,7 +212,7 @@ in
             (!jret := 0LL; $raise JRet())
           )
       );
-    jr_discard(BuildingRTSFormInput__m_add_3__hOOO(p_this, !l_l_rtsPlayerLayerInterface, !l_l_layerManager, !l_l_layerInterface));
+    jr_discard(BuildingRTSFormInput__m_add_3__hOOO__xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer(p_this, !l_l_rtsPlayerLayerInterface, !l_l_layerManager, !l_l_layerInterface));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

@@ -105,31 +105,31 @@ in
     )
   with ~JRet() => !jret
 end
-implement ThreadFactoryUtil__m_getInstanceGameCanvasRunnable_1__pO (p_this: jl, p_p_runnable: jl): jl = let
+implement ThreadFactoryUtil__m_getInstanceGameCanvasRunnable_1__pO__xGameCanvasRunnableInterface (p_this: jl, p_p_runnable: jl): jl = let
   val l_l_runnable = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_runnable := p_p_runnable;
-    (!jret := jm_getInstanceType_2__hOI(p_this, !l_l_runnable, jm_getType_0(!l_l_runnable)); $raise JRet());
+    (!jret := jm_getInstanceType_2__hOI__xGameCanvasRunnableInterface_int(p_this, !l_l_runnable, jm_getType_0(!l_l_runnable)); $raise JRet());
     0LL
     )
   with ~JRet() => !jret
 end
-implement ThreadFactoryUtil__m_getInstanceForRunnable_1__pO (p_this: jl, p_p_runnable: jl): jl = let
+implement ThreadFactoryUtil__m_getInstanceForRunnable_1__pO__xABRunnable (p_this: jl, p_p_runnable: jl): jl = let
   val l_l_runnable = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_runnable := p_p_runnable;
-    (!jret := jm_getInstanceType_2__hOI(p_this, !l_l_runnable, jm_getType_0(!l_l_runnable)); $raise JRet());
+    (!jret := jm_getInstanceType_2__hOI__xABRunnable_int(p_this, !l_l_runnable, jm_getType_0(!l_l_runnable)); $raise JRet());
     0LL
     )
   with ~JRet() => !jret
 end
-implement ThreadFactoryUtil__m_getInstanceType_2__pOI (p_this: jl, p_p_runnable: jl, p_p_type: jl): jl = let
+implement ThreadFactoryUtil__m_getInstanceType_2__pOI__xRunnable_int (p_this: jl, p_p_runnable: jl, p_p_type: jl): jl = let
   val l_l_runnable = ref<jl>(0LL)
   val l_l_type = ref<jl>(0LL)
   val l_l_commonStrings = ref<jl>(0LL)
@@ -157,7 +157,7 @@ in
               (
                 (!jret := 0LL; $raise JRet())
               );
-            jr_discard(PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("Using Pseudo Thread for DemoCanvas/AllBinaryGameCanvas under PlayN/HTML5: ")), jm_toString_1__hO(StringUtil__s_getInstance_0(), !l_l_runnable))), p_this, jgetf_CONSTRUCTOR(!l_l_commonStrings)));
+            jr_discard(PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("Using Pseudo Thread for DemoCanvas/AllBinaryGameCanvas under PlayN/HTML5: ")), jm_toString_1__hO__xRunnable(StringUtil__s_getInstance_0(), !l_l_runnable))), p_this, jgetf_CONSTRUCTOR(!l_l_commonStrings)));
             if (!jexc != 0LL) then
               (
                 (!jret := 0LL; $raise JRet())
@@ -167,7 +167,7 @@ in
               (
                 (!jret := 0LL; $raise JRet())
               );
-            jr_discard(jm_runTask_1__hO(!l_l_primaryThreadPool, !l_l_demoGameSingleThreadStartRunnable));
+            jr_discard(jm_runTask_1__hO__xRunnableCanvasSingleThreadStartRunnable(!l_l_primaryThreadPool, !l_l_demoGameSingleThreadStartRunnable));
             if (!jexc != 0LL) then
               (
                 (!jret := 0LL; $raise JRet())
@@ -175,7 +175,7 @@ in
           )
         else
           (
-            jr_discard(PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("Using Pseudo Thread for Runnable under PlayN/HTML5: ")), jm_toString_1__hO(StringUtil__s_getInstance_0(), !l_l_runnable))), p_this, jgetf_CONSTRUCTOR(!l_l_commonStrings)));
+            jr_discard(PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("Using Pseudo Thread for Runnable under PlayN/HTML5: ")), jm_toString_1__hO__xRunnable(StringUtil__s_getInstance_0(), !l_l_runnable))), p_this, jgetf_CONSTRUCTOR(!l_l_commonStrings)));
             if (!jexc != 0LL) then
               (
                 (!jret := 0LL; $raise JRet())
@@ -185,7 +185,7 @@ in
               (
                 (!jret := 0LL; $raise JRet())
               );
-            jr_discard(jm_runTask_1__hO(!l_l_primaryThreadPool_2, !l_l_runnable));
+            jr_discard(jm_runTask_1__hO__xRunnable(!l_l_primaryThreadPool_2, !l_l_runnable));
             if (!jexc != 0LL) then
               (
                 (!jret := 0LL; $raise JRet())
@@ -207,7 +207,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ThreadFactoryUtil__m_start_1__pO (p_this: jl, p_p_thread: jl): jl = let
+implement ThreadFactoryUtil__m_start_1__pO__xThread (p_this: jl, p_p_thread: jl): jl = let
   val l_l_thread = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in

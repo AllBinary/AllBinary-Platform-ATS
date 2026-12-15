@@ -97,7 +97,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement NoPlayerGameInput__m_onDownGameKeyEvent_1__pO (p_this: jl, p_p_gameKeyEvent: jl): jl = let
+implement NoPlayerGameInput__m_onDownGameKeyEvent_1__pO__xGameKeyEvent (p_this: jl, p_p_gameKeyEvent: jl): jl = let
   val l_l_gameKeyEvent = ref<jl>(0LL)
 in
   (
@@ -105,7 +105,7 @@ in
     0LL
   )
 end
-implement NoPlayerGameInput__m_onUpGameKeyEvent_1__pO (p_this: jl, p_p_gameKeyEvent: jl): jl = let
+implement NoPlayerGameInput__m_onUpGameKeyEvent_1__pO__xGameKeyEvent (p_this: jl, p_p_gameKeyEvent: jl): jl = let
   val l_l_gameKeyEvent = ref<jl>(0LL)
 in
   (

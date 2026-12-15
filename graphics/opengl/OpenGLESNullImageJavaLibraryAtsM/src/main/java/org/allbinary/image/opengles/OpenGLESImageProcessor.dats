@@ -96,7 +96,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement OpenGLESImageProcessor__m_translate_3__pODD (p_this: jl, p_p_gl: jl, p_p_translateX: jl, p_p_translateY: jl): jl = let
+implement OpenGLESImageProcessor__m_translate_3__pODD__xGL10_float_float (p_this: jl, p_p_gl: jl, p_p_translateX: jl, p_p_translateY: jl): jl = let
   val l_l_gl = ref<jl>(0LL)
   val l_l_translateX = ref<jl>(0LL)
   val l_l_translateY = ref<jl>(0LL)
@@ -108,7 +108,7 @@ in
     0LL
   )
 end
-implement OpenGLESImageProcessor__m_rotate_2__pOD (p_this: jl, p_p_gl: jl, p_p_angle: jl): jl = let
+implement OpenGLESImageProcessor__m_rotate_2__pOD__xGL10_float (p_this: jl, p_p_gl: jl, p_p_angle: jl): jl = let
   val l_l_gl = ref<jl>(0LL)
   val l_l_angle = ref<jl>(0LL)
 in
@@ -118,7 +118,7 @@ in
     0LL
   )
 end
-implement OpenGLESImageProcessor__m_scale_3__pODD (p_this: jl, p_p_gl: jl, p_p_scaleX: jl, p_p_scaleY: jl): jl = let
+implement OpenGLESImageProcessor__m_scale_3__pODD__xGL10_float_float (p_this: jl, p_p_gl: jl, p_p_scaleX: jl, p_p_scaleY: jl): jl = let
   val l_l_gl = ref<jl>(0LL)
   val l_l_scaleX = ref<jl>(0LL)
   val l_l_scaleY = ref<jl>(0LL)
@@ -130,7 +130,7 @@ in
     0LL
   )
 end
-implement OpenGLESImageProcessor__m_colorMask_5__pODDDD (p_this: jl, p_p_gl: jl, p_p_red: jl, p_p_green: jl, p_p_blue: jl, p_p_alpha: jl): jl = let
+implement OpenGLESImageProcessor__m_colorMask_5__pODDDD__xGL10_float_float_float_float (p_this: jl, p_p_gl: jl, p_p_red: jl, p_p_green: jl, p_p_blue: jl, p_p_alpha: jl): jl = let
   val l_l_gl = ref<jl>(0LL)
   val l_l_red = ref<jl>(0LL)
   val l_l_green = ref<jl>(0LL)

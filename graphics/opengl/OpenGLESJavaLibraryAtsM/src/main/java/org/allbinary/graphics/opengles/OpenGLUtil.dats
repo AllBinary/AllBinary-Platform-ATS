@@ -146,7 +146,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement OpenGLUtil__m_onSurfaceCreated_1__pO (p_this: jl, p_p_gl: jl): jl = let
+implement OpenGLUtil__m_onSurfaceCreated_1__pO__xGL10 (p_this: jl, p_p_gl: jl): jl = let
   val l_l_gl = ref<jl>(0LL)
   val l_l_e = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -185,7 +185,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement OpenGLUtil__m_onSurfaceCreated_2__pOO (p_this: jl, p_p_gl: jl, p_p_loadTextures: jl): jl = let
+implement OpenGLUtil__m_onSurfaceCreated_2__pOO__xGL10_LoadTextures (p_this: jl, p_p_gl: jl, p_p_loadTextures: jl): jl = let
   val l_l_gl = ref<jl>(0LL)
   val l_l_loadTextures = ref<jl>(0LL)
   val l_l_e = ref<jl>(0LL)
@@ -197,12 +197,12 @@ in
     !l_l_loadTextures := p_p_loadTextures;
     while (true)
       (
-        jr_discard(jm_load_1__hO(!l_l_loadTextures, !l_l_gl));
+        jr_discard(jm_load_1__hO__xGL10(!l_l_loadTextures, !l_l_gl));
         if (!jexc != 0LL) then
           (
             $break
           );
-        jr_discard(jm_logError_1__hO(OpenGLLogUtil__s_getInstance_0(), !l_l_gl));
+        jr_discard(jm_logError_1__hO__xGL10(OpenGLLogUtil__s_getInstance_0(), !l_l_gl));
         if (!jexc != 0LL) then
           (
             $break
@@ -227,7 +227,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement OpenGLUtil__m_onSurfaceChanged_2__pOO (p_this: jl, p_p_gl: jl, p_p_graphics: jl): jl = let
+implement OpenGLUtil__m_onSurfaceChanged_2__pOO__xGL10_OpenGLESGraphics (p_this: jl, p_p_gl: jl, p_p_graphics: jl): jl = let
   val l_l_gl = ref<jl>(0LL)
   val l_l_graphics = ref<jl>(0LL)
   val l_l_progressCanvas = ref<jl>(0LL)
@@ -256,12 +256,12 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_update_1__hO(!l_l_progressCanvas, !l_l_graphics));
+    jr_discard(jm_update_1__hO__xOpenGLESGraphics(!l_l_progressCanvas, !l_l_graphics));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_update_1__hO((OpenGLImageCacheFactory__s_getInstance_0()), !l_l_gl));
+    jr_discard(jm_update_1__hO__xGL10((OpenGLImageCacheFactory__s_getInstance_0()), !l_l_gl));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -271,7 +271,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_set_1__hO(p_this, !l_l_gl));
+    jr_discard(jm_set_1__hO__xGL10(p_this, !l_l_gl));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -280,7 +280,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement OpenGLUtil__m_addImage_1__pO (p_this: jl, p_p_image: jl): jl = let
+implement OpenGLUtil__m_addImage_1__pO__xImage (p_this: jl, p_p_image: jl): jl = let
   val l_l_image = ref<jl>(0LL)
   val l_l_encapsulateImage = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -288,7 +288,7 @@ in
   try
     (
     !l_l_image := p_p_image;
-    !l_l_encapsulateImage := jm_encapsulate_1__hO(OpenGLUtil__uget_preResourceImageUtil(p_this), !l_l_image);
+    !l_l_encapsulateImage := jm_encapsulate_1__hO__xImage(OpenGLUtil__uget_preResourceImageUtil(p_this), !l_l_image);
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -296,7 +296,7 @@ in
     if jt(jb((!l_l_encapsulateImage != !l_l_image))) then
       (
         (
-          jr_discard(jm_add_1__hO(OpenGLUtil__uget_list(p_this), !l_l_encapsulateImage));
+          jr_discard(jm_add_1__hO__xImage(OpenGLUtil__uget_list(p_this), !l_l_encapsulateImage));
           if (!jexc != 0LL) then
             (
               (!jret := 0LL; $raise JRet())
@@ -325,7 +325,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement OpenGLUtil__m_addRunnable_1__pO (p_this: jl, p_p_runnable: jl): jl = let
+implement OpenGLUtil__m_addRunnable_1__pO__xRunnable (p_this: jl, p_p_runnable: jl): jl = let
   val l_l_runnable = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -333,9 +333,9 @@ in
     (
     !l_l_runnable := p_p_runnable;
     (
-      if jt(jnot(jm_contains_1__hO(OpenGLUtil__uget_runnableList(p_this), !l_l_runnable))) then
+      if jt(jnot(jm_contains_1__hO__xRunnable(OpenGLUtil__uget_runnableList(p_this), !l_l_runnable))) then
         (
-          jr_discard(jm_add_1__hO(OpenGLUtil__uget_runnableList(p_this), !l_l_runnable));
+          jr_discard(jm_add_1__hO__xRunnable(OpenGLUtil__uget_runnableList(p_this), !l_l_runnable));
           if (!jexc != 0LL) then
             (
               (!jret := 0LL; $raise JRet())
@@ -355,7 +355,7 @@ implement OpenGLUtil__m_processRunnables_0 (p_this: jl): jl = let
   val l_l_runnable = ref<jl>(0LL)
   val l_l_size = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N88818 = ref<bool>(false)
+  val l_jfirst_N88931 = ref<bool>(false)
   val jret = ref<jl>(0LL)
 in
   try
@@ -369,14 +369,14 @@ in
         );
       (
         !l_l_index := 0LL;
-        !l_jfirst_N88818 := true;
+        !l_jfirst_N88931 := true;
         while (true)
           (
-            if not(!l_jfirst_N88818) then
+            if not(!l_jfirst_N88931) then
               (
                 !l_l_index := ji((!l_l_index + 1LL))
               );
-            !l_jfirst_N88818 := false;
+            !l_jfirst_N88931 := false;
             if not(jt(jb((!l_l_index < !l_l_size)))) then
               (
                 $break
@@ -407,12 +407,12 @@ in
     )
   with ~JRet() => !jret
 end
-implement OpenGLUtil__m_set_1__pO (p_this: jl, p_p_gl: jl): jl = let
+implement OpenGLUtil__m_set_1__pO__xGL10 (p_this: jl, p_p_gl: jl): jl = let
   val l_l_gl = ref<jl>(0LL)
   val l_l_size = ref<jl>(0LL)
   val l_l_image = ref<jl>(0LL)
   val l_l_index2 = ref<jl>(0LL)
-  val l_jfirst_N89117 = ref<bool>(false)
+  val l_jfirst_N89230 = ref<bool>(false)
   val jret = ref<jl>(0LL)
 in
   try
@@ -426,14 +426,14 @@ in
     !l_l_image := 0LL;
     (
       !l_l_index2 := 0LL;
-      !l_jfirst_N89117 := true;
+      !l_jfirst_N89230 := true;
       while (true)
         (
-          if not(!l_jfirst_N89117) then
+          if not(!l_jfirst_N89230) then
             (
               !l_l_index2 := ji((!l_l_index2 + 1LL))
             );
-          !l_jfirst_N89117 := false;
+          !l_jfirst_N89230 := false;
           if not(jt(jb((!l_l_index2 < !l_l_size)))) then
             (
               $break
@@ -443,7 +443,7 @@ in
             (
               $break
             );
-          jr_discard(jm_set_1__hO(!l_l_image, !l_l_gl));
+          jr_discard(jm_set_1__hO__xGL10(!l_l_image, !l_l_gl));
           if (!jexc != 0LL) then
             (
               $break

@@ -97,7 +97,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement LivesHudWidget__m_updateMeasurement_1__pO (p_this: jl, p_p_graphics: jl): jl = let
+implement LivesHudWidget__m_updateMeasurement_1__pO__xGraphics (p_this: jl, p_p_graphics: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
   val l_l_maxLives = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
@@ -107,7 +107,7 @@ in
   try
     (
     !l_l_graphics := p_p_graphics;
-    jr_discard(BasicHud__m_updateMeasurement_1__hO(p_this, !l_l_graphics));
+    jr_discard(BasicHud__m_updateMeasurement_1__hO__xGraphics(p_this, !l_l_graphics));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -146,14 +146,14 @@ in
     )
   with ~JRet() => !jret
 end
-implement LivesHudWidget__m_onDisplayChangeEvent_1__pO (p_this: jl, p_p_displayChangeEvent: jl): jl = let
+implement LivesHudWidget__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent (p_this: jl, p_p_displayChangeEvent: jl): jl = let
   val l_l_displayChangeEvent = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_displayChangeEvent := p_p_displayChangeEvent;
-    jr_discard(BasicHud__m_onDisplayChangeEvent_1__hO(p_this, !l_l_displayChangeEvent));
+    jr_discard(BasicHud__m_onDisplayChangeEvent_1__hO__xDisplayChangeEvent(p_this, !l_l_displayChangeEvent));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -180,7 +180,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement LivesHudWidget__m_paint_1__pO (p_this: jl, p_p_graphics: jl): jl = let
+implement LivesHudWidget__m_paint_1__pO__xGraphics (p_this: jl, p_p_graphics: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
   val l_jfirst_N70275 = ref<bool>(false)
@@ -189,7 +189,7 @@ in
   try
     (
     !l_l_graphics := p_p_graphics;
-    jr_discard(jm_process_1__hO(LivesHudWidget__uget_myFontProcessor(p_this), !l_l_graphics));
+    jr_discard(jm_process_1__hO__xGraphics(LivesHudWidget__uget_myFontProcessor(p_this), !l_l_graphics));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -204,7 +204,7 @@ in
             (
               $break
             );
-          jr_discard(jm_paintXY_3__hOII(LivesHudWidget__uget_animationInterface(p_this), !l_l_graphics, jr_aget(LivesHudWidget__uget_xArray(p_this), !l_l_index), jm_getY_0(p_this)));
+          jr_discard(jm_paintXY_3__hOII__xGraphics_int_int(LivesHudWidget__uget_animationInterface(p_this), !l_l_graphics, jr_aget(LivesHudWidget__uget_xArray(p_this), !l_l_index), jm_getY_0(p_this)));
           if (!jexc != 0LL) then
             (
               $break
@@ -219,7 +219,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement LivesHudWidget__m_paintThreed_1__pO (p_this: jl, p_p_graphics: jl): jl = let
+implement LivesHudWidget__m_paintThreed_1__pO__xGraphics (p_this: jl, p_p_graphics: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
 in
   (

@@ -128,7 +128,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement TouchButtonsPaintableComposite__m_onEvent_1__pO (p_this: jl, p_p_eventObject: jl): jl = let
+implement TouchButtonsPaintableComposite__m_onEvent_1__pO__xAllBinaryEventObject (p_this: jl, p_p_eventObject: jl): jl = let
   val l_l_eventObject = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -144,7 +144,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement TouchButtonsPaintableComposite__m_onCompleteMotionGestureInputEvent_1__pO (p_this: jl, p_p_completeMotionGestureInputEvent: jl): jl = let
+implement TouchButtonsPaintableComposite__m_onCompleteMotionGestureInputEvent_1__pO__xCompleteMotionGestureInputEvent (p_this: jl, p_p_completeMotionGestureInputEvent: jl): jl = let
   val l_l_completeMotionGestureInputEvent = ref<jl>(0LL)
   val l_l_touchMotionGestureFactory = ref<jl>(0LL)
   val l_l_gameKeyCompleteMotionGestureInputEvent = ref<jl>(0LL)
@@ -208,12 +208,12 @@ in
             (!jret := 0LL; $raise JRet())
           );
         jr_discard(TouchButtonsPaintableComposite__uset_released(p_this, 0LL));
-        jr_discard(jm_putF_3__hSOS(TouchButtonsPaintableComposite__uget_logUtil(p_this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("GameKey: ")), jm_toString_1__hO(StringUtil__s_getInstance_0(), !l_l_gameKey)), jr_str(" MotionGestureInput: ")), jm_toString_1__hO(StringUtil__s_getInstance_0(), !l_l_motionGestureInput))), p_this, TouchButtonsPaintableComposite__uget_METHOD_NAME(p_this)));
+        jr_discard(jm_putF_3__hSOS(TouchButtonsPaintableComposite__uget_logUtil(p_this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("GameKey: ")), jm_toString_1__hO__xGameKey(StringUtil__s_getInstance_0(), !l_l_gameKey)), jr_str(" MotionGestureInput: ")), jm_toString_1__hO__xMotionGestureInput(StringUtil__s_getInstance_0(), !l_l_motionGestureInput))), p_this, TouchButtonsPaintableComposite__uget_METHOD_NAME(p_this)));
         if (!jexc != 0LL) then
           (
             $break
           );
-        jr_discard(jm_processInputMapping_2__hOO(TouchButtonsPaintableComposite__uget_inputMappingInterface(p_this), !l_l_gameKey, !l_l_motionGestureInput));
+        jr_discard(jm_processInputMapping_2__hOO__xGameKey_MotionGestureInput(TouchButtonsPaintableComposite__uget_inputMappingInterface(p_this), !l_l_gameKey, !l_l_motionGestureInput));
         if (!jexc != 0LL) then
           (
             $break

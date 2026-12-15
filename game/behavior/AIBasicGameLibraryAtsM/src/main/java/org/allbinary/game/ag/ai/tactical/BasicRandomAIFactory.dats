@@ -68,7 +68,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement BasicRandomAIFactory__m_getInstance_3__pOOO (p_this: jl, p_p_hashtable: jl, p_p_ownerLayerInterface: jl, p_p_gameInput: jl): jl = let
+implement BasicRandomAIFactory__m_getInstance_3__pOOO__xABHashtable_AllBinaryLayer_GameInput (p_this: jl, p_p_hashtable: jl, p_p_ownerLayerInterface: jl, p_p_gameInput: jl): jl = let
   val l_l_hashtable = ref<jl>(0LL)
   val l_l_ownerLayerInterface = ref<jl>(0LL)
   val l_l_gameInput = ref<jl>(0LL)
@@ -81,7 +81,7 @@ in
     !l_l_hashtable := p_p_hashtable;
     !l_l_ownerLayerInterface := p_p_ownerLayerInterface;
     !l_l_gameInput := p_p_gameInput;
-    !l_l_visitor := jm_get_1__hO(!l_l_hashtable, BasicAI__sget_AI_VISITOR());
+    !l_l_visitor := jm_get_1__hO__xAny(!l_l_hashtable, BasicAI__sget_AI_VISITOR());
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -94,7 +94,7 @@ in
             (!jret := 0LL; $raise JRet())
           )
       );
-    !l_l_inputProbability := jm_get_1__hO(!l_l_hashtable, InputProbability__sget_INPUT_PROBABILITY());
+    !l_l_inputProbability := jm_get_1__hO__xAny(!l_l_hashtable, InputProbability__sget_INPUT_PROBABILITY());
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

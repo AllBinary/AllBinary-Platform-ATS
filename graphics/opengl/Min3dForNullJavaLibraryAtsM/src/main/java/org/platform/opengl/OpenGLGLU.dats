@@ -82,7 +82,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement OpenGLGLU__m_gluLookAt_10__pODDDDDDDDD (p_this: jl, p_p_gl: jl, p_p_eyeX: jl, p_p_eyeY: jl, p_p_eyeZ: jl, p_p_centerX: jl, p_p_centerY: jl, p_p_centerZ: jl, p_p_upX: jl, p_p_upY: jl, p_p_upZ: jl): jl = let
+implement OpenGLGLU__m_gluLookAt_10__pODDDDDDDDD__xGL10_float_float_float_float_float_float_float_float_float (p_this: jl, p_p_gl: jl, p_p_eyeX: jl, p_p_eyeY: jl, p_p_eyeZ: jl, p_p_centerX: jl, p_p_centerY: jl, p_p_centerZ: jl, p_p_upX: jl, p_p_upY: jl, p_p_upZ: jl): jl = let
   val l_l_gl = ref<jl>(0LL)
   val l_l_eyeX = ref<jl>(0LL)
   val l_l_eyeY = ref<jl>(0LL)
@@ -116,7 +116,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement OpenGLGLU__m_gluProject_12__pODDDAIAIAIAI (p_this: jl, p_p_gl: jl, p_p_objX: jl, p_p_objY: jl, p_p_objZ: jl, p_p_model: jl, p_p_modelOffset: jl, p_p_project: jl, p_p_projectOffset: jl, p_p_view: jl, p_p_viewOffset: jl, p_p_win: jl, p_p_winOffset: jl): jl = let
+implement OpenGLGLU__m_gluProject_12__pODDDAIAIAIAI__xGL10_float_float_float_floatA_int_floatA_int_intA_int_floatA_int (p_this: jl, p_p_gl: jl, p_p_objX: jl, p_p_objY: jl, p_p_objZ: jl, p_p_model: jl, p_p_modelOffset: jl, p_p_project: jl, p_p_projectOffset: jl, p_p_view: jl, p_p_viewOffset: jl, p_p_win: jl, p_p_winOffset: jl): jl = let
   val l_l_gl = ref<jl>(0LL)
   val l_l_objX = ref<jl>(0LL)
   val l_l_objY = ref<jl>(0LL)
@@ -154,7 +154,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement OpenGLGLU__m_gluUnProject_12__pODDDAIAIAIAI (p_this: jl, p_p_gl: jl, p_p_winX: jl, p_p_winY: jl, p_p_winZ: jl, p_p_model: jl, p_p_modelOffset: jl, p_p_project: jl, p_p_projectOffset: jl, p_p_view: jl, p_p_viewOffset: jl, p_p_obj: jl, p_p_objOffset: jl): jl = let
+implement OpenGLGLU__m_gluUnProject_12__pODDDAIAIAIAI__xGL10_float_float_float_floatA_int_floatA_int_intA_int_floatA_int (p_this: jl, p_p_gl: jl, p_p_winX: jl, p_p_winY: jl, p_p_winZ: jl, p_p_model: jl, p_p_modelOffset: jl, p_p_project: jl, p_p_projectOffset: jl, p_p_view: jl, p_p_viewOffset: jl, p_p_obj: jl, p_p_objOffset: jl): jl = let
   val l_l_gl = ref<jl>(0LL)
   val l_l_winX = ref<jl>(0LL)
   val l_l_winY = ref<jl>(0LL)
@@ -192,7 +192,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement OpenGLGLU__m_glFrustumf_7__pODDDDDD (p_this: jl, p_p_gl: jl, p_p_lt: jl, p_p_rt: jl, p_p_btm: jl, p_p_top: jl, p_p_zNear: jl, p_p_zFar: jl): jl = let
+implement OpenGLGLU__m_glFrustumf_7__pODDDDDD__xGL10_float_float_float_float_float_float (p_this: jl, p_p_gl: jl, p_p_lt: jl, p_p_rt: jl, p_p_btm: jl, p_p_top: jl, p_p_zNear: jl, p_p_zFar: jl): jl = let
   val l_l_gl = ref<jl>(0LL)
   val l_l_lt = ref<jl>(0LL)
   val l_l_rt = ref<jl>(0LL)

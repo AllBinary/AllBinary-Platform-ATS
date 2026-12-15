@@ -64,7 +64,7 @@ in
       );
     jr_discard(VectorAnimationInterfaceFactory__initFields(p_this));
     jr_discard(VectorAnimationInterfaceFactory__uset_currentPoints(p_this, !l_l_currentPoints));
-    jr_discard(jm_setBasicColorP_1__hO(p_this, !l_l_basicColor));
+    jr_discard(jm_setBasicColorP_1__hO__xBasicColor(p_this, !l_l_basicColor));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -103,7 +103,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement VectorAnimationInterfaceFactory__m_setBasicColorP_1__pO (p_this: jl, p_p_basicColor: jl): jl = let
+implement VectorAnimationInterfaceFactory__m_setBasicColorP_1__pO__xBasicColor (p_this: jl, p_p_basicColor: jl): jl = let
   val l_l_basicColor = ref<jl>(0LL)
 in
   (
@@ -122,7 +122,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement VectorAnimationInterfaceFactory__m_setInitialScale_1__pO (p_this: jl, p_p_scaleProperties: jl): jl = let
+implement VectorAnimationInterfaceFactory__m_setInitialScale_1__pO__xScaleProperties (p_this: jl, p_p_scaleProperties: jl): jl = let
   val l_l_scaleProperties = ref<jl>(0LL)
 in
   (

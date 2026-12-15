@@ -112,7 +112,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement DestroyedLayerProcessor__m_process_1__pO (p_this: jl, p_p_allBinaryLayerManager: jl): jl = let
+implement DestroyedLayerProcessor__m_process_1__pO__xAllBinaryLayerManager (p_this: jl, p_p_allBinaryLayerManager: jl): jl = let
   val l_l_allBinaryLayerManager = ref<jl>(0LL)
   val l_l_list = ref<jl>(0LL)
   val l_l_size = ref<jl>(0LL)
@@ -121,7 +121,7 @@ implement DestroyedLayerProcessor__m_process_1__pO (p_this: jl, p_p_allBinaryLay
   val l_l_destroyedEvent = ref<jl>(0LL)
   val l_l_layerInterface = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N74046 = ref<bool>(false)
+  val l_jfirst_N74061 = ref<bool>(false)
   val l_l_layerInterfaceCanBeNull = ref<jl>(0LL)
   val l_l_commonStrings = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -153,14 +153,14 @@ in
     !l_l_layerInterface := 0LL;
     (
       !l_l_index := 0LL;
-      !l_jfirst_N74046 := true;
+      !l_jfirst_N74061 := true;
       while (true)
         (
-          if not(!l_jfirst_N74046) then
+          if not(!l_jfirst_N74061) then
             (
               !l_l_index := ji((!l_l_index + 1LL))
             );
-          !l_jfirst_N74046 := false;
+          !l_jfirst_N74061 := false;
           if not(jt(jb((!l_l_index < !l_l_size)))) then
             (
               $break
@@ -173,17 +173,17 @@ in
           if jt(jb((!l_l_layerInterfaceCanBeNull != 0LL))) then
             (
               !l_l_layerInterface := !l_l_layerInterfaceCanBeNull;
-              jr_discard(jm_remove_1__hO(!l_l_allBinaryLayerManager, !l_l_layerInterface));
+              jr_discard(jm_remove_1__hO__xAllBinaryLayer(!l_l_allBinaryLayerManager, !l_l_layerInterface));
               if (!jexc != 0LL) then
                 (
                   $break
                 );
-              !l_l_destroyedEvent := jm_getInstanceForLayer_1__hO(!l_l_destroyEventCircularStaticPool, !l_l_layerInterface);
+              !l_l_destroyedEvent := jm_getInstanceForLayer_1__hO__xAllBinaryLayer(!l_l_destroyEventCircularStaticPool, !l_l_layerInterface);
               if (!jexc != 0LL) then
                 (
                   $break
                 );
-              jr_discard(jm_fireEvent_1__hO(!l_l_destroyedEventHandler, !l_l_destroyedEvent));
+              jr_discard(jm_fireEvent_1__hO__xDestroyedEvent(!l_l_destroyedEventHandler, !l_l_destroyedEvent));
               if (!jexc != 0LL) then
                 (
                   $break

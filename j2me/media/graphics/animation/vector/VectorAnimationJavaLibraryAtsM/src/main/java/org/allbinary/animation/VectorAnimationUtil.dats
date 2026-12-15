@@ -97,7 +97,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement VectorAnimationUtil__m_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__pOI (p_this: jl, p_p_vector: jl, p_p_pointsPerFrame: jl): jl = let
+implement VectorAnimationUtil__m_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__pOI__xBasicArrayList_int (p_this: jl, p_p_vector: jl, p_p_pointsPerFrame: jl): jl = let
   val l_l_vector = ref<jl>(0LL)
   val l_l_pointsPerFrame = ref<jl>(0LL)
   val l_l_size = ref<jl>(0LL)
@@ -145,7 +145,7 @@ in
             (
               $break
             );
-          !l_l_framePoints := jm_toFrameArrayFromPointBasicArrayList_1__hO(p_this, !l_l_nextBasicArrayList);
+          !l_l_framePoints := jm_toFrameArrayFromPointBasicArrayList_1__hO__xBasicArrayList(p_this, !l_l_nextBasicArrayList);
           if (!jexc != 0LL) then
             (
               $break
@@ -191,7 +191,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement VectorAnimationUtil__m_toAnimationArrayFromListOfPointList_1__pO (p_this: jl, p_p_vector: jl): jl = let
+implement VectorAnimationUtil__m_toAnimationArrayFromListOfPointList_1__pO__xBasicArrayList (p_this: jl, p_p_vector: jl): jl = let
   val l_l_vector = ref<jl>(0LL)
   val l_l_size = ref<jl>(0LL)
   val l_l_points = ref<jl>(0LL)
@@ -237,7 +237,7 @@ in
             (
               $break
             );
-          !l_l_framePoints := jm_toFrameArrayFromPointBasicArrayList_1__hO(p_this, !l_l_nextBasicArrayList);
+          !l_l_framePoints := jm_toFrameArrayFromPointBasicArrayList_1__hO__xBasicArrayList(p_this, !l_l_nextBasicArrayList);
           if (!jexc != 0LL) then
             (
               $break
@@ -288,7 +288,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement VectorAnimationUtil__m_toFrameArrayFromPointBasicArrayList_1__pO (p_this: jl, p_p_list: jl): jl = let
+implement VectorAnimationUtil__m_toFrameArrayFromPointBasicArrayList_1__pO__xBasicArrayList (p_this: jl, p_p_list: jl): jl = let
   val l_l_list = ref<jl>(0LL)
   val l_l_points = ref<jl>(0LL)
   val l_l_size = ref<jl>(0LL)

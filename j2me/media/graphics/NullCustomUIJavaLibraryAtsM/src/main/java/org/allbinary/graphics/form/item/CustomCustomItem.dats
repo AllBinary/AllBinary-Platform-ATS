@@ -75,7 +75,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement CustomCustomItem__m_updateMeasurement_1__pO (p_this: jl, p_p_graphics: jl): jl = let
+implement CustomCustomItem__m_updateMeasurement_1__pO__xGraphics (p_this: jl, p_p_graphics: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
 in
   (

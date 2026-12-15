@@ -96,7 +96,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement OpenGLESImageTranslate__m_translate_4__pOODD (p_this: jl, p_p_gl: jl, p_p_openGLESImage: jl, p_p_x: jl, p_p_y: jl): jl = let
+implement OpenGLESImageTranslate__m_translate_4__pOODD__xGL10_OpenGLESImage_float_float (p_this: jl, p_p_gl: jl, p_p_openGLESImage: jl, p_p_x: jl, p_p_y: jl): jl = let
   val l_l_gl = ref<jl>(0LL)
   val l_l_openGLESImage = ref<jl>(0LL)
   val l_l_x = ref<jl>(0LL)
@@ -110,7 +110,7 @@ in
     0LL
   )
 end
-implement OpenGLESImageTranslate__m_translate2_2__pOO (p_this: jl, p_p_gl: jl, p_p_openGLESImage: jl): jl = let
+implement OpenGLESImageTranslate__m_translate2_2__pOO__xGL10_OpenGLESImage (p_this: jl, p_p_gl: jl, p_p_openGLESImage: jl): jl = let
   val l_l_gl = ref<jl>(0LL)
   val l_l_openGLESImage = ref<jl>(0LL)
 in

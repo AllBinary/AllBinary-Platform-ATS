@@ -125,7 +125,7 @@ in
           (
             $break
           );
-        jr_discard(jm_runTask_1__hO(!l_l_primaryThreadPool, !l_l_runnable));
+        jr_discard(jm_runTask_1__hO__xRunnable(!l_l_primaryThreadPool, !l_l_runnable));
         if (!jexc != 0LL) then
           (
             $break

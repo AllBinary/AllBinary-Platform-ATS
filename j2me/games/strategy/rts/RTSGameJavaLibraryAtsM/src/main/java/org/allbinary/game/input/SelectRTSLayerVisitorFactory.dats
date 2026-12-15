@@ -97,7 +97,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement SelectRTSLayerVisitorFactory__m_create_1__pO (p_this: jl, p_p_selectedRTSLayersPlayerGameInput: jl): jl = let
+implement SelectRTSLayerVisitorFactory__m_create_1__pO__xSelectedRTSLayersPlayerGameInput (p_this: jl, p_p_selectedRTSLayersPlayerGameInput: jl): jl = let
   val l_l_selectedRTSLayersPlayerGameInput = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in

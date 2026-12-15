@@ -69,7 +69,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement SimpleWeaponProperties__m_set_1__pO (p_this: jl, p_p_simpleWeaponProperties: jl): jl = let
+implement SimpleWeaponProperties__m_set_1__pO__xSimpleWeaponProperties (p_this: jl, p_p_simpleWeaponProperties: jl): jl = let
   val l_l_simpleWeaponProperties = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in

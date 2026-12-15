@@ -111,7 +111,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement CanvasDrawLineString__m_updateMeasurement_1__pO (p_this: jl, p_p_graphics: jl): jl = let
+implement CanvasDrawLineString__m_updateMeasurement_1__pO__xGraphics (p_this: jl, p_p_graphics: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
   val l_l_font = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -138,7 +138,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement CanvasDrawLineString__m_paint_3__pOSI (p_this: jl, p_p_graphics: jl, p_p_string: jl, p_p_line: jl): jl = let
+implement CanvasDrawLineString__m_paint_3__pOSI__xGraphics_String_int (p_this: jl, p_p_graphics: jl, p_p_string: jl, p_p_line: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
   val l_l_string = ref<jl>(0LL)
   val l_l_line = ref<jl>(0LL)
@@ -149,12 +149,12 @@ in
     !l_l_graphics := p_p_graphics;
     !l_l_string := p_p_string;
     !l_l_line := p_p_line;
-    jr_discard(jm_process_1__hO(CanvasDrawLineString__uget_myFontProcessor(p_this), !l_l_graphics));
+    jr_discard(jm_process_1__hO__xGraphics(CanvasDrawLineString__uget_myFontProcessor(p_this), !l_l_graphics));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_drawCenterString_6__hOSIIII(CanvasDrawLineString__uget_drawStringUtil(p_this), !l_l_graphics, !l_l_string, 0LL, jm_length_0(!l_l_string), CanvasDrawLineString__uget_x(p_this), ji((CanvasDrawLineString__uget_y(p_this) + (ji((!l_l_line * CanvasDrawLineString__uget_fontHeight(p_this))))))));
+    jr_discard(jm_drawCenterString_6__hOSIIII__xGraphics_String_int_int_int_int(CanvasDrawLineString__uget_drawStringUtil(p_this), !l_l_graphics, !l_l_string, 0LL, jm_length_0(!l_l_string), CanvasDrawLineString__uget_x(p_this), ji((CanvasDrawLineString__uget_y(p_this) + (ji((!l_l_line * CanvasDrawLineString__uget_fontHeight(p_this))))))));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

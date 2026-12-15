@@ -97,13 +97,13 @@ in
     )
   with ~JRet() => !jret
 end
-implement ImageJ2MEScaleUtil__m_scaleArray_3__pAII (p_this: jl, p_p_images: jl, p_p_width: jl, p_p_height: jl): jl = let
+implement ImageJ2MEScaleUtil__m_scaleArray_3__pAII__xImageA_int_int (p_this: jl, p_p_images: jl, p_p_width: jl, p_p_height: jl): jl = let
   val l_l_images = ref<jl>(0LL)
   val l_l_width = ref<jl>(0LL)
   val l_l_height = ref<jl>(0LL)
   val l_l_scaledImages = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N70315 = ref<bool>(false)
+  val l_jfirst_N70342 = ref<bool>(false)
   val jret = ref<jl>(0LL)
 in
   try
@@ -118,10 +118,10 @@ in
       );
     (
       !l_l_index := jr_alen(!l_l_images);
-      !l_jfirst_N70315 := true;
+      !l_jfirst_N70342 := true;
       while (true)
         (
-          !l_jfirst_N70315 := false;
+          !l_jfirst_N70342 := false;
           if not(jt(jb((jr_predec(l_l_index) >= 0LL)))) then
             (
               $break
@@ -142,7 +142,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ImageJ2MEScaleUtil__m_scale_3__pOII (p_this: jl, p_p_image: jl, p_p_width: jl, p_p_height: jl): jl = let
+implement ImageJ2MEScaleUtil__m_scale_3__pOII__xImage_int_int (p_this: jl, p_p_image: jl, p_p_width: jl, p_p_height: jl): jl = let
   val l_l_image = ref<jl>(0LL)
   val l_l_width = ref<jl>(0LL)
   val l_l_height = ref<jl>(0LL)
@@ -156,9 +156,9 @@ implement ImageJ2MEScaleUtil__m_scale_3__pOII (p_this: jl, p_p_image: jl, p_p_wi
   val l_l_dx = ref<jl>(0LL)
   val l_l_dy = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N71158 = ref<bool>(false)
+  val l_jfirst_N71185 = ref<bool>(false)
   val l_l_index2 = ref<jl>(0LL)
-  val l_jfirst_N71217 = ref<bool>(false)
+  val l_jfirst_N71244 = ref<bool>(false)
   val l_l_scaledImage = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -199,10 +199,10 @@ in
     !l_l_dy := 0LL;
     (
       !l_l_index := !l_l_height;
-      !l_jfirst_N71158 := true;
+      !l_jfirst_N71185 := true;
       while (true)
         (
-          !l_jfirst_N71158 := false;
+          !l_jfirst_N71185 := false;
           if not(jt(jb((jr_predec(l_l_index) >= 0LL)))) then
             (
               $break
@@ -210,10 +210,10 @@ in
           !l_l_dy := jishr((ji((!l_l_index * !l_l_heightRatioFactor))), 3LL);
           (
             !l_l_index2 := !l_l_width;
-            !l_jfirst_N71217 := true;
+            !l_jfirst_N71244 := true;
             while (true)
               (
-                !l_jfirst_N71217 := false;
+                !l_jfirst_N71244 := false;
                 if not(jt(jb((jr_predec(l_l_index2) >= 0LL)))) then
                   (
                     $break

@@ -119,7 +119,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement MapSelectionGameInputProcessor__m_onInput_1__pO (p_this: jl, p_p_list: jl): jl = let
+implement MapSelectionGameInputProcessor__m_onInput_1__pO__xBasicArrayList (p_this: jl, p_p_list: jl): jl = let
   val l_l_list = ref<jl>(0LL)
   val l_l_size = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
@@ -156,7 +156,7 @@ in
             (
               $break
             );
-          !l_l_key := GameKeyEventUtil__s_getKey_1__hO(!l_l_anyType);
+          !l_l_key := GameKeyEventUtil__s_getKey_1__hO__xAny(!l_l_anyType);
           if (!jexc != 0LL) then
             (
               $break
@@ -194,7 +194,7 @@ in
                         (
                           $break
                         );
-                      jr_discard(jm_processThread_1__hO(ThreadObjectUtil__s_getInstance_0(), MapSelectionGameInputProcessor__uget_abRunnable(p_this)));
+                      jr_discard(jm_processThread_1__hO__xABRunnable(ThreadObjectUtil__s_getInstance_0(), MapSelectionGameInputProcessor__uget_abRunnable(p_this)));
                       if (!jexc != 0LL) then
                         (
                           $break
@@ -226,7 +226,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement MapSelectionGameInputProcessor__m_processInput_1__pO (p_this: jl, p_p_layerManager: jl): jl = let
+implement MapSelectionGameInputProcessor__m_processInput_1__pO__xAllBinaryLayerManager (p_this: jl, p_p_layerManager: jl): jl = let
   val l_l_layerManager = ref<jl>(0LL)
 in
   (
@@ -260,7 +260,7 @@ in
     )
   with ~JRet() => !jret
 end
-// jclass MapSelectionRunnable extends Processor
+// jclass MapSelectionRunnable extends ABRunnable
 // jfield MapSelectionRunnable jouter inputProcessor
 // jouter MapSelectionRunnable MapSelectionGameInputProcessor
 val MapSelectionRunnable__sinit = ref<jl>(0LL)
@@ -274,7 +274,7 @@ in
         (!jret := 0LL; $raise JRet())
       );
     !MapSelectionRunnable__sinit := 1LL;
-    jr_discard(Processor__clinit());
+    jr_discard(ABRunnable__clinit());
     0LL
     )
   with ~JRet() => !jret
@@ -285,33 +285,34 @@ in
     0LL
   )
 end
-implement MapSelectionGameInputProcessor__init_1 (p_this: jl, p_p_inputProcessor: jl): jl = let
+implement MapSelectionRunnable__init_2 (p_this: jl, p_p_jouter: jl, p_p_inputProcessor: jl): jl = let
   val l_l_inputProcessor = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
+    jr_discard(MapSelectionRunnable__uset_jouter(p_this, p_p_jouter));
     !l_l_inputProcessor := p_p_inputProcessor;
-    jr_discard(Processor__init_0(p_this));
+    jr_discard(ABRunnable__init_0(p_this));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(MapSelectionGameInputProcessor__initFields(p_this));
-    jr_discard(MapSelectionGameInputProcessor__uset_inputProcessor(p_this, !l_l_inputProcessor));
+    jr_discard(MapSelectionRunnable__initFields(p_this));
+    jr_discard(MapSelectionRunnable__uset_inputProcessor(p_this, !l_l_inputProcessor));
     0LL
     )
   with ~JRet() => !jret
 end
-implement MapSelectionGameInputProcessor__new_1 (p_p_inputProcessor: jl): jl = let
+implement MapSelectionRunnable__new_2 (p_p_jouter: jl, p_p_inputProcessor: jl): jl = let
   val l_this = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
-    jr_discard(MapSelectionGameInputProcessor__clinit());
-    !l_this := jnew(jcid_MapSelectionGameInputProcessor, jsize_MapSelectionGameInputProcessor);
-    jr_discard(MapSelectionGameInputProcessor__init_1(!l_this, p_p_inputProcessor));
+    jr_discard(MapSelectionRunnable__clinit());
+    !l_this := jnew(jcid_MapSelectionRunnable, jsize_MapSelectionRunnable);
+    jr_discard(MapSelectionRunnable__init_2(!l_this, p_p_jouter, p_p_inputProcessor));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -320,7 +321,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement MapSelectionGameInputProcessor__m_run_0 (p_this: jl): jl = let
+implement MapSelectionRunnable__m_run_0 (p_this: jl): jl = let
   val l_l_track = ref<jl>(0LL)
   val l_l_wave = ref<jl>(0LL)
   val l_l_e = ref<jl>(0LL)
@@ -342,27 +343,27 @@ in
           (
             $break
           );
-        !l_l_track := ji((jm_getSelectedIndex_0(jm_getPreGameSelectionForm_0(jgetf_preGameSelectorPaintable(MapSelectionGameInputProcessor__uget_inputProcessor(p_this)))) + 1LL));
+        !l_l_track := ji((jm_getSelectedIndex_0(jm_getPreGameSelectionForm_0(jgetf_preGameSelectorPaintable(MapSelectionRunnable__uget_inputProcessor(p_this)))) + 1LL));
         if (!jexc != 0LL) then
           (
             $break
           );
-        !l_l_wave := jm_getFirstWaveWithTrack_1__hI(jgetf_raceTrackGeographicMapInterfaceFactoryInterface(MapSelectionGameInputProcessor__uget_inputProcessor(p_this)), !l_l_track);
+        !l_l_wave := jm_getFirstWaveWithTrack_1__hI(jgetf_raceTrackGeographicMapInterfaceFactoryInterface(MapSelectionRunnable__uget_inputProcessor(p_this)), !l_l_track);
         if (!jexc != 0LL) then
           (
             $break
           );
-        jr_discard(jm_setCurrentLevel_1__hI(jm_getGameInfo_0(jm_getLayerManager_0(jgetf_gameCanvas(MapSelectionGameInputProcessor__uget_inputProcessor(p_this)))), !l_l_wave));
+        jr_discard(jm_setCurrentLevel_1__hI(jm_getGameInfo_0(jm_getLayerManager_0(jgetf_gameCanvas(MapSelectionRunnable__uget_inputProcessor(p_this)))), !l_l_wave));
         if (!jexc != 0LL) then
           (
             $break
           );
-        jr_discard(jm_buildGameInit_1__hZ(jgetf_gameCanvas(MapSelectionGameInputProcessor__uget_inputProcessor(p_this)), 0LL));
+        jr_discard(jm_buildGameInit_1__hZ(jgetf_gameCanvas(MapSelectionRunnable__uget_inputProcessor(p_this)), 0LL));
         if (!jexc != 0LL) then
           (
             $break
           );
-        jr_discard(jm_removeListener_1__hU(GameKeyEventHandler__s_getInstance_0(), jm_getPlayerGameInput_0(MapSelectionGameInputProcessor__uget_inputProcessor(p_this))));
+        jr_discard(jm_removeListener_1__hU(GameKeyEventHandler__s_getInstance_0(), jm_getPlayerGameInput_0(MapSelectionRunnable__uget_inputProcessor(p_this))));
         if (!jexc != 0LL) then
           (
             $break

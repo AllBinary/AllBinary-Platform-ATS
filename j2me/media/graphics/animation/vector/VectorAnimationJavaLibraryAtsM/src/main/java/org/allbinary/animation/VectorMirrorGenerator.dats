@@ -111,7 +111,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement VectorMirrorGenerator__m_getInstance_2__pAI (p_this: jl, p_p_points: jl, p_p_width: jl): jl = let
+implement VectorMirrorGenerator__m_getInstance_2__pAI__xintAAA_int (p_this: jl, p_p_points: jl, p_p_width: jl): jl = let
   val l_l_points = ref<jl>(0LL)
   val l_l_width = ref<jl>(0LL)
   val l_l_pointFactory = ref<jl>(0LL)
@@ -201,7 +201,7 @@ in
                 (
                   $break
                 );
-              jr_discard(jm_add_1__hO(!l_l_pointsBasicArrayList, !l_l_pointBasicArrayList));
+              jr_discard(jm_add_1__hO__xBasicArrayList(!l_l_pointsBasicArrayList, !l_l_pointBasicArrayList));
               if (!jexc != 0LL) then
                 (
                   $break
@@ -226,7 +226,7 @@ in
                 (
                   $break
                 );
-              jr_discard(jm_add_1__hU(!l_l_pointsBasicArrayList, jm_getInstance_2__hOI(p_this, jr_aget(jgetf_objectArray(!l_l_pointsBasicArrayList), !l_l_index_2), !l_l_width)));
+              jr_discard(jm_add_1__hU(!l_l_pointsBasicArrayList, jm_getInstance_2__hOI__xBasicArrayList_int(p_this, jr_aget(jgetf_objectArray(!l_l_pointsBasicArrayList), !l_l_index_2), !l_l_width)));
               if (!jexc != 0LL) then
                 (
                   $break
@@ -237,7 +237,7 @@ in
           (
             $break
           );
-        !l_l_newPoints := jm_toAnimationArrayFromListOfPointList_1__hO(VectorMirrorGenerator__uget_vectorAnimationUtil(p_this), !l_l_pointsBasicArrayList);
+        !l_l_newPoints := jm_toAnimationArrayFromListOfPointList_1__hO__xBasicArrayList(VectorMirrorGenerator__uget_vectorAnimationUtil(p_this), !l_l_pointsBasicArrayList);
         if (!jexc != 0LL) then
           (
             $break
@@ -269,7 +269,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement VectorMirrorGenerator__m_getInstance_2__pOI (p_this: jl, p_p_pointBasicArrayList: jl, p_p_width: jl): jl = let
+implement VectorMirrorGenerator__m_getInstance_2__pOI__xBasicArrayList_int (p_this: jl, p_p_pointBasicArrayList: jl, p_p_width: jl): jl = let
   val l_l_pointBasicArrayList = ref<jl>(0LL)
   val l_l_width = ref<jl>(0LL)
   val l_l_graphicsPipe = ref<jl>(0LL)

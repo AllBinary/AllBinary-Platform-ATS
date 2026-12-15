@@ -93,7 +93,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement GeographicMapCellPositionTracking__m_getCurrentOverCellType_1__pO (p_this: jl, p_p_geographicMap: jl): jl = let
+implement GeographicMapCellPositionTracking__m_getCurrentOverCellType_1__pO__xBasicGeographicMap (p_this: jl, p_p_geographicMap: jl): jl = let
   val l_l_geographicMap = ref<jl>(0LL)
   val l_l_geographicMapCellPosition = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -104,7 +104,7 @@ in
     !l_l_geographicMapCellPosition := GeographicMapCellPositionTracking__uget_currentGeographicMapCellPosition(p_this);
     if jt(jb((!l_l_geographicMapCellPosition != GeographicMapCellPositionTracking__uget_previousGeographicMapCellPosition(p_this)))) then
       (
-        jr_discard(GeographicMapCellPositionTracking__uset_currentCellType(p_this, jm_getCellTypeAt_1__hO(!l_l_geographicMap, !l_l_geographicMapCellPosition)));
+        jr_discard(GeographicMapCellPositionTracking__uset_currentCellType(p_this, jm_getCellTypeAt_1__hO__xGeographicMapCellPosition(!l_l_geographicMap, !l_l_geographicMapCellPosition)));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
@@ -115,7 +115,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement GeographicMapCellPositionTracking__m_updateStart_2__pOO (p_this: jl, p_p_gameCanvasInterface: jl, p_p_layer: jl): jl = let
+implement GeographicMapCellPositionTracking__m_updateStart_2__pOO__xAllBinaryGameCanvasInterface_AllBinaryLayer (p_this: jl, p_p_gameCanvasInterface: jl, p_p_layer: jl): jl = let
   val l_l_gameCanvasInterface = ref<jl>(0LL)
   val l_l_layer = ref<jl>(0LL)
   val l_l_geographicMapCompositeInterface = ref<jl>(0LL)

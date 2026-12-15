@@ -75,7 +75,7 @@ implement IndexedAnimationToImageArrayUtil__s_getInstance_3__pIIO (p_p_width: jl
   val l_l_size = ref<jl>(0LL)
   val l_l_imageArray = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N71234 = ref<bool>(false)
+  val l_jfirst_N71261 = ref<bool>(false)
   val jret = ref<jl>(0LL)
 in
   try
@@ -96,14 +96,14 @@ in
       );
     (
       !l_l_index := 0LL;
-      !l_jfirst_N71234 := true;
+      !l_jfirst_N71261 := true;
       while (true)
         (
-          if not(!l_jfirst_N71234) then
+          if not(!l_jfirst_N71261) then
             (
               !l_l_index := ji((!l_l_index + 1LL))
             );
-          !l_jfirst_N71234 := false;
+          !l_jfirst_N71261 := false;
           if not(jt(jb((!l_l_index < !l_l_size)))) then
             (
               $break
@@ -113,7 +113,7 @@ in
             (
               $break
             );
-          jr_discard(jr_aset(!l_l_imageArray, !l_l_index, jm_getInstanceWH_3__hIIO(AnimationFrameToImageUtil__s_getInstance_0(), !l_l_width, !l_l_height, !l_l_sequentialAnimationInterface)));
+          jr_discard(jr_aset(!l_l_imageArray, !l_l_index, jm_getInstanceWH_3__hIIO__xint_int_IndexedAnimation(AnimationFrameToImageUtil__s_getInstance_0(), !l_l_width, !l_l_height, !l_l_sequentialAnimationInterface)));
           if (!jexc != 0LL) then
             (
               $break

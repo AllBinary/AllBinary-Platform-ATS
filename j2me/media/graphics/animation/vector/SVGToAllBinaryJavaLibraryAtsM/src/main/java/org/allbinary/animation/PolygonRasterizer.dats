@@ -82,7 +82,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement PolygonRasterizer__m_getPixelBuffer_6__pSAAAII (p_this: jl, p_p_svgPath: jl, p_p_pathX: jl, p_p_pathY: jl, p_p_pixelBuffer: jl, p_p_width: jl, p_p_height: jl): jl = let
+implement PolygonRasterizer__m_getPixelBuffer_6__pSAAAII__xString_intA_intA_intA_int_int (p_this: jl, p_p_svgPath: jl, p_p_pathX: jl, p_p_pathY: jl, p_p_pixelBuffer: jl, p_p_width: jl, p_p_height: jl): jl = let
   val l_l_svgPath = ref<jl>(0LL)
   val l_l_pathX = ref<jl>(0LL)
   val l_l_pathY = ref<jl>(0LL)
@@ -142,7 +142,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement PolygonRasterizer__m_fillPolygon_7__pAAIAIII (p_this: jl, p_p_polyX: jl, p_p_polyY: jl, p_p_numPoints: jl, p_p_buffer: jl, p_p_width: jl, p_p_height: jl, p_p_colorRGB: jl): jl = let
+implement PolygonRasterizer__m_fillPolygon_7__pAAIAIII__xintA_intA_int_intA_int_int_int (p_this: jl, p_p_polyX: jl, p_p_polyY: jl, p_p_numPoints: jl, p_p_buffer: jl, p_p_width: jl, p_p_height: jl, p_p_colorRGB: jl): jl = let
   val l_l_polyX = ref<jl>(0LL)
   val l_l_polyY = ref<jl>(0LL)
   val l_l_numPoints = ref<jl>(0LL)
@@ -468,7 +468,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement PolygonRasterizer__m_main_1__pA (p_this: jl, p_p_args: jl): jl = let
+implement PolygonRasterizer__m_main_1__pA__xStringA (p_this: jl, p_p_args: jl): jl = let
   val l_l_args = ref<jl>(0LL)
   val l_l_width = ref<jl>(0LL)
   val l_l_height = ref<jl>(0LL)

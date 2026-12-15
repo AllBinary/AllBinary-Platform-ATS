@@ -194,7 +194,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement UpKeyEventHandler__m_removeListenerSingleThreaded_1__pO (p_this: jl, p_p_eventListenerInterface: jl): jl = let
+implement UpKeyEventHandler__m_removeListenerSingleThreaded_1__pO__xEventListenerInterface (p_this: jl, p_p_eventListenerInterface: jl): jl = let
   val l_l_eventListenerInterface = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
   val l_jfirst_N67640 = ref<bool>(false)
@@ -203,7 +203,7 @@ in
   try
     (
     !l_l_eventListenerInterface := p_p_eventListenerInterface;
-    jr_discard(UpKeyEventHandlerBase__m_removeListenerSingleThreaded_1__hO(p_this, !l_l_eventListenerInterface));
+    jr_discard(UpKeyEventHandlerBase__m_removeListenerSingleThreaded_1__hO__xEventListenerInterface(p_this, !l_l_eventListenerInterface));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -222,7 +222,7 @@ in
             (
               $break
             );
-          jr_discard(jm_removeListenerSingleThreaded_1__hO(jr_aget(UpKeyEventHandler__sget_instanceArray(), !l_l_index), !l_l_eventListenerInterface));
+          jr_discard(jm_removeListenerSingleThreaded_1__hO__xEventListenerInterface(jr_aget(UpKeyEventHandler__sget_instanceArray(), !l_l_index), !l_l_eventListenerInterface));
           if (!jexc != 0LL) then
             (
               $break
@@ -237,7 +237,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement UpKeyEventHandler__m_removeListener_1__pO (p_this: jl, p_p_eventListenerInterface: jl): jl = let
+implement UpKeyEventHandler__m_removeListener_1__pO__xEventListenerInterface (p_this: jl, p_p_eventListenerInterface: jl): jl = let
   val l_l_eventListenerInterface = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
   val l_jfirst_N67872 = ref<bool>(false)
@@ -246,7 +246,7 @@ in
   try
     (
     !l_l_eventListenerInterface := p_p_eventListenerInterface;
-    jr_discard(UpKeyEventHandlerBase__m_removeListener_1__hO(p_this, !l_l_eventListenerInterface));
+    jr_discard(UpKeyEventHandlerBase__m_removeListener_1__hO__xEventListenerInterface(p_this, !l_l_eventListenerInterface));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -265,7 +265,7 @@ in
             (
               $break
             );
-          jr_discard(jm_removeListener_1__hO(jr_aget(UpKeyEventHandler__sget_instanceArray(), !l_l_index), !l_l_eventListenerInterface));
+          jr_discard(jm_removeListener_1__hO__xEventListenerInterface(jr_aget(UpKeyEventHandler__sget_instanceArray(), !l_l_index), !l_l_eventListenerInterface));
           if (!jexc != 0LL) then
             (
               $break

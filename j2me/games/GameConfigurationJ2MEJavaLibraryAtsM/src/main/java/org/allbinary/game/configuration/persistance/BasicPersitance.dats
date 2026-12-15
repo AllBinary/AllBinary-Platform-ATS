@@ -106,14 +106,14 @@ in
     )
   with ~JRet() => !jret
 end
-implement BasicPersitance__m_deleteRecoreStore_1__pO (p_this: jl, p_p_abeClientInformation: jl): jl = let
+implement BasicPersitance__m_deleteRecoreStore_1__pO__xAbeClientInformationInterface (p_this: jl, p_p_abeClientInformation: jl): jl = let
   val l_l_abeClientInformation = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_abeClientInformation := p_p_abeClientInformation;
-    jr_discard(RecordStore__s_deleteRecordStore_1__hO(jm_getRecordId_1__hO(p_this, !l_l_abeClientInformation)));
+    jr_discard(RecordStore__s_deleteRecordStore_1__hO(jm_getRecordId_1__hO__xAbeClientInformationInterface(p_this, !l_l_abeClientInformation)));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -122,7 +122,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement BasicPersitance__m_deleteAll_1__pO (p_this: jl, p_p_abeClientInformation: jl): jl = let
+implement BasicPersitance__m_deleteAll_1__pO__xAbeClientInformationInterface (p_this: jl, p_p_abeClientInformation: jl): jl = let
   val l_l_abeClientInformation = ref<jl>(0LL)
   val l_l_size = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
@@ -157,7 +157,7 @@ in
             (
               $break
             );
-          jr_discard(jm_delete_2__hOI(p_this, !l_l_abeClientInformation, jm_intValue_0(!l_l_integer)));
+          jr_discard(jm_delete_2__hOI__xAbeClientInformationInterface_int(p_this, !l_l_abeClientInformation, jm_intValue_0(!l_l_integer)));
           if (!jexc != 0LL) then
             (
               $break
@@ -177,7 +177,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement BasicPersitance__m_delete_2__pOI (p_this: jl, p_p_abeClientInformation: jl, p_p_deleteId: jl): jl = let
+implement BasicPersitance__m_delete_2__pOI__xAbeClientInformationInterface_int (p_this: jl, p_p_abeClientInformation: jl, p_p_deleteId: jl): jl = let
   val l_l_abeClientInformation = ref<jl>(0LL)
   val l_l_deleteId = ref<jl>(0LL)
   val l_l_recordStore = ref<jl>(0LL)
@@ -197,7 +197,7 @@ in
           (
             $break
           );
-        !l_l_recordStore := RecordStore__s_openRecordStore_2__hOZ(jm_getRecordId_1__hO(p_this, !l_l_abeClientInformation), 1LL);
+        !l_l_recordStore := RecordStore__s_openRecordStore_2__hOZ(jm_getRecordId_1__hO__xAbeClientInformationInterface(p_this, !l_l_abeClientInformation), 1LL);
         if (!jexc != 0LL) then
           (
             $break
@@ -248,14 +248,14 @@ in
     )
   with ~JRet() => !jret
 end
-implement BasicPersitance__m_getRecordId_1__pO (p_this: jl, p_p_abeClientInformation: jl): jl = let
+implement BasicPersitance__m_getRecordId_1__pO__xAbeClientInformationInterface (p_this: jl, p_p_abeClientInformation: jl): jl = let
   val l_l_abeClientInformation = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_abeClientInformation := p_p_abeClientInformation;
-    (!jret := jm_getRecordId_2__hOS(BasicPersitance__uget_platformRecordIdUtil(p_this), !l_l_abeClientInformation, BasicPersitance__uget_recordId(p_this)); $raise JRet());
+    (!jret := jm_getRecordId_2__hOS__xAbeClientInformationInterface_String(BasicPersitance__uget_platformRecordIdUtil(p_this), !l_l_abeClientInformation, BasicPersitance__uget_recordId(p_this)); $raise JRet());
     0LL
     )
   with ~JRet() => !jret

@@ -91,7 +91,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement FixedPoint__m_toFixed_1__pD (p_this: jl, p_p_val: jl): jl = let
+implement FixedPoint__m_toFixed_1__pD__xdouble (p_this: jl, p_p_val: jl): jl = let
   val l_l_val = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -103,7 +103,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement FixedPoint__m_toFixed_1__pD (p_this: jl, p_p_val: jl): jl = let
+implement FixedPoint__m_toFixed_1__pD__xfloat (p_this: jl, p_p_val: jl): jl = let
   val l_l_val = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in

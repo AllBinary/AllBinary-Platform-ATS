@@ -95,7 +95,7 @@ in
         (!jret := 0LL; $raise JRet())
       );
     jr_discard(LogConfigTypeFactory__initFields(p_this));
-    jr_discard(jm_add_1__hO(LogConfigTypes__sget_LOGGING(), LogConfigTypeFactory__uget_OS(p_this)));
+    jr_discard(jm_add_1__hO__xLogConfigType(LogConfigTypes__sget_LOGGING(), LogConfigTypeFactory__uget_OS(p_this)));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

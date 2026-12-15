@@ -82,7 +82,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement TempExplosionWeaponLayer__m_processTick_1__pO (p_this: jl, p_p_allBinaryLayerManager: jl): jl = let
+implement TempExplosionWeaponLayer__m_processTick_1__pO__xAllBinaryLayerManager (p_this: jl, p_p_allBinaryLayerManager: jl): jl = let
   val l_l_allBinaryLayerManager = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -102,7 +102,7 @@ in
             (!jret := 0LL; $raise JRet())
           )
       );
-    jr_discard(SimpleWeaponLayer__m_processTick_1__hO(p_this, !l_l_allBinaryLayerManager));
+    jr_discard(SimpleWeaponLayer__m_processTick_1__hO__xAllBinaryLayerManager(p_this, !l_l_allBinaryLayerManager));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

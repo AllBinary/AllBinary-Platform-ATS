@@ -81,7 +81,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement LayerProcessor__m_processAt_3__pOOI (p_this: jl, p_p_allBinaryLayerManager: jl, p_p_layerInterface: jl, p_p_index: jl): jl = let
+implement LayerProcessor__m_processAt_3__pOOI__xAllBinaryLayerManager_AllBinaryLayer_int (p_this: jl, p_p_allBinaryLayerManager: jl, p_p_layerInterface: jl, p_p_index: jl): jl = let
   val l_l_allBinaryLayerManager = ref<jl>(0LL)
   val l_l_layerInterface = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
@@ -101,7 +101,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement LayerProcessor__m_isProcessorLayer_1__pO (p_this: jl, p_p_layerInterface: jl): jl = let
+implement LayerProcessor__m_isProcessorLayer_1__pO__xAllBinaryLayer (p_this: jl, p_p_layerInterface: jl): jl = let
   val l_l_layerInterface = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -127,12 +127,12 @@ in
     )
   with ~JRet() => !jret
 end
-implement LayerProcessor__m_process_1__pO (p_this: jl, p_p_allBinaryLayerManager: jl): jl = let
+implement LayerProcessor__m_process_1__pO__xAllBinaryLayerManager (p_this: jl, p_p_allBinaryLayerManager: jl): jl = let
   val l_l_allBinaryLayerManager = ref<jl>(0LL)
   val l_l_layerManager = ref<jl>(0LL)
   val l_l_size = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N69925 = ref<bool>(false)
+  val l_jfirst_N69940 = ref<bool>(false)
   val jret = ref<jl>(0LL)
 in
   try
@@ -150,19 +150,19 @@ in
       );
     (
       !l_l_index := 0LL;
-      !l_jfirst_N69925 := true;
+      !l_jfirst_N69940 := true;
       while (true)
         (
-          if not(!l_jfirst_N69925) then
+          if not(!l_jfirst_N69940) then
             (
               !l_l_index := ji((!l_l_index + 1LL))
             );
-          !l_jfirst_N69925 := false;
+          !l_jfirst_N69940 := false;
           if not(jt(jb((!l_l_index < !l_l_size)))) then
             (
               $break
             );
-          jr_discard(jm_processAt_3__hOOI(p_this, !l_l_allBinaryLayerManager, jm_getLayerAt_1__hI(!l_l_layerManager, !l_l_index), !l_l_index));
+          jr_discard(jm_processAt_3__hOOI__xAllBinaryLayerManager_AllBinaryLayer_int(p_this, !l_l_allBinaryLayerManager, jm_getLayerAt_1__hI(!l_l_layerManager, !l_l_index), !l_l_index));
           if (!jexc != 0LL) then
             (
               $break

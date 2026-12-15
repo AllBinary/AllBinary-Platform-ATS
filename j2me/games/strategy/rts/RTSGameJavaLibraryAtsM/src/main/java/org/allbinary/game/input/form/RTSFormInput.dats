@@ -75,7 +75,7 @@ implement RTSFormInput__init_1 (p_this: jl, p_p_groupInterfaceArray: jl): jl = l
   val l_l_groupInterfaceArray = ref<jl>(0LL)
   val l_l_size = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N83598 = ref<bool>(false)
+  val l_jfirst_N84405 = ref<bool>(false)
   val jret = ref<jl>(0LL)
 in
   try
@@ -90,14 +90,14 @@ in
     !l_l_size := jr_alen(RTSFormInput__uget_newUnconstructedRTSLayerInterfaceArray(p_this));
     (
       !l_l_index := 0LL;
-      !l_jfirst_N83598 := true;
+      !l_jfirst_N84405 := true;
       while (true)
         (
-          if not(!l_jfirst_N83598) then
+          if not(!l_jfirst_N84405) then
             (
               !l_l_index := ji((!l_l_index + 1LL))
             );
-          !l_jfirst_N83598 := false;
+          !l_jfirst_N84405 := false;
           if not(jt(jb((!l_l_index < !l_l_size)))) then
             (
               $break
@@ -148,7 +148,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement RTSFormInput__m_setAllBinaryGameLayerManager_1__pO (p_this: jl, p_p_allBinaryGameLayerManager: jl): jl = let
+implement RTSFormInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager (p_this: jl, p_p_allBinaryGameLayerManager: jl): jl = let
   val l_l_allBinaryGameLayerManager = ref<jl>(0LL)
 in
   (
@@ -156,7 +156,7 @@ in
     0LL
   )
 end
-implement RTSFormInput__m_processAtPoint_4__pOOOO (p_this: jl, p_p_associatedRtsLayer: jl, p_p_rtsPlayerLayerInterface: jl, p_p_layerManager: jl, p_p_point: jl): jl = let
+implement RTSFormInput__m_processAtPoint_4__pOOOO__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_GPoint (p_this: jl, p_p_associatedRtsLayer: jl, p_p_rtsPlayerLayerInterface: jl, p_p_layerManager: jl, p_p_point: jl): jl = let
   val l_l_associatedRtsLayer = ref<jl>(0LL)
   val l_l_rtsPlayerLayerInterface = ref<jl>(0LL)
   val l_l_layerManager = ref<jl>(0LL)
@@ -172,7 +172,7 @@ in
     !l_l_rtsPlayerLayerInterface := p_p_rtsPlayerLayerInterface;
     !l_l_layerManager := p_p_layerManager;
     !l_l_point := p_p_point;
-    !l_l_index := jm_getIndexAt_2__hOO(p_this, !l_l_rtsPlayerLayerInterface, !l_l_point);
+    !l_l_index := jm_getIndexAt_2__hOO__xRTSPlayerLayerInterface_GPoint(p_this, !l_l_rtsPlayerLayerInterface, !l_l_point);
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -195,7 +195,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_processGameSpecific_5__hOOOOI(p_this, !l_l_associatedRtsLayer, !l_l_rtsPlayerLayerInterface, !l_l_layerManager, !l_l_item, !l_l_index));
+    jr_discard(jm_processGameSpecific_5__hOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int(p_this, !l_l_associatedRtsLayer, !l_l_rtsPlayerLayerInterface, !l_l_layerManager, !l_l_item, !l_l_index));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -204,14 +204,14 @@ in
     )
   with ~JRet() => !jret
 end
-implement RTSFormInput__m_process_1__pO (p_this: jl, p_p_layerManager: jl): jl = let
+implement RTSFormInput__m_process_1__pO__xAllBinaryLayerManager (p_this: jl, p_p_layerManager: jl): jl = let
   val l_l_layerManager = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_layerManager := p_p_layerManager;
-    jr_discard(jm_setAllBinaryGameLayerManager_1__hO(p_this, !l_l_layerManager));
+    jr_discard(jm_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(p_this, !l_l_layerManager));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -220,7 +220,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement RTSFormInput__m_processGameSpecific_5__pOOOOI (p_this: jl, p_p_associatedRtsLayer: jl, p_p_rtsPlayerLayerInterface: jl, p_p_layerManager: jl, p_p_item: jl, p_p_index: jl): jl = let
+implement RTSFormInput__m_processGameSpecific_5__pOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int (p_this: jl, p_p_associatedRtsLayer: jl, p_p_rtsPlayerLayerInterface: jl, p_p_layerManager: jl, p_p_item: jl, p_p_index: jl): jl = let
   val l_l_associatedRtsLayer = ref<jl>(0LL)
   val l_l_rtsPlayerLayerInterface = ref<jl>(0LL)
   val l_l_layerManager = ref<jl>(0LL)
@@ -236,7 +236,7 @@ in
     0LL
   )
 end
-implement RTSFormInput__m_processSticky_4__pOOOO (p_this: jl, p_p_associatedRtsLayer: jl, p_p_rtsPlayerLayerInterface: jl, p_p_layerManager: jl, p_p_point: jl): jl = let
+implement RTSFormInput__m_processSticky_4__pOOOO__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_GPoint (p_this: jl, p_p_associatedRtsLayer: jl, p_p_rtsPlayerLayerInterface: jl, p_p_layerManager: jl, p_p_point: jl): jl = let
   val l_l_associatedRtsLayer = ref<jl>(0LL)
   val l_l_rtsPlayerLayerInterface = ref<jl>(0LL)
   val l_l_layerManager = ref<jl>(0LL)
@@ -252,7 +252,7 @@ in
     !l_l_rtsPlayerLayerInterface := p_p_rtsPlayerLayerInterface;
     !l_l_layerManager := p_p_layerManager;
     !l_l_point := p_p_point;
-    !l_l_index := jm_getIndexAt_2__hOO(p_this, !l_l_rtsPlayerLayerInterface, !l_l_point);
+    !l_l_index := jm_getIndexAt_2__hOO__xRTSPlayerLayerInterface_GPoint(p_this, !l_l_rtsPlayerLayerInterface, !l_l_point);
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -275,7 +275,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_processStickyGameSpecific_5__hOOOOI(p_this, !l_l_associatedRtsLayer, !l_l_rtsPlayerLayerInterface, !l_l_layerManager, !l_l_item, !l_l_index));
+    jr_discard(jm_processStickyGameSpecific_5__hOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int(p_this, !l_l_associatedRtsLayer, !l_l_rtsPlayerLayerInterface, !l_l_layerManager, !l_l_item, !l_l_index));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -285,7 +285,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement RTSFormInput__m_processStickyGameSpecific_5__pOOOOI (p_this: jl, p_p_associatedRtsLayer: jl, p_p_rtsPlayerLayerInterface: jl, p_p_layerManager: jl, p_p_item: jl, p_p_index: jl): jl = let
+implement RTSFormInput__m_processStickyGameSpecific_5__pOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int (p_this: jl, p_p_associatedRtsLayer: jl, p_p_rtsPlayerLayerInterface: jl, p_p_layerManager: jl, p_p_item: jl, p_p_index: jl): jl = let
   val l_l_associatedRtsLayer = ref<jl>(0LL)
   val l_l_rtsPlayerLayerInterface = ref<jl>(0LL)
   val l_l_layerManager = ref<jl>(0LL)
@@ -301,7 +301,7 @@ in
     0LL
   )
 end
-implement RTSFormInput__m_getItemAt_2__pOO (p_this: jl, p_p_rtsPlayerLayerInterface: jl, p_p_point: jl): jl = let
+implement RTSFormInput__m_getItemAt_2__pOO__xRTSPlayerLayerInterface_GPoint (p_this: jl, p_p_rtsPlayerLayerInterface: jl, p_p_point: jl): jl = let
   val l_l_rtsPlayerLayerInterface = ref<jl>(0LL)
   val l_l_point = ref<jl>(0LL)
   val l_l_scrollSelectionForm = ref<jl>(0LL)
@@ -311,7 +311,7 @@ in
     (
     !l_l_rtsPlayerLayerInterface := p_p_rtsPlayerLayerInterface;
     !l_l_point := p_p_point;
-    jr_discard(jm_putF_3__hSOS(RTSFormInput__uget_logUtil(p_this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("Point: ")), jm_toString_1__hO(StringUtil__s_getInstance_0(), !l_l_point))), p_this, jr_str("getItemAt")));
+    jr_discard(jm_putF_3__hSOS(RTSFormInput__uget_logUtil(p_this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("Point: ")), jm_toString_1__hO__xGPoint(StringUtil__s_getInstance_0(), !l_l_point))), p_this, jr_str("getItemAt")));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -321,12 +321,12 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    (!jret := jm_getSelectedItem_1__hO(!l_l_scrollSelectionForm, !l_l_point); $raise JRet());
+    (!jret := jm_getSelectedItem_1__hO__xGPoint(!l_l_scrollSelectionForm, !l_l_point); $raise JRet());
     0LL
     )
   with ~JRet() => !jret
 end
-implement RTSFormInput__m_getIndexAt_2__pOO (p_this: jl, p_p_rtsPlayerLayerInterface: jl, p_p_point: jl): jl = let
+implement RTSFormInput__m_getIndexAt_2__pOO__xRTSPlayerLayerInterface_GPoint (p_this: jl, p_p_rtsPlayerLayerInterface: jl, p_p_point: jl): jl = let
   val l_l_rtsPlayerLayerInterface = ref<jl>(0LL)
   val l_l_point = ref<jl>(0LL)
   val l_l_scrollSelectionForm = ref<jl>(0LL)
@@ -336,7 +336,7 @@ in
     (
     !l_l_rtsPlayerLayerInterface := p_p_rtsPlayerLayerInterface;
     !l_l_point := p_p_point;
-    jr_discard(jm_putF_3__hSOS(RTSFormInput__uget_logUtil(p_this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("Point: ")), jm_toString_1__hO(StringUtil__s_getInstance_0(), !l_l_point))), p_this, jr_str("getItemAt")));
+    jr_discard(jm_putF_3__hSOS(RTSFormInput__uget_logUtil(p_this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("Point: ")), jm_toString_1__hO__xGPoint(StringUtil__s_getInstance_0(), !l_l_point))), p_this, jr_str("getItemAt")));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -346,12 +346,12 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    (!jret := jm_getSelectedIndexForPoint_1__hO(!l_l_scrollSelectionForm, !l_l_point); $raise JRet());
+    (!jret := jm_getSelectedIndexForPoint_1__hO__xGPoint(!l_l_scrollSelectionForm, !l_l_point); $raise JRet());
     0LL
     )
   with ~JRet() => !jret
 end
-implement RTSFormInput__m_getInstance_3__pOOO (p_this: jl, p_p_layerManager: jl, p_p_aItem: jl, p_p_geographicMapCellPosition: jl): jl = let
+implement RTSFormInput__m_getInstance_3__pOOO__xAllBinaryLayerManager_ABCustomItem_GeographicMapCellPosition (p_this: jl, p_p_layerManager: jl, p_p_aItem: jl, p_p_geographicMapCellPosition: jl): jl = let
   val l_l_layerManager = ref<jl>(0LL)
   val l_l_aItem = ref<jl>(0LL)
   val l_l_geographicMapCellPosition = ref<jl>(0LL)
@@ -400,7 +400,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement RTSFormInput__m_setSelectedGeographicCellPosition_1__pO (p_this: jl, p_p_selectedGeographicCellPosition: jl): jl = let
+implement RTSFormInput__m_setSelectedGeographicCellPosition_1__pO__xGeographicMapCellPosition (p_this: jl, p_p_selectedGeographicCellPosition: jl): jl = let
   val l_l_selectedGeographicCellPosition = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -446,7 +446,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement RTSFormInput__m_setSelectedStickyItem_1__pO (p_this: jl, p_p_selectedStickyItem: jl): jl = let
+implement RTSFormInput__m_setSelectedStickyItem_1__pO__xABCustomItem (p_this: jl, p_p_selectedStickyItem: jl): jl = let
   val l_l_selectedStickyItem = ref<jl>(0LL)
 in
   (

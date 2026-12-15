@@ -393,14 +393,14 @@ in
     )
   with ~JRet() => !jret
 end
-implement AbFile__m_listWithFilter_1__pO (p_this: jl, p_p_filter: jl): jl = let
+implement AbFile__m_listWithFilter_1__pO__xFilenameFilter (p_this: jl, p_p_filter: jl): jl = let
   val l_l_filter = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_filter := p_p_filter;
-    (!jret := jm_list_1__hO(AbFile__uget_file(p_this), !l_l_filter); $raise JRet());
+    (!jret := jm_list_1__hO__xFilenameFilter(AbFile__uget_file(p_this), !l_l_filter); $raise JRet());
     0LL
     )
   with ~JRet() => !jret
@@ -415,26 +415,26 @@ in
     )
   with ~JRet() => !jret
 end
-implement AbFile__m_listFilesFileNameFilter_1__pO (p_this: jl, p_p_filter: jl): jl = let
+implement AbFile__m_listFilesFileNameFilter_1__pO__xFilenameFilter (p_this: jl, p_p_filter: jl): jl = let
   val l_l_filter = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_filter := p_p_filter;
-    (!jret := jm_listFiles_1__hO(AbFile__uget_file(p_this), !l_l_filter); $raise JRet());
+    (!jret := jm_listFiles_1__hO__xFilenameFilter(AbFile__uget_file(p_this), !l_l_filter); $raise JRet());
     0LL
     )
   with ~JRet() => !jret
 end
-implement AbFile__m_listFilesFileFilter_1__pO (p_this: jl, p_p_filter: jl): jl = let
+implement AbFile__m_listFilesFileFilter_1__pO__xFileFilter (p_this: jl, p_p_filter: jl): jl = let
   val l_l_filter = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_filter := p_p_filter;
-    (!jret := jm_listFiles_1__hO(AbFile__uget_file(p_this), !l_l_filter); $raise JRet());
+    (!jret := jm_listFiles_1__hO__xFileFilter(AbFile__uget_file(p_this), !l_l_filter); $raise JRet());
     0LL
     )
   with ~JRet() => !jret
@@ -459,7 +459,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement AbFile__m_renameTo_1__pO (p_this: jl, p_p_dest: jl): jl = let
+implement AbFile__m_renameTo_1__pO__xAbFile (p_this: jl, p_p_dest: jl): jl = let
   val l_l_dest = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -611,19 +611,19 @@ in
     )
   with ~JRet() => !jret
 end
-implement AbFile__m_compareTo_1__pO (p_this: jl, p_p_pathname: jl): jl = let
+implement AbFile__m_compareTo_1__pO__xFile (p_this: jl, p_p_pathname: jl): jl = let
   val l_l_pathname = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_pathname := p_p_pathname;
-    (!jret := jm_compareTo_1__hO(AbFile__uget_file(p_this), !l_l_pathname); $raise JRet());
+    (!jret := jm_compareTo_1__hO__xFile(AbFile__uget_file(p_this), !l_l_pathname); $raise JRet());
     0LL
     )
   with ~JRet() => !jret
 end
-implement AbFile__m_equals_1__pO (p_this: jl, p_p_obj: jl): jl = let
+implement AbFile__m_equals_1__pO__xAny (p_this: jl, p_p_obj: jl): jl = let
   val l_l_obj = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in

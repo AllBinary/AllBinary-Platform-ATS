@@ -119,7 +119,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_getInstanceFromCollection_1__pO (p_this: jl, p_p_hashtable: jl): jl = let
+implement ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_getInstanceFromCollection_1__pO__xABHashtable (p_this: jl, p_p_hashtable: jl): jl = let
   val l_l_hashtable = ref<jl>(0LL)
   val l_l_typeInteger = ref<jl>(0LL)
   val l_l_type = ref<jl>(0LL)
@@ -129,7 +129,7 @@ in
   try
     (
     !l_l_hashtable := p_p_hashtable;
-    !l_l_typeInteger := jm_get_1__hO(!l_l_hashtable, BasicAI__sget_ID());
+    !l_l_typeInteger := jm_get_1__hO__xAny(!l_l_hashtable, BasicAI__sget_ID());
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -149,14 +149,14 @@ in
     )
   with ~JRet() => !jret
 end
-implement ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_add_1__pO (p_this: jl, p_p_artificialIntelligenceInterfaceFactoryInterface: jl): jl = let
+implement ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_add_1__pO__xArtificialIntelligenceInterfaceFactoryInterface (p_this: jl, p_p_artificialIntelligenceInterfaceFactoryInterface: jl): jl = let
   val l_l_artificialIntelligenceInterfaceFactoryInterface = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_artificialIntelligenceInterfaceFactoryInterface := p_p_artificialIntelligenceInterfaceFactoryInterface;
-    jr_discard(jm_add_1__hO(ArtificialIntelligenceInterfaceFactoryInterfaceFactory__uget_list(p_this), !l_l_artificialIntelligenceInterfaceFactoryInterface));
+    jr_discard(jm_add_1__hO__xArtificialIntelligenceInterfaceFactoryInterface(ArtificialIntelligenceInterfaceFactoryInterfaceFactory__uget_list(p_this), !l_l_artificialIntelligenceInterfaceFactoryInterface));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

@@ -68,7 +68,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement MotionInputMappingEventListener__m_onEvent_1__pO (p_this: jl, p_p_eventObject: jl): jl = let
+implement MotionInputMappingEventListener__m_onEvent_1__pO__xAllBinaryEventObject (p_this: jl, p_p_eventObject: jl): jl = let
   val l_l_eventObject = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -84,7 +84,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement MotionInputMappingEventListener__m_onInputMappingEvent_1__pO (p_this: jl, p_p_inputMappingEvent: jl): jl = let
+implement MotionInputMappingEventListener__m_onInputMappingEvent_1__pO__xInputMappingEvent (p_this: jl, p_p_inputMappingEvent: jl): jl = let
   val l_l_inputMappingEvent = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in

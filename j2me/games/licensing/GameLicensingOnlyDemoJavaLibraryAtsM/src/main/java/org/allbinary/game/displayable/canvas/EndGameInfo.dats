@@ -97,7 +97,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement EndGameInfo__m_update_2__pOO (p_this: jl, p_p_gameInfo: jl, p_p_myCanvas: jl): jl = let
+implement EndGameInfo__m_update_2__pOO__xGameInfo_MyCanvas (p_this: jl, p_p_gameInfo: jl, p_p_myCanvas: jl): jl = let
   val l_l_gameInfo = ref<jl>(0LL)
   val l_l_myCanvas = ref<jl>(0LL)
   val jret = ref<jl>(0LL)

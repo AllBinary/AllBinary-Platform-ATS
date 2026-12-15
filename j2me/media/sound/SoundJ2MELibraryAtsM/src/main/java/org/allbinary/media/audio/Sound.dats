@@ -101,7 +101,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement Sound__m_setPlayerP_1__pO (p_this: jl, p_p_player: jl): jl = let
+implement Sound__m_setPlayerP_1__pO__xPlayer (p_this: jl, p_p_player: jl): jl = let
   val l_l_player = ref<jl>(0LL)
 in
   (

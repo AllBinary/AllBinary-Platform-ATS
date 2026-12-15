@@ -107,14 +107,14 @@ in
     )
   with ~JRet() => !jret
 end
-implement GameMidletStateFactory__m_setCurrentGameState_1__pO (p_this: jl, p_p_currentGameState: jl): jl = let
+implement GameMidletStateFactory__m_setCurrentGameState_1__pO__xGameState (p_this: jl, p_p_currentGameState: jl): jl = let
   val l_l_currentGameState = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_currentGameState := p_p_currentGameState;
-    jr_discard(jm_putF_3__hSOS(GameMidletStateFactory__uget_logUtil(p_this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_CURRENT(CommonLabels__s_getInstance_0())), jr_str(" GameState: ")), jm_toString_1__hO(StringUtil__s_getInstance_0(), !l_l_currentGameState))), p_this, jr_str("setCurrentGameState")));
+    jr_discard(jm_putF_3__hSOS(GameMidletStateFactory__uget_logUtil(p_this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_CURRENT(CommonLabels__s_getInstance_0())), jr_str(" GameState: ")), jm_toString_1__hO__xGameState(StringUtil__s_getInstance_0(), !l_l_currentGameState))), p_this, jr_str("setCurrentGameState")));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

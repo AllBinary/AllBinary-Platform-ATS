@@ -69,7 +69,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement PCGameInputMapping__m_init_1__pO (p_this: jl, p_p_abeClientInformation: jl): jl = let
+implement PCGameInputMapping__m_init_1__pO__xAbeClientInformationInterface (p_this: jl, p_p_abeClientInformation: jl): jl = let
   val l_l_abeClientInformation = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -101,7 +101,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(PersistentInputMapping__m_init_1__hO(p_this, !l_l_abeClientInformation));
+    jr_discard(PersistentInputMapping__m_init_1__hO__xAbeClientInformationInterface(p_this, !l_l_abeClientInformation));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -113,7 +113,7 @@ in
           (
             (!jret := 0LL; $raise JRet())
           );
-        jr_discard(jm_save_1__hO(p_this, !l_l_abeClientInformation));
+        jr_discard(jm_save_1__hO__xAbeClientInformationInterface(p_this, !l_l_abeClientInformation));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
@@ -123,7 +123,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement PCGameInputMapping__m_isDelete_1__pO (p_this: jl, p_p_input: jl): jl = let
+implement PCGameInputMapping__m_isDelete_1__pO__xInput (p_this: jl, p_p_input: jl): jl = let
   val l_l_input = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -142,7 +142,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement PCGameInputMapping__m_isSystemInput_1__pO (p_this: jl, p_p_input: jl): jl = let
+implement PCGameInputMapping__m_isSystemInput_1__pO__xInput (p_this: jl, p_p_input: jl): jl = let
   val l_l_input = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in

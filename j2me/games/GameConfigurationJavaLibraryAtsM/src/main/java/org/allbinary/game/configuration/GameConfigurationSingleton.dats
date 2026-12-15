@@ -130,14 +130,14 @@ in
     )
   with ~JRet() => !jret
 end
-implement GameConfigurationSingleton__m_add_1__pO (p_this: jl, p_p_gameConfiguration: jl): jl = let
+implement GameConfigurationSingleton__m_add_1__pO__xGameConfiguration (p_this: jl, p_p_gameConfiguration: jl): jl = let
   val l_l_gameConfiguration = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_gameConfiguration := p_p_gameConfiguration;
-    jr_discard(jm_add_1__hO(GameConfigurationSingleton__uget_list(p_this), !l_l_gameConfiguration));
+    jr_discard(jm_add_1__hO__xGameConfiguration(GameConfigurationSingleton__uget_list(p_this), !l_l_gameConfiguration));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

@@ -128,7 +128,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_initCommands_1__hO(p_this, !l_l_commandListener));
+    jr_discard(jm_initCommands_1__hO__xCommandListener(p_this, !l_l_commandListener));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -154,7 +154,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement InGameOptionsForm__m_initCommands_1__pO (p_this: jl, p_p_cmdListener: jl): jl = let
+implement InGameOptionsForm__m_initCommands_1__pO__xCommandListener (p_this: jl, p_p_cmdListener: jl): jl = let
   val l_l_cmdListener = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -176,7 +176,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_setCommandListener_1__hO(p_this, !l_l_cmdListener));
+    jr_discard(jm_setCommandListener_1__hO__xCommandListener(p_this, !l_l_cmdListener));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

@@ -68,7 +68,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement NoGeographicMapCellPositionFactoryInitVisitor__m_visit_2__pOO (p_this: jl, p_p_tiledLayer: jl, p_p_cellPosition: jl): jl = let
+implement NoGeographicMapCellPositionFactoryInitVisitor__m_visit_2__pOO__xAllBinaryTiledLayer_GeographicMapCellPosition (p_this: jl, p_p_tiledLayer: jl, p_p_cellPosition: jl): jl = let
   val l_l_tiledLayer = ref<jl>(0LL)
   val l_l_cellPosition = ref<jl>(0LL)
 in

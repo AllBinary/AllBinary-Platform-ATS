@@ -127,7 +127,7 @@ in
                 $break
               );
             jr_discard(jsetf_runningTask(PooledThread__uget_threadPool(p_this), 1LL));
-            jr_discard(jm_startTask_1__hO(PooledThread__uget_threadPool(p_this), !l_l_task2));
+            jr_discard(jm_startTask_1__hO__xRunnable(PooledThread__uget_threadPool(p_this), !l_l_task2));
             if (!jexc != 0LL) then
               (
                 $break
@@ -165,7 +165,7 @@ in
               (
                 $break
               );
-            jr_discard(jm_completedTask_1__hO(PooledThread__uget_threadPool(p_this), !l_l_task2));
+            jr_discard(jm_completedTask_1__hO__xRunnable(PooledThread__uget_threadPool(p_this), !l_l_task2));
             if (!jexc != 0LL) then
               (
                 $break
@@ -182,7 +182,7 @@ in
               (
                 $break
               );
-            jr_discard(jm_put_4__hSOSU(!l_l_logUtil_2, jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_EXCEPTION_LABEL(PooledThread__uget_commonStrings(p_this))), jm_toString_1__hO(StringUtil__s_getInstance_0(), !l_l_task2))), p_this, jgetf_RUN(PooledThread__uget_commonStrings(p_this)), !l_l_e));
+            jr_discard(jm_put_4__hSOSU(!l_l_logUtil_2, jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_EXCEPTION_LABEL(PooledThread__uget_commonStrings(p_this))), jm_toString_1__hO__xRunnable(StringUtil__s_getInstance_0(), !l_l_task2))), p_this, jgetf_RUN(PooledThread__uget_commonStrings(p_this)), !l_l_e));
             if (!jexc != 0LL) then
               (
                 $break

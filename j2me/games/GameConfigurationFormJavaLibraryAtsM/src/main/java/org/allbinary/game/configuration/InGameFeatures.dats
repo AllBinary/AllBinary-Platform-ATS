@@ -88,7 +88,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    !l_l_exclusiveOrientationSensorVector := jm_get_1__hO(jm_get_0(GameFeatureChoiceGroups__s_getExclusiveInstance_0()), jgetf_ORIENTATION_SENSOR_INPUT(!l_l_orientationData));
+    !l_l_exclusiveOrientationSensorVector := jm_get_1__hO__xAny(jm_get_0(GameFeatureChoiceGroups__s_getExclusiveInstance_0()), jgetf_ORIENTATION_SENSOR_INPUT(!l_l_orientationData));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -100,7 +100,7 @@ in
       );
     if jt(jb((!l_l_exclusiveOrientationSensorVector != 0LL))) then
       (
-        !l_l_inGameExclusiveOrientationSensorVectorCanBeNull := jm_get_1__hO(jm_get_0(!l_l_inGameFeatureChoiceGroups), jgetf_ORIENTATION_SENSOR_INPUT(!l_l_orientationData));
+        !l_l_inGameExclusiveOrientationSensorVectorCanBeNull := jm_get_1__hO__xAny(jm_get_0(!l_l_inGameFeatureChoiceGroups), jgetf_ORIENTATION_SENSOR_INPUT(!l_l_orientationData));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
@@ -158,7 +158,7 @@ in
           (
             (!jret := 0LL; $raise JRet())
           );
-        jr_discard(jm_add_2__hSO(!l_l_inGameFeatureChoiceGroups, !l_l_LABEL, !l_l_exclusiveScreenButtonsVector));
+        jr_discard(jm_add_2__hSO__xString_BasicArrayList(!l_l_inGameFeatureChoiceGroups, !l_l_LABEL, !l_l_exclusiveScreenButtonsVector));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
@@ -195,7 +195,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_add_2__hSO(InGameFeatureChoiceGroups__s_getExclusiveInstance_0(), jgetf_ORIENTATION_SENSOR_INPUT(!l_l_orientationData), !l_l_inGameExclusiveOrientationSensorVector));
+    jr_discard(jm_add_2__hSO__xString_BasicArrayList(InGameFeatureChoiceGroups__s_getExclusiveInstance_0(), jgetf_ORIENTATION_SENSOR_INPUT(!l_l_orientationData), !l_l_inGameExclusiveOrientationSensorVector));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -226,7 +226,7 @@ in
       (
         (!jret := 1LL; $raise JRet())
       );
-    !l_l_exclusiveOrientationSensorVector := jm_get_1__hO(jm_get_0(GameFeatureChoiceGroups__s_getExclusiveInstance_0()), jgetf_ORIENTATION_SENSOR_INPUT(OrientationData__s_getInstance_0()));
+    !l_l_exclusiveOrientationSensorVector := jm_get_1__hO__xAny(jm_get_0(GameFeatureChoiceGroups__s_getExclusiveInstance_0()), jgetf_ORIENTATION_SENSOR_INPUT(OrientationData__s_getInstance_0()));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

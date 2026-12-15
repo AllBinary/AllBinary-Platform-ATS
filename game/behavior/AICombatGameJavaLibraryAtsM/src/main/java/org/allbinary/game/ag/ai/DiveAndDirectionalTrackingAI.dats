@@ -165,7 +165,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement DiveAndDirectionalTrackingAI__m_processAI_1__pO (p_this: jl, p_p_allBinaryLayerManager: jl): jl = let
+implement DiveAndDirectionalTrackingAI__m_processAI_1__pO__xAllBinaryLayerManager (p_this: jl, p_p_allBinaryLayerManager: jl): jl = let
   val l_l_allBinaryLayerManager = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -187,7 +187,7 @@ in
       );
     if jt(jnot(DiveAndDirectionalTrackingAI__uget_diveP(p_this))) then
       (
-        jr_discard(jm_target_1__hO(p_this, !l_l_allBinaryLayerManager));
+        jr_discard(jm_target_1__hO__xAllBinaryLayerManager(p_this, !l_l_allBinaryLayerManager));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
@@ -235,7 +235,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement DiveAndDirectionalTrackingAI__m_target_1__pO (p_this: jl, p_p_allBinaryLayerManager: jl): jl = let
+implement DiveAndDirectionalTrackingAI__m_target_1__pO__xAllBinaryLayerManager (p_this: jl, p_p_allBinaryLayerManager: jl): jl = let
   val l_l_allBinaryLayerManager = ref<jl>(0LL)
   val l_l_lastTrackingEvent = ref<jl>(0LL)
   val l_l_layerInterface = ref<jl>(0LL)
@@ -361,7 +361,7 @@ in
           )
         else
           (
-            jr_discard(jm_processAI_1__hO(DiveAndDirectionalTrackingAI__uget_artificialIntelligenceInterface(p_this), !l_l_allBinaryLayerManager));
+            jr_discard(jm_processAI_1__hO__xAllBinaryLayerManager(DiveAndDirectionalTrackingAI__uget_artificialIntelligenceInterface(p_this), !l_l_allBinaryLayerManager));
             if (!jexc != 0LL) then
               (
                 (!jret := 0LL; $raise JRet())
@@ -678,7 +678,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement DiveAndDirectionalTrackingAI__m_onEvent_1__pO (p_this: jl, p_p_eventObject: jl): jl = let
+implement DiveAndDirectionalTrackingAI__m_onEvent_1__pO__xAllBinaryEventObject (p_this: jl, p_p_eventObject: jl): jl = let
   val l_l_eventObject = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -694,14 +694,14 @@ in
     )
   with ~JRet() => !jret
 end
-implement DiveAndDirectionalTrackingAI__m_onMovement_1__pO (p_this: jl, p_p_trackingEvent: jl): jl = let
+implement DiveAndDirectionalTrackingAI__m_onMovement_1__pO__xTrackingEvent (p_this: jl, p_p_trackingEvent: jl): jl = let
   val l_l_trackingEvent = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_trackingEvent := p_p_trackingEvent;
-    jr_discard(jm_add_1__hO(DiveAndDirectionalTrackingAI__uget_list(p_this), !l_l_trackingEvent));
+    jr_discard(jm_add_1__hO__xTrackingEvent(DiveAndDirectionalTrackingAI__uget_list(p_this), !l_l_trackingEvent));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -710,7 +710,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement DiveAndDirectionalTrackingAI__m_onDestroyed_1__pO (p_this: jl, p_p_destroyedEvent: jl): jl = let
+implement DiveAndDirectionalTrackingAI__m_onDestroyed_1__pO__xDestroyedEvent (p_this: jl, p_p_destroyedEvent: jl): jl = let
   val l_l_destroyedEvent = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -734,7 +734,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement DiveAndDirectionalTrackingAI__m_setLastDirection_1__pO (p_this: jl, p_p_lastDirection: jl): jl = let
+implement DiveAndDirectionalTrackingAI__m_setLastDirection_1__pO__xDirection (p_this: jl, p_p_lastDirection: jl): jl = let
   val l_l_lastDirection = ref<jl>(0LL)
   val l_l_value = ref<jl>(0LL)
   val jret = ref<jl>(0LL)

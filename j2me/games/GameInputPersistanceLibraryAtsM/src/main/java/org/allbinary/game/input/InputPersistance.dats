@@ -85,7 +85,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement InputPersistance__m_loadAll_1__pO (p_this: jl, p_p_abeClientInformation: jl): jl = let
+implement InputPersistance__m_loadAll_1__pO__xAbeClientInformationInterface (p_this: jl, p_p_abeClientInformation: jl): jl = let
   val l_l_abeClientInformation = ref<jl>(0LL)
   val l_l_recordStore = ref<jl>(0LL)
   val l_l_recordEnum = ref<jl>(0LL)
@@ -106,7 +106,7 @@ implement InputPersistance__m_loadAll_1__pO (p_this: jl, p_p_abeClientInformatio
   val l_l_value = ref<jl>(0LL)
   val l_l_gameActionInputIdAsString = ref<jl>(0LL)
   val l_l_e = ref<jl>(0LL)
-  val l_jsave_N72849 = ref<jl>(0LL)
+  val l_jsave_N72892 = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
@@ -115,7 +115,7 @@ in
     !l_l_recordStore := NullRecordStore__sget_NULL_RECORD_STORE();
     while (true)
       (
-        !l_l_recordStore := RecordStore__s_openRecordStore_2__hUZ(jm_getRecordId_1__hO(p_this, !l_l_abeClientInformation), 1LL);
+        !l_l_recordStore := RecordStore__s_openRecordStore_2__hUZ(jm_getRecordId_1__hO__xAbeClientInformationInterface(p_this, !l_l_abeClientInformation), 1LL);
         if (!jexc != 0LL) then
           (
             $break
@@ -175,7 +175,7 @@ in
               (
                 $break
               );
-            !l_l_recordAsBytes := jm_getRecord_2__hOI(InputPersistance__uget_tsUtil(p_this), !l_l_recordStore, !l_l_id);
+            !l_l_recordAsBytes := jm_getRecord_2__hOI__xRecordStore_int(InputPersistance__uget_tsUtil(p_this), !l_l_recordStore, !l_l_id);
             if (!jexc != 0LL) then
               (
                 $break
@@ -303,7 +303,7 @@ in
                       )
                     else
                       ();
-                    jr_discard(jm_put_2__hOO(!l_l_hashtable, !l_l_input, !l_l_gameActionInput));
+                    jr_discard(jm_put_2__hOO__xInput_Input(!l_l_hashtable, !l_l_input, !l_l_gameActionInput));
                     if (!jexc != 0LL) then
                       (
                         $break
@@ -313,7 +313,7 @@ in
                   (
                     $break
                   );
-                jr_discard(jm_add_1__hO(InputPersistance__uget_valueList(p_this), !l_l_hashtable));
+                jr_discard(jm_add_1__hO__xABHashtable(InputPersistance__uget_valueList(p_this), !l_l_hashtable));
                 if (!jexc != 0LL) then
                   (
                     $break
@@ -344,7 +344,7 @@ in
           )
       );
     (
-      !l_jsave_N72849 := !jexc;
+      !l_jsave_N72892 := !jexc;
       !jexc := 0LL;
       if jt(jb((!l_l_recordStore != 0LL))) then
         (
@@ -361,7 +361,7 @@ in
         );
       if (!jexc = 0LL) then
         (
-          !jexc := !l_jsave_N72849
+          !jexc := !l_jsave_N72892
         )
     );
     if (!jexc != 0LL) then
@@ -372,7 +372,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement InputPersistance__m_save_2__pOO (p_this: jl, p_p_abeClientInformation: jl, p_p_hashtable: jl): jl = let
+implement InputPersistance__m_save_2__pOO__xAbeClientInformationInterface_ABHashtable (p_this: jl, p_p_abeClientInformation: jl, p_p_hashtable: jl): jl = let
   val l_l_abeClientInformation = ref<jl>(0LL)
   val l_l_hashtable = ref<jl>(0LL)
   val l_l_recordStore = ref<jl>(0LL)
@@ -388,13 +388,13 @@ implement InputPersistance__m_save_2__pOO (p_this: jl, p_p_abeClientInformation:
   val l_l_inputObjectArray = ref<jl>(0LL)
   val l_l_size = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N76155 = ref<bool>(false)
+  val l_jfirst_N76198 = ref<bool>(false)
   val l_l_index2 = ref<jl>(0LL)
-  val l_jfirst_N76292 = ref<bool>(false)
+  val l_jfirst_N76335 = ref<bool>(false)
   val l_l_gameActionInputIdAsString = ref<jl>(0LL)
   val l_l_inputIdAsString = ref<jl>(0LL)
   val l_l_e = ref<jl>(0LL)
-  val l_jsave_N75367 = ref<jl>(0LL)
+  val l_jsave_N75410 = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
@@ -409,12 +409,12 @@ in
           (
             $break
           );
-        jr_discard(PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(!l_l_stringBuffer, jgetf_SAVING(InputPersistance__uget_persistanceStrings(p_this))), jm_toString_1__hO(StringUtil__s_getInstance_0(), !l_l_hashtable))), p_this, jgetf_SAVE(InputPersistance__uget_commonStrings(p_this))));
+        jr_discard(PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(!l_l_stringBuffer, jgetf_SAVING(InputPersistance__uget_persistanceStrings(p_this))), jm_toString_1__hO__xABHashtable(StringUtil__s_getInstance_0(), !l_l_hashtable))), p_this, jgetf_SAVE(InputPersistance__uget_commonStrings(p_this))));
         if (!jexc != 0LL) then
           (
             $break
           );
-        !l_l_recordStore := RecordStore__s_openRecordStore_2__hUZ(jm_getRecordId_1__hO(p_this, !l_l_abeClientInformation), 1LL);
+        !l_l_recordStore := RecordStore__s_openRecordStore_2__hUZ(jm_getRecordId_1__hO__xAbeClientInformationInterface(p_this, !l_l_abeClientInformation), 1LL);
         if (!jexc != 0LL) then
           (
             $break
@@ -443,7 +443,7 @@ in
           (
             $break
           );
-        !l_l_inputObjectArray := jm_getKeysAsArray_1__hO(InputPersistance__uget_hashtableUtil(p_this), !l_l_hashtable);
+        !l_l_inputObjectArray := jm_getKeysAsArray_1__hO__xABHashtable(InputPersistance__uget_hashtableUtil(p_this), !l_l_hashtable);
         if (!jexc != 0LL) then
           (
             $break
@@ -451,14 +451,14 @@ in
         !l_l_size := jr_alen(!l_l_inputObjectArray);
         (
           !l_l_index := 0LL;
-          !l_jfirst_N76155 := true;
+          !l_jfirst_N76198 := true;
           while (true)
             (
-              if not(!l_jfirst_N76155) then
+              if not(!l_jfirst_N76198) then
                 (
                   !l_l_index := ji((!l_l_index + 1LL))
                 );
-              !l_jfirst_N76155 := false;
+              !l_jfirst_N76198 := false;
               if not(jt(jb((!l_l_index < !l_l_size)))) then
                 (
                   $break
@@ -468,21 +468,21 @@ in
                 (
                   $break
                 );
-              !l_l_list := jm_get_1__hO(!l_l_hashtable, jr_aget(!l_l_inputObjectArray, !l_l_index));
+              !l_l_list := jm_get_1__hO__xAny(!l_l_hashtable, jr_aget(!l_l_inputObjectArray, !l_l_index));
               if (!jexc != 0LL) then
                 (
                   $break
                 );
               (
                 !l_l_index2 := 0LL;
-                !l_jfirst_N76292 := true;
+                !l_jfirst_N76335 := true;
                 while (true)
                   (
-                    if not(!l_jfirst_N76292) then
+                    if not(!l_jfirst_N76335) then
                       (
                         !l_l_index2 := ji((!l_l_index2 + 1LL))
                       );
-                    !l_jfirst_N76292 := false;
+                    !l_jfirst_N76335 := false;
                     if not(jt(jb((!l_l_index2 < jm_size_0(!l_l_list))))) then
                       (
                         $break
@@ -552,7 +552,7 @@ in
           )
       );
     (
-      !l_jsave_N75367 := !jexc;
+      !l_jsave_N75410 := !jexc;
       !jexc := 0LL;
       if jt(jb((!l_l_recordStore != 0LL))) then
         (
@@ -569,7 +569,7 @@ in
         );
       if (!jexc = 0LL) then
         (
-          !jexc := !l_jsave_N75367
+          !jexc := !l_jsave_N75410
         )
     );
     if (!jexc != 0LL) then

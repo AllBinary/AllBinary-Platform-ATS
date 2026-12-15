@@ -97,7 +97,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement PathGenerator__m_init_2__pOI (p_this: jl, p_p_geographicMapInterface: jl, p_p_totalPaths: jl): jl = let
+implement PathGenerator__m_init_2__pOI__xAny_int (p_this: jl, p_p_geographicMapInterface: jl, p_p_totalPaths: jl): jl = let
   val l_l_geographicMapInterface = ref<jl>(0LL)
   val l_l_totalPaths = ref<jl>(0LL)
 in
@@ -107,7 +107,7 @@ in
     0LL
   )
 end
-implement PathGenerator__m_getInstanceNoCache_3__pOOI (p_this: jl, p_p_geographicMapInterface: jl, p_p_pathFindingInfo: jl, p_p_totalPaths: jl): jl = let
+implement PathGenerator__m_getInstanceNoCache_3__pOOI__xBasicGeographicMap_PathFindingInfo_int (p_this: jl, p_p_geographicMapInterface: jl, p_p_pathFindingInfo: jl, p_p_totalPaths: jl): jl = let
   val l_l_geographicMapInterface = ref<jl>(0LL)
   val l_l_pathFindingInfo = ref<jl>(0LL)
   val l_l_totalPaths = ref<jl>(0LL)
@@ -119,7 +119,7 @@ in
     !l_l_geographicMapInterface := p_p_geographicMapInterface;
     !l_l_pathFindingInfo := p_p_pathFindingInfo;
     !l_l_totalPaths := p_p_totalPaths;
-    !l_l_geographicMapCellPositionBasicArrayList := jm_create_3__hOOI(p_this, !l_l_geographicMapInterface, !l_l_pathFindingInfo, !l_l_totalPaths);
+    !l_l_geographicMapCellPositionBasicArrayList := jm_create_3__hOOI__xBasicGeographicMap_PathFindingInfo_int(p_this, !l_l_geographicMapInterface, !l_l_pathFindingInfo, !l_l_totalPaths);
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -129,7 +129,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement PathGenerator__m_createList_4__pOOOI (p_this: jl, p_p_geographicMapInterface: jl, p_p_geographicMapCellHistory: jl, p_p_pathFindingInfo: jl, p_p_totalPaths: jl): jl = let
+implement PathGenerator__m_createList_4__pOOOI__xBasicGeographicMap_GeographicMapCellHistory_PathFindingInfo_int (p_this: jl, p_p_geographicMapInterface: jl, p_p_geographicMapCellHistory: jl, p_p_pathFindingInfo: jl, p_p_totalPaths: jl): jl = let
   val l_l_geographicMapInterface = ref<jl>(0LL)
   val l_l_geographicMapCellHistory = ref<jl>(0LL)
   val l_l_pathFindingInfo = ref<jl>(0LL)
@@ -151,7 +151,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement PathGenerator__m_create_3__pOOI (p_this: jl, p_p_geographicMapInterface: jl, p_p_pathFindingInfo: jl, p_p_totalPaths: jl): jl = let
+implement PathGenerator__m_create_3__pOOI__xBasicGeographicMap_PathFindingInfo_int (p_this: jl, p_p_geographicMapInterface: jl, p_p_pathFindingInfo: jl, p_p_totalPaths: jl): jl = let
   val l_l_geographicMapInterface = ref<jl>(0LL)
   val l_l_pathFindingInfo = ref<jl>(0LL)
   val l_l_totalPaths = ref<jl>(0LL)
@@ -181,7 +181,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    !l_l_geographicMapCellPositionBasicArrayList := jm_searchTotalPath_3__hOOI(!l_l_geographicPathFinderInterface, !l_l_startPathFindingNodeList, !l_l_endPathFindingNodeList, !l_l_totalPaths);
+    !l_l_geographicMapCellPositionBasicArrayList := jm_searchTotalPath_3__hOOI__xBasicArrayList_BasicArrayList_int(!l_l_geographicPathFinderInterface, !l_l_startPathFindingNodeList, !l_l_endPathFindingNodeList, !l_l_totalPaths);
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -191,7 +191,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement PathGenerator__m_createN_4__pOOIO (p_this: jl, p_p_geographicMapInterface: jl, p_p_pathFindingInfo: jl, p_p_totalPaths: jl, p_p_multipassState: jl): jl = let
+implement PathGenerator__m_createN_4__pOOIO__xBasicGeographicMap_PathFindingInfo_int_MultipassState (p_this: jl, p_p_geographicMapInterface: jl, p_p_pathFindingInfo: jl, p_p_totalPaths: jl, p_p_multipassState: jl): jl = let
   val l_l_geographicMapInterface = ref<jl>(0LL)
   val l_l_pathFindingInfo = ref<jl>(0LL)
   val l_l_totalPaths = ref<jl>(0LL)
@@ -223,7 +223,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    !l_l_geographicMapCellPositionBasicArrayList := jm_searchTotalPathN_4__hOOIO(!l_l_geographicPathFinderInterface, !l_l_startPathFindingNodeList, !l_l_endPathFindingNodeList, !l_l_totalPaths, !l_l_multipassState);
+    !l_l_geographicMapCellPositionBasicArrayList := jm_searchTotalPathN_4__hOOIO__xBasicArrayList_BasicArrayList_int_MultipassState(!l_l_geographicPathFinderInterface, !l_l_startPathFindingNodeList, !l_l_endPathFindingNodeList, !l_l_totalPaths, !l_l_multipassState);
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -233,7 +233,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement PathGenerator__m_isValid_2__pOO (p_this: jl, p_p_pathList: jl, p_p_geographicMapCellHistory: jl): jl = let
+implement PathGenerator__m_isValid_2__pOO__xBasicArrayList_GeographicMapCellHistory (p_this: jl, p_p_pathList: jl, p_p_geographicMapCellHistory: jl): jl = let
   val l_l_pathList = ref<jl>(0LL)
   val l_l_geographicMapCellHistory = ref<jl>(0LL)
   val jret = ref<jl>(0LL)

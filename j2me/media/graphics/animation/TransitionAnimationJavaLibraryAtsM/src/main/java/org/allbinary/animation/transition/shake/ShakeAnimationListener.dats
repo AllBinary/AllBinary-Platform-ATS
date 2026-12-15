@@ -86,7 +86,7 @@ in
     0LL
   )
 end
-implement ShakeAnimationListener__m_onShakeEvent_1__pO (p_this: jl, p_p_shakeEvent: jl): jl = let
+implement ShakeAnimationListener__m_onShakeEvent_1__pO__xShakeEvent (p_this: jl, p_p_shakeEvent: jl): jl = let
   val l_l_shakeEvent = ref<jl>(0LL)
 in
   (

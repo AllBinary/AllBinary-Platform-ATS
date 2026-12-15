@@ -88,7 +88,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement WorkWaypoint__m_visit_1__pO (p_this: jl, p_p_unitLayer: jl): jl = let
+implement WorkWaypoint__m_visit_1__pO__xUnitLayer (p_this: jl, p_p_unitLayer: jl): jl = let
   val l_l_unitLayer = ref<jl>(0LL)
   val l_l_size = ref<jl>(0LL)
   val l_l_occupyList = ref<jl>(0LL)
@@ -96,7 +96,7 @@ implement WorkWaypoint__m_visit_1__pO (p_this: jl, p_p_unitLayer: jl): jl = let
   val l_l_geologicalGeographicMapCellPosition = ref<jl>(0LL)
   val l_l_geologicalResource = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N79331 = ref<bool>(false)
+  val l_jfirst_N79346 = ref<bool>(false)
   val l_l_maxResourceLoad = ref<jl>(0LL)
   val l_l_waypointInfoHudPaintable = ref<jl>(0LL)
   val l_l_unitWaypointBehavior = ref<jl>(0LL)
@@ -127,10 +127,10 @@ in
         !l_l_geologicalResource := 0LL;
         (
           !l_l_index := jm_size_0(!l_l_occupyList);
-          !l_jfirst_N79331 := true;
+          !l_jfirst_N79346 := true;
           while (true)
             (
-              !l_jfirst_N79331 := false;
+              !l_jfirst_N79346 := false;
               if not(jt(jb((jr_predec(l_l_index) >= 0LL)))) then
                 (
                   $break
@@ -200,7 +200,7 @@ in
                   );
                 if jt(jm_isDestroyed_0(!l_l_rtsLayer)) then
                   (
-                    jr_discard(jm_remove_1__hO(jm_getConnectedWaypointList_0(p_this), !l_l_rtsLayer));
+                    jr_discard(jm_remove_1__hO__xRTSLayer(jm_getConnectedWaypointList_0(p_this), !l_l_rtsLayer));
                     if (!jexc != 0LL) then
                       (
                         $break
@@ -208,7 +208,7 @@ in
                   )
                 else
                   (
-                    jr_discard(jm_insertWaypoint_2__hIO(!l_l_unitWaypointBehavior, 0LL, !l_l_rtsLayer));
+                    jr_discard(jm_insertWaypoint_2__hIO__xint_RTSLayer(!l_l_unitWaypointBehavior, 0LL, !l_l_rtsLayer));
                     if (!jexc != 0LL) then
                       (
                         $break

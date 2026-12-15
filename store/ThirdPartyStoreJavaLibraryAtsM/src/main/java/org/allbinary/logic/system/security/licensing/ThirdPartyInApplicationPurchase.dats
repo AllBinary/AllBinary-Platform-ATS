@@ -68,7 +68,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ThirdPartyInApplicationPurchase__m_isPurchased_1__pO (p_this: jl, p_p_lockableFeature: jl): jl = let
+implement ThirdPartyInApplicationPurchase__m_isPurchased_1__pO__xLockableFeature (p_this: jl, p_p_lockableFeature: jl): jl = let
   val l_l_lockableFeature = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -80,7 +80,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ThirdPartyInApplicationPurchase__m_onCreate_2__pOO (p_this: jl, p_p_anyType: jl, p_p_stateObject: jl): jl = let
+implement ThirdPartyInApplicationPurchase__m_onCreate_2__pOO__xAny_Any (p_this: jl, p_p_anyType: jl, p_p_stateObject: jl): jl = let
   val l_l_anyType = ref<jl>(0LL)
   val l_l_stateObject = ref<jl>(0LL)
 in
@@ -102,7 +102,7 @@ in
     0LL
   )
 end
-implement ThirdPartyInApplicationPurchase__m_onActivityResult_3__pIIO (p_this: jl, p_p_requestCode: jl, p_p_resultCode: jl, p_p_dataObject: jl): jl = let
+implement ThirdPartyInApplicationPurchase__m_onActivityResult_3__pIIO__xint_int_Any (p_this: jl, p_p_requestCode: jl, p_p_resultCode: jl, p_p_dataObject: jl): jl = let
   val l_l_requestCode = ref<jl>(0LL)
   val l_l_resultCode = ref<jl>(0LL)
   val l_l_dataObject = ref<jl>(0LL)
@@ -114,7 +114,7 @@ in
     0LL
   )
 end
-implement ThirdPartyInApplicationPurchase__m_onSaveInstanceState_1__pO (p_this: jl, p_p_anyType: jl): jl = let
+implement ThirdPartyInApplicationPurchase__m_onSaveInstanceState_1__pO__xAny (p_this: jl, p_p_anyType: jl): jl = let
   val l_l_anyType = ref<jl>(0LL)
 in
   (
@@ -128,7 +128,7 @@ in
     0LL
   )
 end
-implement ThirdPartyInApplicationPurchase__m_requestPurchase_1__pO (p_this: jl, p_p_lockableFeature: jl): jl = let
+implement ThirdPartyInApplicationPurchase__m_requestPurchase_1__pO__xLockableFeature (p_this: jl, p_p_lockableFeature: jl): jl = let
   val l_l_lockableFeature = ref<jl>(0LL)
 in
   (
@@ -142,7 +142,7 @@ in
     0LL
   )
 end
-implement ThirdPartyInApplicationPurchase__m_add_1__pO (p_this: jl, p_p_lockableFeature: jl): jl = let
+implement ThirdPartyInApplicationPurchase__m_add_1__pO__xLockableFeature (p_this: jl, p_p_lockableFeature: jl): jl = let
   val l_l_lockableFeature = ref<jl>(0LL)
 in
   (

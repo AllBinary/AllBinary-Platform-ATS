@@ -142,14 +142,14 @@ in
     )
   with ~JRet() => !jret
 end
-implement TouchButton__m_paintHint_1__pO (p_this: jl, p_p_graphics: jl): jl = let
+implement TouchButton__m_paintHint_1__pO__xGraphics (p_this: jl, p_p_graphics: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_graphics := p_p_graphics;
-    jr_discard(jm_paintXY_3__hOII(TouchButton__uget_hintAnimationInterface(p_this), !l_l_graphics, TouchButton__uget_animationX(p_this), TouchButton__uget_hintAnimationY(p_this)));
+    jr_discard(jm_paintXY_3__hOII__xGraphics_int_int(TouchButton__uget_hintAnimationInterface(p_this), !l_l_graphics, TouchButton__uget_animationX(p_this), TouchButton__uget_hintAnimationY(p_this)));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -158,14 +158,14 @@ in
     )
   with ~JRet() => !jret
 end
-implement TouchButton__m_paint_1__pO (p_this: jl, p_p_graphics: jl): jl = let
+implement TouchButton__m_paint_1__pO__xGraphics (p_this: jl, p_p_graphics: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_graphics := p_p_graphics;
-    jr_discard(jm_paintXY_3__hOII(TouchButton__uget_animationInterface(p_this), !l_l_graphics, TouchButton__uget_animationX(p_this), TouchButton__uget_animationY(p_this)));
+    jr_discard(jm_paintXY_3__hOII__xGraphics_int_int(TouchButton__uget_animationInterface(p_this), !l_l_graphics, TouchButton__uget_animationX(p_this), TouchButton__uget_animationY(p_this)));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

@@ -74,7 +74,7 @@ implement DatabaseEncoder__s_encode_1__pA (p_p_value: jl): jl = let
   val l_l_array = ref<jl>(0LL)
   val l_l_stringBuffer = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N67942 = ref<bool>(false)
+  val l_jfirst_N69125 = ref<bool>(false)
   val l_l_e = ref<jl>(0LL)
   val l_l_commonStrings = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -93,14 +93,14 @@ in
           );
         (
           !l_l_index := 0LL;
-          !l_jfirst_N67942 := true;
+          !l_jfirst_N69125 := true;
           while (true)
             (
-              if not(!l_jfirst_N67942) then
+              if not(!l_jfirst_N69125) then
                 (
                   !l_l_index := ji((!l_l_index + 1LL))
                 );
-              !l_jfirst_N67942 := false;
+              !l_jfirst_N69125 := false;
               if not(jt(jb((!l_l_index < jr_alen(!l_l_array))))) then
                 (
                   $break
@@ -159,7 +159,7 @@ implement DatabaseEncoder__s_decode_1__pS (p_p_value: jl): jl = let
   val l_l_decode = ref<jl>(0LL)
   val l_l_byteOfData = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N68725 = ref<bool>(false)
+  val l_jfirst_N69908 = ref<bool>(false)
   val l_l_e = ref<jl>(0LL)
   val l_l_commonStrings = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -175,7 +175,7 @@ in
           (
             $break
           );
-        !l_l_vector := jm_getTokensFromString_2__hSO(!l_l_tokenizer, !l_l_value, BasicArrayListD__new_0());
+        !l_l_vector := jm_getTokensFromString_2__hSO__xString_BasicArrayListD(!l_l_tokenizer, !l_l_value, BasicArrayListD__new_0());
         if (!jexc != 0LL) then
           (
             $break
@@ -193,14 +193,14 @@ in
         !l_l_byteOfData := 0LL;
         (
           !l_l_index := 0LL;
-          !l_jfirst_N68725 := true;
+          !l_jfirst_N69908 := true;
           while (true)
             (
-              if not(!l_jfirst_N68725) then
+              if not(!l_jfirst_N69908) then
                 (
                   !l_l_index := ji((!l_l_index + 1LL))
                 );
-              !l_jfirst_N68725 := false;
+              !l_jfirst_N69908 := false;
               if not(jt(jb((!l_l_index < !l_l_size)))) then
                 (
                   $break

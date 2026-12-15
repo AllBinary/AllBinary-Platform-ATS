@@ -85,7 +85,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement NullEmulatorView__m_setMidlet_1__pO (p_this: jl, p_p_midlet: jl): jl = let
+implement NullEmulatorView__m_setMidlet_1__pO__xMIDlet (p_this: jl, p_p_midlet: jl): jl = let
   val l_l_midlet = ref<jl>(0LL)
 in
   (
@@ -93,7 +93,7 @@ in
     0LL
   )
 end
-implement NullEmulatorView__m_onEmulatorInitComplete_1__pO (p_this: jl, p_p_midletActivity: jl): jl = let
+implement NullEmulatorView__m_onEmulatorInitComplete_1__pO__xAny (p_this: jl, p_p_midletActivity: jl): jl = let
   val l_l_midletActivity = ref<jl>(0LL)
 in
   (
@@ -101,7 +101,7 @@ in
     0LL
   )
 end
-implement NullEmulatorView__m_onSetDisplayable_1__pO (p_this: jl, p_p_displayable: jl): jl = let
+implement NullEmulatorView__m_onSetDisplayable_1__pO__xDisplayable (p_this: jl, p_p_displayable: jl): jl = let
   val l_l_displayable = ref<jl>(0LL)
 in
   (

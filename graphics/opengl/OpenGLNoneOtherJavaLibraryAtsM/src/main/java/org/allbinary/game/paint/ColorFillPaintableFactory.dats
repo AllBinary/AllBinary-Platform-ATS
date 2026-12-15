@@ -96,7 +96,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ColorFillPaintableFactory__m_getInstance_2__pOZ (p_this: jl, p_p_basicColor: jl, p_p_forThreedCanvas: jl): jl = let
+implement ColorFillPaintableFactory__m_getInstance_2__pOZ__xBasicColor_boolean (p_this: jl, p_p_basicColor: jl, p_p_forThreedCanvas: jl): jl = let
   val l_l_basicColor = ref<jl>(0LL)
   val l_l_forThreedCanvas = ref<jl>(0LL)
   val l_l_operatingSystem = ref<jl>(0LL)

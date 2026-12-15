@@ -213,9 +213,9 @@ in
     (
     jr_discard(AllBinaryMediaManager__clinit());
     !l_l_resource := p_p_resource;
-    if jt(jm_startsWith_1__hS(!l_l_resource, Manager__sget_TONE_DEVICE_LOCATOR())) then
+    if jt(jb((jt(jb((jt(jb((!l_l_resource != 0LL))) && jt(jb((Manager__sget_TONE_DEVICE_LOCATOR() != 0LL)))))) && jt(jm_startsWith_1__hS(!l_l_resource, Manager__sget_TONE_DEVICE_LOCATOR()))))) then
       (
-        (!jret := AllBinaryMediaManager__s_createPlayerFromInputStream_2__hOS(ByteArrayInputStream__new_1(jgetf_NULL_BYTE_ARRAY(NullUtil__s_getInstance_0())), jm_getName_0(jgetf_MIME_AUDIO_TONE(AudioContentTypeDataFactory__s_getInstance_0()))); $raise JRet())
+        (!jret := AllBinaryMediaManager__s_createPlayerFromInputStream_2__hOS__xByteArrayInputStream_String(ByteArrayInputStream__new_1(jgetf_NULL_BYTE_ARRAY(NullUtil__s_getInstance_0())), jm_getName_0(jgetf_MIME_AUDIO_TONE(AudioContentTypeDataFactory__s_getInstance_0()))); $raise JRet())
       )
     else (if jt(jm_isFeature_1__hU(Features__s_getInstance_0(), jgetf_SOUND(GameFeatureFactory__s_getInstance_0()))) then
       (

@@ -78,7 +78,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement GLHolder__m_runOnSurfaceCreated_1__pO (p_this: jl, p_p_renderer: jl): jl = let
+implement GLHolder__m_runOnSurfaceCreated_1__pO__xAny (p_this: jl, p_p_renderer: jl): jl = let
   val l_l_renderer = ref<jl>(0LL)
 in
   (
@@ -86,7 +86,7 @@ in
     0LL
   )
 end
-implement GLHolder__m_runOnSurfaceChanged_3__pOII (p_this: jl, p_p_renderer: jl, p_p_width: jl, p_p_height: jl): jl = let
+implement GLHolder__m_runOnSurfaceChanged_3__pOII__xAny_int_int (p_this: jl, p_p_renderer: jl, p_p_width: jl, p_p_height: jl): jl = let
   val l_l_renderer = ref<jl>(0LL)
   val l_l_width = ref<jl>(0LL)
   val l_l_height = ref<jl>(0LL)
@@ -98,7 +98,7 @@ in
     0LL
   )
 end
-implement GLHolder__m_run_1__pO (p_this: jl, p_p_renderer: jl): jl = let
+implement GLHolder__m_run_1__pO__xAny (p_this: jl, p_p_renderer: jl): jl = let
   val l_l_renderer = ref<jl>(0LL)
 in
   (

@@ -97,7 +97,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement LogUtil__m_putP_1__pO (p_this: jl, p_p_log: jl): jl = let
+implement LogUtil__m_putP_1__pO__xLog (p_this: jl, p_p_log: jl): jl = let
   val l_l_log = ref<jl>(0LL)
 in
   (
@@ -105,7 +105,7 @@ in
     0LL
   )
 end
-implement LogUtil__m_putF_3__pSOS (p_this: jl, p_p_specialMessage: jl, p_p_anyType: jl, p_p_functionName: jl): jl = let
+implement LogUtil__m_putF_3__pSOS__xString_Any_String (p_this: jl, p_p_specialMessage: jl, p_p_anyType: jl, p_p_functionName: jl): jl = let
   val l_l_specialMessage = ref<jl>(0LL)
   val l_l_anyType = ref<jl>(0LL)
   val l_l_functionName = ref<jl>(0LL)
@@ -129,7 +129,7 @@ in
     0LL
   )
 end
-implement LogUtil__m_put_4__pSOSO (p_this: jl, p_p_specialMessage: jl, p_p_anyType: jl, p_p_functionName: jl, p_p_exception: jl): jl = let
+implement LogUtil__m_put_4__pSOSO__xString_Any_String_Any (p_this: jl, p_p_specialMessage: jl, p_p_anyType: jl, p_p_functionName: jl, p_p_exception: jl): jl = let
   val l_l_specialMessage = ref<jl>(0LL)
   val l_l_anyType = ref<jl>(0LL)
   val l_l_functionName = ref<jl>(0LL)

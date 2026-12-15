@@ -155,7 +155,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement CollidableCompositeLayer__m_setCollidableInferface_1__pO (p_this: jl, p_p_collidableInferface: jl): jl = let
+implement CollidableCompositeLayer__m_setCollidableInferface_1__pO__xCollidableBaseBehavior (p_this: jl, p_p_collidableInferface: jl): jl = let
   val l_l_collidableInferface = ref<jl>(0LL)
 in
   (
@@ -174,7 +174,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement CollidableCompositeLayer__m_toStringAppend_1__pO (p_this: jl, p_p_stringBuffer: jl): jl = let
+implement CollidableCompositeLayer__m_toStringAppend_1__pO__xStringMaker (p_this: jl, p_p_stringBuffer: jl): jl = let
   val l_l_stringBuffer = ref<jl>(0LL)
   val l_l_commonSeps = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -187,7 +187,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(AllBinaryGameLayer__m_toStringAppend_1__hO(p_this, !l_l_stringBuffer));
+    jr_discard(AllBinaryGameLayer__m_toStringAppend_1__hO__xStringMaker(p_this, !l_l_stringBuffer));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -217,7 +217,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_toStringAppend_1__hO(p_this, !l_l_stringBuffer));
+    jr_discard(jm_toStringAppend_1__hO__xStringMaker(p_this, !l_l_stringBuffer));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

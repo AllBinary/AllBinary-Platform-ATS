@@ -97,14 +97,14 @@ in
     )
   with ~JRet() => !jret
 end
-implement RTSGameLayerPositionFinder__m_getLayerInterface_1__pO (p_this: jl, p_p_geographicMapCellPosition: jl): jl = let
+implement RTSGameLayerPositionFinder__m_getLayerInterface_1__pO__xGeographicMapCellPosition (p_this: jl, p_p_geographicMapCellPosition: jl): jl = let
   val l_l_geographicMapCellPosition = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_geographicMapCellPosition := p_p_geographicMapCellPosition;
-    (!jret := jm_getLayerInterface_1__hO(DropCellPositionHistory__s_getInstance_0(), !l_l_geographicMapCellPosition); $raise JRet());
+    (!jret := jm_getLayerInterface_1__hO__xGeographicMapCellPosition(DropCellPositionHistory__s_getInstance_0(), !l_l_geographicMapCellPosition); $raise JRet());
     0LL
     )
   with ~JRet() => !jret

@@ -77,7 +77,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement SingleKeyPressGameKeyFromMotionGestureEventListener__m_onEvent_1__pO (p_this: jl, p_p_eventObject: jl): jl = let
+implement SingleKeyPressGameKeyFromMotionGestureEventListener__m_onEvent_1__pO__xAllBinaryEventObject (p_this: jl, p_p_eventObject: jl): jl = let
   val l_l_eventObject = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -93,7 +93,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement SingleKeyPressGameKeyFromMotionGestureEventListener__m_onCompleteMotionGestureInputEvent_1__pO (p_this: jl, p_p_completeMotionGestureInputEvent: jl): jl = let
+implement SingleKeyPressGameKeyFromMotionGestureEventListener__m_onCompleteMotionGestureInputEvent_1__pO__xCompleteMotionGestureInputEvent (p_this: jl, p_p_completeMotionGestureInputEvent: jl): jl = let
   val l_l_completeMotionGestureInputEvent = ref<jl>(0LL)
   val l_l_gameKeyCompleteMotionGestureInputEvent = ref<jl>(0LL)
   val l_l_gameKeyEvent = ref<jl>(0LL)
@@ -112,7 +112,7 @@ in
           (
             $break
           );
-        jr_discard(jm_fireEvent_1__hO(PressGameKeyEventHandler__s_getInstance_0(), !l_l_gameKeyEvent));
+        jr_discard(jm_fireEvent_1__hO__xGameKeyEvent(PressGameKeyEventHandler__s_getInstance_0(), !l_l_gameKeyEvent));
         if (!jexc != 0LL) then
           (
             $break

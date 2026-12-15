@@ -124,7 +124,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement LockedFeatureNotificationUtil__m_fireWithColor_1__pO (p_this: jl, p_p_basicColor: jl): jl = let
+implement LockedFeatureNotificationUtil__m_fireWithColor_1__pO__xBasicColor (p_this: jl, p_p_basicColor: jl): jl = let
   val l_l_basicColor = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -136,7 +136,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_setBasicColorP_1__hO(LockedFeatureNotificationUtil__uget_gameNotificationEvent(p_this), !l_l_basicColor));
+    jr_discard(jm_setBasicColorP_1__hO__xBasicColor(LockedFeatureNotificationUtil__uget_gameNotificationEvent(p_this), !l_l_basicColor));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

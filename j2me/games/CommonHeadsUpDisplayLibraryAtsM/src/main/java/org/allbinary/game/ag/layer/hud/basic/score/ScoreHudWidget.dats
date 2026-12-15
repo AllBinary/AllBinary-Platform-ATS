@@ -97,7 +97,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ScoreHudWidget__m_updateMeasurement_1__pO (p_this: jl, p_p_graphics: jl): jl = let
+implement ScoreHudWidget__m_updateMeasurement_1__pO__xGraphics (p_this: jl, p_p_graphics: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
   val l_l_font = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -115,7 +115,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(NumberStringHud__m_updateMeasurement_1__hO(p_this, !l_l_graphics));
+    jr_discard(NumberStringHud__m_updateMeasurement_1__hO__xGraphics(p_this, !l_l_graphics));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

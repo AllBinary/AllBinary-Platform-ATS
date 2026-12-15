@@ -91,7 +91,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_init_2__hOO(p_this, !l_l_pickedUpLayerInterfaceFactoryInterface, !l_l_animationInterface));
+    jr_discard(jm_init_2__hOO__xPickedUpLayerInterfaceFactoryInterface_Animation(p_this, !l_l_pickedUpLayerInterfaceFactoryInterface, !l_l_animationInterface));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -117,7 +117,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement PickupLayer__m_init_2__pOO (p_this: jl, p_p_pickedUpLayerInterfaceFactoryInterface: jl, p_p_animationInterface: jl): jl = let
+implement PickupLayer__m_init_2__pOO__xPickedUpLayerInterfaceFactoryInterface_Animation (p_this: jl, p_p_pickedUpLayerInterfaceFactoryInterface: jl, p_p_animationInterface: jl): jl = let
   val l_l_pickedUpLayerInterfaceFactoryInterface = ref<jl>(0LL)
   val l_l_animationInterface = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -157,7 +157,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement PickupLayer__m_paint_1__pO (p_this: jl, p_p_graphics: jl): jl = let
+implement PickupLayer__m_paint_1__pO__xGraphics (p_this: jl, p_p_graphics: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
   val l_l_viewPosition = ref<jl>(0LL)
   val l_l_viewX = ref<jl>(0LL)
@@ -182,7 +182,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_paintXY_3__hOII(PickupLayer__uget_animationInterface(p_this), !l_l_graphics, !l_l_viewX, !l_l_viewY));
+    jr_discard(jm_paintXY_3__hOII__xGraphics_int_int(PickupLayer__uget_animationInterface(p_this), !l_l_graphics, !l_l_viewX, !l_l_viewY));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -191,7 +191,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement PickupLayer__m_paintThreed_1__pO (p_this: jl, p_p_graphics: jl): jl = let
+implement PickupLayer__m_paintThreed_1__pO__xGraphics (p_this: jl, p_p_graphics: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
   val l_l_viewPosition = ref<jl>(0LL)
   val l_l_viewX = ref<jl>(0LL)
@@ -216,7 +216,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_paintThreedXYZ_4__hOIII(PickupLayer__uget_animationInterface(p_this), !l_l_graphics, !l_l_viewX, !l_l_viewY, 3LL));
+    jr_discard(jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(PickupLayer__uget_animationInterface(p_this), !l_l_graphics, !l_l_viewX, !l_l_viewY, 3LL));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -301,7 +301,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement PickupLayer__m_set_1__pO (p_this: jl, p_p_gl: jl): jl = let
+implement PickupLayer__m_set_1__pO__xGL (p_this: jl, p_p_gl: jl): jl = let
   val l_l_gl = ref<jl>(0LL)
   val l_l_openGLSurfaceChangedInterface = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -310,7 +310,7 @@ in
     (
     !l_l_gl := p_p_gl;
     !l_l_openGLSurfaceChangedInterface := PickupLayer__uget_animationInterface(p_this);
-    jr_discard(jm_set_1__hO(!l_l_openGLSurfaceChangedInterface, !l_l_gl));
+    jr_discard(jm_set_1__hO__xGL(!l_l_openGLSurfaceChangedInterface, !l_l_gl));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

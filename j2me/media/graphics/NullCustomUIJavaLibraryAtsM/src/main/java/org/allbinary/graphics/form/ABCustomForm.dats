@@ -129,7 +129,7 @@ in
     0LL
   )
 end
-implement ABCustomForm__m_append_1__pO (p_this: jl, p_p_item: jl): jl = let
+implement ABCustomForm__m_append_1__pO__xABCustomItem (p_this: jl, p_p_item: jl): jl = let
   val l_l_item = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -141,7 +141,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ABCustomForm__m_insert_2__pIO (p_this: jl, p_p_itemNum: jl, p_p_item: jl): jl = let
+implement ABCustomForm__m_insert_2__pIO__xint_ABCustomItem (p_this: jl, p_p_itemNum: jl, p_p_item: jl): jl = let
   val l_l_itemNum = ref<jl>(0LL)
   val l_l_item = ref<jl>(0LL)
 in
@@ -151,7 +151,7 @@ in
     0LL
   )
 end
-implement ABCustomForm__m_set_2__pIO (p_this: jl, p_p_itemNum: jl, p_p_item: jl): jl = let
+implement ABCustomForm__m_set_2__pIO__xint_ABCustomItem (p_this: jl, p_p_itemNum: jl, p_p_item: jl): jl = let
   val l_l_itemNum = ref<jl>(0LL)
   val l_l_item = ref<jl>(0LL)
 in
@@ -187,7 +187,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ABCustomForm__m_paint_1__pO (p_this: jl, p_p_graphics: jl): jl = let
+implement ABCustomForm__m_paint_1__pO__xGraphics (p_this: jl, p_p_graphics: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
 in
   (

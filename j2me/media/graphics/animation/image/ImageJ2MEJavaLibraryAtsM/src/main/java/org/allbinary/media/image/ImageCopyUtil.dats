@@ -136,19 +136,19 @@ in
     )
   with ~JRet() => !jret
 end
-implement ImageCopyUtil__m_createImageForRotation_1__pO (p_this: jl, p_p_originalImage: jl): jl = let
+implement ImageCopyUtil__m_createImageForRotation_1__pO__xImage (p_this: jl, p_p_originalImage: jl): jl = let
   val l_l_originalImage = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_originalImage := p_p_originalImage;
-    (!jret := jm_createImage_1__hO(p_this, !l_l_originalImage); $raise JRet());
+    (!jret := jm_createImage_1__hO__xImage(p_this, !l_l_originalImage); $raise JRet());
     0LL
     )
   with ~JRet() => !jret
 end
-implement ImageCopyUtil__m_createImage_1__pO (p_this: jl, p_p_originalImage: jl): jl = let
+implement ImageCopyUtil__m_createImage_1__pO__xImage (p_this: jl, p_p_originalImage: jl): jl = let
   val l_l_originalImage = ref<jl>(0LL)
   val l_l_image = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -172,7 +172,7 @@ in
       );
     if jt(jm_isMutable_0(!l_l_image)) then
       (
-        jr_discard(jm_drawImage_4__hOIII(jm_getGraphics_0(!l_l_image), !l_l_originalImage, 0LL, 0LL, ImageCopyUtil__uget_anchor(p_this)));
+        jr_discard(jm_drawImage_4__hOIII__xImage_int_int_int(jm_getGraphics_0(!l_l_image), !l_l_originalImage, 0LL, 0LL, ImageCopyUtil__uget_anchor(p_this)));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
@@ -191,7 +191,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ImageCopyUtil__m_createImageScale_3__pODZ (p_this: jl, p_p_originalImage: jl, p_p_canvasScale: jl, p_p_resize: jl): jl = let
+implement ImageCopyUtil__m_createImageScale_3__pODZ__xImage_float_boolean (p_this: jl, p_p_originalImage: jl, p_p_canvasScale: jl, p_p_resize: jl): jl = let
   val l_l_originalImage = ref<jl>(0LL)
   val l_l_canvasScale = ref<jl>(0LL)
   val l_l_resize = ref<jl>(0LL)
@@ -260,7 +260,7 @@ in
           (
             (!jret := 0LL; $raise JRet())
           );
-        jr_discard(jm_drawImage_4__hOIII(!l_l_graphics, !l_l_originalImage, !l_l_halfWidthDelta, !l_l_halfHeightDelta, ImageCopyUtil__uget_anchor(p_this)));
+        jr_discard(jm_drawImage_4__hOIII__xImage_int_int_int(!l_l_graphics, !l_l_originalImage, !l_l_halfWidthDelta, !l_l_halfHeightDelta, ImageCopyUtil__uget_anchor(p_this)));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())

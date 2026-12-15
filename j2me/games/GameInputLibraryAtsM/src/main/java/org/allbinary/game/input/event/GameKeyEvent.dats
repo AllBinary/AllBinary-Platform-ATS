@@ -133,14 +133,14 @@ in
     )
   with ~JRet() => !jret
 end
-implement GameKeyEvent__m_init_1__pO (p_this: jl, p_p_anyType: jl): jl = let
+implement GameKeyEvent__m_init_1__pO__xAny (p_this: jl, p_p_anyType: jl): jl = let
   val l_l_anyType = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_anyType := p_p_anyType;
-    jr_discard(jm_setSource_1__hO(p_this, !l_l_anyType));
+    jr_discard(jm_setSource_1__hO__xAny(p_this, !l_l_anyType));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

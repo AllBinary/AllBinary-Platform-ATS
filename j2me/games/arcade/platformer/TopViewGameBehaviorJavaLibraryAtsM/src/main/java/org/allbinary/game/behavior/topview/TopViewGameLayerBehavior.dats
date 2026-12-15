@@ -107,7 +107,7 @@ in
     0LL
   )
 end
-implement TopViewGameLayerBehavior__m_land_1__pO (p_this: jl, p_p_velocityProperties: jl): jl = let
+implement TopViewGameLayerBehavior__m_land_1__pO__xVelocityProperties (p_this: jl, p_p_velocityProperties: jl): jl = let
   val l_l_velocityProperties = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -138,7 +138,7 @@ in
     0LL
   )
 end
-implement TopViewGameLayerBehavior__m_up_4__pOOOI (p_this: jl, p_p_velocityProperties: jl, p_p_acceleration: jl, p_p_jumpBehavior: jl, p_p_accelerationMultiplier: jl): jl = let
+implement TopViewGameLayerBehavior__m_up_4__pOOOI__xVelocityProperties_BasicAccelerationProperties_InitialJumpBehavior_int (p_this: jl, p_p_velocityProperties: jl, p_p_acceleration: jl, p_p_jumpBehavior: jl, p_p_accelerationMultiplier: jl): jl = let
   val l_l_velocityProperties = ref<jl>(0LL)
   val l_l_acceleration = ref<jl>(0LL)
   val l_l_jumpBehavior = ref<jl>(0LL)
@@ -191,7 +191,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement TopViewGameLayerBehavior__m_inputFrames_1__pO (p_this: jl, p_p_velocityProperties: jl): jl = let
+implement TopViewGameLayerBehavior__m_inputFrames_1__pO__xVelocityProperties (p_this: jl, p_p_velocityProperties: jl): jl = let
   val l_l_velocityProperties = ref<jl>(0LL)
 in
   (

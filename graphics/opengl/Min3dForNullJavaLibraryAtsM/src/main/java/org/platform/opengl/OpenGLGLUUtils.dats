@@ -82,7 +82,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement OpenGLGLUUtils__m_makeByteBuffer_2__pOZ (p_this: jl, p_p_bmp: jl, p_p_flip: jl): jl = let
+implement OpenGLGLUUtils__m_makeByteBuffer_2__pOZ__xOpenGLBitmap_boolean (p_this: jl, p_p_bmp: jl, p_p_flip: jl): jl = let
   val l_l_bmp = ref<jl>(0LL)
   val l_l_flip = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -100,7 +100,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ (p_this: jl, p_p_gl: jl, p_p_glVersion: jl, p_p_target: jl, p_p_level: jl, p_p_generateMipMap: jl, p_p_openGLESImage: jl, p_p_border: jl, p_p_flip: jl): jl = let
+implement OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ__xGL10_String_int_int_boolean_OpenGLESImage_int_boolean (p_this: jl, p_p_gl: jl, p_p_glVersion: jl, p_p_target: jl, p_p_level: jl, p_p_generateMipMap: jl, p_p_openGLESImage: jl, p_p_border: jl, p_p_flip: jl): jl = let
   val l_l_gl = ref<jl>(0LL)
   val l_l_glVersion = ref<jl>(0LL)
   val l_l_target = ref<jl>(0LL)
@@ -130,7 +130,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ (p_this: jl, p_p_gl: jl, p_p_glVersion: jl, p_p_target: jl, p_p_level: jl, p_p_generateMipMap: jl, p_p_bitmap: jl, p_p_border: jl, p_p_flip: jl): jl = let
+implement OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ__xGL10_String_int_int_boolean_OpenGLBitmap_int_boolean (p_this: jl, p_p_gl: jl, p_p_glVersion: jl, p_p_target: jl, p_p_level: jl, p_p_generateMipMap: jl, p_p_bitmap: jl, p_p_border: jl, p_p_flip: jl): jl = let
   val l_l_gl = ref<jl>(0LL)
   val l_l_glVersion = ref<jl>(0LL)
   val l_l_target = ref<jl>(0LL)

@@ -87,7 +87,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement SecretComposite__m_encrypt_1__pA (p_this: jl, p_p_array: jl): jl = let
+implement SecretComposite__m_encrypt_1__pA__xbyteA (p_this: jl, p_p_array: jl): jl = let
   val l_l_array = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -109,7 +109,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement SecretComposite__m_decrypt_1__pA (p_this: jl, p_p_array: jl): jl = let
+implement SecretComposite__m_decrypt_1__pA__xbyteA (p_this: jl, p_p_array: jl): jl = let
   val l_l_array = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -126,7 +126,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement SecretComposite__m_mutilate_1__pA (p_this: jl, p_p_array: jl): jl = let
+implement SecretComposite__m_mutilate_1__pA__xbyteA (p_this: jl, p_p_array: jl): jl = let
   val l_l_array = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
   val l_jfirst_N66844 = ref<bool>(false)

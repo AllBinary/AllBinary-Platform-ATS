@@ -94,7 +94,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement FakeLayerManager__m_setGeographicMapInterface_1__pA (p_this: jl, p_p_geographicMapInterfaceArray: jl): jl = let
+implement FakeLayerManager__m_setGeographicMapInterface_1__pA__xBasicGeographicMapA (p_this: jl, p_p_geographicMapInterfaceArray: jl): jl = let
   val l_l_geographicMapInterfaceArray = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in

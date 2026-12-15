@@ -173,7 +173,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement Tokenizer__m_getTokensFromString_2__pSO (p_this: jl, p_p_string: jl, p_p_tokenVector: jl): jl = let
+implement Tokenizer__m_getTokensFromString_2__pSO__xString_BasicArrayList (p_this: jl, p_p_string: jl, p_p_tokenVector: jl): jl = let
   val l_l_string = ref<jl>(0LL)
   val l_l_tokenVector = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
@@ -225,14 +225,14 @@ in
     )
   with ~JRet() => !jret
 end
-implement Tokenizer__m_getTokens_1__pO (p_this: jl, p_p_stringVector: jl): jl = let
+implement Tokenizer__m_getTokens_1__pO__xBasicArrayList (p_this: jl, p_p_stringVector: jl): jl = let
   val l_l_stringVector = ref<jl>(0LL)
   val l_l_tokenHashtable = ref<jl>(0LL)
   val l_l_string = ref<jl>(0LL)
   val l_l_end = ref<jl>(0LL)
   val l_l_size = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N69647 = ref<bool>(false)
+  val l_jfirst_N70873 = ref<bool>(false)
   val jret = ref<jl>(0LL)
 in
   try
@@ -256,14 +256,14 @@ in
       );
     (
       !l_l_index := 0LL;
-      !l_jfirst_N69647 := true;
+      !l_jfirst_N70873 := true;
       while (true)
         (
-          if not(!l_jfirst_N69647) then
+          if not(!l_jfirst_N70873) then
             (
               !l_l_index := ji((!l_l_index + 1LL))
             );
-          !l_jfirst_N69647 := false;
+          !l_jfirst_N70873 := false;
           if not(jt(jb((!l_l_index < !l_l_size)))) then
             (
               $break

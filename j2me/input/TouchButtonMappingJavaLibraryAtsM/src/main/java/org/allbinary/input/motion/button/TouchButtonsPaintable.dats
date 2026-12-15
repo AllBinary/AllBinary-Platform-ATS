@@ -91,14 +91,14 @@ in
     )
   with ~JRet() => !jret
 end
-implement TouchButtonsPaintable__m_paint_1__pO (p_this: jl, p_p_graphics: jl): jl = let
+implement TouchButtonsPaintable__m_paint_1__pO__xGraphics (p_this: jl, p_p_graphics: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
   val l_l_list = ref<jl>(0LL)
   val l_l_touchButton = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N68955 = ref<bool>(false)
+  val l_jfirst_N68982 = ref<bool>(false)
   val l_l_index_2 = ref<jl>(0LL)
-  val l_jfirst_N69114 = ref<bool>(false)
+  val l_jfirst_N69141 = ref<bool>(false)
   val jret = ref<jl>(0LL)
 in
   try
@@ -117,10 +117,10 @@ in
     !l_l_touchButton := 0LL;
     (
       !l_l_index := jm_size_0(!l_l_list);
-      !l_jfirst_N68955 := true;
+      !l_jfirst_N68982 := true;
       while (true)
         (
-          !l_jfirst_N68955 := false;
+          !l_jfirst_N68982 := false;
           if not(jt(jb((jr_predec(l_l_index) >= 0LL)))) then
             (
               $break
@@ -130,7 +130,7 @@ in
             (
               $break
             );
-          jr_discard(jm_paint_1__hO(!l_l_touchButton, !l_l_graphics));
+          jr_discard(jm_paint_1__hO__xGraphics(!l_l_touchButton, !l_l_graphics));
           if (!jexc != 0LL) then
             (
               $break
@@ -143,10 +143,10 @@ in
       );
     (
       !l_l_index_2 := jm_size_0(!l_l_list);
-      !l_jfirst_N69114 := true;
+      !l_jfirst_N69141 := true;
       while (true)
         (
-          !l_jfirst_N69114 := false;
+          !l_jfirst_N69141 := false;
           if not(jt(jb((jr_predec(l_l_index_2) >= 0LL)))) then
             (
               $break
@@ -156,7 +156,7 @@ in
             (
               $break
             );
-          jr_discard(jm_paintHint_1__hO(!l_l_touchButton, !l_l_graphics));
+          jr_discard(jm_paintHint_1__hO__xGraphics(!l_l_touchButton, !l_l_graphics));
           if (!jexc != 0LL) then
             (
               $break

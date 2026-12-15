@@ -186,7 +186,7 @@ implement AllBinaryArrayImageRotationAnimationFactory__m_getInstance_1__pI (p_th
   val l_l_size = ref<jl>(0LL)
   val l_l_image = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N74391 = ref<bool>(false)
+  val l_jfirst_N74418 = ref<bool>(false)
   val jret = ref<jl>(0LL)
 in
   try
@@ -205,19 +205,19 @@ in
       );
     (
       !l_l_index := 0LL;
-      !l_jfirst_N74391 := true;
+      !l_jfirst_N74418 := true;
       while (true)
         (
-          if not(!l_jfirst_N74391) then
+          if not(!l_jfirst_N74418) then
             (
               !l_l_index := ji((!l_l_index + 1LL))
             );
-          !l_jfirst_N74391 := false;
+          !l_jfirst_N74418 := false;
           if not(jt(jb((!l_l_index < !l_l_size)))) then
             (
               $break
             );
-          jr_discard(jr_aset(!l_l_scaledImageArray, !l_l_index, jm_createImage_5__hOIIII(AllBinaryArrayImageRotationAnimationFactory__uget_animationFactoryImageScaleUtil(p_this), !l_l_image, jm_getWidth_0(!l_l_image), jm_getHeight_0(!l_l_image), jgetf_scaleWidth(AllBinaryArrayImageRotationAnimationFactory__uget_scaleProperties(p_this)), jgetf_scaleHeight(AllBinaryArrayImageRotationAnimationFactory__uget_scaleProperties(p_this)))));
+          jr_discard(jr_aset(!l_l_scaledImageArray, !l_l_index, jm_createImage_5__hOIIII__xImage_int_int_int_int(AllBinaryArrayImageRotationAnimationFactory__uget_animationFactoryImageScaleUtil(p_this), !l_l_image, jm_getWidth_0(!l_l_image), jm_getHeight_0(!l_l_image), jgetf_scaleWidth(AllBinaryArrayImageRotationAnimationFactory__uget_scaleProperties(p_this)), jgetf_scaleHeight(AllBinaryArrayImageRotationAnimationFactory__uget_scaleProperties(p_this)))));
           if (!jexc != 0LL) then
             (
               $break
@@ -245,7 +245,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement AllBinaryArrayImageRotationAnimationFactory__m_setImageArray_1__pA (p_this: jl, p_p_imageArray: jl): jl = let
+implement AllBinaryArrayImageRotationAnimationFactory__m_setImageArray_1__pA__xImageA (p_this: jl, p_p_imageArray: jl): jl = let
   val l_l_imageArray = ref<jl>(0LL)
 in
   (

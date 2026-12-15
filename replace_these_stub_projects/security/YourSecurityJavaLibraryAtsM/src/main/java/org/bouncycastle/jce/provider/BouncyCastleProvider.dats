@@ -89,7 +89,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement BouncyCastleProvider__m_setParameter_2__pSO (p_this: jl, p_p_parameterName: jl, p_p_parameter: jl): jl = let
+implement BouncyCastleProvider__m_setParameter_2__pSO__xString_Any (p_this: jl, p_p_parameterName: jl, p_p_parameter: jl): jl = let
   val l_l_parameterName = ref<jl>(0LL)
   val l_l_parameter = ref<jl>(0LL)
 in

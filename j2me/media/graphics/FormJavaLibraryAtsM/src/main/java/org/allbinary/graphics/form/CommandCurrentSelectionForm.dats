@@ -105,7 +105,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement CommandCurrentSelectionForm__m_updateMeasurement_1__pO (p_this: jl, p_p_graphics: jl): jl = let
+implement CommandCurrentSelectionForm__m_updateMeasurement_1__pO__xGraphics (p_this: jl, p_p_graphics: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -117,7 +117,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(ScrollCurrentSelectionForm__m_updateMeasurement_1__hO(p_this, !l_l_graphics));
+    jr_discard(ScrollCurrentSelectionForm__m_updateMeasurement_1__hO__xGraphics(p_this, !l_l_graphics));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -129,9 +129,9 @@ end
 implement CommandCurrentSelectionForm__m_initAnimations_0 (p_this: jl): jl = let
   val l_l_nullAnimation = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N75324 = ref<bool>(false)
+  val l_jfirst_N75437 = ref<bool>(false)
   val l_l_index_2 = ref<jl>(0LL)
-  val l_jfirst_N75438 = ref<bool>(false)
+  val l_jfirst_N75551 = ref<bool>(false)
   val jret = ref<jl>(0LL)
 in
   try
@@ -143,10 +143,10 @@ in
       );
     (
       !l_l_index := jr_alen(CommandCurrentSelectionForm__uget_selectedAnimationArray(p_this));
-      !l_jfirst_N75324 := true;
+      !l_jfirst_N75437 := true;
       while (true)
         (
-          !l_jfirst_N75324 := false;
+          !l_jfirst_N75437 := false;
           if not(jt(jb((jr_predec(l_l_index) >= 0LL)))) then
             (
               $break
@@ -164,10 +164,10 @@ in
       );
     (
       !l_l_index_2 := jr_alen(CommandCurrentSelectionForm__uget_unSelectedAnimationArray(p_this));
-      !l_jfirst_N75438 := true;
+      !l_jfirst_N75551 := true;
       while (true)
         (
-          !l_jfirst_N75438 := false;
+          !l_jfirst_N75551 := false;
           if not(jt(jb((jr_predec(l_l_index_2) >= 0LL)))) then
             (
               $break
@@ -187,10 +187,10 @@ in
     )
   with ~JRet() => !jret
 end
-implement CommandCurrentSelectionForm__m_addAll_1__pA (p_this: jl, p_p_items: jl): jl = let
+implement CommandCurrentSelectionForm__m_addAll_1__pA__xABCustomItemA (p_this: jl, p_p_items: jl): jl = let
   val l_l_items = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N75577 = ref<bool>(false)
+  val l_jfirst_N75690 = ref<bool>(false)
   val jret = ref<jl>(0LL)
 in
   try
@@ -198,10 +198,10 @@ in
     !l_l_items := p_p_items;
     (
       !l_l_index := jr_alen(!l_l_items);
-      !l_jfirst_N75577 := true;
+      !l_jfirst_N75690 := true;
       while (true)
         (
-          !l_jfirst_N75577 := false;
+          !l_jfirst_N75690 := false;
           if not(jt(jb((jr_predec(l_l_index) >= 0LL)))) then
             (
               $break
@@ -221,7 +221,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement CommandCurrentSelectionForm__m_addAt_2__pIO (p_this: jl, p_p_index: jl, p_p_item: jl): jl = let
+implement CommandCurrentSelectionForm__m_addAt_2__pIO__xint_ABCustomItem (p_this: jl, p_p_index: jl, p_p_item: jl): jl = let
   val l_l_index = ref<jl>(0LL)
   val l_l_item = ref<jl>(0LL)
   val l_l_basicColorFactory = ref<jl>(0LL)
@@ -297,11 +297,11 @@ in
     )
   with ~JRet() => !jret
 end
-implement CommandCurrentSelectionForm__m_updateAll_2__pOA (p_this: jl, p_p_graphics: jl, p_p_items: jl): jl = let
+implement CommandCurrentSelectionForm__m_updateAll_2__pOA__xGraphics_ABCustomItemA (p_this: jl, p_p_graphics: jl, p_p_items: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
   val l_l_items = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N76762 = ref<bool>(false)
+  val l_jfirst_N76875 = ref<bool>(false)
   val jret = ref<jl>(0LL)
 in
   try
@@ -310,15 +310,15 @@ in
     !l_l_items := p_p_items;
     (
       !l_l_index := jr_alen(!l_l_items);
-      !l_jfirst_N76762 := true;
+      !l_jfirst_N76875 := true;
       while (true)
         (
-          !l_jfirst_N76762 := false;
+          !l_jfirst_N76875 := false;
           if not(jt(jb((jr_predec(l_l_index) >= 0LL)))) then
             (
               $break
             );
-          jr_discard(jm_preMeasurement_1__hO(jr_aget(!l_l_items, !l_l_index), !l_l_graphics));
+          jr_discard(jm_preMeasurement_1__hO__xGraphics(jr_aget(!l_l_items, !l_l_index), !l_l_graphics));
           if (!jexc != 0LL) then
             (
               $break
@@ -338,7 +338,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement CommandCurrentSelectionForm__m_updateAt_2__pIO (p_this: jl, p_p_index: jl, p_p_item: jl): jl = let
+implement CommandCurrentSelectionForm__m_updateAt_2__pIO__xint_ABCustomItem (p_this: jl, p_p_index: jl, p_p_item: jl): jl = let
   val l_l_index = ref<jl>(0LL)
   val l_l_item = ref<jl>(0LL)
   val l_l_basicColorFactory = ref<jl>(0LL)
@@ -408,7 +408,7 @@ in
           (
             (!jret := 0LL; $raise JRet())
           );
-        jr_discard(jm_setBasicColorP_1__hO(!l_l_rectangleAdjustedAnimation, !l_l_selectedButtonColor));
+        jr_discard(jm_setBasicColorP_1__hO__xBasicColor(!l_l_rectangleAdjustedAnimation, !l_l_selectedButtonColor));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
@@ -441,7 +441,7 @@ in
           (
             (!jret := 0LL; $raise JRet())
           );
-        jr_discard(jm_setBasicColorP_1__hO(!l_l_rectangleAdjustedAnimation_2, !l_l_selectedButtonColor));
+        jr_discard(jm_setBasicColorP_1__hO__xBasicColor(!l_l_rectangleAdjustedAnimation_2, !l_l_selectedButtonColor));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
@@ -475,7 +475,7 @@ in
           (
             (!jret := 0LL; $raise JRet())
           );
-        jr_discard(jm_setBasicColorP_1__hO(!l_l_rectangleAdjustedAnimation_3, !l_l_buttonColor));
+        jr_discard(jm_setBasicColorP_1__hO__xBasicColor(!l_l_rectangleAdjustedAnimation_3, !l_l_buttonColor));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
@@ -508,7 +508,7 @@ in
           (
             (!jret := 0LL; $raise JRet())
           );
-        jr_discard(jm_setBasicColorP_1__hO(!l_l_rectangleAdjustedAnimation_4, !l_l_buttonColor));
+        jr_discard(jm_setBasicColorP_1__hO__xBasicColor(!l_l_rectangleAdjustedAnimation_4, !l_l_buttonColor));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
@@ -540,7 +540,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement CommandCurrentSelectionForm__m_append_1__pO (p_this: jl, p_p_item: jl): jl = let
+implement CommandCurrentSelectionForm__m_append_1__pO__xABCustomItem (p_this: jl, p_p_item: jl): jl = let
   val l_l_item = ref<jl>(0LL)
   val l_l_result = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -548,12 +548,12 @@ in
   try
     (
     !l_l_item := p_p_item;
-    !l_l_result := ScrollCurrentSelectionForm__m_append_1__hO(p_this, !l_l_item);
+    !l_l_result := ScrollCurrentSelectionForm__m_append_1__hO__xABCustomItem(p_this, !l_l_item);
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_addAt_2__hIO(p_this, !l_l_result, !l_l_item));
+    jr_discard(jm_addAt_2__hIO__xint_ABCustomItem(p_this, !l_l_result, !l_l_item));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -598,7 +598,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement CommandCurrentSelectionForm__m_insert_2__pIO (p_this: jl, p_p_itemNum: jl, p_p_item: jl): jl = let
+implement CommandCurrentSelectionForm__m_insert_2__pIO__xint_ABCustomItem (p_this: jl, p_p_itemNum: jl, p_p_item: jl): jl = let
   val l_l_itemNum = ref<jl>(0LL)
   val l_l_item = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -607,7 +607,7 @@ in
     (
     !l_l_itemNum := p_p_itemNum;
     !l_l_item := p_p_item;
-    jr_discard(ScrollCurrentSelectionForm__m_insert_2__hIO(p_this, !l_l_itemNum, !l_l_item));
+    jr_discard(ScrollCurrentSelectionForm__m_insert_2__hIO__xint_ABCustomItem(p_this, !l_l_itemNum, !l_l_item));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -616,7 +616,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement CommandCurrentSelectionForm__m_set_2__pIO (p_this: jl, p_p_itemNum: jl, p_p_item: jl): jl = let
+implement CommandCurrentSelectionForm__m_set_2__pIO__xint_ABCustomItem (p_this: jl, p_p_itemNum: jl, p_p_item: jl): jl = let
   val l_l_itemNum = ref<jl>(0LL)
   val l_l_item = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -625,7 +625,7 @@ in
     (
     !l_l_itemNum := p_p_itemNum;
     !l_l_item := p_p_item;
-    jr_discard(ScrollCurrentSelectionForm__m_set_2__hIO(p_this, !l_l_itemNum, !l_l_item));
+    jr_discard(ScrollCurrentSelectionForm__m_set_2__hIO__xint_ABCustomItem(p_this, !l_l_itemNum, !l_l_item));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -634,19 +634,19 @@ in
     )
   with ~JRet() => !jret
 end
-implement CommandCurrentSelectionForm__m_paint_1__pO (p_this: jl, p_p_graphics: jl): jl = let
+implement CommandCurrentSelectionForm__m_paint_1__pO__xGraphics (p_this: jl, p_p_graphics: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_graphics := p_p_graphics;
-    jr_discard(jm_process_1__hO(CommandCurrentSelectionForm__uget_myFontProcessor(p_this), !l_l_graphics));
+    jr_discard(jm_process_1__hO__xGraphics(CommandCurrentSelectionForm__uget_myFontProcessor(p_this), !l_l_graphics));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(ScrollCurrentSelectionForm__m_paint_1__hO(p_this, !l_l_graphics));
+    jr_discard(ScrollCurrentSelectionForm__m_paint_1__hO__xGraphics(p_this, !l_l_graphics));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -655,7 +655,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement CommandCurrentSelectionForm__m_paintItem_5__pOIOII (p_this: jl, p_p_graphics: jl, p_p_index: jl, p_p_item: jl, p_p_x: jl, p_p_y: jl): jl = let
+implement CommandCurrentSelectionForm__m_paintItem_5__pOIOII__xGraphics_int_ABCustomItem_int_int (p_this: jl, p_p_graphics: jl, p_p_index: jl, p_p_item: jl, p_p_x: jl, p_p_y: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
   val l_l_item = ref<jl>(0LL)
@@ -670,17 +670,17 @@ in
     !l_l_item := p_p_item;
     !l_l_x := p_p_x;
     !l_l_y := p_p_y;
-    jr_discard(jm_paintXY_3__hOII(jr_aget(CommandCurrentSelectionForm__uget_selectedAnimationArray(p_this), !l_l_index), !l_l_graphics, !l_l_x, !l_l_y));
+    jr_discard(jm_paintXY_3__hOII__xGraphics_int_int(jr_aget(CommandCurrentSelectionForm__uget_selectedAnimationArray(p_this), !l_l_index), !l_l_graphics, !l_l_x, !l_l_y));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    (!jret := ScrollCurrentSelectionForm__m_paintItem_5__hOIOII(p_this, !l_l_graphics, !l_l_index, !l_l_item, !l_l_x, !l_l_y); $raise JRet());
+    (!jret := ScrollCurrentSelectionForm__m_paintItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int(p_this, !l_l_graphics, !l_l_index, !l_l_item, !l_l_x, !l_l_y); $raise JRet());
     0LL
     )
   with ~JRet() => !jret
 end
-implement CommandCurrentSelectionForm__m_paintUnselectedItem_5__pOIOII (p_this: jl, p_p_graphics: jl, p_p_index: jl, p_p_item: jl, p_p_x: jl, p_p_y: jl): jl = let
+implement CommandCurrentSelectionForm__m_paintUnselectedItem_5__pOIOII__xGraphics_int_ABCustomItem_int_int (p_this: jl, p_p_graphics: jl, p_p_index: jl, p_p_item: jl, p_p_x: jl, p_p_y: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
   val l_l_item = ref<jl>(0LL)
@@ -695,12 +695,12 @@ in
     !l_l_item := p_p_item;
     !l_l_x := p_p_x;
     !l_l_y := p_p_y;
-    jr_discard(jm_paintXY_3__hOII(jr_aget(CommandCurrentSelectionForm__uget_unSelectedAnimationArray(p_this), !l_l_index), !l_l_graphics, !l_l_x, !l_l_y));
+    jr_discard(jm_paintXY_3__hOII__xGraphics_int_int(jr_aget(CommandCurrentSelectionForm__uget_unSelectedAnimationArray(p_this), !l_l_index), !l_l_graphics, !l_l_x, !l_l_y));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    (!jret := ScrollCurrentSelectionForm__m_paintUnselectedItem_5__hOIOII(p_this, !l_l_graphics, !l_l_index, !l_l_item, !l_l_x, !l_l_y); $raise JRet());
+    (!jret := ScrollCurrentSelectionForm__m_paintUnselectedItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int(p_this, !l_l_graphics, !l_l_index, !l_l_item, !l_l_x, !l_l_y); $raise JRet());
     0LL
     )
   with ~JRet() => !jret

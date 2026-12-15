@@ -203,7 +203,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement TouchScreenFactory__m_setTouchScreenType_1__pO (p_this: jl, p_p_touchScreenType: jl): jl = let
+implement TouchScreenFactory__m_setTouchScreenType_1__pO__xTouchScreenType (p_this: jl, p_p_touchScreenType: jl): jl = let
   val l_l_touchScreenType = ref<jl>(0LL)
 in
   (

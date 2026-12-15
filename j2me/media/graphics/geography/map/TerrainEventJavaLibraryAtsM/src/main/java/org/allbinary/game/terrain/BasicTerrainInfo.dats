@@ -100,7 +100,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement BasicTerrainInfo__m_setAngle_1__pO (p_this: jl, p_p_angle: jl): jl = let
+implement BasicTerrainInfo__m_setAngle_1__pO__xAngle (p_this: jl, p_p_angle: jl): jl = let
   val l_l_angle = ref<jl>(0LL)
 in
   (

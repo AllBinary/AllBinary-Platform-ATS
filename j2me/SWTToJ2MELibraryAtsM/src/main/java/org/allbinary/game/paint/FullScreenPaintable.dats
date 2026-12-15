@@ -104,7 +104,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement FullScreenPaintable__m_updateMeasurement_1__pO (p_this: jl, p_p_graphics: jl): jl = let
+implement FullScreenPaintable__m_updateMeasurement_1__pO__xGraphics (p_this: jl, p_p_graphics: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
   val l_l_font = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -136,7 +136,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement FullScreenPaintable__m_paint_1__pO (p_this: jl, p_p_graphics: jl): jl = let
+implement FullScreenPaintable__m_paint_1__pO__xGraphics (p_this: jl, p_p_graphics: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
   val l_l_halfWidth = ref<jl>(0LL)
   val l_l_height = ref<jl>(0LL)
@@ -145,7 +145,7 @@ in
   try
     (
     !l_l_graphics := p_p_graphics;
-    jr_discard(jm_process_1__hO(FullScreenPaintable__uget_myFontProcessor(p_this), !l_l_graphics));
+    jr_discard(jm_process_1__hO__xGraphics(FullScreenPaintable__uget_myFontProcessor(p_this), !l_l_graphics));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

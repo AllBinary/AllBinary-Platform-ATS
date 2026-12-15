@@ -110,7 +110,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement CellPositionsUtil__m_getAll_5__pOOIIO (p_this: jl, p_p_geographicMapInterface: jl, p_p_topRightGeographicMapCellPosition: jl, p_p_columns: jl, p_p_rows: jl, p_p_reusableList: jl): jl = let
+implement CellPositionsUtil__m_getAll_5__pOOIIO__xBasicGeographicMap_GeographicMapCellPosition_int_int_BasicArrayList (p_this: jl, p_p_geographicMapInterface: jl, p_p_topRightGeographicMapCellPosition: jl, p_p_columns: jl, p_p_rows: jl, p_p_reusableList: jl): jl = let
   val l_l_geographicMapInterface = ref<jl>(0LL)
   val l_l_topRightGeographicMapCellPosition = ref<jl>(0LL)
   val l_l_columns = ref<jl>(0LL)
@@ -190,7 +190,7 @@ in
                   (
                     $break
                   );
-                jr_discard(jm_add_1__hO(!l_l_reusableList, !l_l_geographicMapCellPosition));
+                jr_discard(jm_add_1__hO__xGeographicMapCellPosition(!l_l_reusableList, !l_l_geographicMapCellPosition));
                 if (!jexc != 0LL) then
                   (
                     $break
@@ -212,7 +212,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement CellPositionsUtil__m_getAllSurrounding_3__pOOO (p_this: jl, p_p_geographicMapInterface: jl, p_p_occupyList: jl, p_p_reusableList: jl): jl = let
+implement CellPositionsUtil__m_getAllSurrounding_3__pOOO__xBasicGeographicMap_BasicArrayList_BasicArrayList (p_this: jl, p_p_geographicMapInterface: jl, p_p_occupyList: jl, p_p_reusableList: jl): jl = let
   val l_l_geographicMapInterface = ref<jl>(0LL)
   val l_l_occupyList = ref<jl>(0LL)
   val l_l_reusableList = ref<jl>(0LL)
@@ -278,9 +278,9 @@ in
                   (
                     $break
                   );
-                if jt(jb((jt(jnot(jm_contains_1__hO(!l_l_reusableList, !l_l_geographicMapCellPosition))) && jt(jnot(jm_contains_1__hO(!l_l_occupyList, !l_l_geographicMapCellPosition)))))) then
+                if jt(jb((jt(jnot(jm_contains_1__hO__xGeographicMapCellPosition(!l_l_reusableList, !l_l_geographicMapCellPosition))) && jt(jnot(jm_contains_1__hO__xGeographicMapCellPosition(!l_l_occupyList, !l_l_geographicMapCellPosition)))))) then
                   (
-                    jr_discard(jm_add_1__hO(!l_l_reusableList, !l_l_geographicMapCellPosition));
+                    jr_discard(jm_add_1__hO__xGeographicMapCellPosition(!l_l_reusableList, !l_l_geographicMapCellPosition));
                     if (!jexc != 0LL) then
                       (
                         $break
@@ -303,7 +303,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement CellPositionsUtil__m_getAllSurroundingAt_3__pOOO (p_this: jl, p_p_geographicMapInterface: jl, p_p_layerGeographicMapCellPosition: jl, p_p_reusableSurroundingList: jl): jl = let
+implement CellPositionsUtil__m_getAllSurroundingAt_3__pOOO__xBasicGeographicMap_GeographicMapCellPosition_BasicArrayList (p_this: jl, p_p_geographicMapInterface: jl, p_p_layerGeographicMapCellPosition: jl, p_p_reusableSurroundingList: jl): jl = let
   val l_l_geographicMapInterface = ref<jl>(0LL)
   val l_l_layerGeographicMapCellPosition = ref<jl>(0LL)
   val l_l_reusableSurroundingList = ref<jl>(0LL)
@@ -369,7 +369,7 @@ in
                 (
                   $break
                 );
-              jr_discard(jm_add_1__hO(!l_l_reusableSurroundingList, !l_l_geographicMapCellPosition));
+              jr_discard(jm_add_1__hO__xGeographicMapCellPosition(!l_l_reusableSurroundingList, !l_l_geographicMapCellPosition));
               if (!jexc != 0LL) then
                 (
                   $break

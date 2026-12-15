@@ -63,7 +63,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement TerrainEventListener__m_onEvent_1__pO (p_this: jl, p_p_eventObject: jl): jl = let
+implement TerrainEventListener__m_onEvent_1__pO__xAllBinaryEventObject (p_this: jl, p_p_eventObject: jl): jl = let
   val l_l_eventObject = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -79,7 +79,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement TerrainEventListener__m_onTerrainEvent_1__pO (p_this: jl, p_p_terrainEvent: jl): jl = let
+implement TerrainEventListener__m_onTerrainEvent_1__pO__xTerrainEvent (p_this: jl, p_p_terrainEvent: jl): jl = let
   val l_l_terrainEvent = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -91,7 +91,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_add_1__hO(TerrainEventListener__uget_list(p_this), !l_l_terrainEvent));
+    jr_discard(jm_add_1__hO__xTerrainEvent(TerrainEventListener__uget_list(p_this), !l_l_terrainEvent));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

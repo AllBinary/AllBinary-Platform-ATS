@@ -131,7 +131,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ImageScaleUtil__m_createImage2_7__pOODDDDZ (p_this: jl, p_p_imageCache: jl, p_p_originalImage: jl, p_p_scaleNominatorX: jl, p_p_scaleDenominatorX: jl, p_p_scaleNominatorY: jl, p_p_scaleDenominatorY: jl, p_p_cached: jl): jl = let
+implement ImageScaleUtil__m_createImage2_7__pOODDDDZ__xImageCache_Image_float_float_float_float_boolean (p_this: jl, p_p_imageCache: jl, p_p_originalImage: jl, p_p_scaleNominatorX: jl, p_p_scaleDenominatorX: jl, p_p_scaleNominatorY: jl, p_p_scaleDenominatorY: jl, p_p_cached: jl): jl = let
   val l_l_imageCache = ref<jl>(0LL)
   val l_l_originalImage = ref<jl>(0LL)
   val l_l_scaleNominatorX = ref<jl>(0LL)
@@ -150,12 +150,12 @@ in
     !l_l_scaleNominatorY := p_p_scaleNominatorY;
     !l_l_scaleDenominatorY := p_p_scaleDenominatorY;
     !l_l_cached := p_p_cached;
-    (!jret := jm_createImage3_8__hOODDDDZZ(p_this, !l_l_imageCache, !l_l_originalImage, !l_l_scaleNominatorX, !l_l_scaleDenominatorX, !l_l_scaleNominatorY, !l_l_scaleDenominatorY, !l_l_cached, 1LL); $raise JRet());
+    (!jret := jm_createImage3_8__hOODDDDZZ__xImageCache_Image_float_float_float_float_boolean_boolean(p_this, !l_l_imageCache, !l_l_originalImage, !l_l_scaleNominatorX, !l_l_scaleDenominatorX, !l_l_scaleNominatorY, !l_l_scaleDenominatorY, !l_l_cached, 1LL); $raise JRet());
     0LL
     )
   with ~JRet() => !jret
 end
-implement ImageScaleUtil__m_createImage3_8__pOODDDDZZ (p_this: jl, p_p_imageCache: jl, p_p_originalImage: jl, p_p_scaleNominatorX: jl, p_p_scaleDenominatorX: jl, p_p_scaleNominatorY: jl, p_p_scaleDenominatorY: jl, p_p_cached: jl, p_p_mutable: jl): jl = let
+implement ImageScaleUtil__m_createImage3_8__pOODDDDZZ__xImageCache_Image_float_float_float_float_boolean_boolean (p_this: jl, p_p_imageCache: jl, p_p_originalImage: jl, p_p_scaleNominatorX: jl, p_p_scaleDenominatorX: jl, p_p_scaleNominatorY: jl, p_p_scaleDenominatorY: jl, p_p_cached: jl, p_p_mutable: jl): jl = let
   val l_l_imageCache = ref<jl>(0LL)
   val l_l_originalImage = ref<jl>(0LL)
   val l_l_scaleNominatorX = ref<jl>(0LL)
@@ -202,7 +202,7 @@ in
       );
     !l_l_scaleX := jd2f(jd((jf(!l_l_scaleNominatorX) / jf(!l_l_scaleDenominatorX))));
     !l_l_scaleY := jd2f(jd((jf(!l_l_scaleNominatorY) / jf(!l_l_scaleDenominatorY))));
-    !l_l_scaledImage := jm_createImageWH_4__hOIIZ(ImageScaleUtil__uget_imageCopyUtil(p_this), !l_l_originalImage, jr_d2i((jd2f(jd((jf(!l_l_scaleX) * jf(jd2f(jl2d(!l_l_width)))))))), jr_d2i((jd2f(jd((jf(!l_l_scaleY) * jf(jd2f(jl2d(!l_l_height)))))))), !l_l_mutable);
+    !l_l_scaledImage := jm_createImageWH_4__hOIIZ__xImage_int_int_boolean(ImageScaleUtil__uget_imageCopyUtil(p_this), !l_l_originalImage, jr_d2i((jd2f(jd((jf(!l_l_scaleX) * jf(jd2f(jl2d(!l_l_width)))))))), jr_d2i((jd2f(jd((jf(!l_l_scaleY) * jf(jd2f(jl2d(!l_l_height)))))))), !l_l_mutable);
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -212,7 +212,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ImageScaleUtil__m_scale2_8__pOAAIDDDD (p_this: jl, p_p_originalImage: jl, p_p_originalImageArray: jl, p_p_ximageToShowArray: jl, p_p_unused: jl, p_p_scaleX: jl, p_p_scaleY: jl, p_p_maxScaleX: jl, p_p_maxScaleY: jl): jl = let
+implement ImageScaleUtil__m_scale2_8__pOAAIDDDD__xImage_ImageA_ImageA_int_float_float_float_float (p_this: jl, p_p_originalImage: jl, p_p_originalImageArray: jl, p_p_ximageToShowArray: jl, p_p_unused: jl, p_p_scaleX: jl, p_p_scaleY: jl, p_p_maxScaleX: jl, p_p_maxScaleY: jl): jl = let
   val l_l_originalImage = ref<jl>(0LL)
   val l_l_originalImageArray = ref<jl>(0LL)
   val l_l_ximageToShowArray = ref<jl>(0LL)
@@ -242,7 +242,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ImageScaleUtil__m_scale_9__pOAAIDDDDZ (p_this: jl, p_p_originalImage: jl, p_p_originalImageArray: jl, p_p_ximageToShowArray: jl, p_p_unused: jl, p_p_scaleX: jl, p_p_scaleY: jl, p_p_maxScaleX: jl, p_p_maxScaleY: jl, p_p_mutable: jl): jl = let
+implement ImageScaleUtil__m_scale_9__pOAAIDDDDZ__xImage_ImageA_ImageA_int_float_float_float_float_boolean (p_this: jl, p_p_originalImage: jl, p_p_originalImageArray: jl, p_p_ximageToShowArray: jl, p_p_unused: jl, p_p_scaleX: jl, p_p_scaleY: jl, p_p_maxScaleX: jl, p_p_maxScaleY: jl, p_p_mutable: jl): jl = let
   val l_l_originalImage = ref<jl>(0LL)
   val l_l_originalImageArray = ref<jl>(0LL)
   val l_l_ximageToShowArray = ref<jl>(0LL)
@@ -278,7 +278,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    !l_l_scaledImage := jm_createImageWH_4__hOIIZ(ImageScaleUtil__uget_imageCopyUtil(p_this), !l_l_originalImage, jr_d2i((jd2f(jd((jf(!l_l_scaleX) * jf(jd2f(jl2d(!l_l_width)))))))), jr_d2i((jd2f(jd((jf(!l_l_scaleY) * jf(jd2f(jl2d(!l_l_height)))))))), !l_l_mutable);
+    !l_l_scaledImage := jm_createImageWH_4__hOIIZ__xImage_int_int_boolean(ImageScaleUtil__uget_imageCopyUtil(p_this), !l_l_originalImage, jr_d2i((jd2f(jd((jf(!l_l_scaleX) * jf(jd2f(jl2d(!l_l_width)))))))), jr_d2i((jd2f(jd((jf(!l_l_scaleY) * jf(jd2f(jl2d(!l_l_height)))))))), !l_l_mutable);
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

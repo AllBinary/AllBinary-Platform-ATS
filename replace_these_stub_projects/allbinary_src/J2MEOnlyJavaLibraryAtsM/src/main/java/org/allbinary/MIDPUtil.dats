@@ -110,7 +110,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement MIDPUtil__m_createImageFromByteArray_3__pAII (p_this: jl, p_p_imageData: jl, p_p_imageOffset: jl, p_p_imageLength: jl): jl = let
+implement MIDPUtil__m_createImageFromByteArray_3__pAII__xbyteA_int_int (p_this: jl, p_p_imageData: jl, p_p_imageOffset: jl, p_p_imageLength: jl): jl = let
   val l_l_imageData = ref<jl>(0LL)
   val l_l_imageOffset = ref<jl>(0LL)
   val l_l_imageLength = ref<jl>(0LL)
@@ -126,7 +126,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement MIDPUtil__m_createImageFromInputStream_1__pO (p_this: jl, p_p_inputStream: jl): jl = let
+implement MIDPUtil__m_createImageFromInputStream_1__pO__xInputStream (p_this: jl, p_p_inputStream: jl): jl = let
   val l_l_inputStream = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -138,7 +138,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement MIDPUtil__m_createPlayerFromInputStream_2__pOS (p_this: jl, p_p_inputStream: jl, p_p_type: jl): jl = let
+implement MIDPUtil__m_createPlayerFromInputStream_2__pOS__xInputStream_String (p_this: jl, p_p_inputStream: jl, p_p_type: jl): jl = let
   val l_l_inputStream = ref<jl>(0LL)
   val l_l_type = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -152,7 +152,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement MIDPUtil__m_appendItem_2__pOO (p_this: jl, p_p_form: jl, p_p_item: jl): jl = let
+implement MIDPUtil__m_appendItem_2__pOO__xForm_LcduiItem (p_this: jl, p_p_form: jl, p_p_item: jl): jl = let
   val l_l_form = ref<jl>(0LL)
   val l_l_item = ref<jl>(0LL)
   val jret = ref<jl>(0LL)

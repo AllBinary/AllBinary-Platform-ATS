@@ -139,7 +139,7 @@ in
     0LL
   )
 end
-implement LicenseInitInfoUtil__m_write_1__pO (p_this: jl, p_p_initData: jl): jl = let
+implement LicenseInitInfoUtil__m_write_1__pO__xLicenseInitInfo (p_this: jl, p_p_initData: jl): jl = let
   val l_l_initData = ref<jl>(0LL)
   val l_l_tsUtil = ref<jl>(0LL)
   val l_l_dataOutputStream = ref<jl>(0LL)
@@ -147,7 +147,7 @@ implement LicenseInitInfoUtil__m_write_1__pO (p_this: jl, p_p_initData: jl): jl 
   val l_l_numberOfLicenseServers = ref<jl>(0LL)
   val l_l_licenseServerCrypted = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N71528 = ref<bool>(false)
+  val l_jfirst_N71648 = ref<bool>(false)
   val l_l_e = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -197,14 +197,14 @@ in
         !l_l_licenseServerCrypted := 0LL;
         (
           !l_l_index := 0LL;
-          !l_jfirst_N71528 := true;
+          !l_jfirst_N71648 := true;
           while (true)
             (
-              if not(!l_jfirst_N71528) then
+              if not(!l_jfirst_N71648) then
                 (
                   !l_l_index := ji((!l_l_index + 1LL))
                 );
-              !l_jfirst_N71528 := false;
+              !l_jfirst_N71648 := false;
               if not(jt(jb((!l_l_index < !l_l_numberOfLicenseServers)))) then
                 (
                   $break
@@ -278,7 +278,7 @@ implement LicenseInitInfoUtil__m_readAgain_1__pI (p_this: jl, p_p_initializeCoun
   val l_l_NEXT_FILE = ref<jl>(0LL)
   val l_l_licenseServerDecoded = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N72911 = ref<bool>(false)
+  val l_jfirst_N73031 = ref<bool>(false)
   val l_l_e = ref<jl>(0LL)
   val l_l_e2 = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -352,14 +352,14 @@ in
             !l_l_licenseServerDecoded := 0LL;
             (
               !l_l_index := 0LL;
-              !l_jfirst_N72911 := true;
+              !l_jfirst_N73031 := true;
               while (true)
                 (
-                  if not(!l_jfirst_N72911) then
+                  if not(!l_jfirst_N73031) then
                     (
                       !l_l_index := ji((!l_l_index + 1LL))
                     );
-                  !l_jfirst_N72911 := false;
+                  !l_jfirst_N73031 := false;
                   if not(jt(jb((!l_l_index < !l_l_numberOfLicenseServers)))) then
                     (
                       $break

@@ -66,7 +66,7 @@ in
         (!jret := 0LL; $raise JRet())
       );
     jr_discard(NoZBasicConstantVelocityMovement__initFields(p_this));
-    jr_discard(jm_setSpeedBasicDecimal_1__hO(p_this, !l_l_basicDecimal));
+    jr_discard(jm_setSpeedBasicDecimal_1__hO__xBasicDecimal(p_this, !l_l_basicDecimal));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -93,7 +93,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement NoZBasicConstantVelocityMovement__m_init_3__pOII (p_this: jl, p_p_speedBasicDecimal: jl, p_p_angle: jl, p_p_otherAngle: jl): jl = let
+implement NoZBasicConstantVelocityMovement__m_init_3__pOII__xBasicDecimal_int_int (p_this: jl, p_p_speedBasicDecimal: jl, p_p_angle: jl, p_p_otherAngle: jl): jl = let
   val l_l_speedBasicDecimal = ref<jl>(0LL)
   val l_l_angle = ref<jl>(0LL)
   val l_l_otherAngle = ref<jl>(0LL)
@@ -120,7 +120,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement NoZBasicConstantVelocityMovement__m_moveOutsideRadius_4__pOLII (p_this: jl, p_p_layer: jl, p_p_radius: jl, p_p_angle: jl, p_p_otherAngle: jl): jl = let
+implement NoZBasicConstantVelocityMovement__m_moveOutsideRadius_4__pOLII__xAllBinaryLayer_long_int_int (p_this: jl, p_p_layer: jl, p_p_radius: jl, p_p_angle: jl, p_p_otherAngle: jl): jl = let
   val l_l_layer = ref<jl>(0LL)
   val l_l_radius = ref<jl>(0LL)
   val l_l_angle = ref<jl>(0LL)
@@ -160,7 +160,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement NoZBasicConstantVelocityMovement__m_process_1__pO (p_this: jl, p_p_layer: jl): jl = let
+implement NoZBasicConstantVelocityMovement__m_process_1__pO__xAllBinaryGameLayer (p_this: jl, p_p_layer: jl): jl = let
   val l_l_layer = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -210,7 +210,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement NoZBasicConstantVelocityMovement__m_setVelocityProperties_1__pO (p_this: jl, p_p_velocityProperties: jl): jl = let
+implement NoZBasicConstantVelocityMovement__m_setVelocityProperties_1__pO__xBasicVelocityProperties (p_this: jl, p_p_velocityProperties: jl): jl = let
   val l_l_velocityProperties = ref<jl>(0LL)
 in
   (
@@ -219,7 +219,7 @@ in
     0LL
   )
 end
-implement NoZBasicConstantVelocityMovement__m_setSpeedBasicDecimal_1__pO (p_this: jl, p_p_speedBasicDecimal: jl): jl = let
+implement NoZBasicConstantVelocityMovement__m_setSpeedBasicDecimal_1__pO__xBasicDecimal (p_this: jl, p_p_speedBasicDecimal: jl): jl = let
   val l_l_speedBasicDecimal = ref<jl>(0LL)
 in
   (

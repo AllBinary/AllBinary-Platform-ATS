@@ -54,7 +54,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement CollisionProcessor__m_isCollision_2__pOO (p_this: jl, p_p_myLayer: jl, p_p_myLayer2: jl): jl = let
+implement CollisionProcessor__m_isCollision_2__pOO__xAllBinaryLayer_AllBinaryLayer (p_this: jl, p_p_myLayer: jl, p_p_myLayer2: jl): jl = let
   val l_l_myLayer = ref<jl>(0LL)
   val l_l_myLayer2 = ref<jl>(0LL)
   val jret = ref<jl>(0LL)

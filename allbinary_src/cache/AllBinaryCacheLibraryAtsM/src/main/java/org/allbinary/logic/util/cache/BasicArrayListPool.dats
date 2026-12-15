@@ -85,7 +85,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement BasicArrayListPool__m_remove_1__pO (p_this: jl, p_p_key: jl): jl = let
+implement BasicArrayListPool__m_remove_1__pO__xAny (p_this: jl, p_p_key: jl): jl = let
   val l_l_key = ref<jl>(0LL)
   val l_l_size = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -104,13 +104,13 @@ in
       )
     else
       (
-        (!jret := jm_getInstance_1__hO(BasicArrayListPool__uget_cacheableInterfaceFactoryInterface(p_this), !l_l_key); $raise JRet())
+        (!jret := jm_getInstance_1__hO__xAny(BasicArrayListPool__uget_cacheableInterfaceFactoryInterface(p_this), !l_l_key); $raise JRet())
       );
     0LL
     )
   with ~JRet() => !jret
 end
-implement BasicArrayListPool__m_addAll_1__pO (p_this: jl, p_p_usedList: jl): jl = let
+implement BasicArrayListPool__m_addAll_1__pO__xBasicArrayList (p_this: jl, p_p_usedList: jl): jl = let
   val l_l_usedList = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
   val l_jfirst_N67181 = ref<bool>(false)
@@ -135,7 +135,7 @@ in
             (
               $break
             );
-          jr_discard(jm_add_1__hO(p_this, !l_l_anyType));
+          jr_discard(jm_add_1__hO__xCacheableInterface(p_this, !l_l_anyType));
           if (!jexc != 0LL) then
             (
               $break
@@ -155,7 +155,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement BasicArrayListPool__m_releaseUsedBackToPool_1__pO (p_this: jl, p_p_usedList: jl): jl = let
+implement BasicArrayListPool__m_releaseUsedBackToPool_1__pO__xBasicArrayList (p_this: jl, p_p_usedList: jl): jl = let
   val l_l_usedList = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
   val l_jfirst_N67421 = ref<bool>(false)
@@ -187,7 +187,7 @@ in
                 (
                   $break
                 );
-              jr_discard(jm_add_1__hO(p_this, !l_l_list));
+              jr_discard(jm_add_1__hO__xBasicArrayListCacheable(p_this, !l_l_list));
               if (!jexc != 0LL) then
                 (
                   $break

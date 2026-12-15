@@ -96,7 +96,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement J2SEUtil__m_getHashMapAsArray_1__pO (p_this: jl, p_p_hashMap: jl): jl = let
+implement J2SEUtil__m_getHashMapAsArray_1__pO__xHashMap (p_this: jl, p_p_hashMap: jl): jl = let
   val l_l_hashMap = ref<jl>(0LL)
   val l_l_objectArray = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -114,7 +114,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement J2SEUtil__m_getMapAsArray_1__pO (p_this: jl, p_p_map: jl): jl = let
+implement J2SEUtil__m_getMapAsArray_1__pO__xMap (p_this: jl, p_p_map: jl): jl = let
   val l_l_map = ref<jl>(0LL)
   val l_l_objectArray = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -132,7 +132,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement J2SEUtil__m_getSetAsArray_1__pO (p_this: jl, p_p_set: jl): jl = let
+implement J2SEUtil__m_getSetAsArray_1__pO__xSet (p_this: jl, p_p_set: jl): jl = let
   val l_l_set = ref<jl>(0LL)
   val l_l_objectArray = ref<jl>(0LL)
   val jret = ref<jl>(0LL)

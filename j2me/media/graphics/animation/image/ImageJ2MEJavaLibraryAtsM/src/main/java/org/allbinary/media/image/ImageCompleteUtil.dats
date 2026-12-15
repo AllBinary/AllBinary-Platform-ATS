@@ -96,7 +96,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ImageCompleteUtil__m_waitForImage_2__pOS (p_this: jl, p_p_image: jl, p_p_name: jl): jl = let
+implement ImageCompleteUtil__m_waitForImage_2__pOS__xImage_String (p_this: jl, p_p_image: jl, p_p_name: jl): jl = let
   val l_l_image = ref<jl>(0LL)
   val l_l_name = ref<jl>(0LL)
 in

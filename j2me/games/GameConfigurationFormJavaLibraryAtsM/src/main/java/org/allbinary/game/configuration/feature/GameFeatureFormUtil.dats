@@ -110,7 +110,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement GameFeatureFormUtil__m_getChoiceGroup_3__pOSI (p_this: jl, p_p_hashtable: jl, p_p_name: jl, p_p_option: jl): jl = let
+implement GameFeatureFormUtil__m_getChoiceGroup_3__pOSI__xABHashtable_String_int (p_this: jl, p_p_hashtable: jl, p_p_name: jl, p_p_option: jl): jl = let
   val l_l_hashtable = ref<jl>(0LL)
   val l_l_name = ref<jl>(0LL)
   val l_l_option = ref<jl>(0LL)
@@ -122,7 +122,7 @@ implement GameFeatureFormUtil__m_getChoiceGroup_3__pOSI (p_this: jl, p_p_hashtab
   val l_l_GET_CHOICE_GROUP = ref<jl>(0LL)
   val l_l_size = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N80676 = ref<bool>(false)
+  val l_jfirst_N81198 = ref<bool>(false)
   val l_l_gameFeature = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -141,7 +141,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    !l_l_list := jm_get_1__hO(!l_l_hashtable, !l_l_name);
+    !l_l_list := jm_get_1__hO__xAny(!l_l_hashtable, !l_l_name);
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -160,14 +160,14 @@ in
       );
     (
       !l_l_index := 0LL;
-      !l_jfirst_N80676 := true;
+      !l_jfirst_N81198 := true;
       while (true)
         (
-          if not(!l_jfirst_N80676) then
+          if not(!l_jfirst_N81198) then
             (
               !l_l_index := ji((!l_l_index + 1LL))
             );
-          !l_jfirst_N80676 := false;
+          !l_jfirst_N81198 := false;
           if not(jt(jb((!l_l_index < !l_l_size)))) then
             (
               $break
@@ -192,7 +192,7 @@ in
             (
               $break
             );
-          if jt(jm_isFeature_1__hO(!l_l_features, !l_l_gameFeature)) then
+          if jt(jm_isFeature_1__hO__xFeature(!l_l_features, !l_l_gameFeature)) then
             (
               jr_discard(jm_setSelectedIndex_2__hIZ(!l_l_choiceGroup, !l_l_index, 1LL));
               if (!jexc != 0LL) then
@@ -211,7 +211,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement GameFeatureFormUtil__m_addChoiceGroup_3__pOOI (p_this: jl, p_p_form: jl, p_p_hashtable: jl, p_p_option: jl): jl = let
+implement GameFeatureFormUtil__m_addChoiceGroup_3__pOOI__xCommandForm_ABHashtable_int (p_this: jl, p_p_form: jl, p_p_hashtable: jl, p_p_option: jl): jl = let
   val l_l_form = ref<jl>(0LL)
   val l_l_hashtable = ref<jl>(0LL)
   val l_l_option = ref<jl>(0LL)
@@ -222,7 +222,7 @@ implement GameFeatureFormUtil__m_addChoiceGroup_3__pOOI (p_this: jl, p_p_form: j
   val l_l_objectArray = ref<jl>(0LL)
   val l_l_name = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N81493 = ref<bool>(false)
+  val l_jfirst_N82015 = ref<bool>(false)
   val jret = ref<jl>(0LL)
 in
   try
@@ -242,7 +242,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    !l_l_objectArray := jm_getKeysAsArray_1__hO(HashtableUtil__s_getInstance_0(), !l_l_hashtable);
+    !l_l_objectArray := jm_getKeysAsArray_1__hO__xABHashtable(HashtableUtil__s_getInstance_0(), !l_l_hashtable);
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -250,14 +250,14 @@ in
     !l_l_name := 0LL;
     (
       !l_l_index := 0LL;
-      !l_jfirst_N81493 := true;
+      !l_jfirst_N82015 := true;
       while (true)
         (
-          if not(!l_jfirst_N81493) then
+          if not(!l_jfirst_N82015) then
             (
               !l_l_index := ji((!l_l_index + 1LL))
             );
-          !l_jfirst_N81493 := false;
+          !l_jfirst_N82015 := false;
           if not(jt(jb((!l_l_index < !l_l_size)))) then
             (
               $break
@@ -277,7 +277,7 @@ in
             (
               $break
             );
-          jr_discard(jm_appendItem_2__hOO(GameFeatureFormUtil__uget_meUtil(p_this), !l_l_form, jm_getChoiceGroup_3__hOSI(p_this, !l_l_hashtable, !l_l_name, !l_l_option)));
+          jr_discard(jm_appendItem_2__hOO(GameFeatureFormUtil__uget_meUtil(p_this), !l_l_form, jm_getChoiceGroup_3__hOSI__xABHashtable_String_int(p_this, !l_l_hashtable, !l_l_name, !l_l_option)));
           if (!jexc != 0LL) then
             (
               $break
@@ -292,11 +292,11 @@ in
     )
   with ~JRet() => !jret
 end
-implement GameFeatureFormUtil__m_setDefault_1__pO (p_this: jl, p_p_form: jl): jl = let
+implement GameFeatureFormUtil__m_setDefault_1__pO__xCommandForm (p_this: jl, p_p_form: jl): jl = let
   val l_l_form = ref<jl>(0LL)
   val l_l_size = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N81983 = ref<bool>(false)
+  val l_jfirst_N82505 = ref<bool>(false)
   val l_l_item = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -310,14 +310,14 @@ in
       );
     (
       !l_l_index := 0LL;
-      !l_jfirst_N81983 := true;
+      !l_jfirst_N82505 := true;
       while (true)
         (
-          if not(!l_jfirst_N81983) then
+          if not(!l_jfirst_N82505) then
             (
               !l_l_index := ji((!l_l_index + 1LL))
             );
-          !l_jfirst_N81983 := false;
+          !l_jfirst_N82505 := false;
           if not(jt(jb((!l_l_index < !l_l_size)))) then
             (
               $break
@@ -329,7 +329,7 @@ in
             );
           if jt(jb(jisa(jclass(!l_l_item), jcid_GameConfigurationGauge))) then
             (
-              jr_discard(jm_setDefault_1__hO(GameConfigurationUtil__s_getInstance_0(), !l_l_item));
+              jr_discard(jm_setDefault_1__hO__xGameConfigurationGauge(GameConfigurationUtil__s_getInstance_0(), !l_l_item));
               if (!jexc != 0LL) then
                 (
                   $break
@@ -337,7 +337,7 @@ in
             )
           else (if jt(jb(jisa(jclass(!l_l_item), jcid_ChoiceGroup))) then
             (
-              jr_discard(jm_setDefault_1__hO(GameFeatureUtil__s_getInstance_0(), !l_l_item));
+              jr_discard(jm_setDefault_1__hO__xChoiceGroup(GameFeatureUtil__s_getInstance_0(), !l_l_item));
               if (!jexc != 0LL) then
                 (
                   $break

@@ -61,7 +61,7 @@ in
     jr_discard(RectangleFilledAdjustedAnimation__initFields(p_this));
     jr_discard(RectangleFilledAdjustedAnimation__uset_offsetX(p_this, !l_l_offsetX));
     jr_discard(RectangleFilledAdjustedAnimation__uset_offsetY(p_this, !l_l_offsetY));
-    jr_discard(jm_setBasicColorP_1__hO(p_this, !l_l_basicColor));
+    jr_discard(jm_setBasicColorP_1__hO__xBasicColor(p_this, !l_l_basicColor));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -93,7 +93,7 @@ in
     0LL
   )
 end
-implement RectangleFilledAdjustedAnimation__m_paintXY_3__pOII (p_this: jl, p_p_graphics: jl, p_p_x: jl, p_p_y: jl): jl = let
+implement RectangleFilledAdjustedAnimation__m_paintXY_3__pOII__xGraphics_int_int (p_this: jl, p_p_graphics: jl, p_p_x: jl, p_p_y: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
   val l_l_x = ref<jl>(0LL)
   val l_l_y = ref<jl>(0LL)
@@ -109,7 +109,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(RectangleFilledAnimation__m_paintXY_3__hOII(p_this, !l_l_graphics, ji((!l_l_x + RectangleFilledAdjustedAnimation__uget_offsetX(p_this))), ji((!l_l_y + RectangleFilledAdjustedAnimation__uget_offsetY(p_this)))));
+    jr_discard(RectangleFilledAnimation__m_paintXY_3__hOII__xGraphics_int_int(p_this, !l_l_graphics, ji((!l_l_x + RectangleFilledAdjustedAnimation__uget_offsetX(p_this))), ji((!l_l_y + RectangleFilledAdjustedAnimation__uget_offsetY(p_this)))));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -146,14 +146,14 @@ in
     )
   with ~JRet() => !jret
 end
-implement RectangleFilledAdjustedAnimation__m_setBasicColorP_1__pO (p_this: jl, p_p_basicColor: jl): jl = let
+implement RectangleFilledAdjustedAnimation__m_setBasicColorP_1__pO__xBasicColor (p_this: jl, p_p_basicColor: jl): jl = let
   val l_l_basicColor = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_basicColor := p_p_basicColor;
-    jr_discard(RectangleFilledAnimation__m_setBasicColorP_1__hO(p_this, !l_l_basicColor));
+    jr_discard(RectangleFilledAnimation__m_setBasicColorP_1__hO__xBasicColor(p_this, !l_l_basicColor));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

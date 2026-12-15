@@ -143,16 +143,16 @@ in
     0LL
   )
 end
-implement BasicPlayer__m_addPlayerListener_1__pO (p_this: jl, p_p_playerListener: jl): jl = let
+implement BasicPlayer__m_addPlayerListener_1__pO__xPlayerListener (p_this: jl, p_p_playerListener: jl): jl = let
   val l_l_playerListener = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_playerListener := p_p_playerListener;
-    if jt(jnot(jm_contains_1__hO(BasicPlayer__uget_listenersList(p_this), !l_l_playerListener))) then
+    if jt(jnot(jm_contains_1__hO__xPlayerListener(BasicPlayer__uget_listenersList(p_this), !l_l_playerListener))) then
       (
-        jr_discard(jm_add_1__hO(BasicPlayer__uget_listenersList(p_this), !l_l_playerListener));
+        jr_discard(jm_add_1__hO__xPlayerListener(BasicPlayer__uget_listenersList(p_this), !l_l_playerListener));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
@@ -162,14 +162,14 @@ in
     )
   with ~JRet() => !jret
 end
-implement BasicPlayer__m_removePlayerListener_1__pO (p_this: jl, p_p_playerListener: jl): jl = let
+implement BasicPlayer__m_removePlayerListener_1__pO__xPlayerListener (p_this: jl, p_p_playerListener: jl): jl = let
   val l_l_playerListener = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_playerListener := p_p_playerListener;
-    jr_discard(jm_remove_1__hO(BasicPlayer__uget_listenersList(p_this), !l_l_playerListener));
+    jr_discard(jm_remove_1__hO__xPlayerListener(BasicPlayer__uget_listenersList(p_this), !l_l_playerListener));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -227,7 +227,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement BasicPlayer__m_setTimeBase_1__pO (p_this: jl, p_p_timeBase: jl): jl = let
+implement BasicPlayer__m_setTimeBase_1__pO__xTimeBase (p_this: jl, p_p_timeBase: jl): jl = let
   val l_l_timeBase = ref<jl>(0LL)
 in
   (

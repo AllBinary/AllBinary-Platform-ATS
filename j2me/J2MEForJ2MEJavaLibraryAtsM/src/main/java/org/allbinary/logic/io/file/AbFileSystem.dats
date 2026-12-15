@@ -164,7 +164,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement AbFileSystem__m_readAsString_2__pSA (p_this: jl, p_p_fileName: jl, p_p_bytes: jl): jl = let
+implement AbFileSystem__m_readAsString_2__pSA__xString_byteA (p_this: jl, p_p_fileName: jl, p_p_bytes: jl): jl = let
   val l_l_fileName = ref<jl>(0LL)
   val l_l_bytes = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -178,7 +178,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement AbFileSystem__m_close_1__pO (p_this: jl, p_p_closeable: jl): jl = let
+implement AbFileSystem__m_close_1__pO__xAny (p_this: jl, p_p_closeable: jl): jl = let
   val l_l_closeable = ref<jl>(0LL)
   val l_l_inputStream = ref<jl>(0LL)
   val l_l_e = ref<jl>(0LL)

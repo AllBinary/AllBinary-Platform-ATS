@@ -183,7 +183,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement BooleanUtil__m_toStringFromBooleanArray_1__pA (p_this: jl, p_p_booleanArray: jl): jl = let
+implement BooleanUtil__m_toStringFromBooleanArray_1__pA__xbooleanA (p_this: jl, p_p_booleanArray: jl): jl = let
   val l_l_booleanArray = ref<jl>(0LL)
   val l_l_stringMaker = ref<jl>(0LL)
   val l_l_size = ref<jl>(0LL)

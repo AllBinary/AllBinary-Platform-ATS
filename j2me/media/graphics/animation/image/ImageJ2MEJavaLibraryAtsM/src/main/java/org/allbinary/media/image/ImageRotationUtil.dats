@@ -106,7 +106,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ImageRotationUtil__m_createRotatedImage_2__pOI (p_this: jl, p_p_originalImage: jl, p_p_rotationInDegrees: jl): jl = let
+implement ImageRotationUtil__m_createRotatedImage_2__pOI__xImage_int (p_this: jl, p_p_originalImage: jl, p_p_rotationInDegrees: jl): jl = let
   val l_l_originalImage = ref<jl>(0LL)
   val l_l_rotationInDegrees = ref<jl>(0LL)
   val jret = ref<jl>(0LL)

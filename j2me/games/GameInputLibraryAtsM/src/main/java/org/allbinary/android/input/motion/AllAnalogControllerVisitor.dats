@@ -68,7 +68,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement AllAnalogControllerVisitor__m_process_2__pOO (p_this: jl, p_p_allbinaryLayerManager: jl, p_p_analogLocationInputProcessor: jl): jl = let
+implement AllAnalogControllerVisitor__m_process_2__pOO__xAllBinaryLayerManager_AnalogLocationInputProcessor (p_this: jl, p_p_allbinaryLayerManager: jl, p_p_analogLocationInputProcessor: jl): jl = let
   val l_l_allbinaryLayerManager = ref<jl>(0LL)
   val l_l_analogLocationInputProcessor = ref<jl>(0LL)
   val l_l_analogLocationInputList = ref<jl>(0LL)
@@ -106,7 +106,7 @@ in
             (
               $break
             );
-          jr_discard(jm_process_2__hOO(!l_l_analogLocationInputProcessor, !l_l_allbinaryLayerManager, !l_l_analogLocationInput));
+          jr_discard(jm_process_2__hOO__xAllBinaryLayerManager_AnalogLocationInput(!l_l_analogLocationInputProcessor, !l_l_allbinaryLayerManager, !l_l_analogLocationInput));
           if (!jexc != 0LL) then
             (
               $break

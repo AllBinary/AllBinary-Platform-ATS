@@ -111,7 +111,7 @@ in
     0LL
   )
 end
-implement DemoGameBehavior__m_pause_1__pO (p_this: jl, p_p_allBinaryGameCanvas: jl): jl = let
+implement DemoGameBehavior__m_pause_1__pO__xAllBinaryGameCanvas (p_this: jl, p_p_allBinaryGameCanvas: jl): jl = let
   val l_l_allBinaryGameCanvas = ref<jl>(0LL)
 in
   (
@@ -119,7 +119,7 @@ in
     0LL
   )
 end
-implement DemoGameBehavior__m_unPause_1__pO (p_this: jl, p_p_allBinaryGameCanvas: jl): jl = let
+implement DemoGameBehavior__m_unPause_1__pO__xAllBinaryGameCanvas (p_this: jl, p_p_allBinaryGameCanvas: jl): jl = let
   val l_l_allBinaryGameCanvas = ref<jl>(0LL)
 in
   (
@@ -127,7 +127,7 @@ in
     0LL
   )
 end
-implement DemoGameBehavior__m_updateTouch_1__pO (p_this: jl, p_p_allBinaryGameCanvas: jl): jl = let
+implement DemoGameBehavior__m_updateTouch_1__pO__xAllBinaryGameCanvas (p_this: jl, p_p_allBinaryGameCanvas: jl): jl = let
   val l_l_allBinaryGameCanvas = ref<jl>(0LL)
 in
   (
@@ -135,7 +135,7 @@ in
     0LL
   )
 end
-implement DemoGameBehavior__m_updateScreenButtonPaintable_1__pO (p_this: jl, p_p_allBinaryGameCanvas: jl): jl = let
+implement DemoGameBehavior__m_updateScreenButtonPaintable_1__pO__xAllBinaryGameCanvas (p_this: jl, p_p_allBinaryGameCanvas: jl): jl = let
   val l_l_allBinaryGameCanvas = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -151,7 +151,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement DemoGameBehavior__m_setGameState_1__pO (p_this: jl, p_p_allBinaryGameCanvas: jl): jl = let
+implement DemoGameBehavior__m_setGameState_1__pO__xAllBinaryGameCanvas (p_this: jl, p_p_allBinaryGameCanvas: jl): jl = let
   val l_l_allBinaryGameCanvas = ref<jl>(0LL)
 in
   (
@@ -159,7 +159,7 @@ in
     0LL
   )
 end
-implement DemoGameBehavior__m_removeAllGameKeyInputListeners_1__pO (p_this: jl, p_p_allBinaryGameCanvas: jl): jl = let
+implement DemoGameBehavior__m_removeAllGameKeyInputListeners_1__pO__xAllBinaryGameCanvas (p_this: jl, p_p_allBinaryGameCanvas: jl): jl = let
   val l_l_allBinaryGameCanvas = ref<jl>(0LL)
 in
   (
@@ -167,7 +167,7 @@ in
     0LL
   )
 end
-implement DemoGameBehavior__m_updateEndGameProcessor_1__pO (p_this: jl, p_p_allBinaryGameCanvas: jl): jl = let
+implement DemoGameBehavior__m_updateEndGameProcessor_1__pO__xAllBinaryGameCanvas (p_this: jl, p_p_allBinaryGameCanvas: jl): jl = let
   val l_l_allBinaryGameCanvas = ref<jl>(0LL)
 in
   (
@@ -175,7 +175,7 @@ in
     0LL
   )
 end
-implement DemoGameBehavior__m_buildGame_1__pO (p_this: jl, p_p_allBinaryGameCanvas: jl): jl = let
+implement DemoGameBehavior__m_buildGame_1__pO__xAllBinaryGameCanvas (p_this: jl, p_p_allBinaryGameCanvas: jl): jl = let
   val l_l_allBinaryGameCanvas = ref<jl>(0LL)
 in
   (
@@ -183,7 +183,7 @@ in
     0LL
   )
 end
-implement DemoGameBehavior__m_run_1__pO (p_this: jl, p_p_allBinaryGameCanvas: jl): jl = let
+implement DemoGameBehavior__m_run_1__pO__xAllBinaryGameCanvas (p_this: jl, p_p_allBinaryGameCanvas: jl): jl = let
   val l_l_allBinaryGameCanvas = ref<jl>(0LL)
   val l_l_commonStrings = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -205,7 +205,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement DemoGameBehavior__m_setHighScore_6__pOOSLZZ (p_this: jl, p_p_abeClientInformation: jl, p_p_allBinaryGameCanvas: jl, p_p_name: jl, p_p_score: jl, p_p_autoSubmit: jl, p_p_isLast: jl): jl = let
+implement DemoGameBehavior__m_setHighScore_6__pOOSLZZ__xAbeClientInformationInterface_AllBinaryGameCanvas_String_long_boolean_boolean (p_this: jl, p_p_abeClientInformation: jl, p_p_allBinaryGameCanvas: jl, p_p_name: jl, p_p_score: jl, p_p_autoSubmit: jl, p_p_isLast: jl): jl = let
   val l_l_abeClientInformation = ref<jl>(0LL)
   val l_l_allBinaryGameCanvas = ref<jl>(0LL)
   val l_l_name = ref<jl>(0LL)

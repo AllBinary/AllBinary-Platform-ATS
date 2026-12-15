@@ -75,7 +75,7 @@ in
         (!jret := 0LL; $raise JRet())
       );
     jr_discard(SimpleWeaponLayer__initFields(p_this));
-    jr_discard(jm_setCollidableInferface_1__hO(p_this, CollidableWeaponBehavior__new_1(1LL)));
+    jr_discard(jm_setCollidableInferface_1__hO__xCollidableWeaponBehavior(p_this, CollidableWeaponBehavior__new_1(1LL)));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

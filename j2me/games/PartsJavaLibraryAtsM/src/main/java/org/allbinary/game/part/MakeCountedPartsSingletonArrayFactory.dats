@@ -110,7 +110,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement MakeCountedPartsSingletonArrayFactory__m_getUpdated_1__pA (p_this: jl, p_p_partInterfaceArray: jl): jl = let
+implement MakeCountedPartsSingletonArrayFactory__m_getUpdated_1__pA__xPartInterfaceA (p_this: jl, p_p_partInterfaceArray: jl): jl = let
   val l_l_partInterfaceArray = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
   val l_jfirst_N69594 = ref<bool>(false)
@@ -190,7 +190,7 @@ in
             (
               $break
             );
-          jr_discard(jm_add_1__hO(MakeCountedPartsSingletonArrayFactory__uget_list(p_this), CountedLayerInterfaceFactoryPart__new_2(0LL, !l_l_layerInterfaceFactoryInterface)));
+          jr_discard(jm_add_1__hO__xCountedLayerInterfaceFactoryPart(MakeCountedPartsSingletonArrayFactory__uget_list(p_this), CountedLayerInterfaceFactoryPart__new_2(0LL, !l_l_layerInterfaceFactoryInterface)));
           if (!jexc != 0LL) then
             (
               $break

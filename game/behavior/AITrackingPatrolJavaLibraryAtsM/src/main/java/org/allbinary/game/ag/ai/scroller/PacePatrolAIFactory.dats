@@ -68,7 +68,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement PacePatrolAIFactory__m_getInstance_3__pOOO (p_this: jl, p_p_hashtable: jl, p_p_ownerLayerInterface: jl, p_p_gameInput: jl): jl = let
+implement PacePatrolAIFactory__m_getInstance_3__pOOO__xABHashtable_AllBinaryLayer_GameInput (p_this: jl, p_p_hashtable: jl, p_p_ownerLayerInterface: jl, p_p_gameInput: jl): jl = let
   val l_l_hashtable = ref<jl>(0LL)
   val l_l_ownerLayerInterface = ref<jl>(0LL)
   val l_l_gameInput = ref<jl>(0LL)

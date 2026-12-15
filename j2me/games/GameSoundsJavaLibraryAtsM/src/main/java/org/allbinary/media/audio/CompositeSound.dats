@@ -76,7 +76,7 @@ implement CompositeSound__m_init_0 (p_this: jl): jl = let
 in
   try
     (
-    jr_discard(jm_setPlayerP_1__hO(p_this, PlayerComposite__new_2(AllBinaryMediaManager__s_createPlayer_1__hU(jm_getResource_0(p_this)), 570LL)));
+    jr_discard(jm_setPlayerP_1__hO__xPlayerComposite(p_this, PlayerComposite__new_2(AllBinaryMediaManager__s_createPlayer_1__hU(jm_getResource_0(p_this)), 570LL)));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

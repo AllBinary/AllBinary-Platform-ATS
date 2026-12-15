@@ -68,7 +68,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement AnalogControllerVisitor__m_process_2__pOO (p_this: jl, p_p_allbinaryLayerManager: jl, p_p_analogLocationInputProcessor: jl): jl = let
+implement AnalogControllerVisitor__m_process_2__pOO__xAllBinaryLayerManager_AnalogLocationInputProcessor (p_this: jl, p_p_allbinaryLayerManager: jl, p_p_analogLocationInputProcessor: jl): jl = let
   val l_l_allbinaryLayerManager = ref<jl>(0LL)
   val l_l_analogLocationInputProcessor = ref<jl>(0LL)
 in

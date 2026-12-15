@@ -67,7 +67,7 @@ in
       );
     jr_discard(VectorExplosionAnimationFactory__initFields(p_this));
     jr_discard(VectorExplosionAnimationFactory__uset_animationBehaviorFactory(p_this, !l_l_animationBehaviorFactory));
-    jr_discard(jm_setBasicColorP_1__hO(p_this, !l_l_basicColor));
+    jr_discard(jm_setBasicColorP_1__hO__xBasicColor(p_this, !l_l_basicColor));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -93,7 +93,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement VectorExplosionAnimationFactory__m_getInstanceAnimation_1__pO (p_this: jl, p_p_animationInterface: jl): jl = let
+implement VectorExplosionAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation (p_this: jl, p_p_animationInterface: jl): jl = let
   val l_l_animationInterface = ref<jl>(0LL)
   val l_l_vectorRotationAnimationInterface = ref<jl>(0LL)
   val l_l_frame = ref<jl>(0LL)
@@ -125,7 +125,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement VectorExplosionAnimationFactory__m_setBasicColorP_1__pO (p_this: jl, p_p_basicColor: jl): jl = let
+implement VectorExplosionAnimationFactory__m_setBasicColorP_1__pO__xBasicColor (p_this: jl, p_p_basicColor: jl): jl = let
   val l_l_basicColor = ref<jl>(0LL)
 in
   (

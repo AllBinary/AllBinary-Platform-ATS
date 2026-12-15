@@ -645,7 +645,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement GameMidlet__m_commandAction_2__pOO (p_this: jl, p_p_command: jl, p_p_displayable: jl): jl = let
+implement GameMidlet__m_commandAction_2__pOO__xCommand_Displayable (p_this: jl, p_p_command: jl, p_p_displayable: jl): jl = let
   val l_l_command = ref<jl>(0LL)
   val l_l_displayable = ref<jl>(0LL)
   val l_l_displayableAsString = ref<jl>(0LL)
@@ -733,7 +733,7 @@ in
           (
             if jt(jb((jt(jb((jm_getCurrent_0(jm_getDisplay_0(p_this)) != !l_l_gameCanvasRunnableInterface))) && jt(jb((jm_getType_0(!l_l_allbinaryGameCanvasRunnableInterface) != jm_getType_0(NullGameCanvasRunnable__sget_NULL_GAME_CANVAS_RUNNABLE()))))))) then
               (
-                jr_discard(jm_setDisplay_1__hO(p_this, !l_l_gameCanvasRunnableInterface));
+                jr_discard(jm_setDisplay_1__hO__xDisplayable(p_this, !l_l_gameCanvasRunnableInterface));
                 if (!jexc != 0LL) then
                   (
                     $break
@@ -753,7 +753,7 @@ in
               (
                 $break
               );
-            jr_discard(jm_setDisplay_1__hO(p_this, !l_l_gameCanvasRunnableInterface));
+            jr_discard(jm_setDisplay_1__hO__xDisplayable(p_this, !l_l_gameCanvasRunnableInterface));
             if (!jexc != 0LL) then
               (
                 $break
@@ -774,7 +774,7 @@ in
                     $break
                   )
               );
-            jr_discard(jm_fireEvent_1__hO(GameMidletEventHandler__s_getInstance_0(), DemoGameMidletEvent__new_2(p_this, jgetf_NONE(DemoGameMidletStateFactory__s_getInstance_0()))));
+            jr_discard(jm_fireEvent_1__hO__xDemoGameMidletEvent(GameMidletEventHandler__s_getInstance_0(), DemoGameMidletEvent__new_2(p_this, jgetf_NONE(DemoGameMidletStateFactory__s_getInstance_0()))));
             if (!jexc != 0LL) then
               (
                 $break
@@ -852,9 +852,9 @@ in
               (
                 $break
               );
-            if jt(jb((jt(jb((jm_size_0(!l_l_list) > 0LL))) && jt(jnot(jm_isPurchased_1__hO(!l_l_inApplicationPurchaseFactory, !l_l_lockableFeature)))))) then
+            if jt(jb((jt(jb((jm_size_0(!l_l_list) > 0LL))) && jt(jnot(jm_isPurchased_1__hO__xLockableFeature(!l_l_inApplicationPurchaseFactory, !l_l_lockableFeature)))))) then
               (
-                jr_discard(jm_purchase_1__hO(!l_l_inApplicationPurchaseFactory, !l_l_lockableFeature));
+                jr_discard(jm_purchase_1__hO__xLockableFeature(!l_l_inApplicationPurchaseFactory, !l_l_lockableFeature));
                 if (!jexc != 0LL) then
                   (
                     $break
@@ -922,7 +922,7 @@ in
               (
                 $break
               );
-            jr_discard(jm_setDisplay_1__hO(p_this, !l_l_displayable));
+            jr_discard(jm_setDisplay_1__hO__xDisplayable(p_this, !l_l_displayable));
             if (!jexc != 0LL) then
               (
                 $break
@@ -941,7 +941,7 @@ in
               (
                 $break
               );
-            jr_discard(jm_setDisplay_1__hO(p_this, !l_l_displayable));
+            jr_discard(jm_setDisplay_1__hO__xDisplayable(p_this, !l_l_displayable));
             if (!jexc != 0LL) then
               (
                 $break
@@ -1000,7 +1000,7 @@ in
             !l_l_tempDisplayable := !l_l_displayable;
             if jt(jb(jisa(jclass(!l_l_tempDisplayable), jcid_GameOptionsForm))) then
               (
-                jr_discard(jm_setDefault_1__hO(GameFeatureFormUtil__s_getInstance_0(), !l_l_tempDisplayable));
+                jr_discard(jm_setDefault_1__hO__xCommandForm(GameFeatureFormUtil__s_getInstance_0(), !l_l_tempDisplayable));
                 if (!jexc != 0LL) then
                   (
                     $break
@@ -1025,13 +1025,13 @@ in
                 $break
               )
           )
-        else (if jt(jm_isHighScoreCommand_1__hO(HighScoreCommandsFactory__s_getInstance_0(), !l_l_command)) then
+        else (if jt(jm_isHighScoreCommand_1__hO__xCommand(HighScoreCommandsFactory__s_getInstance_0(), !l_l_command)) then
           (
             !l_l_tempDisplayable_3 := !l_l_displayable;
             if jt(jb(jisa(jclass(!l_l_tempDisplayable_3), jcid_HighScoresCanvas))) then
               (
                 !l_l_highScoresCanvas := !l_l_tempDisplayable_3;
-                jr_discard(jm_updateCommand_1__hO(!l_l_highScoresCanvas, !l_l_command));
+                jr_discard(jm_updateCommand_1__hO__xCommand(!l_l_highScoresCanvas, !l_l_command));
                 if (!jexc != 0LL) then
                   (
                     $break
@@ -1126,7 +1126,7 @@ in
               (
                 $break
               );
-            jr_discard(jm_setItemStateListener_1__hO(!l_l_inGameOptionsForm, !l_l_allbinaryGameCanvasRunnableInterface));
+            jr_discard(jm_setItemStateListener_1__hO__xGameCanvasRunnableInterface(!l_l_inGameOptionsForm, !l_l_allbinaryGameCanvasRunnableInterface));
             if (!jexc != 0LL) then
               (
                 $break
@@ -1144,7 +1144,7 @@ in
               (
                 $break
               );
-            jr_discard(jm_setDefault_1__hO(GameFeatureFormUtil__s_getInstance_0(), !l_l_inGameOptionsForm_2));
+            jr_discard(jm_setDefault_1__hO__xInGameOptionsForm(GameFeatureFormUtil__s_getInstance_0(), !l_l_inGameOptionsForm_2));
             if (!jexc != 0LL) then
               (
                 $break
@@ -1278,7 +1278,7 @@ in
                   (
                     $break
                   );
-                jr_discard(jm_setLoadGameForm_1__hO(p_this, LoadGameForm__new_4(p_this, jr_str("Load Game"), jm_getBackgroundBasicColor_0(!l_l_layerManager_2), jm_getForegroundBasicColor_0(!l_l_layerManager_2))));
+                jr_discard(jm_setLoadGameForm_1__hO__xLoadGameForm(p_this, LoadGameForm__new_4(p_this, jr_str("Load Game"), jm_getBackgroundBasicColor_0(!l_l_layerManager_2), jm_getForegroundBasicColor_0(!l_l_layerManager_2))));
                 if (!jexc != 0LL) then
                   (
                     $break
@@ -1564,7 +1564,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement GameMidlet__m_onEvent_1__pO (p_this: jl, p_p_eventObject: jl): jl = let
+implement GameMidlet__m_onEvent_1__pO__xAllBinaryEventObject (p_this: jl, p_p_eventObject: jl): jl = let
   val l_l_eventObject = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -1767,7 +1767,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement GameMidlet__m_setGameCanvasRunnableInterface_1__pO (p_this: jl, p_p_gameCanvasRunnableInterface: jl): jl = let
+implement GameMidlet__m_setGameCanvasRunnableInterface_1__pO__xGameCanvasRunnableInterface (p_this: jl, p_p_gameCanvasRunnableInterface: jl): jl = let
   val l_l_gameCanvasRunnableInterface = ref<jl>(0LL)
 in
   (
@@ -1865,14 +1865,14 @@ in
             (!jret := 0LL; $raise JRet())
           );
         !l_l_key := 0LL;
-        while (jt(jm_hasMoreElements_1__hO(GameMidlet__uget_enumerationUtil(p_this), !l_l_enumeration)))
+        while (jt(jm_hasMoreElements_1__hO__xEnumeration(GameMidlet__uget_enumerationUtil(p_this), !l_l_enumeration)))
           (
-            !l_l_key := jm_nextElement_1__hO(GameMidlet__uget_enumerationUtil(p_this), !l_l_enumeration);
+            !l_l_key := jm_nextElement_1__hO__xEnumeration(GameMidlet__uget_enumerationUtil(p_this), !l_l_enumeration);
             if (!jexc != 0LL) then
               (
                 $break
               );
-            jr_discard(jm_put_2__hOU(!l_l_hashtable, !l_l_key, jm_get_1__hO(!l_l_currentHashtable, !l_l_key)));
+            jr_discard(jm_put_2__hOU(!l_l_hashtable, !l_l_key, jm_get_1__hO__xAny(!l_l_currentHashtable, !l_l_key)));
             if (!jexc != 0LL) then
               (
                 $break
@@ -1888,7 +1888,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement GameMidlet__m_setLoadGameForm_1__pO (p_this: jl, p_p_loadGameForm: jl): jl = let
+implement GameMidlet__m_setLoadGameForm_1__pO__xLoadGameForm (p_this: jl, p_p_loadGameForm: jl): jl = let
   val l_l_loadGameForm = ref<jl>(0LL)
 in
   (

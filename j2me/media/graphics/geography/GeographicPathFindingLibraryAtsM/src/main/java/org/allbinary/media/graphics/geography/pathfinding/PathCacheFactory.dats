@@ -121,7 +121,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement PathCacheFactory__m_add_2__pOO (p_this: jl, p_p_pathId: jl, p_p_list: jl): jl = let
+implement PathCacheFactory__m_add_2__pOO__xInteger_BasicArrayList (p_this: jl, p_p_pathId: jl, p_p_list: jl): jl = let
   val l_l_pathId = ref<jl>(0LL)
   val l_l_list = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -130,7 +130,7 @@ in
     (
     !l_l_pathId := p_p_pathId;
     !l_l_list := p_p_list;
-    jr_discard(jm_put_2__hOO(PathCacheFactory__uget_hashtable(p_this), !l_l_pathId, !l_l_list));
+    jr_discard(jm_put_2__hOO__xInteger_BasicArrayList(PathCacheFactory__uget_hashtable(p_this), !l_l_pathId, !l_l_list));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -139,14 +139,14 @@ in
     )
   with ~JRet() => !jret
 end
-implement PathCacheFactory__m_remove_1__pO (p_this: jl, p_p_pathId: jl): jl = let
+implement PathCacheFactory__m_remove_1__pO__xInteger (p_this: jl, p_p_pathId: jl): jl = let
   val l_l_pathId = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_pathId := p_p_pathId;
-    jr_discard(jm_remove_1__hO(PathCacheFactory__uget_hashtable(p_this), !l_l_pathId));
+    jr_discard(jm_remove_1__hO__xInteger(PathCacheFactory__uget_hashtable(p_this), !l_l_pathId));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -177,7 +177,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement PathCacheFactory__m_getOrCreate_1__pO (p_this: jl, p_p_pathIdInteger: jl): jl = let
+implement PathCacheFactory__m_getOrCreate_1__pO__xInteger (p_this: jl, p_p_pathIdInteger: jl): jl = let
   val l_l_pathIdInteger = ref<jl>(0LL)
   val l_l_listCanBeNull = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -185,7 +185,7 @@ in
   try
     (
     !l_l_pathIdInteger := p_p_pathIdInteger;
-    !l_l_listCanBeNull := jm_get_1__hO(PathCacheFactory__uget_hashtable(p_this), !l_l_pathIdInteger);
+    !l_l_listCanBeNull := jm_get_1__hO__xInteger(PathCacheFactory__uget_hashtable(p_this), !l_l_pathIdInteger);
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

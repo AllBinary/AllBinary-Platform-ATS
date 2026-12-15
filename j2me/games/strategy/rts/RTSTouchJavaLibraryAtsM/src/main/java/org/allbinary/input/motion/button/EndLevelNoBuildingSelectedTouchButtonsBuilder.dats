@@ -106,7 +106,7 @@ in
           (
             $break
           );
-        jr_discard(jm_addList_1__hO(p_this, !l_l_list));
+        jr_discard(jm_addList_1__hO__xBasicArrayList(p_this, !l_l_list));
         if (!jexc != 0LL) then
           (
             $break

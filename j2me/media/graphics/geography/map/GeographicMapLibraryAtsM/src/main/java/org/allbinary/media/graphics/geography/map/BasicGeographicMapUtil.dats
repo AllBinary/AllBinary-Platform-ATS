@@ -105,7 +105,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement BasicGeographicMapUtil__m_getBorderingRow_2__pIO (p_this: jl, p_p_direction: jl, p_p_oldGeographicMapCellPosition: jl): jl = let
+implement BasicGeographicMapUtil__m_getBorderingRow_2__pIO__xint_GeographicMapCellPosition (p_this: jl, p_p_direction: jl, p_p_oldGeographicMapCellPosition: jl): jl = let
   val l_l_direction = ref<jl>(0LL)
   val l_l_oldGeographicMapCellPosition = ref<jl>(0LL)
   val l_l_LOCATION_CHANGE = ref<jl>(0LL)
@@ -156,7 +156,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement BasicGeographicMapUtil__m_getBorderingColumn_2__pIO (p_this: jl, p_p_direction: jl, p_p_oldGeographicMapCellPosition: jl): jl = let
+implement BasicGeographicMapUtil__m_getBorderingColumn_2__pIO__xint_GeographicMapCellPosition (p_this: jl, p_p_direction: jl, p_p_oldGeographicMapCellPosition: jl): jl = let
   val l_l_direction = ref<jl>(0LL)
   val l_l_oldGeographicMapCellPosition = ref<jl>(0LL)
   val l_l_LOCATION_CHANGE = ref<jl>(0LL)
@@ -207,7 +207,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement BasicGeographicMapUtil__m_isSameCellPosition_2__pOO (p_this: jl, p_p_fromGeographicMapCellPosition: jl, p_p_toGeographicMapCellPosition: jl): jl = let
+implement BasicGeographicMapUtil__m_isSameCellPosition_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition (p_this: jl, p_p_fromGeographicMapCellPosition: jl, p_p_toGeographicMapCellPosition: jl): jl = let
   val l_l_fromGeographicMapCellPosition = ref<jl>(0LL)
   val l_l_toGeographicMapCellPosition = ref<jl>(0LL)
   val l_l_fromColumn = ref<jl>(0LL)
@@ -252,7 +252,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement BasicGeographicMapUtil__m_createAllBinaryTiledLayerArray_1__pA (p_this: jl, p_p_geographicMapInterfaceArray: jl): jl = let
+implement BasicGeographicMapUtil__m_createAllBinaryTiledLayerArray_1__pA__xBasicGeographicMapA (p_this: jl, p_p_geographicMapInterfaceArray: jl): jl = let
   val l_l_geographicMapInterfaceArray = ref<jl>(0LL)
   val l_l_tiledLayerArray = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -270,7 +270,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement BasicGeographicMapUtil__m_getAllBinaryTiledLayerArray_3__pAAI (p_this: jl, p_p_geographicMapInterfaceArray: jl, p_p_tiledLayerArray: jl, p_p_startIndex: jl): jl = let
+implement BasicGeographicMapUtil__m_getAllBinaryTiledLayerArray_3__pAAI__xBasicGeographicMapA_LayerA_int (p_this: jl, p_p_geographicMapInterfaceArray: jl, p_p_tiledLayerArray: jl, p_p_startIndex: jl): jl = let
   val l_l_geographicMapInterfaceArray = ref<jl>(0LL)
   val l_l_tiledLayerArray = ref<jl>(0LL)
   val l_l_startIndex = ref<jl>(0LL)
@@ -320,7 +320,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement BasicGeographicMapUtil__m_move_3__pAII (p_this: jl, p_p_geographicMapInterfaceArray: jl, p_p_dx: jl, p_p_dy: jl): jl = let
+implement BasicGeographicMapUtil__m_move_3__pAII__xBasicGeographicMapA_int_int (p_this: jl, p_p_geographicMapInterfaceArray: jl, p_p_dx: jl, p_p_dy: jl): jl = let
   val l_l_geographicMapInterfaceArray = ref<jl>(0LL)
   val l_l_dx = ref<jl>(0LL)
   val l_l_dy = ref<jl>(0LL)
@@ -367,7 +367,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement BasicGeographicMapUtil__m_setPosition_3__pAII (p_this: jl, p_p_geographicMapInterfaceArray: jl, p_p_x: jl, p_p_y: jl): jl = let
+implement BasicGeographicMapUtil__m_setPosition_3__pAII__xBasicGeographicMapA_int_int (p_this: jl, p_p_geographicMapInterfaceArray: jl, p_p_x: jl, p_p_y: jl): jl = let
   val l_l_geographicMapInterfaceArray = ref<jl>(0LL)
   val l_l_x = ref<jl>(0LL)
   val l_l_y = ref<jl>(0LL)

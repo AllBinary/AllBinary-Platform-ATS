@@ -73,7 +73,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ScrollSelectionFormHorizontalPaintable__m_paint_5__pOIOII (p_this: jl, p_p_graphics: jl, p_p_index: jl, p_p_item: jl, p_p_dx: jl, p_p_dy: jl): jl = let
+implement ScrollSelectionFormHorizontalPaintable__m_paint_5__pOIOII__xGraphics_int_ABCustomItem_int_int (p_this: jl, p_p_graphics: jl, p_p_index: jl, p_p_item: jl, p_p_dx: jl, p_p_dy: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
   val l_l_item = ref<jl>(0LL)
@@ -88,7 +88,7 @@ in
     !l_l_item := p_p_item;
     !l_l_dx := p_p_dx;
     !l_l_dy := p_p_dy;
-    (!jret := jm_paintItemHorizontal_5__hOIOII(ScrollSelectionFormHorizontalPaintable__uget_scrollSelectionForm(p_this), !l_l_graphics, !l_l_index, !l_l_item, !l_l_dx, !l_l_dy); $raise JRet());
+    (!jret := jm_paintItemHorizontal_5__hOIOII__xGraphics_int_ABCustomItem_int_int(ScrollSelectionFormHorizontalPaintable__uget_scrollSelectionForm(p_this), !l_l_graphics, !l_l_index, !l_l_item, !l_l_dx, !l_l_dy); $raise JRet());
     0LL
     )
   with ~JRet() => !jret

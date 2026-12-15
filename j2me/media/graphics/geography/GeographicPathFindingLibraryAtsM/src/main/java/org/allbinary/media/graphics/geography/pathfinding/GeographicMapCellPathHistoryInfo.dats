@@ -107,7 +107,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement GeographicMapCellPathHistoryInfo__m_setPreviousGeographicMapCellPosition_1__pO (p_this: jl, p_p_previousGeographicMapCellPosition: jl): jl = let
+implement GeographicMapCellPathHistoryInfo__m_setPreviousGeographicMapCellPosition_1__pO__xGeographicMapCellPosition (p_this: jl, p_p_previousGeographicMapCellPosition: jl): jl = let
   val l_l_previousGeographicMapCellPosition = ref<jl>(0LL)
 in
   (
@@ -126,7 +126,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement GeographicMapCellPathHistoryInfo__m_setPreviousOnPathGeographicMapCellPosition_1__pO (p_this: jl, p_p_previousOnPathGeographicMapCellPosition: jl): jl = let
+implement GeographicMapCellPathHistoryInfo__m_setPreviousOnPathGeographicMapCellPosition_1__pO__xGeographicMapCellPosition (p_this: jl, p_p_previousOnPathGeographicMapCellPosition: jl): jl = let
   val l_l_previousOnPathGeographicMapCellPosition = ref<jl>(0LL)
 in
   (
@@ -145,7 +145,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement GeographicMapCellPathHistoryInfo__m_setNextUnvisitedOnPathGeographicMapCellPosition_1__pO (p_this: jl, p_p_nextUnvisitedOnPathGeographicMapCellPosition: jl): jl = let
+implement GeographicMapCellPathHistoryInfo__m_setNextUnvisitedOnPathGeographicMapCellPosition_1__pO__xGeographicMapCellPosition (p_this: jl, p_p_nextUnvisitedOnPathGeographicMapCellPosition: jl): jl = let
   val l_l_nextUnvisitedOnPathGeographicMapCellPosition = ref<jl>(0LL)
 in
   (
@@ -164,7 +164,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement GeographicMapCellPathHistoryInfo__m_setNextOnPathGeographicMapCellPosition_1__pO (p_this: jl, p_p_nextOnPathGeographicMapCellPosition: jl): jl = let
+implement GeographicMapCellPathHistoryInfo__m_setNextOnPathGeographicMapCellPosition_1__pO__xGeographicMapCellPosition (p_this: jl, p_p_nextOnPathGeographicMapCellPosition: jl): jl = let
   val l_l_nextOnPathGeographicMapCellPosition = ref<jl>(0LL)
 in
   (
@@ -183,7 +183,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement GeographicMapCellPathHistoryInfo__m_setNextChosenOnPathGeographicMapCellPosition_1__pO (p_this: jl, p_p_nextChosenOnPathGeographicMapCellPosition: jl): jl = let
+implement GeographicMapCellPathHistoryInfo__m_setNextChosenOnPathGeographicMapCellPosition_1__pO__xGeographicMapCellPosition (p_this: jl, p_p_nextChosenOnPathGeographicMapCellPosition: jl): jl = let
   val l_l_nextChosenOnPathGeographicMapCellPosition = ref<jl>(0LL)
 in
   (

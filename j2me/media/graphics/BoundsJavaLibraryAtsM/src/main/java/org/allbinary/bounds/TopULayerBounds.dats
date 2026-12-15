@@ -71,7 +71,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement TopULayerBounds__m_visit_1__pO (p_this: jl, p_p_boundsVisitorInterface: jl): jl = let
+implement TopULayerBounds__m_visit_1__pO__xBoundsVisitorInterface (p_this: jl, p_p_boundsVisitorInterface: jl): jl = let
   val l_l_boundsVisitorInterface = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in

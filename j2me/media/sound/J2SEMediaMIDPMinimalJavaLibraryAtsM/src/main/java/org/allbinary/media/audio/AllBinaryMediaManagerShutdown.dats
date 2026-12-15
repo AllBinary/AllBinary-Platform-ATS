@@ -105,12 +105,12 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_putF_3__hSOS(!l_l_logUtil, jgetf_START(!l_l_commonStrings), AllBinaryMediaManagerShutdown__uget_instance(0LL), jr_str("shutdown")));
+    jr_discard(jm_putF_3__hSOS__xString_AllBinaryMediaManagerShutdown_String(!l_l_logUtil, jgetf_START(!l_l_commonStrings), AllBinaryMediaManagerShutdown__uget_instance(0LL), jr_str("shutdown")));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(AllBinaryMediaManager__s_shutdown_1__hO(!l_l_soundsFactoryInterface));
+    jr_discard(AllBinaryMediaManager__s_shutdown_1__hO__xSoundsFactoryInterface(!l_l_soundsFactoryInterface));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

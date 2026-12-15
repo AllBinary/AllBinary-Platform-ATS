@@ -73,7 +73,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement CollisionHelper__m_isCollidable_1__pO (p_this: jl, p_p_layerInterface: jl): jl = let
+implement CollisionHelper__m_isCollidable_1__pO__xCollidableCompositeLayer (p_this: jl, p_p_layerInterface: jl): jl = let
   val l_l_layerInterface = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -95,7 +95,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement CollisionHelper__m_setOwnerLayerInterface_1__pO (p_this: jl, p_p_sourceLayerInterface: jl): jl = let
+implement CollisionHelper__m_setOwnerLayerInterface_1__pO__xAllBinaryLayer (p_this: jl, p_p_sourceLayerInterface: jl): jl = let
   val l_l_sourceLayerInterface = ref<jl>(0LL)
 in
   (

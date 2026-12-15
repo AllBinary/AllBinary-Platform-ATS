@@ -83,14 +83,14 @@ in
     )
   with ~JRet() => !jret
 end
-implement MultipassNoCacheWaypoint__m_setAllBinaryGameLayerManager_1__pO (p_this: jl, p_p_allBinaryGameLayerManager: jl): jl = let
+implement MultipassNoCacheWaypoint__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager (p_this: jl, p_p_allBinaryGameLayerManager: jl): jl = let
   val l_l_allBinaryGameLayerManager = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_allBinaryGameLayerManager := p_p_allBinaryGameLayerManager;
-    jr_discard(WaypointBase__m_setAllBinaryGameLayerManager_1__hO(p_this, !l_l_allBinaryGameLayerManager));
+    jr_discard(WaypointBase__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(p_this, !l_l_allBinaryGameLayerManager));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -105,7 +105,7 @@ in
     0LL
   )
 end
-implement MultipassNoCacheWaypoint__m_getPathFindingInfo_1__pO (p_this: jl, p_p_geographicMapCellPosition: jl): jl = let
+implement MultipassNoCacheWaypoint__m_getPathFindingInfo_1__pO__xGeographicMapCellPosition (p_this: jl, p_p_geographicMapCellPosition: jl): jl = let
   val l_l_geographicMapCellPosition = ref<jl>(0LL)
   val l_l_startGeographicMapCellPosition = ref<jl>(0LL)
   val l_l_endGeographicMapCellPosition = ref<jl>(0LL)
@@ -122,7 +122,7 @@ in
     (
     !l_l_geographicMapCellPosition := p_p_geographicMapCellPosition;
     !l_l_startGeographicMapCellPosition := !l_l_geographicMapCellPosition;
-    !l_l_endGeographicMapCellPosition := jm_getEndGeographicMapCellPosition_1__hO(p_this, !l_l_startGeographicMapCellPosition);
+    !l_l_endGeographicMapCellPosition := jm_getEndGeographicMapCellPosition_1__hO__xGeographicMapCellPosition(p_this, !l_l_startGeographicMapCellPosition);
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -193,7 +193,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement MultipassNoCacheWaypoint__m_getPathsList_3__pOOO (p_this: jl, p_p_geographicMapCellPosition: jl, p_p_pathFindingInfo: jl, p_p_multipassState: jl): jl = let
+implement MultipassNoCacheWaypoint__m_getPathsList_3__pOOO__xGeographicMapCellPosition_PathFindingInfo_MultipassState (p_this: jl, p_p_geographicMapCellPosition: jl, p_p_pathFindingInfo: jl, p_p_multipassState: jl): jl = let
   val l_l_geographicMapCellPosition = ref<jl>(0LL)
   val l_l_pathFindingInfo = ref<jl>(0LL)
   val l_l_multipassState = ref<jl>(0LL)
@@ -226,7 +226,7 @@ in
           (
             $break
           );
-        !l_l_list := jm_createN_4__hOOIO(PathGenerator__s_getInstance_0(), !l_l_geographicMapInterface, !l_l_pathFindingInfo, 2LL, !l_l_multipassState);
+        !l_l_list := jm_createN_4__hOOIO__xBasicGeographicMap_PathFindingInfo_int_MultipassState(PathGenerator__s_getInstance_0(), !l_l_geographicMapInterface, !l_l_pathFindingInfo, 2LL, !l_l_multipassState);
         if (!jexc != 0LL) then
           (
             $break
@@ -270,12 +270,12 @@ in
     )
   with ~JRet() => !jret
 end
-implement MultipassNoCacheWaypoint__m_getEndGeographicMapCellPosition_1__pO (p_this: jl, p_p_startGeographicMapCellPosition: jl): jl = let
+implement MultipassNoCacheWaypoint__m_getEndGeographicMapCellPosition_1__pO__xGeographicMapCellPosition (p_this: jl, p_p_startGeographicMapCellPosition: jl): jl = let
   val l_l_startGeographicMapCellPosition = ref<jl>(0LL)
   val l_l_endList = ref<jl>(0LL)
   val l_l_endGeographicMapCellPosition = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N82012 = ref<bool>(false)
+  val l_jfirst_N82027 = ref<bool>(false)
   val jret = ref<jl>(0LL)
 in
   try
@@ -286,7 +286,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    !l_l_endGeographicMapCellPosition := jm_getRandom_1__hO(BasicArrayListUtil__s_getInstance_0(), !l_l_endList);
+    !l_l_endGeographicMapCellPosition := jm_getRandom_1__hO__xBasicArrayList(BasicArrayListUtil__s_getInstance_0(), !l_l_endList);
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -295,14 +295,14 @@ in
       (
         (
           !l_l_index := ji((jm_size_0(!l_l_endList) - 1LL));
-          !l_jfirst_N82012 := true;
+          !l_jfirst_N82027 := true;
           while (true)
             (
-              if not(!l_jfirst_N82012) then
+              if not(!l_jfirst_N82027) then
                 (
                   !l_l_index := ji((!l_l_index - 1LL))
                 );
-              !l_jfirst_N82012 := false;
+              !l_jfirst_N82027 := false;
               if not(jt(jb((!l_l_index >= 0LL)))) then
                 (
                   $break
@@ -328,7 +328,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement MultipassNoCacheWaypoint__m_onEvent_1__pO (p_this: jl, p_p_eventObject: jl): jl = let
+implement MultipassNoCacheWaypoint__m_onEvent_1__pO__xAllBinaryEventObject (p_this: jl, p_p_eventObject: jl): jl = let
   val l_l_eventObject = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -344,7 +344,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement MultipassNoCacheWaypoint__m_onBuildingEvent_1__pO (p_this: jl, p_p_event: jl): jl = let
+implement MultipassNoCacheWaypoint__m_onBuildingEvent_1__pO__xRTSLayerEvent (p_this: jl, p_p_event: jl): jl = let
   val l_l_event = ref<jl>(0LL)
 in
   (
@@ -366,7 +366,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement MultipassNoCacheWaypoint__m_visit_1__pO (p_this: jl, p_p_unitLayer: jl): jl = let
+implement MultipassNoCacheWaypoint__m_visit_1__pO__xPathFindingLayerInterface (p_this: jl, p_p_unitLayer: jl): jl = let
   val l_l_unitLayer = ref<jl>(0LL)
   val l_l_size = ref<jl>(0LL)
   val l_l_unitWaypointBehavior = ref<jl>(0LL)
@@ -401,7 +401,7 @@ in
               );
             if jt(jm_isDestroyed_0(!l_l_rtsLayer)) then
               (
-                jr_discard(jm_remove_1__hO(jm_getConnectedWaypointList_0(p_this), !l_l_rtsLayer));
+                jr_discard(jm_remove_1__hO__xCollidableDestroyableDamageableLayer(jm_getConnectedWaypointList_0(p_this), !l_l_rtsLayer));
                 if (!jexc != 0LL) then
                   (
                     $break
@@ -414,7 +414,7 @@ in
                   (
                     $break
                   );
-                jr_discard(jm_insertWaypoint_2__hIO(!l_l_unitWaypointBehavior, 0LL, !l_l_rtsLayer));
+                jr_discard(jm_insertWaypoint_2__hIO__xint_CollidableDestroyableDamageableLayer(!l_l_unitWaypointBehavior, 0LL, !l_l_rtsLayer));
                 if (!jexc != 0LL) then
                   (
                     $break

@@ -130,7 +130,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement GeographicMapCellPosition__m_setMidPoint_1__pO (p_this: jl, p_p_midPoint: jl): jl = let
+implement GeographicMapCellPosition__m_setMidPoint_1__pO__xGPoint (p_this: jl, p_p_midPoint: jl): jl = let
   val l_l_midPoint = ref<jl>(0LL)
 in
   (

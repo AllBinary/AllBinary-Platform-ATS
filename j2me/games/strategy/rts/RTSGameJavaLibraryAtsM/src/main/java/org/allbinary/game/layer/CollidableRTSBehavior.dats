@@ -71,7 +71,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement CollidableRTSBehavior__m_isCollision_2__pOO (p_this: jl, p_p_ownerLayer: jl, p_p_collidableInterfaceCompositeInterface: jl): jl = let
+implement CollidableRTSBehavior__m_isCollision_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer (p_this: jl, p_p_ownerLayer: jl, p_p_collidableInterfaceCompositeInterface: jl): jl = let
   val l_l_ownerLayer = ref<jl>(0LL)
   val l_l_collidableInterfaceCompositeInterface = ref<jl>(0LL)
   val l_l_collisionTypeFactory = ref<jl>(0LL)
@@ -87,7 +87,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    !l_l_collisionType := jm_getCollisionTypeWith_1__hO(jm_getCollidableInferface_0(!l_l_collidableInterfaceCompositeInterface), !l_l_ownerLayer);
+    !l_l_collisionType := jm_getCollisionTypeWith_1__hO__xCollidableCompositeLayer(jm_getCollidableInferface_0(!l_l_collidableInterfaceCompositeInterface), !l_l_ownerLayer);
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -96,7 +96,7 @@ in
       ()
     else (if jt(jb((!l_l_collisionType = jgetf_COLLISION(!l_l_collisionTypeFactory)))) then
       (
-        (!jret := CollidableDestroyableDamageableBehavior__m_isCollision_2__hOO(p_this, !l_l_ownerLayer, !l_l_collidableInterfaceCompositeInterface); $raise JRet())
+        (!jret := CollidableDestroyableDamageableBehavior__m_isCollision_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(p_this, !l_l_ownerLayer, !l_l_collidableInterfaceCompositeInterface); $raise JRet())
       )
     else
       (
@@ -114,7 +114,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement CollidableRTSBehavior__m_collide_2__pOO (p_this: jl, p_p_ownerLayer: jl, p_p_collidableInterfaceCompositeInterface: jl): jl = let
+implement CollidableRTSBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer (p_this: jl, p_p_ownerLayer: jl, p_p_collidableInterfaceCompositeInterface: jl): jl = let
   val l_l_ownerLayer = ref<jl>(0LL)
   val l_l_collidableInterfaceCompositeInterface = ref<jl>(0LL)
   val l_l_collisionTypeFactory = ref<jl>(0LL)
@@ -130,7 +130,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    !l_l_collisionType := jm_getCollisionTypeWith_1__hO(jm_getCollidableInferface_0(!l_l_collidableInterfaceCompositeInterface), !l_l_ownerLayer);
+    !l_l_collisionType := jm_getCollisionTypeWith_1__hO__xCollidableCompositeLayer(jm_getCollidableInferface_0(!l_l_collidableInterfaceCompositeInterface), !l_l_ownerLayer);
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -139,7 +139,7 @@ in
       ()
     else (if jt(jb((!l_l_collisionType = jgetf_COLLISION(!l_l_collisionTypeFactory)))) then
       (
-        jr_discard(CollidableDestroyableDamageableBehavior__m_collide_2__hOO(p_this, !l_l_ownerLayer, !l_l_collidableInterfaceCompositeInterface));
+        jr_discard(CollidableDestroyableDamageableBehavior__m_collide_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(p_this, !l_l_ownerLayer, !l_l_collidableInterfaceCompositeInterface));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
@@ -147,7 +147,7 @@ in
       )
     else
       (
-        jr_discard(jm_collideNone_2__hOO(p_this, !l_l_ownerLayer, !l_l_collidableInterfaceCompositeInterface));
+        jr_discard(jm_collideNone_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(p_this, !l_l_ownerLayer, !l_l_collidableInterfaceCompositeInterface));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
@@ -157,7 +157,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement CollidableRTSBehavior__m_collideNone_2__pOO (p_this: jl, p_p_ownerLayer: jl, p_p_collidableInterface: jl): jl = let
+implement CollidableRTSBehavior__m_collideNone_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer (p_this: jl, p_p_ownerLayer: jl, p_p_collidableInterface: jl): jl = let
   val l_l_ownerLayer = ref<jl>(0LL)
   val l_l_collidableInterface = ref<jl>(0LL)
 in

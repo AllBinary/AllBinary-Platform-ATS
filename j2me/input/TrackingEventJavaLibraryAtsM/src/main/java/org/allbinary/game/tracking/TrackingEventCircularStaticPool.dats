@@ -110,7 +110,7 @@ implement TrackingEventCircularStaticPool__m_init_0 (p_this: jl): jl = let
 in
   try
     (
-    jr_discard(jm_initAllBinaryEventCircularPool_1__hO(TrackingEventCircularStaticPool__uget_EVENT_POOL(p_this), TrackingEventFactory__new_0()));
+    jr_discard(jm_initAllBinaryEventCircularPool_1__hO__xTrackingEventFactory(TrackingEventCircularStaticPool__uget_EVENT_POOL(p_this), TrackingEventFactory__new_0()));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -119,7 +119,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement TrackingEventCircularStaticPool__m_getNextInstance_1__pO (p_this: jl, p_p_layerInterface: jl): jl = let
+implement TrackingEventCircularStaticPool__m_getNextInstance_1__pO__xAllBinaryLayer (p_this: jl, p_p_layerInterface: jl): jl = let
   val l_l_layerInterface = ref<jl>(0LL)
   val l_l_trackingEvent = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -132,7 +132,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_setLayerInterfaceForCircularStaticPool_1__hO(!l_l_trackingEvent, !l_l_layerInterface));
+    jr_discard(jm_setLayerInterfaceForCircularStaticPool_1__hO__xAllBinaryLayer(!l_l_trackingEvent, !l_l_layerInterface));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

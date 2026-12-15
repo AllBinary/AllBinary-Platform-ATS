@@ -110,7 +110,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement RepaintBehavior__m_repaint_1__pO (p_this: jl, p_p_canvas: jl): jl = let
+implement RepaintBehavior__m_repaint_1__pO__xCanvas (p_this: jl, p_p_canvas: jl): jl = let
   val l_l_canvas = ref<jl>(0LL)
 in
   (
@@ -118,7 +118,7 @@ in
     0LL
   )
 end
-implement RepaintBehavior__m_onChangeRepaint_1__pO (p_this: jl, p_p_canvas: jl): jl = let
+implement RepaintBehavior__m_onChangeRepaint_1__pO__xCanvas (p_this: jl, p_p_canvas: jl): jl = let
   val l_l_canvas = ref<jl>(0LL)
   val l_l_features = ref<jl>(0LL)
   val l_l_openGLFeatureFactory = ref<jl>(0LL)

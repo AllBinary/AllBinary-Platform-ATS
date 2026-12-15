@@ -141,7 +141,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement VisibleCellPositionsSingleton__m_init_1__pO (p_this: jl, p_p_simpleTiledLayer: jl): jl = let
+implement VisibleCellPositionsSingleton__m_init_1__pO__xSimpleTiledLayer (p_this: jl, p_p_simpleTiledLayer: jl): jl = let
   val l_l_simpleTiledLayer = ref<jl>(0LL)
   val l_l_rows = ref<jl>(0LL)
   val l_l_columns = ref<jl>(0LL)
@@ -177,7 +177,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_setSimpleTiledLayer_1__hO(p_this, !l_l_simpleTiledLayer));
+    jr_discard(jm_setSimpleTiledLayer_1__hO__xSimpleTiledLayer(p_this, !l_l_simpleTiledLayer));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -186,7 +186,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement VisibleCellPositionsSingleton__m_onEvent_1__pO (p_this: jl, p_p_eventObject: jl): jl = let
+implement VisibleCellPositionsSingleton__m_onEvent_1__pO__xAllBinaryEventObject (p_this: jl, p_p_eventObject: jl): jl = let
   val l_l_eventObject = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -202,7 +202,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement VisibleCellPositionsSingleton__m_onBuildingEvent_1__pO (p_this: jl, p_p_event: jl): jl = let
+implement VisibleCellPositionsSingleton__m_onBuildingEvent_1__pO__xRTSLayerEvent (p_this: jl, p_p_event: jl): jl = let
   val l_l_event = ref<jl>(0LL)
 in
   (
@@ -211,7 +211,7 @@ in
     0LL
   )
 end
-implement VisibleCellPositionsSingleton__m_onMoveEvent_1__pO (p_this: jl, p_p_scrollMapEvent: jl): jl = let
+implement VisibleCellPositionsSingleton__m_onMoveEvent_1__pO__xScrollMapEvent (p_this: jl, p_p_scrollMapEvent: jl): jl = let
   val l_l_scrollMapEvent = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -227,7 +227,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement VisibleCellPositionsSingleton__m_addStationaryCellPositions_1__pO (p_this: jl, p_p_list: jl): jl = let
+implement VisibleCellPositionsSingleton__m_addStationaryCellPositions_1__pO__xBasicArrayList (p_this: jl, p_p_list: jl): jl = let
   val l_l_list = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
   val l_jfirst_N71092 = ref<bool>(false)
@@ -271,7 +271,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement VisibleCellPositionsSingleton__m_removeStationaryCellPositions_1__pO (p_this: jl, p_p_list: jl): jl = let
+implement VisibleCellPositionsSingleton__m_removeStationaryCellPositions_1__pO__xBasicArrayList (p_this: jl, p_p_list: jl): jl = let
   val l_l_list = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
   val l_jfirst_N71354 = ref<bool>(false)
@@ -402,7 +402,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement VisibleCellPositionsSingleton__m_addCellPositions_1__pO (p_this: jl, p_p_list: jl): jl = let
+implement VisibleCellPositionsSingleton__m_addCellPositions_1__pO__xBasicArrayList (p_this: jl, p_p_list: jl): jl = let
   val l_l_list = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
   val l_jfirst_N72216 = ref<bool>(false)
@@ -446,7 +446,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement VisibleCellPositionsSingleton__m_isVisible_1__pO (p_this: jl, p_p_cellPosition: jl): jl = let
+implement VisibleCellPositionsSingleton__m_isVisible_1__pO__xCellPosition (p_this: jl, p_p_cellPosition: jl): jl = let
   val l_l_cellPosition = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -483,7 +483,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement VisibleCellPositionsSingleton__m_paint_1__pO (p_this: jl, p_p_graphics: jl): jl = let
+implement VisibleCellPositionsSingleton__m_paint_1__pO__xGraphics (p_this: jl, p_p_graphics: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -499,7 +499,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement VisibleCellPositionsSingleton__m_setSimpleTiledLayer_1__pO (p_this: jl, p_p_simpleTiledLayer: jl): jl = let
+implement VisibleCellPositionsSingleton__m_setSimpleTiledLayer_1__pO__xSimpleTiledLayer (p_this: jl, p_p_simpleTiledLayer: jl): jl = let
   val l_l_simpleTiledLayer = ref<jl>(0LL)
 in
   (

@@ -95,7 +95,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement AnimationInterfaceFactoryInterfaceComposite__m_setInitialScale_1__pO (p_this: jl, p_p_scaleProperties: jl): jl = let
+implement AnimationInterfaceFactoryInterfaceComposite__m_setInitialScale_1__pO__xScaleProperties (p_this: jl, p_p_scaleProperties: jl): jl = let
   val l_l_scaleProperties = ref<jl>(0LL)
 in
   (

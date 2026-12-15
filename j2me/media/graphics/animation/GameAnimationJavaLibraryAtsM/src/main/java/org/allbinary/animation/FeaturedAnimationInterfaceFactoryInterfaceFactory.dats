@@ -118,7 +118,7 @@ implement FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getRectangleXY_3_
   val l_l_scale = ref<jl>(0LL)
   val l_l_size = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N69182 = ref<bool>(false)
+  val l_jfirst_N69194 = ref<bool>(false)
   val l_l_featureInterface = ref<jl>(0LL)
   val l_l_rectangle = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -150,14 +150,14 @@ in
       );
     (
       !l_l_index := 0LL;
-      !l_jfirst_N69182 := true;
+      !l_jfirst_N69194 := true;
       while (true)
         (
-          if not(!l_jfirst_N69182) then
+          if not(!l_jfirst_N69194) then
             (
               !l_l_index := ji((!l_l_index + 1LL))
             );
-          !l_jfirst_N69182 := false;
+          !l_jfirst_N69194 := false;
           if not(jt(jb((!l_l_index < !l_l_size)))) then
             (
               $break
@@ -226,7 +226,7 @@ implement FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimation
   val l_l_featureInterface = ref<jl>(0LL)
   val l_l_animationInterfaceFactoryInterface = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N70174 = ref<bool>(false)
+  val l_jfirst_N70186 = ref<bool>(false)
   val l_l_NO_ANIMATION_AVAILABLE_FROM = ref<jl>(0LL)
   val l_l_FOR_FACTORIES = ref<jl>(0LL)
   val l_l_FOR_RESOURCE = ref<jl>(0LL)
@@ -235,12 +235,12 @@ implement FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimation
   val l_l_stringBuffer = ref<jl>(0LL)
   val l_l_size2 = ref<jl>(0LL)
   val l_l_index_2 = ref<jl>(0LL)
-  val l_jfirst_N71419 = ref<bool>(false)
+  val l_jfirst_N71431 = ref<bool>(false)
   val l_l_index_3 = ref<jl>(0LL)
-  val l_jfirst_N71660 = ref<bool>(false)
+  val l_jfirst_N71672 = ref<bool>(false)
   val l_l_stringBuffer_2 = ref<jl>(0LL)
   val l_l_index_4 = ref<jl>(0LL)
-  val l_jfirst_N70538 = ref<bool>(false)
+  val l_jfirst_N70550 = ref<bool>(false)
   val l_l_result = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -266,14 +266,14 @@ in
     !l_l_animationInterfaceFactoryInterface := 0LL;
     (
       !l_l_index := 0LL;
-      !l_jfirst_N70174 := true;
+      !l_jfirst_N70186 := true;
       while (true)
         (
-          if not(!l_jfirst_N70174) then
+          if not(!l_jfirst_N70186) then
             (
               !l_l_index := ji((!l_l_index + 1LL))
             );
-          !l_jfirst_N70174 := false;
+          !l_jfirst_N70186 := false;
           if not(jt(jb((!l_l_index < !l_l_size)))) then
             (
               $break
@@ -285,7 +285,7 @@ in
             );
           if jt(jm_isFeature_0(!l_l_featureInterface)) then
             (
-              jr_discard(jm_add_1__hO(!l_l_resourceTypeAvailableList, !l_l_featureInterface));
+              jr_discard(jm_add_1__hO__xFeatureResourceAnimationInterfaceFactoryInterface(!l_l_resourceTypeAvailableList, !l_l_featureInterface));
               if (!jexc != 0LL) then
                 (
                   $break
@@ -350,14 +350,14 @@ in
           );
         (
           !l_l_index_2 := 0LL;
-          !l_jfirst_N71419 := true;
+          !l_jfirst_N71431 := true;
           while (true)
             (
-              if not(!l_jfirst_N71419) then
+              if not(!l_jfirst_N71431) then
                 (
                   !l_l_index_2 := ji((!l_l_index_2 + 1LL))
                 );
-              !l_jfirst_N71419 := false;
+              !l_jfirst_N71431 := false;
               if not(jt(jb((!l_l_index_2 < !l_l_size2)))) then
                 (
                   $break
@@ -390,14 +390,14 @@ in
           );
         (
           !l_l_index_3 := 0LL;
-          !l_jfirst_N71660 := true;
+          !l_jfirst_N71672 := true;
           while (true)
             (
-              if not(!l_jfirst_N71660) then
+              if not(!l_jfirst_N71672) then
                 (
                   !l_l_index_3 := ji((!l_l_index_3 + 1LL))
                 );
-              !l_jfirst_N71660 := false;
+              !l_jfirst_N71672 := false;
               if not(jt(jb((!l_l_index_3 < !l_l_size)))) then
                 (
                   $break
@@ -414,7 +414,7 @@ in
                 );
               if jt(jm_isFeature_0(!l_l_featureInterface)) then
                 (
-                  jr_discard(jm_append_1__hS(!l_l_stringBuffer, jm_toString_1__hO(StringUtil__s_getInstance_0(), !l_l_featureInterface)));
+                  jr_discard(jm_append_1__hS(!l_l_stringBuffer, jm_toString_1__hO__xFeatureResourceAnimationInterfaceFactoryInterface(StringUtil__s_getInstance_0(), !l_l_featureInterface)));
                   if (!jexc != 0LL) then
                     (
                       $break
@@ -456,14 +456,14 @@ in
           );
         (
           !l_l_index_4 := 0LL;
-          !l_jfirst_N70538 := true;
+          !l_jfirst_N70550 := true;
           while (true)
             (
-              if not(!l_jfirst_N70538) then
+              if not(!l_jfirst_N70550) then
                 (
                   !l_l_index_4 := ji((!l_l_index_4 + 1LL))
                 );
-              !l_jfirst_N70538 := false;
+              !l_jfirst_N70550 := false;
               if not(jt(jb((!l_l_index_4 < !l_l_size)))) then
                 (
                   $break

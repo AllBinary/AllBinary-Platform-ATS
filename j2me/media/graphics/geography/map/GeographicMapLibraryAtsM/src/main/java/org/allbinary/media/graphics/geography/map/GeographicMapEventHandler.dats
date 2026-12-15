@@ -106,16 +106,16 @@ in
     )
   with ~JRet() => !jret
 end
-implement GeographicMapEventHandler__m_addListener_1__pO (p_this: jl, p_p_gameLayer: jl): jl = let
+implement GeographicMapEventHandler__m_addListener_1__pO__xAllBinaryGameLayer (p_this: jl, p_p_gameLayer: jl): jl = let
   val l_l_gameLayer = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_gameLayer := p_p_gameLayer;
-    if jt(jnot(jm_contains_1__hO(GeographicMapEventHandler__uget_list(p_this), !l_l_gameLayer))) then
+    if jt(jnot(jm_contains_1__hO__xAllBinaryGameLayer(GeographicMapEventHandler__uget_list(p_this), !l_l_gameLayer))) then
       (
-        jr_discard(jm_add_1__hO(GeographicMapEventHandler__uget_list(p_this), !l_l_gameLayer));
+        jr_discard(jm_add_1__hO__xAllBinaryGameLayer(GeographicMapEventHandler__uget_list(p_this), !l_l_gameLayer));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
@@ -144,19 +144,19 @@ in
     )
   with ~JRet() => !jret
 end
-implement GeographicMapEventHandler__m_removeListener_1__pO (p_this: jl, p_p_eventListenerInterface: jl): jl = let
+implement GeographicMapEventHandler__m_removeListener_1__pO__xEventListenerInterface (p_this: jl, p_p_eventListenerInterface: jl): jl = let
   val l_l_eventListenerInterface = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_eventListenerInterface := p_p_eventListenerInterface;
-    jr_discard(jm_remove_1__hO(GeographicMapEventHandler__uget_list(p_this), !l_l_eventListenerInterface));
+    jr_discard(jm_remove_1__hO__xEventListenerInterface(GeographicMapEventHandler__uget_list(p_this), !l_l_eventListenerInterface));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(BasicEventHandler__m_removeListener_1__hO(p_this, !l_l_eventListenerInterface));
+    jr_discard(BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface(p_this, !l_l_eventListenerInterface));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -167,7 +167,7 @@ in
 end
 implement GeographicMapEventHandler__m_fireEvent_0 (p_this: jl): jl = let
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N69961 = ref<bool>(false)
+  val l_jfirst_N69976 = ref<bool>(false)
   val l_l_gameLayer = ref<jl>(0LL)
   val l_l_e = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -176,10 +176,10 @@ in
     (
     (
       !l_l_index := jm_size_0(GeographicMapEventHandler__uget_list(p_this));
-      !l_jfirst_N69961 := true;
+      !l_jfirst_N69976 := true;
       while (true)
         (
-          !l_jfirst_N69961 := false;
+          !l_jfirst_N69976 := false;
           if not(jt(jb((jr_predec(l_l_index) >= 0LL)))) then
             (
               $break

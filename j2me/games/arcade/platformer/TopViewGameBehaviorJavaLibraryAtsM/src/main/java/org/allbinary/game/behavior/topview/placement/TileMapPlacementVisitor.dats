@@ -68,7 +68,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement TileMapPlacementVisitor__m_visit_2__pOA (p_this: jl, p_p_lastMap: jl, p_p_mapData: jl): jl = let
+implement TileMapPlacementVisitor__m_visit_2__pOA__xTiledMap_intAA (p_this: jl, p_p_lastMap: jl, p_p_mapData: jl): jl = let
   val l_l_lastMap = ref<jl>(0LL)
   val l_l_mapData = ref<jl>(0LL)
 in

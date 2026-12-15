@@ -166,7 +166,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement LogFormatUtil__m_get_4__pSSSO (p_this: jl, p_p_className: jl, p_p_functionName: jl, p_p_specialMessage: jl, p_p_exception: jl): jl = let
+implement LogFormatUtil__m_get_4__pSSSO__xString_String_String_Any (p_this: jl, p_p_className: jl, p_p_functionName: jl, p_p_specialMessage: jl, p_p_exception: jl): jl = let
   val l_l_className = ref<jl>(0LL)
   val l_l_functionName = ref<jl>(0LL)
   val l_l_specialMessage = ref<jl>(0LL)
@@ -185,7 +185,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_append_1(!l_l_stringBuffer, jr_strOf(jm_getO_1__hO(p_this, !l_l_exception))));
+    jr_discard(jm_append_1(!l_l_stringBuffer, jr_strOf(jm_getO_1__hO__xAny(p_this, !l_l_exception))));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -297,7 +297,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement LogFormatUtil__m_getO_1__pO (p_this: jl, p_p_exception: jl): jl = let
+implement LogFormatUtil__m_getO_1__pO__xAny (p_this: jl, p_p_exception: jl): jl = let
   val l_l_exception = ref<jl>(0LL)
   val l_l_stringBuffer = ref<jl>(0LL)
   val l_l_exceptionAsString = ref<jl>(0LL)
@@ -335,7 +335,7 @@ in
           );
         if jt(jb((!l_l_exception != jgetf_NULL_OBJECT(LogFormatUtil__uget_nullUtil(p_this))))) then
           (
-            jr_discard(jm_append_1__hS(!l_l_stringBuffer, jm_getStackTrace_1__hO(LogFormatUtil__uget_exceptionUtil(p_this), !l_l_exception)));
+            jr_discard(jm_append_1__hS(!l_l_stringBuffer, jm_getStackTrace_1__hO__xThrowable(LogFormatUtil__uget_exceptionUtil(p_this), !l_l_exception)));
             if (!jexc != 0LL) then
               (
                 (!jret := 0LL; $raise JRet())

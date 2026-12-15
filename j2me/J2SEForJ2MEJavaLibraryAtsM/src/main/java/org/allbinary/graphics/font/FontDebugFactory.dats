@@ -96,7 +96,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement FontDebugFactory__m_setFont_2__pOO (p_this: jl, p_p_font: jl, p_p_graphics: jl): jl = let
+implement FontDebugFactory__m_setFont_2__pOO__xFont_Graphics (p_this: jl, p_p_font: jl, p_p_graphics: jl): jl = let
   val l_l_font = ref<jl>(0LL)
   val l_l_graphics = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -105,7 +105,7 @@ in
     (
     !l_l_font := p_p_font;
     !l_l_graphics := p_p_graphics;
-    jr_discard(jm_setFont_1__hO(!l_l_graphics, !l_l_font));
+    jr_discard(jm_setFont_1__hO__xFont(!l_l_graphics, !l_l_font));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

@@ -68,7 +68,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement RTSLayerFormFactory__m_getInstance_1__pO (p_this: jl, p_p_rtsLayer: jl): jl = let
+implement RTSLayerFormFactory__m_getInstance_1__pO__xRTSLayer (p_this: jl, p_p_rtsLayer: jl): jl = let
   val l_l_rtsLayer = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in

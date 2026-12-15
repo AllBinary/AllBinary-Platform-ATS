@@ -119,7 +119,7 @@ in
       );
     if jt(jb((!l_l_eventListenerInterface != NullEventListener__sget_NULL_EVENT_LISTENER()))) then
       (
-        jr_discard(jm_addListenerInterface_1__hO(p_this, !l_l_eventListenerInterface));
+        jr_discard(jm_addListenerInterface_1__hO__xEventListenerInterface(p_this, !l_l_eventListenerInterface));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
@@ -140,7 +140,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement GameNotificationEventHandler__m_process_2__pOO (p_this: jl, p_p_eventObject: jl, p_p_eventListenerInterface: jl): jl = let
+implement GameNotificationEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface (p_this: jl, p_p_eventObject: jl, p_p_eventListenerInterface: jl): jl = let
   val l_l_eventObject = ref<jl>(0LL)
   val l_l_eventListenerInterface = ref<jl>(0LL)
   val l_l_gameNotificationListenerInterface = ref<jl>(0LL)
@@ -155,7 +155,7 @@ in
         (!jret := 0LL; $raise JRet())
       );
     !l_l_gameNotificationListenerInterface := !l_l_eventListenerInterface;
-    jr_discard(jm_onGameNotificationEvent_1__hO(!l_l_gameNotificationListenerInterface, !l_l_eventObject));
+    jr_discard(jm_onGameNotificationEvent_1__hO__xGameNotificationEvent(!l_l_gameNotificationListenerInterface, !l_l_eventObject));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

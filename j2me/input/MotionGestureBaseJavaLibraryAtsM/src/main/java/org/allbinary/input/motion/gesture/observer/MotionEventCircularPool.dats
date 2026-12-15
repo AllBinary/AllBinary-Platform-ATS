@@ -77,7 +77,7 @@ in
         (!jret := 0LL; $raise JRet())
       );
     jr_discard(MotionEventCircularPool__initFields(p_this));
-    jr_discard(jm_initAllBinaryEventCircularPool_1__hO(MotionEventCircularPool__uget_eventPool(p_this), MotionEventFactory__new_2(MotionEventCircularPool__uget_eventPool(p_this), !l_l_id)));
+    jr_discard(jm_initAllBinaryEventCircularPool_1__hO__xMotionEventFactory(MotionEventCircularPool__uget_eventPool(p_this), MotionEventFactory__new_2(MotionEventCircularPool__uget_eventPool(p_this), !l_l_id)));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -103,7 +103,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement MotionEventCircularPool__m_getInstance_1__pO (p_this: jl, p_p_motionGestureInput: jl): jl = let
+implement MotionEventCircularPool__m_getInstance_1__pO__xMotionGestureInput (p_this: jl, p_p_motionGestureInput: jl): jl = let
   val l_l_motionGestureInput = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in

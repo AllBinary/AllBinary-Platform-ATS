@@ -93,7 +93,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement LayerManagerEvent__m_setLayerInterface_1__pO (p_this: jl, p_p_layerInterface: jl): jl = let
+implement LayerManagerEvent__m_setLayerInterface_1__pO__xAllBinaryLayer (p_this: jl, p_p_layerInterface: jl): jl = let
   val l_l_layerInterface = ref<jl>(0LL)
 in
   (

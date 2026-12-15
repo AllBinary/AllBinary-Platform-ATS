@@ -71,7 +71,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement SpecialAnalogLeftGameInputProcessor__m_processAnalog_3__pOOI (p_this: jl, p_p_allbinaryLayerManager: jl, p_p_gameKeyEvent: jl, p_p_xAnalogValue: jl): jl = let
+implement SpecialAnalogLeftGameInputProcessor__m_processAnalog_3__pOOI__xAllBinaryLayerManager_GameKeyEvent_int (p_this: jl, p_p_allbinaryLayerManager: jl, p_p_gameKeyEvent: jl, p_p_xAnalogValue: jl): jl = let
   val l_l_allbinaryLayerManager = ref<jl>(0LL)
   val l_l_gameKeyEvent = ref<jl>(0LL)
   val l_l_xAnalogValue = ref<jl>(0LL)

@@ -110,7 +110,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement GravityUtil__m_process_2__pOI (p_this: jl, p_p_velocityProperties: jl, p_p_customGravity: jl): jl = let
+implement GravityUtil__m_process_2__pOI__xBasicVelocityProperties_int (p_this: jl, p_p_velocityProperties: jl, p_p_customGravity: jl): jl = let
   val l_l_velocityProperties = ref<jl>(0LL)
   val l_l_customGravity = ref<jl>(0LL)
   val jret = ref<jl>(0LL)

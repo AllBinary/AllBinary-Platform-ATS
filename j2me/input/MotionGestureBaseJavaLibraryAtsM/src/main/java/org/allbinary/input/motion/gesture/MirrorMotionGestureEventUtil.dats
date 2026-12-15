@@ -92,7 +92,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement MirrorMotionGestureEventUtil__m_mirrorVerticle_2__pOI (p_this: jl, p_p_motionGestureEvent: jl, p_p_halfWidth: jl): jl = let
+implement MirrorMotionGestureEventUtil__m_mirrorVerticle_2__pOI__xMotionGestureEvent_int (p_this: jl, p_p_motionGestureEvent: jl, p_p_halfWidth: jl): jl = let
   val l_l_motionGestureEvent = ref<jl>(0LL)
   val l_l_halfWidth = ref<jl>(0LL)
   val l_l_event = ref<jl>(0LL)
@@ -137,12 +137,12 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_setPreviousPoint_1__hO(!l_l_event, !l_l_mirroredPreviousPoint));
+    jr_discard(jm_setPreviousPoint_1__hO__xGPoint(!l_l_event, !l_l_mirroredPreviousPoint));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_setCurrentPoint_1__hO(!l_l_event, !l_l_mirroredCurrentPoint));
+    jr_discard(jm_setCurrentPoint_1__hO__xGPoint(!l_l_event, !l_l_mirroredCurrentPoint));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

@@ -156,7 +156,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ImageCopyUtil__m_createImageForRotation_1__pO (p_this: jl, p_p_originalImage: jl): jl = let
+implement ImageCopyUtil__m_createImageForRotation_1__pO__xImage (p_this: jl, p_p_originalImage: jl): jl = let
   val l_l_originalImage = ref<jl>(0LL)
   val l_l_image = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -176,13 +176,13 @@ in
       )
     else
       (
-        (!jret := jm_createImage_1__hO(p_this, !l_l_originalImage); $raise JRet())
+        (!jret := jm_createImage_1__hO__xImage(p_this, !l_l_originalImage); $raise JRet())
       );
     0LL
     )
   with ~JRet() => !jret
 end
-implement ImageCopyUtil__m_createImage_1__pO (p_this: jl, p_p_originalImage: jl): jl = let
+implement ImageCopyUtil__m_createImage_1__pO__xImage (p_this: jl, p_p_originalImage: jl): jl = let
   val l_l_originalImage = ref<jl>(0LL)
   val l_l_originalImage2 = ref<jl>(0LL)
   val l_l_openGLESImage = ref<jl>(0LL)
@@ -208,12 +208,12 @@ in
       (
         if jt(jb((jm_getType_0(!l_l_originalImage) >= OpenGLESImage__sget_TYPE()))) then
           (
-            !l_l_openGLESImage := SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO(!l_l_originalImage);
+            !l_l_openGLESImage := SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage(!l_l_originalImage);
             if (!jexc != 0LL) then
               (
                 (!jret := 0LL; $raise JRet())
               );
-            !l_l_originalImage2 := SwtOpenGLESImageBridge__s_getBitmapImage_1__hO(!l_l_openGLESImage);
+            !l_l_originalImage2 := SwtOpenGLESImageBridge__s_getBitmapImage_1__hO__xOpenGLESImage(!l_l_openGLESImage);
             if (!jexc != 0LL) then
               (
                 (!jret := 0LL; $raise JRet())
@@ -249,7 +249,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ImageCopyUtil__m_createImageWH_4__pOIIZ (p_this: jl, p_p_originalImage: jl, p_p_width: jl, p_p_height: jl, p_p_mutable: jl): jl = let
+implement ImageCopyUtil__m_createImageWH_4__pOIIZ__xImage_int_int_boolean (p_this: jl, p_p_originalImage: jl, p_p_width: jl, p_p_height: jl, p_p_mutable: jl): jl = let
   val l_l_originalImage = ref<jl>(0LL)
   val l_l_width = ref<jl>(0LL)
   val l_l_height = ref<jl>(0LL)
@@ -285,16 +285,16 @@ in
       (
         if jt(SwtOpenGLESImageBridge__s_isCustomScaling_2__hOO(ImageCopyUtil__uget_openGLESImageExclusionUtil(p_this), !l_l_originalImage)) then
           (
-            (!jret := jm_createImage2_4__hOIIZ(p_this, !l_l_originalImage, !l_l_width, !l_l_height, !l_l_mutable); $raise JRet())
+            (!jret := jm_createImage2_4__hOIIZ__xImage_int_int_boolean(p_this, !l_l_originalImage, !l_l_width, !l_l_height, !l_l_mutable); $raise JRet())
           );
         if jt(jb((jm_getType_0(!l_l_originalImage) >= OpenGLESImage__sget_TYPE()))) then
           (
-            !l_l_openGLESImage := SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO(!l_l_originalImage);
+            !l_l_openGLESImage := SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage(!l_l_originalImage);
             if (!jexc != 0LL) then
               (
                 (!jret := 0LL; $raise JRet())
               );
-            !l_l_originalImage2 := SwtOpenGLESImageBridge__s_getBitmapImage_1__hO(!l_l_openGLESImage);
+            !l_l_originalImage2 := SwtOpenGLESImageBridge__s_getBitmapImage_1__hO__xOpenGLESImage(!l_l_openGLESImage);
             if (!jexc != 0LL) then
               (
                 (!jret := 0LL; $raise JRet())
@@ -317,7 +317,7 @@ in
               (
                 (!jret := 0LL; $raise JRet())
               );
-            !l_l_image := SwtMutableImage__new_1(SwtDeviceComponent__s_createImage_1__hO(!l_l_imageData));
+            !l_l_image := SwtMutableImage__new_1(SwtDeviceComponent__s_createImage_1__hO__xImageData(!l_l_imageData));
             if (!jexc != 0LL) then
               (
                 (!jret := 0LL; $raise JRet())
@@ -349,7 +349,7 @@ in
                   (
                     (!jret := 0LL; $raise JRet())
                   );
-                !l_l_image := SwtImmutableImage__new_2(jm_getName_0(!l_l_originalImage), SwtDeviceComponent__s_createImage_1__hO(!l_l_imageData_2));
+                !l_l_image := SwtImmutableImage__new_2(jm_getName_0(!l_l_originalImage), SwtDeviceComponent__s_createImage_1__hO__xImageData(!l_l_imageData_2));
                 if (!jexc != 0LL) then
                   (
                     (!jret := 0LL; $raise JRet())
@@ -388,7 +388,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ImageCopyUtil__m_createImage2_4__pOIIZ (p_this: jl, p_p_originalImage: jl, p_p_width: jl, p_p_height: jl, p_p_mutable: jl): jl = let
+implement ImageCopyUtil__m_createImage2_4__pOIIZ__xImage_int_int_boolean (p_this: jl, p_p_originalImage: jl, p_p_width: jl, p_p_height: jl, p_p_mutable: jl): jl = let
   val l_l_originalImage = ref<jl>(0LL)
   val l_l_width = ref<jl>(0LL)
   val l_l_height = ref<jl>(0LL)
@@ -438,7 +438,7 @@ in
           );
         if jt(jb((jm_getType_0(!l_l_originalImage) >= OpenGLESImage__sget_TYPE()))) then
           (
-            !l_l_openGLESImage := SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO(!l_l_originalImage);
+            !l_l_openGLESImage := SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage(!l_l_originalImage);
             if (!jexc != 0LL) then
               (
                 (!jret := 0LL; $raise JRet())
@@ -465,7 +465,7 @@ in
                 jr_discard(jsetf_scaleX2(!l_l_openGLESImageProperties, jd2f(jd((jf(jgetf_scaleX2(!l_l_openGLESImageProperties)) + jf(jd2f(jd((jf(jd(1.0)) / jf(jd2f(jl2d(!l_l_openGLWidth))))))))))));
                 jr_discard(jsetf_scaleY2(!l_l_openGLESImageProperties, jd2f(jd((jf(jgetf_scaleY2(!l_l_openGLESImageProperties)) + jf(jd2f(jd((jf(jd(1.0)) / jf(jd2f(jl2d(!l_l_openGLHeight))))))))))))
               );
-            !l_l_image := SwtOpenGLESImageBridge__s_asImage_1__hO(!l_l_openGLESImage);
+            !l_l_image := SwtOpenGLESImageBridge__s_asImage_1__hO__xOpenGLESImage(!l_l_openGLESImage);
             if (!jexc != 0LL) then
               (
                 (!jret := 0LL; $raise JRet())
@@ -539,7 +539,7 @@ in
                     jr_discard(jsetf_scaleY(!l_l_openGLESImageProperties_2, jd(1.0)))
                   )
               );
-            !l_l_image := SwtOpenGLESImageBridge__s_asImage_1__hO(!l_l_openGLESImage_2);
+            !l_l_image := SwtOpenGLESImageBridge__s_asImage_1__hO__xOpenGLESImage(!l_l_openGLESImage_2);
             if (!jexc != 0LL) then
               (
                 (!jret := 0LL; $raise JRet())
@@ -563,7 +563,7 @@ in
                   (
                     (!jret := 0LL; $raise JRet())
                   );
-                !l_l_image := SwtMutableImage__new_1(SwtDeviceComponent__s_createImage_1__hO(!l_l_imageData));
+                !l_l_image := SwtMutableImage__new_1(SwtDeviceComponent__s_createImage_1__hO__xImageData(!l_l_imageData));
                 if (!jexc != 0LL) then
                   (
                     (!jret := 0LL; $raise JRet())
@@ -593,7 +593,7 @@ in
                   (
                     (!jret := 0LL; $raise JRet())
                   );
-                !l_l_image := SwtImmutableImage__new_2(jm_getName_0(!l_l_originalImage), SwtDeviceComponent__s_createImage_1__hO(!l_l_imageData_2));
+                !l_l_image := SwtImmutableImage__new_2(jm_getName_0(!l_l_originalImage), SwtDeviceComponent__s_createImage_1__hO__xImageData(!l_l_imageData_2));
                 if (!jexc != 0LL) then
                   (
                     (!jret := 0LL; $raise JRet())
@@ -619,7 +619,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ImageCopyUtil__m_createImageScale_3__pODZ (p_this: jl, p_p_originalImage: jl, p_p_canvasScale: jl, p_p_resize: jl): jl = let
+implement ImageCopyUtil__m_createImageScale_3__pODZ__xImage_float_boolean (p_this: jl, p_p_originalImage: jl, p_p_canvasScale: jl, p_p_resize: jl): jl = let
   val l_l_originalImage = ref<jl>(0LL)
   val l_l_canvasScale = ref<jl>(0LL)
   val l_l_resize = ref<jl>(0LL)
@@ -635,11 +635,11 @@ implement ImageCopyUtil__m_createImageScale_3__pODZ (p_this: jl, p_p_originalIma
   val l_l_width = ref<jl>(0LL)
   val l_l_height = ref<jl>(0LL)
   val l_l_i = ref<jl>(0LL)
-  val l_jfirst_N91548 = ref<bool>(false)
+  val l_jfirst_N91888 = ref<bool>(false)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N91698 = ref<bool>(false)
+  val l_jfirst_N92038 = ref<bool>(false)
   val l_l_index2 = ref<jl>(0LL)
-  val l_jfirst_N91706 = ref<bool>(false)
+  val l_jfirst_N92046 = ref<bool>(false)
   val l_l_originalImmutableImage = ref<jl>(0LL)
   val l_l_originalImageData_2 = ref<jl>(0LL)
   val l_l_halfWidthDelta_2 = ref<jl>(0LL)
@@ -649,11 +649,11 @@ implement ImageCopyUtil__m_createImageScale_3__pODZ (p_this: jl, p_p_originalIma
   val l_l_width_2 = ref<jl>(0LL)
   val l_l_height_2 = ref<jl>(0LL)
   val l_l_i_2 = ref<jl>(0LL)
-  val l_jfirst_N90394 = ref<bool>(false)
+  val l_jfirst_N90734 = ref<bool>(false)
   val l_l_index_2 = ref<jl>(0LL)
-  val l_jfirst_N90544 = ref<bool>(false)
+  val l_jfirst_N90884 = ref<bool>(false)
   val l_l_index2_2 = ref<jl>(0LL)
-  val l_jfirst_N90552 = ref<bool>(false)
+  val l_jfirst_N90892 = ref<bool>(false)
   val jret = ref<jl>(0LL)
 in
   try
@@ -691,7 +691,7 @@ in
             !l_l_newHeight := !l_l_newWidth
           )
       );
-    !l_l_image := jm_createImageWH_4__hOIIZ(p_this, !l_l_originalImage, !l_l_newWidth, !l_l_newHeight, 1LL);
+    !l_l_image := jm_createImageWH_4__hOIIZ__xImage_int_int_boolean(p_this, !l_l_originalImage, !l_l_newWidth, !l_l_newHeight, 1LL);
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -736,14 +736,14 @@ in
           );
         (
           !l_l_i := 0LL;
-          !l_jfirst_N91548 := true;
+          !l_jfirst_N91888 := true;
           while (true)
             (
-              if not(!l_jfirst_N91548) then
+              if not(!l_jfirst_N91888) then
                 (
                   !l_l_i := ji((!l_l_i + 1LL))
                 );
-              !l_jfirst_N91548 := false;
+              !l_jfirst_N91888 := false;
               if not(jt(jb((!l_l_i < !l_l_height)))) then
                 (
                   $break
@@ -761,28 +761,28 @@ in
           );
         (
           !l_l_index := !l_l_halfWidthDelta;
-          !l_jfirst_N91698 := true;
+          !l_jfirst_N92038 := true;
           while (true)
             (
-              if not(!l_jfirst_N91698) then
+              if not(!l_jfirst_N92038) then
                 (
                   !l_l_index := ji((!l_l_index + 1LL))
                 );
-              !l_jfirst_N91698 := false;
+              !l_jfirst_N92038 := false;
               if not(jt(jb((!l_l_index < !l_l_width)))) then
                 (
                   $break
                 );
               (
                 !l_l_index2 := !l_l_halfHeightDelta;
-                !l_jfirst_N91706 := true;
+                !l_jfirst_N92046 := true;
                 while (true)
                   (
-                    if not(!l_jfirst_N91706) then
+                    if not(!l_jfirst_N92046) then
                       (
                         !l_l_index2 := ji((!l_l_index2 + 1LL))
                       );
-                    !l_jfirst_N91706 := false;
+                    !l_jfirst_N92046 := false;
                     if not(jt(jb((!l_l_index2 < !l_l_height)))) then
                       (
                         $break
@@ -851,14 +851,14 @@ in
           );
         (
           !l_l_i_2 := 0LL;
-          !l_jfirst_N90394 := true;
+          !l_jfirst_N90734 := true;
           while (true)
             (
-              if not(!l_jfirst_N90394) then
+              if not(!l_jfirst_N90734) then
                 (
                   !l_l_i_2 := ji((!l_l_i_2 + 1LL))
                 );
-              !l_jfirst_N90394 := false;
+              !l_jfirst_N90734 := false;
               if not(jt(jb((!l_l_i_2 < !l_l_height_2)))) then
                 (
                   $break
@@ -876,28 +876,28 @@ in
           );
         (
           !l_l_index_2 := !l_l_halfWidthDelta_2;
-          !l_jfirst_N90544 := true;
+          !l_jfirst_N90884 := true;
           while (true)
             (
-              if not(!l_jfirst_N90544) then
+              if not(!l_jfirst_N90884) then
                 (
                   !l_l_index_2 := ji((!l_l_index_2 + 1LL))
                 );
-              !l_jfirst_N90544 := false;
+              !l_jfirst_N90884 := false;
               if not(jt(jb((!l_l_index_2 < !l_l_width_2)))) then
                 (
                   $break
                 );
               (
                 !l_l_index2_2 := !l_l_halfHeightDelta_2;
-                !l_jfirst_N90552 := true;
+                !l_jfirst_N90892 := true;
                 while (true)
                   (
-                    if not(!l_jfirst_N90552) then
+                    if not(!l_jfirst_N90892) then
                       (
                         !l_l_index2_2 := ji((!l_l_index2_2 + 1LL))
                       );
-                    !l_jfirst_N90552 := false;
+                    !l_jfirst_N90892 := false;
                     if not(jt(jb((!l_l_index2_2 < !l_l_height_2)))) then
                       (
                         $break

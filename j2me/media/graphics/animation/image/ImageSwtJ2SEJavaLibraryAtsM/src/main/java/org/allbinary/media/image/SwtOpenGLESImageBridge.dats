@@ -65,7 +65,7 @@ in
     jr_discard(SwtOpenGLESImageBridge__clinit());
     !l_l_util := p_p_util;
     !l_l_image := p_p_image;
-    (!jret := jm_addImage_1__hO(!l_l_util, !l_l_image); $raise JRet());
+    (!jret := jm_addImage_1__hO__xImage(!l_l_util, !l_l_image); $raise JRet());
     0LL
     )
   with ~JRet() => !jret
@@ -80,7 +80,7 @@ in
     jr_discard(SwtOpenGLESImageBridge__clinit());
     !l_l_util := p_p_util;
     !l_l_image := p_p_image;
-    (!jret := jm_isCustomScaling_1__hO(!l_l_util, !l_l_image); $raise JRet());
+    (!jret := jm_isCustomScaling_1__hO__xImage(!l_l_util, !l_l_image); $raise JRet());
     0LL
     )
   with ~JRet() => !jret

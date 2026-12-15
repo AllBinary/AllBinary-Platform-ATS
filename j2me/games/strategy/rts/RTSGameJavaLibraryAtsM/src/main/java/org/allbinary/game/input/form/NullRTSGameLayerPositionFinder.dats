@@ -97,7 +97,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement NullRTSGameLayerPositionFinder__m_getLayerInterface_1__pO (p_this: jl, p_p_geographicMapCellPosition: jl): jl = let
+implement NullRTSGameLayerPositionFinder__m_getLayerInterface_1__pO__xGeographicMapCellPosition (p_this: jl, p_p_geographicMapCellPosition: jl): jl = let
   val l_l_geographicMapCellPosition = ref<jl>(0LL)
   val l_l_layerInterface = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -105,7 +105,7 @@ in
   try
     (
     !l_l_geographicMapCellPosition := p_p_geographicMapCellPosition;
-    !l_l_layerInterface := jm_getLayerInterface_1__hO(DropCellPositionHistory__s_getInstance_0(), !l_l_geographicMapCellPosition);
+    !l_l_layerInterface := jm_getLayerInterface_1__hO__xGeographicMapCellPosition(DropCellPositionHistory__s_getInstance_0(), !l_l_geographicMapCellPosition);
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

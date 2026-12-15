@@ -110,7 +110,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement AllBinaryTiledLayer__m_setCells_1__pA (p_this: jl, p_p_mapTwoDArray: jl): jl = let
+implement AllBinaryTiledLayer__m_setCells_1__pA__xintAA (p_this: jl, p_p_mapTwoDArray: jl): jl = let
   val l_l_mapTwoDArray = ref<jl>(0LL)
   val l_l_stringBuffer = ref<jl>(0LL)
   val l_l_rows = ref<jl>(0LL)
@@ -233,7 +233,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement AllBinaryTiledLayer__m_updateCells_3__pAII (p_this: jl, p_p_mapTwoDArray: jl, p_p_fromTileId: jl, p_p_toTileId: jl): jl = let
+implement AllBinaryTiledLayer__m_updateCells_3__pAII__xintAA_int_int (p_this: jl, p_p_mapTwoDArray: jl, p_p_fromTileId: jl, p_p_toTileId: jl): jl = let
   val l_l_mapTwoDArray = ref<jl>(0LL)
   val l_l_fromTileId = ref<jl>(0LL)
   val l_l_toTileId = ref<jl>(0LL)
@@ -327,7 +327,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement AllBinaryTiledLayer__m_paint_1__pO (p_this: jl, p_p_graphics: jl): jl = let
+implement AllBinaryTiledLayer__m_paint_1__pO__xGraphics (p_this: jl, p_p_graphics: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
 in
   (
@@ -335,7 +335,7 @@ in
     0LL
   )
 end
-implement AllBinaryTiledLayer__m_paintThreed_1__pO (p_this: jl, p_p_graphics: jl): jl = let
+implement AllBinaryTiledLayer__m_paintThreed_1__pO__xGraphics (p_this: jl, p_p_graphics: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
 in
   (

@@ -77,7 +77,7 @@ in
     0LL
   )
 end
-implement BasicArrayListResetablePool__m_remove_1__pO (p_this: jl, p_p_key: jl): jl = let
+implement BasicArrayListResetablePool__m_remove_1__pO__xAny (p_this: jl, p_p_key: jl): jl = let
   val l_l_key = ref<jl>(0LL)
   val l_l_size = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -96,7 +96,7 @@ in
       )
     else
       (
-        (!jret := jm_getInstance_1__hO(BasicArrayListResetablePool__uget_cacheableInterfaceFactoryInterface(p_this), !l_l_key); $raise JRet())
+        (!jret := jm_getInstance_1__hO__xAny(BasicArrayListResetablePool__uget_cacheableInterfaceFactoryInterface(p_this), !l_l_key); $raise JRet())
       );
     0LL
     )

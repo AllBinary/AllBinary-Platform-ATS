@@ -167,7 +167,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ShaderComposite__m_init_1__pO (p_this: jl, p_p_gl: jl): jl = let
+implement ShaderComposite__m_init_1__pO__xGL10 (p_this: jl, p_p_gl: jl): jl = let
   val l_l_gl = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in

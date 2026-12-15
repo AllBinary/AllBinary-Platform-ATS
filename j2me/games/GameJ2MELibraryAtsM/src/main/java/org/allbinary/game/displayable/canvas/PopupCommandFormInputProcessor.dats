@@ -91,14 +91,14 @@ in
     )
   with ~JRet() => !jret
 end
-implement PopupCommandFormInputProcessor__m_processMotionInput_1__pO (p_this: jl, p_p_motionGestureEvent: jl): jl = let
+implement PopupCommandFormInputProcessor__m_processMotionInput_1__pO__xMotionGestureEvent (p_this: jl, p_p_motionGestureEvent: jl): jl = let
   val l_l_motionGestureEvent = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_motionGestureEvent := p_p_motionGestureEvent;
-    jr_discard(CommandFormInputProcessor__m_processMotionInput_1__hO(p_this, !l_l_motionGestureEvent));
+    jr_discard(CommandFormInputProcessor__m_processMotionInput_1__hO__xMotionGestureEvent(p_this, !l_l_motionGestureEvent));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

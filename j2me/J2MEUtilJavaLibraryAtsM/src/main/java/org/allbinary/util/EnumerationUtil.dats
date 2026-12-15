@@ -96,7 +96,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement EnumerationUtil__m_hasMoreElements_1__pO (p_this: jl, p_p_enumeration: jl): jl = let
+implement EnumerationUtil__m_hasMoreElements_1__pO__xEnumeration (p_this: jl, p_p_enumeration: jl): jl = let
   val l_l_enumeration = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -108,7 +108,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement EnumerationUtil__m_nextElement_1__pO (p_this: jl, p_p_enumeration: jl): jl = let
+implement EnumerationUtil__m_nextElement_1__pO__xEnumeration (p_this: jl, p_p_enumeration: jl): jl = let
   val l_l_enumeration = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -120,7 +120,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement EnumerationUtil__m_getAsArray_1__pO (p_this: jl, p_p_enumeration: jl): jl = let
+implement EnumerationUtil__m_getAsArray_1__pO__xEnumeration (p_this: jl, p_p_enumeration: jl): jl = let
   val l_l_enumeration = ref<jl>(0LL)
   val l_l_basicArrayList = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -133,9 +133,9 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    while (jt(jm_hasMoreElements_1__hO(p_this, !l_l_enumeration)))
+    while (jt(jm_hasMoreElements_1__hO__xEnumeration(p_this, !l_l_enumeration)))
       (
-        jr_discard(jm_add_1__hO(!l_l_basicArrayList, jm_nextElement_1__hO(p_this, !l_l_enumeration)));
+        jr_discard(jm_add_1__hO(!l_l_basicArrayList, jm_nextElement_1__hO__xEnumeration(p_this, !l_l_enumeration)));
         if (!jexc != 0LL) then
           (
             $break

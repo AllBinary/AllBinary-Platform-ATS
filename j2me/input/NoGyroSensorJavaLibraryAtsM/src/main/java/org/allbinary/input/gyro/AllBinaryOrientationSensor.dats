@@ -63,7 +63,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement AllBinaryOrientationSensor__m_setListener_1__pO (p_this: jl, p_p_completeMotionGestureInputEventListenerInterface: jl): jl = let
+implement AllBinaryOrientationSensor__m_setListener_1__pO__xCompleteMotionGestureInputEventListenerInterface (p_this: jl, p_p_completeMotionGestureInputEventListenerInterface: jl): jl = let
   val l_l_completeMotionGestureInputEventListenerInterface = ref<jl>(0LL)
 in
   (

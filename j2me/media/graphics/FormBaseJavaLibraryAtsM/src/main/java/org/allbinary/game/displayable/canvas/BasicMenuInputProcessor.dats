@@ -90,14 +90,14 @@ in
     )
   with ~JRet() => !jret
 end
-implement BasicMenuInputProcessor__m_onMotionGestureEvent_1__pO (p_this: jl, p_p_motionGestureEvent: jl): jl = let
+implement BasicMenuInputProcessor__m_onMotionGestureEvent_1__pO__xMotionGestureEvent (p_this: jl, p_p_motionGestureEvent: jl): jl = let
   val l_l_motionGestureEvent = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_motionGestureEvent := p_p_motionGestureEvent;
-    jr_discard(jm_add_1__hO(BasicMenuInputProcessor__uget_motionGestureEventList(p_this), !l_l_motionGestureEvent));
+    jr_discard(jm_add_1__hO__xMotionGestureEvent(BasicMenuInputProcessor__uget_motionGestureEventList(p_this), !l_l_motionGestureEvent));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -106,7 +106,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement BasicMenuInputProcessor__m_onScrolledMotionGestureEvent_1__pO (p_this: jl, p_p_motionGestureEvent: jl): jl = let
+implement BasicMenuInputProcessor__m_onScrolledMotionGestureEvent_1__pO__xMotionGestureEvent (p_this: jl, p_p_motionGestureEvent: jl): jl = let
   val l_l_motionGestureEvent = ref<jl>(0LL)
 in
   (
@@ -114,7 +114,7 @@ in
     0LL
   )
 end
-implement BasicMenuInputProcessor__m_setCanvas_1__pO (p_this: jl, p_p_canvas: jl): jl = let
+implement BasicMenuInputProcessor__m_setCanvas_1__pO__xMyCanvas (p_this: jl, p_p_canvas: jl): jl = let
   val l_l_canvas = ref<jl>(0LL)
 in
   (

@@ -313,19 +313,19 @@ in
     )
   with ~JRet() => !jret
 end
-implement FeaturedResourceFactory__m_add_1__pO (p_this: jl, p_p_featureInterface: jl): jl = let
+implement FeaturedResourceFactory__m_add_1__pO__xGameFeatureControlledInterface (p_this: jl, p_p_featureInterface: jl): jl = let
   val l_l_featureInterface = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_featureInterface := p_p_featureInterface;
-    jr_discard(jm_putF_3__hSOS(FeaturedResourceFactory__uget_logUtil(p_this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_toString_1__hO(StringUtil__s_getInstance_0(), !l_l_featureInterface))), p_this, jgetf_ADD(FeaturedResourceFactory__uget_commonStrings(p_this))));
+    jr_discard(jm_putF_3__hSOS(FeaturedResourceFactory__uget_logUtil(p_this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_toString_1__hO__xGameFeatureControlledInterface(StringUtil__s_getInstance_0(), !l_l_featureInterface))), p_this, jgetf_ADD(FeaturedResourceFactory__uget_commonStrings(p_this))));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_add_1__hO(FeaturedResourceFactory__uget_list(p_this), !l_l_featureInterface));
+    jr_discard(jm_add_1__hO__xGameFeatureControlledInterface(FeaturedResourceFactory__uget_list(p_this), !l_l_featureInterface));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

@@ -105,7 +105,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement DisposalUtil__m_disposeImage_1__pO (p_this: jl, p_p_image: jl): jl = let
+implement DisposalUtil__m_disposeImage_1__pO__xImage (p_this: jl, p_p_image: jl): jl = let
   val l_l_image = ref<jl>(0LL)
   val l_l_mutableImage = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -120,7 +120,7 @@ in
     if jt(jm_isMutable_0(!l_l_image)) then
       (
         !l_l_mutableImage := !l_l_image;
-        jr_discard(jm_disposeResource_1__hO(p_this, jm_getImage_0(!l_l_mutableImage)));
+        jr_discard(jm_disposeResource_1__hO__xResource(p_this, jm_getImage_0(!l_l_mutableImage)));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
@@ -132,7 +132,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement DisposalUtil__m_disposeResource_1__pO (p_this: jl, p_p_resource: jl): jl = let
+implement DisposalUtil__m_disposeResource_1__pO__xResource (p_this: jl, p_p_resource: jl): jl = let
   val l_l_resource = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in

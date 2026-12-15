@@ -71,7 +71,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement CollidableWaypointBehavior__m_isCollision_2__pOO (p_this: jl, p_p_ownerLayer: jl, p_p_collisionLayer: jl): jl = let
+implement CollidableWaypointBehavior__m_isCollision_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer (p_this: jl, p_p_ownerLayer: jl, p_p_collisionLayer: jl): jl = let
   val l_l_ownerLayer = ref<jl>(0LL)
   val l_l_collisionLayer = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -85,7 +85,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement CollidableWaypointBehavior__m_collide_2__pOO (p_this: jl, p_p_ownerLayer: jl, p_p_collisionLayer: jl): jl = let
+implement CollidableWaypointBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer (p_this: jl, p_p_ownerLayer: jl, p_p_collisionLayer: jl): jl = let
   val l_l_ownerLayer = ref<jl>(0LL)
   val l_l_collisionLayer = ref<jl>(0LL)
 in
@@ -95,7 +95,7 @@ in
     0LL
   )
 end
-implement CollidableWaypointBehavior__m_isCollisionInterface_2__pOO (p_this: jl, p_p_ownerLayer: jl, p_p_collidableInterface: jl): jl = let
+implement CollidableWaypointBehavior__m_isCollisionInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface (p_this: jl, p_p_ownerLayer: jl, p_p_collidableInterface: jl): jl = let
   val l_l_ownerLayer = ref<jl>(0LL)
   val l_l_collidableInterface = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -109,7 +109,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement CollidableWaypointBehavior__m_collideInterface_2__pOO (p_this: jl, p_p_ownerLayer: jl, p_p_collidableInterface: jl): jl = let
+implement CollidableWaypointBehavior__m_collideInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface (p_this: jl, p_p_ownerLayer: jl, p_p_collidableInterface: jl): jl = let
   val l_l_ownerLayer = ref<jl>(0LL)
   val l_l_collidableInterface = ref<jl>(0LL)
 in

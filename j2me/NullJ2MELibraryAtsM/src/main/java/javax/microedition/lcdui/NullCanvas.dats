@@ -104,7 +104,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement NullCanvas__m_isCommand_1__pO (p_this: jl, p_p_command: jl): jl = let
+implement NullCanvas__m_isCommand_1__pO__xCommand (p_this: jl, p_p_command: jl): jl = let
   val l_l_command = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -120,7 +120,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement NullCanvas__m_addCommand_1__pO (p_this: jl, p_p_command: jl): jl = let
+implement NullCanvas__m_addCommand_1__pO__xCommand (p_this: jl, p_p_command: jl): jl = let
   val l_l_command = ref<jl>(0LL)
 in
   (
@@ -128,7 +128,7 @@ in
     0LL
   )
 end
-implement NullCanvas__m_removeCommand_1__pO (p_this: jl, p_p_command: jl): jl = let
+implement NullCanvas__m_removeCommand_1__pO__xCommand (p_this: jl, p_p_command: jl): jl = let
   val l_l_command = ref<jl>(0LL)
 in
   (
@@ -142,7 +142,7 @@ in
     0LL
   )
 end
-implement NullCanvas__m_setCommandListener_1__pO (p_this: jl, p_p_l: jl): jl = let
+implement NullCanvas__m_setCommandListener_1__pO__xCommandListener (p_this: jl, p_p_l: jl): jl = let
   val l_l_l = ref<jl>(0LL)
 in
   (
@@ -202,7 +202,7 @@ in
     0LL
   )
 end
-implement NullCanvas__m_paint_1__pO (p_this: jl, p_p_graphics: jl): jl = let
+implement NullCanvas__m_paint_1__pO__xGraphics (p_this: jl, p_p_graphics: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
 in
   (

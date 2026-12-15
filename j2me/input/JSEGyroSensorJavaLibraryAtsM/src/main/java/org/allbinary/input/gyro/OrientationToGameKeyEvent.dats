@@ -94,7 +94,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement OrientationToGameKeyEvent__m_setAllBinaryGyroSensor_1__pO (p_this: jl, p_p_allBinaryGyroSensor: jl): jl = let
+implement OrientationToGameKeyEvent__m_setAllBinaryGyroSensor_1__pO__xAllBinaryOrientationSensor (p_this: jl, p_p_allBinaryGyroSensor: jl): jl = let
   val l_l_allBinaryGyroSensor = ref<jl>(0LL)
 in
   (
@@ -119,7 +119,7 @@ in
     0LL
   )
 end
-implement OrientationToGameKeyEvent__m_updateGameKeyEvents_4__pOIII (p_this: jl, p_p_orientation: jl, p_p_yaw: jl, p_p_pitch: jl, p_p_roll: jl): jl = let
+implement OrientationToGameKeyEvent__m_updateGameKeyEvents_4__pOIII__xOrientation_int_int_int (p_this: jl, p_p_orientation: jl, p_p_yaw: jl, p_p_pitch: jl, p_p_roll: jl): jl = let
   val l_l_orientation = ref<jl>(0LL)
   val l_l_yaw = ref<jl>(0LL)
   val l_l_pitch = ref<jl>(0LL)

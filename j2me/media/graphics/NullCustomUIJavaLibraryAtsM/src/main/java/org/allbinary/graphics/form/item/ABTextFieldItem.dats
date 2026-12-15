@@ -131,7 +131,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ABTextFieldItem__m_setBackgroundBasicColorP_1__pO (p_this: jl, p_p_basicColor: jl): jl = let
+implement ABTextFieldItem__m_setBackgroundBasicColorP_1__pO__xBasicColor (p_this: jl, p_p_basicColor: jl): jl = let
   val l_l_basicColor = ref<jl>(0LL)
 in
   (
@@ -139,7 +139,7 @@ in
     0LL
   )
 end
-implement ABTextFieldItem__m_setForegroundBasicColorP_1__pO (p_this: jl, p_p_basicColor: jl): jl = let
+implement ABTextFieldItem__m_setForegroundBasicColorP_1__pO__xBasicColor (p_this: jl, p_p_basicColor: jl): jl = let
   val l_l_basicColor = ref<jl>(0LL)
 in
   (

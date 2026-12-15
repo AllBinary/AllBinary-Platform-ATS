@@ -241,7 +241,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement NullGL10__m_glColorPointer_4__pIIIO (p_this: jl, p_p_size: jl, p_p_type: jl, p_p_stride: jl, p_p_pointer: jl): jl = let
+implement NullGL10__m_glColorPointer_4__pIIIO__xint_int_int_Buffer (p_this: jl, p_p_size: jl, p_p_type: jl, p_p_stride: jl, p_p_pointer: jl): jl = let
   val l_l_size = ref<jl>(0LL)
   val l_l_type = ref<jl>(0LL)
   val l_l_stride = ref<jl>(0LL)
@@ -259,7 +259,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement NullGL10__m_glCompressedTexImage2D_8__pIIIIIIIO (p_this: jl, p_p_target: jl, p_p_level: jl, p_p_internalformat: jl, p_p_width: jl, p_p_height: jl, p_p_border: jl, p_p_imageSize: jl, p_p_data: jl): jl = let
+implement NullGL10__m_glCompressedTexImage2D_8__pIIIIIIIO__xint_int_int_int_int_int_int_Buffer (p_this: jl, p_p_target: jl, p_p_level: jl, p_p_internalformat: jl, p_p_width: jl, p_p_height: jl, p_p_border: jl, p_p_imageSize: jl, p_p_data: jl): jl = let
   val l_l_target = ref<jl>(0LL)
   val l_l_level = ref<jl>(0LL)
   val l_l_internalformat = ref<jl>(0LL)
@@ -285,7 +285,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement NullGL10__m_glCompressedTexSubImage2D_9__pIIIIIIIIO (p_this: jl, p_p_target: jl, p_p_level: jl, p_p_xoffset: jl, p_p_yoffset: jl, p_p_width: jl, p_p_height: jl, p_p_format: jl, p_p_imageSize: jl, p_p_data: jl): jl = let
+implement NullGL10__m_glCompressedTexSubImage2D_9__pIIIIIIIIO__xint_int_int_int_int_int_int_int_Buffer (p_this: jl, p_p_target: jl, p_p_level: jl, p_p_xoffset: jl, p_p_yoffset: jl, p_p_width: jl, p_p_height: jl, p_p_format: jl, p_p_imageSize: jl, p_p_data: jl): jl = let
   val l_l_target = ref<jl>(0LL)
   val l_l_level = ref<jl>(0LL)
   val l_l_xoffset = ref<jl>(0LL)
@@ -377,7 +377,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement NullGL10__m_glDeleteTextures_3__pIAI (p_this: jl, p_p_n: jl, p_p_textures: jl, p_p_offset: jl): jl = let
+implement NullGL10__m_glDeleteTextures_3__pIAI__xint_intA_int (p_this: jl, p_p_n: jl, p_p_textures: jl, p_p_offset: jl): jl = let
   val l_l_n = ref<jl>(0LL)
   val l_l_textures = ref<jl>(0LL)
   val l_l_offset = ref<jl>(0LL)
@@ -393,7 +393,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement NullGL10__m_glDeleteTextures_2__pIO (p_this: jl, p_p_n: jl, p_p_textures: jl): jl = let
+implement NullGL10__m_glDeleteTextures_2__pIO__xint_IntBuffer (p_this: jl, p_p_n: jl, p_p_textures: jl): jl = let
   val l_l_n = ref<jl>(0LL)
   val l_l_textures = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -485,7 +485,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement NullGL10__m_glDrawElements_4__pIIIO (p_this: jl, p_p_mode: jl, p_p_count: jl, p_p_type: jl, p_p_indices: jl): jl = let
+implement NullGL10__m_glDrawElements_4__pIIIO__xint_int_int_Buffer (p_this: jl, p_p_mode: jl, p_p_count: jl, p_p_type: jl, p_p_indices: jl): jl = let
   val l_l_mode = ref<jl>(0LL)
   val l_l_count = ref<jl>(0LL)
   val l_l_type = ref<jl>(0LL)
@@ -561,7 +561,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement NullGL10__m_glFogfv_3__pIAI (p_this: jl, p_p_pname: jl, p_p_params: jl, p_p_offset: jl): jl = let
+implement NullGL10__m_glFogfv_3__pIAI__xint_floatA_int (p_this: jl, p_p_pname: jl, p_p_params: jl, p_p_offset: jl): jl = let
   val l_l_pname = ref<jl>(0LL)
   val l_l_params = ref<jl>(0LL)
   val l_l_offset = ref<jl>(0LL)
@@ -577,7 +577,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement NullGL10__m_glFogfv_2__pIO (p_this: jl, p_p_pname: jl, p_p_params: jl): jl = let
+implement NullGL10__m_glFogfv_2__pIO__xint_FloatBuffer (p_this: jl, p_p_pname: jl, p_p_params: jl): jl = let
   val l_l_pname = ref<jl>(0LL)
   val l_l_params = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -625,7 +625,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement NullGL10__m_glGenTextures_3__pIAI (p_this: jl, p_p_n: jl, p_p_textures: jl, p_p_offset: jl): jl = let
+implement NullGL10__m_glGenTextures_3__pIAI__xint_intA_int (p_this: jl, p_p_n: jl, p_p_textures: jl, p_p_offset: jl): jl = let
   val l_l_n = ref<jl>(0LL)
   val l_l_textures = ref<jl>(0LL)
   val l_l_offset = ref<jl>(0LL)
@@ -641,7 +641,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement NullGL10__m_glGenTextures_2__pIO (p_this: jl, p_p_n: jl, p_p_textures: jl): jl = let
+implement NullGL10__m_glGenTextures_2__pIO__xint_IntBuffer (p_this: jl, p_p_n: jl, p_p_textures: jl): jl = let
   val l_l_n = ref<jl>(0LL)
   val l_l_textures = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -665,7 +665,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement NullGL10__m_glGetIntegerv_3__pIAI (p_this: jl, p_p_pname: jl, p_p_params: jl, p_p_offset: jl): jl = let
+implement NullGL10__m_glGetIntegerv_3__pIAI__xint_intA_int (p_this: jl, p_p_pname: jl, p_p_params: jl, p_p_offset: jl): jl = let
   val l_l_pname = ref<jl>(0LL)
   val l_l_params = ref<jl>(0LL)
   val l_l_offset = ref<jl>(0LL)
@@ -681,7 +681,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement NullGL10__m_glGetIntegerv_2__pIO (p_this: jl, p_p_pname: jl, p_p_params: jl): jl = let
+implement NullGL10__m_glGetIntegerv_2__pIO__xint_IntBuffer (p_this: jl, p_p_pname: jl, p_p_params: jl): jl = let
   val l_l_pname = ref<jl>(0LL)
   val l_l_params = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -735,7 +735,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement NullGL10__m_glLightModelfv_3__pIAI (p_this: jl, p_p_pname: jl, p_p_params: jl, p_p_offset: jl): jl = let
+implement NullGL10__m_glLightModelfv_3__pIAI__xint_floatA_int (p_this: jl, p_p_pname: jl, p_p_params: jl, p_p_offset: jl): jl = let
   val l_l_pname = ref<jl>(0LL)
   val l_l_params = ref<jl>(0LL)
   val l_l_offset = ref<jl>(0LL)
@@ -751,7 +751,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement NullGL10__m_glLightModelfv_2__pIO (p_this: jl, p_p_pname: jl, p_p_params: jl): jl = let
+implement NullGL10__m_glLightModelfv_2__pIO__xint_FloatBuffer (p_this: jl, p_p_pname: jl, p_p_params: jl): jl = let
   val l_l_pname = ref<jl>(0LL)
   val l_l_params = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -781,7 +781,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement NullGL10__m_glLightfv_4__pIIAI (p_this: jl, p_p_light: jl, p_p_pname: jl, p_p_params: jl, p_p_offset: jl): jl = let
+implement NullGL10__m_glLightfv_4__pIIAI__xint_int_floatA_int (p_this: jl, p_p_light: jl, p_p_pname: jl, p_p_params: jl, p_p_offset: jl): jl = let
   val l_l_light = ref<jl>(0LL)
   val l_l_pname = ref<jl>(0LL)
   val l_l_params = ref<jl>(0LL)
@@ -799,7 +799,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement NullGL10__m_glLightfv_3__pIIO (p_this: jl, p_p_light: jl, p_p_pname: jl, p_p_params: jl): jl = let
+implement NullGL10__m_glLightfv_3__pIIO__xint_int_FloatBuffer (p_this: jl, p_p_light: jl, p_p_pname: jl, p_p_params: jl): jl = let
   val l_l_light = ref<jl>(0LL)
   val l_l_pname = ref<jl>(0LL)
   val l_l_params = ref<jl>(0LL)
@@ -837,7 +837,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement NullGL10__m_glLoadMatrixf_2__pAI (p_this: jl, p_p_m: jl, p_p_offset: jl): jl = let
+implement NullGL10__m_glLoadMatrixf_2__pAI__xfloatA_int (p_this: jl, p_p_m: jl, p_p_offset: jl): jl = let
   val l_l_m = ref<jl>(0LL)
   val l_l_offset = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -851,7 +851,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement NullGL10__m_glLoadMatrixf_1__pO (p_this: jl, p_p_m: jl): jl = let
+implement NullGL10__m_glLoadMatrixf_1__pO__xFloatBuffer (p_this: jl, p_p_m: jl): jl = let
   val l_l_m = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -891,7 +891,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement NullGL10__m_glMaterialfv_4__pIIAI (p_this: jl, p_p_face: jl, p_p_pname: jl, p_p_params: jl, p_p_offset: jl): jl = let
+implement NullGL10__m_glMaterialfv_4__pIIAI__xint_int_floatA_int (p_this: jl, p_p_face: jl, p_p_pname: jl, p_p_params: jl, p_p_offset: jl): jl = let
   val l_l_face = ref<jl>(0LL)
   val l_l_pname = ref<jl>(0LL)
   val l_l_params = ref<jl>(0LL)
@@ -909,7 +909,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement NullGL10__m_glMaterialfv_3__pIIO (p_this: jl, p_p_face: jl, p_p_pname: jl, p_p_params: jl): jl = let
+implement NullGL10__m_glMaterialfv_3__pIIO__xint_int_FloatBuffer (p_this: jl, p_p_face: jl, p_p_pname: jl, p_p_params: jl): jl = let
   val l_l_face = ref<jl>(0LL)
   val l_l_pname = ref<jl>(0LL)
   val l_l_params = ref<jl>(0LL)
@@ -937,7 +937,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement NullGL10__m_glMultMatrixf_2__pAI (p_this: jl, p_p_m: jl, p_p_offset: jl): jl = let
+implement NullGL10__m_glMultMatrixf_2__pAI__xfloatA_int (p_this: jl, p_p_m: jl, p_p_offset: jl): jl = let
   val l_l_m = ref<jl>(0LL)
   val l_l_offset = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -951,7 +951,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement NullGL10__m_glMultMatrixf_1__pO (p_this: jl, p_p_m: jl): jl = let
+implement NullGL10__m_glMultMatrixf_1__pO__xFloatBuffer (p_this: jl, p_p_m: jl): jl = let
   val l_l_m = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -999,7 +999,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement NullGL10__m_glNormalPointer_3__pIIO (p_this: jl, p_p_type: jl, p_p_stride: jl, p_p_pointer: jl): jl = let
+implement NullGL10__m_glNormalPointer_3__pIIO__xint_int_Buffer (p_this: jl, p_p_type: jl, p_p_stride: jl, p_p_pointer: jl): jl = let
   val l_l_type = ref<jl>(0LL)
   val l_l_stride = ref<jl>(0LL)
   val l_l_pointer = ref<jl>(0LL)
@@ -1097,7 +1097,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement NullGL10__m_glReadPixels_7__pIIIIIIO (p_this: jl, p_p_x: jl, p_p_y: jl, p_p_width: jl, p_p_height: jl, p_p_format: jl, p_p_type: jl, p_p_pixels: jl): jl = let
+implement NullGL10__m_glReadPixels_7__pIIIIIIO__xint_int_int_int_int_int_Buffer (p_this: jl, p_p_x: jl, p_p_y: jl, p_p_width: jl, p_p_height: jl, p_p_format: jl, p_p_type: jl, p_p_pixels: jl): jl = let
   val l_l_x = ref<jl>(0LL)
   val l_l_y = ref<jl>(0LL)
   val l_l_width = ref<jl>(0LL)
@@ -1277,7 +1277,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement NullGL10__m_glTexCoordPointer_4__pIIIO (p_this: jl, p_p_size: jl, p_p_type: jl, p_p_stride: jl, p_p_pointer: jl): jl = let
+implement NullGL10__m_glTexCoordPointer_4__pIIIO__xint_int_int_Buffer (p_this: jl, p_p_size: jl, p_p_type: jl, p_p_stride: jl, p_p_pointer: jl): jl = let
   val l_l_size = ref<jl>(0LL)
   val l_l_type = ref<jl>(0LL)
   val l_l_stride = ref<jl>(0LL)
@@ -1311,7 +1311,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement NullGL10__m_glTexEnvfv_4__pIIAI (p_this: jl, p_p_target: jl, p_p_pname: jl, p_p_params: jl, p_p_offset: jl): jl = let
+implement NullGL10__m_glTexEnvfv_4__pIIAI__xint_int_floatA_int (p_this: jl, p_p_target: jl, p_p_pname: jl, p_p_params: jl, p_p_offset: jl): jl = let
   val l_l_target = ref<jl>(0LL)
   val l_l_pname = ref<jl>(0LL)
   val l_l_params = ref<jl>(0LL)
@@ -1329,7 +1329,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement NullGL10__m_glTexEnvfv_3__pIIO (p_this: jl, p_p_target: jl, p_p_pname: jl, p_p_params: jl): jl = let
+implement NullGL10__m_glTexEnvfv_3__pIIO__xint_int_FloatBuffer (p_this: jl, p_p_target: jl, p_p_pname: jl, p_p_params: jl): jl = let
   val l_l_target = ref<jl>(0LL)
   val l_l_pname = ref<jl>(0LL)
   val l_l_params = ref<jl>(0LL)
@@ -1345,7 +1345,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement NullGL10__m_glTexImage2D_9__pIIIIIIIIO (p_this: jl, p_p_target: jl, p_p_level: jl, p_p_internalformat: jl, p_p_width: jl, p_p_height: jl, p_p_border: jl, p_p_format: jl, p_p_type: jl, p_p_pixels: jl): jl = let
+implement NullGL10__m_glTexImage2D_9__pIIIIIIIIO__xint_int_int_int_int_int_int_int_Buffer (p_this: jl, p_p_target: jl, p_p_level: jl, p_p_internalformat: jl, p_p_width: jl, p_p_height: jl, p_p_border: jl, p_p_format: jl, p_p_type: jl, p_p_pixels: jl): jl = let
   val l_l_target = ref<jl>(0LL)
   val l_l_level = ref<jl>(0LL)
   val l_l_internalformat = ref<jl>(0LL)
@@ -1405,7 +1405,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement NullGL10__m_glTexSubImage2D_9__pIIIIIIIIO (p_this: jl, p_p_target: jl, p_p_level: jl, p_p_xoffset: jl, p_p_yoffset: jl, p_p_width: jl, p_p_height: jl, p_p_format: jl, p_p_type: jl, p_p_pixels: jl): jl = let
+implement NullGL10__m_glTexSubImage2D_9__pIIIIIIIIO__xint_int_int_int_int_int_int_int_Buffer (p_this: jl, p_p_target: jl, p_p_level: jl, p_p_xoffset: jl, p_p_yoffset: jl, p_p_width: jl, p_p_height: jl, p_p_format: jl, p_p_type: jl, p_p_pixels: jl): jl = let
   val l_l_target = ref<jl>(0LL)
   val l_l_level = ref<jl>(0LL)
   val l_l_xoffset = ref<jl>(0LL)
@@ -1449,7 +1449,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement NullGL10__m_glVertexPointer_4__pIIIO (p_this: jl, p_p_size: jl, p_p_type: jl, p_p_stride: jl, p_p_pointer: jl): jl = let
+implement NullGL10__m_glVertexPointer_4__pIIIO__xint_int_int_Buffer (p_this: jl, p_p_size: jl, p_p_type: jl, p_p_stride: jl, p_p_pointer: jl): jl = let
   val l_l_size = ref<jl>(0LL)
   val l_l_type = ref<jl>(0LL)
   val l_l_stride = ref<jl>(0LL)

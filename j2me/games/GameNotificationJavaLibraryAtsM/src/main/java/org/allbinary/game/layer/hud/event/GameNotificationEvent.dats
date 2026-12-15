@@ -78,7 +78,7 @@ in
         (!jret := 0LL; $raise JRet())
       );
     jr_discard(GameNotificationEvent__uset_seconds(p_this, !l_l_seconds));
-    jr_discard(jm_setBasicColorP_1__hO(p_this, !l_l_basicColor));
+    jr_discard(jm_setBasicColorP_1__hO__xBasicColor(p_this, !l_l_basicColor));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -154,7 +154,7 @@ in
     0LL
   )
 end
-implement GameNotificationEvent__m_setBasicColorP_1__pO (p_this: jl, p_p_basicColor: jl): jl = let
+implement GameNotificationEvent__m_setBasicColorP_1__pO__xBasicColor (p_this: jl, p_p_basicColor: jl): jl = let
   val l_l_basicColor = ref<jl>(0LL)
 in
   (

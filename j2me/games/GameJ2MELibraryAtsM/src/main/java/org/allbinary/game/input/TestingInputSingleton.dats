@@ -122,7 +122,7 @@ in
     0LL
   )
 end
-implement TestingInputSingleton__m_initInputProcessorsForTestInput_1__pO (p_this: jl, p_p_aTestInputInterface: jl): jl = let
+implement TestingInputSingleton__m_initInputProcessorsForTestInput_1__pO__xTestInputInterface (p_this: jl, p_p_aTestInputInterface: jl): jl = let
   val l_l_aTestInputInterface = ref<jl>(0LL)
   val l_l_testInputInterface = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -171,14 +171,14 @@ in
     )
   with ~JRet() => !jret
 end
-implement TestingInputSingleton__m_processInputList_2__pOO (p_this: jl, p_p_allbinaryLayerManager: jl, p_p_list: jl): jl = let
+implement TestingInputSingleton__m_processInputList_2__pOO__xAllBinaryLayerManager_BasicArrayList (p_this: jl, p_p_allbinaryLayerManager: jl, p_p_list: jl): jl = let
   val l_l_allbinaryLayerManager = ref<jl>(0LL)
   val l_l_list = ref<jl>(0LL)
   val l_l_key = ref<jl>(0LL)
   val l_l_gameKeyEvent = ref<jl>(0LL)
   val l_l_size = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N79115 = ref<bool>(false)
+  val l_jfirst_N79235 = ref<bool>(false)
   val jret = ref<jl>(0LL)
 in
   try
@@ -194,14 +194,14 @@ in
       );
     (
       !l_l_index := 0LL;
-      !l_jfirst_N79115 := true;
+      !l_jfirst_N79235 := true;
       while (true)
         (
-          if not(!l_jfirst_N79115) then
+          if not(!l_jfirst_N79235) then
             (
               !l_l_index := ji((!l_l_index + 1LL))
             );
-          !l_jfirst_N79115 := false;
+          !l_jfirst_N79235 := false;
           if not(jt(jb((!l_l_index < !l_l_size)))) then
             (
               $break
@@ -231,7 +231,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement TestingInputSingleton__m_processInput_1__pO (p_this: jl, p_p_allbinaryLayerManager: jl): jl = let
+implement TestingInputSingleton__m_processInput_1__pO__xAllBinaryLayerManager (p_this: jl, p_p_allbinaryLayerManager: jl): jl = let
   val l_l_allbinaryLayerManager = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -252,14 +252,14 @@ in
     )
   with ~JRet() => !jret
 end
-implement TestingInputSingleton__m_paint_1__pO (p_this: jl, p_p_graphics: jl): jl = let
+implement TestingInputSingleton__m_paint_1__pO__xGraphics (p_this: jl, p_p_graphics: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_graphics := p_p_graphics;
-    jr_discard(jm_paint_1__hO(TestingInputSingleton__uget_testInputPaintable(p_this), !l_l_graphics));
+    jr_discard(jm_paint_1__hO__xGraphics(TestingInputSingleton__uget_testInputPaintable(p_this), !l_l_graphics));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -316,7 +316,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement TestingInputSingleton_1__m_processEvent_2__pOO (p_this: jl, p_p_allbinaryLayerManager: jl, p_p_gameKeyEvent: jl): jl = let
+implement TestingInputSingleton_1__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent (p_this: jl, p_p_allbinaryLayerManager: jl, p_p_gameKeyEvent: jl): jl = let
   val l_l_allbinaryLayerManager = ref<jl>(0LL)
   val l_l_gameKeyEvent = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -372,7 +372,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement TestingInputSingleton_2__m_processEvent_2__pOO (p_this: jl, p_p_allbinaryLayerManager: jl, p_p_gameKeyEvent: jl): jl = let
+implement TestingInputSingleton_2__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent (p_this: jl, p_p_allbinaryLayerManager: jl, p_p_gameKeyEvent: jl): jl = let
   val l_l_allbinaryLayerManager = ref<jl>(0LL)
   val l_l_gameKeyEvent = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -428,7 +428,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement TestingInputSingleton_3__m_processEvent_2__pOO (p_this: jl, p_p_allbinaryLayerManager: jl, p_p_gameKeyEvent: jl): jl = let
+implement TestingInputSingleton_3__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent (p_this: jl, p_p_allbinaryLayerManager: jl, p_p_gameKeyEvent: jl): jl = let
   val l_l_allbinaryLayerManager = ref<jl>(0LL)
   val l_l_gameKeyEvent = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -484,7 +484,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement TestingInputSingleton_4__m_processEvent_2__pOO (p_this: jl, p_p_allbinaryLayerManager: jl, p_p_gameKeyEvent: jl): jl = let
+implement TestingInputSingleton_4__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent (p_this: jl, p_p_allbinaryLayerManager: jl, p_p_gameKeyEvent: jl): jl = let
   val l_l_allbinaryLayerManager = ref<jl>(0LL)
   val l_l_gameKeyEvent = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -540,7 +540,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement TestingInputSingleton_5__m_processEvent_2__pOO (p_this: jl, p_p_allbinaryLayerManager: jl, p_p_gameKeyEvent: jl): jl = let
+implement TestingInputSingleton_5__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent (p_this: jl, p_p_allbinaryLayerManager: jl, p_p_gameKeyEvent: jl): jl = let
   val l_l_allbinaryLayerManager = ref<jl>(0LL)
   val l_l_gameKeyEvent = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -596,7 +596,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement TestingInputSingleton_6__m_processEvent_2__pOO (p_this: jl, p_p_allbinaryLayerManager: jl, p_p_gameKeyEvent: jl): jl = let
+implement TestingInputSingleton_6__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent (p_this: jl, p_p_allbinaryLayerManager: jl, p_p_gameKeyEvent: jl): jl = let
   val l_l_allbinaryLayerManager = ref<jl>(0LL)
   val l_l_gameKeyEvent = ref<jl>(0LL)
   val jret = ref<jl>(0LL)

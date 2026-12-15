@@ -105,19 +105,19 @@ in
     )
   with ~JRet() => !jret
 end
-implement GameLevelDisplayChangeEventListenersFactory__m_add_1__pO (p_this: jl, p_p_displayChangeEventListener: jl): jl = let
+implement GameLevelDisplayChangeEventListenersFactory__m_add_1__pO__xDisplayChangeEventListener (p_this: jl, p_p_displayChangeEventListener: jl): jl = let
   val l_l_displayChangeEventListener = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_displayChangeEventListener := p_p_displayChangeEventListener;
-    jr_discard(jm_add_1__hO(GameLevelDisplayChangeEventListenersFactory__uget_list(p_this), !l_l_displayChangeEventListener));
+    jr_discard(jm_add_1__hO__xDisplayChangeEventListener(GameLevelDisplayChangeEventListenersFactory__uget_list(p_this), !l_l_displayChangeEventListener));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_addListenerInterface_1__hO(DisplayChangeEventHandler__s_getInstance_0(), !l_l_displayChangeEventListener));
+    jr_discard(jm_addListenerInterface_1__hO__xDisplayChangeEventListener(DisplayChangeEventHandler__s_getInstance_0(), !l_l_displayChangeEventListener));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -156,7 +156,7 @@ in
             (
               $break
             );
-          jr_discard(jm_removeListener_1__hO(!l_l_displayChangeEventHandler, !l_l_displayChangeEventListener));
+          jr_discard(jm_removeListener_1__hO__xDisplayChangeEventListener(!l_l_displayChangeEventHandler, !l_l_displayChangeEventListener));
           if (!jexc != 0LL) then
             (
               $break

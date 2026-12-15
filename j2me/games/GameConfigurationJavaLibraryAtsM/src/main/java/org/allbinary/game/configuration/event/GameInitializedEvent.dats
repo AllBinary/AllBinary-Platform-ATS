@@ -107,7 +107,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement GameInitializedEvent__m_setResourceLoadingLevel_1__pO (p_this: jl, p_p_resourceLoadingLevel: jl): jl = let
+implement GameInitializedEvent__m_setResourceLoadingLevel_1__pO__xResourceLoadingLevel (p_this: jl, p_p_resourceLoadingLevel: jl): jl = let
   val l_l_resourceLoadingLevel = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in

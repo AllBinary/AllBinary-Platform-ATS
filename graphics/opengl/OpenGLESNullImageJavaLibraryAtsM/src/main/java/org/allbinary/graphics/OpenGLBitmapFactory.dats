@@ -91,7 +91,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement OpenGLBitmapFactory__m_createBitmap_3__pIIO (p_this: jl, p_p_width: jl, p_p_height: jl, p_p_config: jl): jl = let
+implement OpenGLBitmapFactory__m_createBitmap_3__pIIO__xint_int_OpenGLBitmapConfig (p_this: jl, p_p_width: jl, p_p_height: jl, p_p_config: jl): jl = let
   val l_l_width = ref<jl>(0LL)
   val l_l_height = ref<jl>(0LL)
   val l_l_config = ref<jl>(0LL)
@@ -107,7 +107,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement OpenGLBitmapFactory__m_decodeStream_1__pO (p_this: jl, p_p_inputStream: jl): jl = let
+implement OpenGLBitmapFactory__m_decodeStream_1__pO__xInputStream (p_this: jl, p_p_inputStream: jl): jl = let
   val l_l_inputStream = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -119,7 +119,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement OpenGLBitmapFactory__m_createBitmap_1__pO (p_this: jl, p_p_image: jl): jl = let
+implement OpenGLBitmapFactory__m_createBitmap_1__pO__xImage (p_this: jl, p_p_image: jl): jl = let
   val l_l_image = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in

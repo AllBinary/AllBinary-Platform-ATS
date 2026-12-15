@@ -105,7 +105,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ScreenListenerHandler__m_setListener_1__pO (p_this: jl, p_p_screenListenerInterface: jl): jl = let
+implement ScreenListenerHandler__m_setListener_1__pO__xScreenListenerInterface (p_this: jl, p_p_screenListenerInterface: jl): jl = let
   val l_l_screenListenerInterface = ref<jl>(0LL)
 in
   (

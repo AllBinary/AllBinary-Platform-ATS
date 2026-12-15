@@ -80,14 +80,14 @@ in
     )
   with ~JRet() => !jret
 end
-implement UpgradableWideRTSLayerPaintable__m_update_1__pO (p_this: jl, p_p_rtsLayer: jl): jl = let
+implement UpgradableWideRTSLayerPaintable__m_update_1__pO__xRTSLayer (p_this: jl, p_p_rtsLayer: jl): jl = let
   val l_l_rtsLayer = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_rtsLayer := p_p_rtsLayer;
-    jr_discard(RTSLayerCompositePaintable__m_update_1__hO(p_this, !l_l_rtsLayer));
+    jr_discard(RTSLayerCompositePaintable__m_update_1__hO__xRTSLayer(p_this, !l_l_rtsLayer));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -101,7 +101,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement UpgradableWideRTSLayerPaintable__m_paint_1__pO (p_this: jl, p_p_graphics: jl): jl = let
+implement UpgradableWideRTSLayerPaintable__m_paint_1__pO__xGraphics (p_this: jl, p_p_graphics: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in

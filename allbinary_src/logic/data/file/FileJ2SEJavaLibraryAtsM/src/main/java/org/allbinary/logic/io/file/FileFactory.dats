@@ -108,7 +108,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement FileFactory__m_getInstance_2__pOS (p_this: jl, p_p_file: jl, p_p_childFilePath: jl): jl = let
+implement FileFactory__m_getInstance_2__pOS__xAbFile_String (p_this: jl, p_p_file: jl, p_p_childFilePath: jl): jl = let
   val l_l_file = ref<jl>(0LL)
   val l_l_childFilePath = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -117,7 +117,7 @@ in
     (
     !l_l_file := p_p_file;
     !l_l_childFilePath := p_p_childFilePath;
-    (!jret := AbFile__s_createAbFileWithChild_2__hOS(!l_l_file, !l_l_childFilePath); $raise JRet());
+    (!jret := AbFile__s_createAbFileWithChild_2__hOS__xAbFile_String(!l_l_file, !l_l_childFilePath); $raise JRet());
     0LL
     )
   with ~JRet() => !jret

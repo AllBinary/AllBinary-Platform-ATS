@@ -85,7 +85,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement NullRecordFilter__m_matches_1__pA (p_this: jl, p_p_candidate: jl): jl = let
+implement NullRecordFilter__m_matches_1__pA__xbyteA (p_this: jl, p_p_candidate: jl): jl = let
   val l_l_candidate = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in

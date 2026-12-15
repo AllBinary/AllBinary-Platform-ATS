@@ -172,7 +172,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement MyRandomFactory__m_shuffle_1__pA (p_this: jl, p_p_intArray: jl): jl = let
+implement MyRandomFactory__m_shuffle_1__pA__xintA (p_this: jl, p_p_intArray: jl): jl = let
   val l_l_intArray = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -188,7 +188,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement MyRandomFactory__m_shuffleTotal_2__pAI (p_this: jl, p_p_intArray: jl, p_p_shuffleTotal: jl): jl = let
+implement MyRandomFactory__m_shuffleTotal_2__pAI__xintA_int (p_this: jl, p_p_intArray: jl, p_p_shuffleTotal: jl): jl = let
   val l_l_intArray = ref<jl>(0LL)
   val l_l_shuffleTotal = ref<jl>(0LL)
   val l_l_size = ref<jl>(0LL)
@@ -256,7 +256,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement MyRandomFactory__m_shuffle2_2__pAA (p_this: jl, p_p_intArray: jl, p_p_intArray2: jl): jl = let
+implement MyRandomFactory__m_shuffle2_2__pAA__xintA_intA (p_this: jl, p_p_intArray: jl, p_p_intArray2: jl): jl = let
   val l_l_intArray = ref<jl>(0LL)
   val l_l_intArray2 = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -274,7 +274,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement MyRandomFactory__m_shuffle2Total_3__pAAI (p_this: jl, p_p_intArray: jl, p_p_intArray2: jl, p_p_shuffleTotal: jl): jl = let
+implement MyRandomFactory__m_shuffle2Total_3__pAAI__xintA_intA_int (p_this: jl, p_p_intArray: jl, p_p_intArray2: jl, p_p_shuffleTotal: jl): jl = let
   val l_l_intArray = ref<jl>(0LL)
   val l_l_intArray2 = ref<jl>(0LL)
   val l_l_shuffleTotal = ref<jl>(0LL)

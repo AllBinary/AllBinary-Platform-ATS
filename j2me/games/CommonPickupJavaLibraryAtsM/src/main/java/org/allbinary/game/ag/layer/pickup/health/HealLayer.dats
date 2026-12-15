@@ -69,7 +69,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement HealLayer__m_paint_1__pO (p_this: jl, p_p_graphics: jl): jl = let
+implement HealLayer__m_paint_1__pO__xGraphics (p_this: jl, p_p_graphics: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
 in
   (
@@ -77,7 +77,7 @@ in
     0LL
   )
 end
-implement HealLayer__m_visit_1__pO (p_this: jl, p_p_healthInterface: jl): jl = let
+implement HealLayer__m_visit_1__pO__xHealthInterface (p_this: jl, p_p_healthInterface: jl): jl = let
   val l_l_healthInterface = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in

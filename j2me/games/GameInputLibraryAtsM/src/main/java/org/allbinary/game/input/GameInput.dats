@@ -94,20 +94,20 @@ in
     )
   with ~JRet() => !jret
 end
-implement GameInput__m_add_1__pO (p_this: jl, p_p_gameKeyEvent: jl): jl = let
+implement GameInput__m_add_1__pO__xGameKeyEvent (p_this: jl, p_p_gameKeyEvent: jl): jl = let
   val l_l_gameKeyEvent = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_gameKeyEvent := p_p_gameKeyEvent;
-    if jt(jb((jt(GameInput__uget_isRemoveDuplicateKeyPresses(p_this)) && jt(jm_contains_1__hO(GameInput__uget_gameKeyEventList(p_this), !l_l_gameKeyEvent))))) then
+    if jt(jb((jt(GameInput__uget_isRemoveDuplicateKeyPresses(p_this)) && jt(jm_contains_1__hO__xGameKeyEvent(GameInput__uget_gameKeyEventList(p_this), !l_l_gameKeyEvent))))) then
       (
         (!jret := 0LL; $raise JRet())
       );
     if jt(jb((!l_l_gameKeyEvent != 0LL))) then
       (
-        jr_discard(jm_add_1__hO(GameInput__uget_gameKeyEventList(p_this), !l_l_gameKeyEvent));
+        jr_discard(jm_add_1__hO__xGameKeyEvent(GameInput__uget_gameKeyEventList(p_this), !l_l_gameKeyEvent));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
@@ -125,14 +125,14 @@ in
     )
   with ~JRet() => !jret
 end
-implement GameInput__m_addForRemoval_1__pO (p_this: jl, p_p_gameKeyEvent: jl): jl = let
+implement GameInput__m_addForRemoval_1__pO__xGameKeyEvent (p_this: jl, p_p_gameKeyEvent: jl): jl = let
   val l_l_gameKeyEvent = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_gameKeyEvent := p_p_gameKeyEvent;
-    jr_discard(jm_add_1__hO(GameInput__uget_removalGameKeyEventList(p_this), !l_l_gameKeyEvent));
+    jr_discard(jm_add_1__hO__xGameKeyEvent(GameInput__uget_removalGameKeyEventList(p_this), !l_l_gameKeyEvent));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -141,14 +141,14 @@ in
     )
   with ~JRet() => !jret
 end
-implement GameInput__m_isForRemoval_1__pO (p_this: jl, p_p_gameKeyEvent: jl): jl = let
+implement GameInput__m_isForRemoval_1__pO__xGameKeyEvent (p_this: jl, p_p_gameKeyEvent: jl): jl = let
   val l_l_gameKeyEvent = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_gameKeyEvent := p_p_gameKeyEvent;
-    (!jret := jm_contains_1__hO(GameInput__uget_removalGameKeyEventList(p_this), !l_l_gameKeyEvent); $raise JRet());
+    (!jret := jm_contains_1__hO__xGameKeyEvent(GameInput__uget_removalGameKeyEventList(p_this), !l_l_gameKeyEvent); $raise JRet());
     0LL
     )
   with ~JRet() => !jret

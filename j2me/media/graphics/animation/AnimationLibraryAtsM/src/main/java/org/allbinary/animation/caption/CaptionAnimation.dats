@@ -94,7 +94,7 @@ in
     0LL
   )
 end
-implement CaptionAnimation__m_paintXY_3__pOII (p_this: jl, p_p_graphics: jl, p_p_x: jl, p_p_y: jl): jl = let
+implement CaptionAnimation__m_paintXY_3__pOII__xGraphics_int_int (p_this: jl, p_p_graphics: jl, p_p_x: jl, p_p_y: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
   val l_l_x = ref<jl>(0LL)
   val l_l_y = ref<jl>(0LL)
@@ -105,12 +105,12 @@ in
     !l_l_graphics := p_p_graphics;
     !l_l_x := p_p_x;
     !l_l_y := p_p_y;
-    jr_discard(jm_paintXY_3__hOII(CaptionAnimation__uget_animationInterface(p_this), !l_l_graphics, ji((!l_l_x + CaptionAnimation__uget_captionDx(p_this))), ji((!l_l_y + CaptionAnimation__uget_captionDy(p_this)))));
+    jr_discard(jm_paintXY_3__hOII__xGraphics_int_int(CaptionAnimation__uget_animationInterface(p_this), !l_l_graphics, ji((!l_l_x + CaptionAnimation__uget_captionDx(p_this))), ji((!l_l_y + CaptionAnimation__uget_captionDy(p_this)))));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_paintXY_3__hOII(CaptionAnimation__uget_overlayAnimationInterface(p_this), !l_l_graphics, ji((ji((!l_l_x + CaptionAnimation__uget_captionDx(p_this))) + CaptionAnimation__uget_dx(p_this))), ji((ji((!l_l_y + CaptionAnimation__uget_captionDy(p_this))) + CaptionAnimation__uget_dy(p_this)))));
+    jr_discard(jm_paintXY_3__hOII__xGraphics_int_int(CaptionAnimation__uget_overlayAnimationInterface(p_this), !l_l_graphics, ji((ji((!l_l_x + CaptionAnimation__uget_captionDx(p_this))) + CaptionAnimation__uget_dx(p_this))), ji((ji((!l_l_y + CaptionAnimation__uget_captionDy(p_this))) + CaptionAnimation__uget_dy(p_this)))));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -119,7 +119,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement CaptionAnimation__m_paintThreedXYZ_4__pOIII (p_this: jl, p_p_graphics: jl, p_p_x: jl, p_p_y: jl, p_p_z: jl): jl = let
+implement CaptionAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int (p_this: jl, p_p_graphics: jl, p_p_x: jl, p_p_y: jl, p_p_z: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
   val l_l_x = ref<jl>(0LL)
   val l_l_y = ref<jl>(0LL)
@@ -132,12 +132,12 @@ in
     !l_l_x := p_p_x;
     !l_l_y := p_p_y;
     !l_l_z := p_p_z;
-    jr_discard(jm_paintThreedXYZ_4__hOIII(CaptionAnimation__uget_animationInterface(p_this), !l_l_graphics, ji((!l_l_x + CaptionAnimation__uget_captionDx(p_this))), ji((!l_l_y + CaptionAnimation__uget_captionDy(p_this))), !l_l_z));
+    jr_discard(jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(CaptionAnimation__uget_animationInterface(p_this), !l_l_graphics, ji((!l_l_x + CaptionAnimation__uget_captionDx(p_this))), ji((!l_l_y + CaptionAnimation__uget_captionDy(p_this))), !l_l_z));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_paintThreedXYZ_4__hOIII(CaptionAnimation__uget_overlayAnimationInterface(p_this), !l_l_graphics, ji((ji((!l_l_x + CaptionAnimation__uget_captionDx(p_this))) + CaptionAnimation__uget_dx(p_this))), ji((ji((!l_l_y + CaptionAnimation__uget_captionDy(p_this))) + CaptionAnimation__uget_dy(p_this))), !l_l_z));
+    jr_discard(jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(CaptionAnimation__uget_overlayAnimationInterface(p_this), !l_l_graphics, ji((ji((!l_l_x + CaptionAnimation__uget_captionDx(p_this))) + CaptionAnimation__uget_dx(p_this))), ji((ji((!l_l_y + CaptionAnimation__uget_captionDy(p_this))) + CaptionAnimation__uget_dy(p_this))), !l_l_z));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

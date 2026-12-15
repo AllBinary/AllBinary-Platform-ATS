@@ -128,7 +128,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement PathFindingNodeCost__m_setPathFindingNodeCostInfo_1__pO (p_this: jl, p_p_pathFindingNodeCostInfo: jl): jl = let
+implement PathFindingNodeCost__m_setPathFindingNodeCostInfo_1__pO__xPathFindingNodeCostInfo (p_this: jl, p_p_pathFindingNodeCostInfo: jl): jl = let
   val l_l_pathFindingNodeCostInfo = ref<jl>(0LL)
 in
   (
@@ -137,7 +137,7 @@ in
     0LL
   )
 end
-implement PathFindingNodeCost__m_compareTo_1__pO (p_this: jl, p_p_pathFindingNodeCost: jl): jl = let
+implement PathFindingNodeCost__m_compareTo_1__pO__xPathFindingNodeCost (p_this: jl, p_p_pathFindingNodeCost: jl): jl = let
   val l_l_pathFindingNodeCost = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in

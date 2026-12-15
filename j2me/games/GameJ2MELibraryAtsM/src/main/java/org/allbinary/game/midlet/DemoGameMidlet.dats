@@ -119,7 +119,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement DemoGameMidlet__m_createGameCanvasRunnable_1__pO (p_this: jl, p_p_allBinaryGameLayerManager: jl): jl = let
+implement DemoGameMidlet__m_createGameCanvasRunnable_1__pO__xAllBinaryGameLayerManager (p_this: jl, p_p_allBinaryGameLayerManager: jl): jl = let
   val l_l_allBinaryGameLayerManager = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -178,7 +178,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_runTask_1__hO(PrimaryThreadPool__s_getInstance_0(), DemoRunnable__new_1(p_this)));
+    jr_discard(jm_runTask_1__hO__xDemoRunnable(PrimaryThreadPool__s_getInstance_0(), DemoRunnable__new_1(p_this)));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -221,7 +221,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_runTask_1__hO(PrimaryThreadPool__s_getInstance_0(), CreateGameRunnable__new_2(p_this, !l_l_hashtable)));
+    jr_discard(jm_runTask_1__hO__xCreateGameRunnable(PrimaryThreadPool__s_getInstance_0(), CreateGameRunnable__new_2(p_this, !l_l_hashtable)));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

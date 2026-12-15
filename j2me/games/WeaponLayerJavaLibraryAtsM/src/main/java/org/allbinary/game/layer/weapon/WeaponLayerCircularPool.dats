@@ -69,7 +69,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement WeaponLayerCircularPool__m_getInstanceWeaponLayer_8__pOIIIIIOO (p_this: jl, p_p_sourceLayerInterface: jl, p_p_x: jl, p_p_y: jl, p_p_z: jl, p_p_angle: jl, p_p_otherAngle: jl, p_p_weaponProperties: jl, p_p_scoreable: jl): jl = let
+implement WeaponLayerCircularPool__m_getInstanceWeaponLayer_8__pOIIIIIOO__xAllBinaryLayer_int_int_int_int_int_WeaponProperties_ScoreableInterface (p_this: jl, p_p_sourceLayerInterface: jl, p_p_x: jl, p_p_y: jl, p_p_z: jl, p_p_angle: jl, p_p_otherAngle: jl, p_p_weaponProperties: jl, p_p_scoreable: jl): jl = let
   val l_l_sourceLayerInterface = ref<jl>(0LL)
   val l_l_x = ref<jl>(0LL)
   val l_l_y = ref<jl>(0LL)
@@ -101,7 +101,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_init_5__hOIIOO(!l_l_weaponLayer, !l_l_sourceLayerInterface, !l_l_angle, !l_l_otherAngle, !l_l_weaponProperties, !l_l_scoreable));
+    jr_discard(jm_init_5__hOIIOO__xAllBinaryLayer_int_int_WeaponProperties_ScoreableInterface(!l_l_weaponLayer, !l_l_sourceLayerInterface, !l_l_angle, !l_l_otherAngle, !l_l_weaponProperties, !l_l_scoreable));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

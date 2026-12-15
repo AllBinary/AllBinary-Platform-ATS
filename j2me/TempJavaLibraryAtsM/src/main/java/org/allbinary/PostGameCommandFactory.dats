@@ -100,7 +100,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement PostGameCommandFactory__m_addCommands_1__pO (p_this: jl, p_p_canvas: jl): jl = let
+implement PostGameCommandFactory__m_addCommands_1__pO__xCanvas (p_this: jl, p_p_canvas: jl): jl = let
   val l_l_canvas = ref<jl>(0LL)
 in
   (

@@ -163,7 +163,7 @@ in
           (
             (!jret := 0LL; $raise JRet())
           );
-        jr_discard(jm_processPressedMotionEvent_3__hOII(AllMotionRecognizer__uget_motionGestureRecognizer(p_this), !l_l_point, !l_l_deviceId, !l_l_modifiers));
+        jr_discard(jm_processPressedMotionEvent_3__hOII__xCustomGPoint_int_int(AllMotionRecognizer__uget_motionGestureRecognizer(p_this), !l_l_point, !l_l_deviceId, !l_l_modifiers));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
@@ -206,7 +206,7 @@ in
           (
             (!jret := 0LL; $raise JRet())
           );
-        jr_discard(jm_processReleasedMotionEvent_3__hOII(AllMotionRecognizer__uget_motionGestureRecognizer(p_this), !l_l_point, !l_l_deviceId, !l_l_modifiers));
+        jr_discard(jm_processReleasedMotionEvent_3__hOII__xCustomGPoint_int_int(AllMotionRecognizer__uget_motionGestureRecognizer(p_this), !l_l_point, !l_l_deviceId, !l_l_modifiers));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
@@ -259,7 +259,7 @@ in
           (
             (!jret := 0LL; $raise JRet())
           );
-        jr_discard(jm_processDraggedMotionEvent_3__hOII(AllMotionRecognizer__uget_motionGestureRecognizer(p_this), !l_l_point, !l_l_deviceId, !l_l_modifiers));
+        jr_discard(jm_processDraggedMotionEvent_3__hOII__xCustomGPoint_int_int(AllMotionRecognizer__uget_motionGestureRecognizer(p_this), !l_l_point, !l_l_deviceId, !l_l_modifiers));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
@@ -302,7 +302,7 @@ in
           (
             (!jret := 0LL; $raise JRet())
           );
-        jr_discard(jm_processMovedMotionEvent_3__hOII(AllMotionRecognizer__uget_motionGestureRecognizer(p_this), !l_l_point, !l_l_deviceId, !l_l_modifiers));
+        jr_discard(jm_processMovedMotionEvent_3__hOII__xCustomGPoint_int_int(AllMotionRecognizer__uget_motionGestureRecognizer(p_this), !l_l_point, !l_l_deviceId, !l_l_modifiers));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
@@ -341,7 +341,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_processScrolledMotionEvent_3__hOII(AllMotionRecognizer__uget_motionGestureRecognizer(p_this), !l_l_point, !l_l_deviceId, !l_l_modifiers));
+    jr_discard(jm_processScrolledMotionEvent_3__hOII__xCustomGPoint_int_int(AllMotionRecognizer__uget_motionGestureRecognizer(p_this), !l_l_point, !l_l_deviceId, !l_l_modifiers));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

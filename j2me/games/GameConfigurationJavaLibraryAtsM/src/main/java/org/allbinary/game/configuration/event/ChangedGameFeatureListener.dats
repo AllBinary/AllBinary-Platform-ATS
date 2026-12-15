@@ -96,14 +96,14 @@ in
     )
   with ~JRet() => !jret
 end
-implement ChangedGameFeatureListener__m_isChangedGameConfiguration_1__pO (p_this: jl, p_p_gameConfiguration: jl): jl = let
+implement ChangedGameFeatureListener__m_isChangedGameConfiguration_1__pO__xGameConfiguration (p_this: jl, p_p_gameConfiguration: jl): jl = let
   val l_l_gameConfiguration = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_gameConfiguration := p_p_gameConfiguration;
-    (!jret := jm_contains_1__hO(ChangedGameFeatureListener__uget_list(p_this), !l_l_gameConfiguration); $raise JRet());
+    (!jret := jm_contains_1__hO__xGameConfiguration(ChangedGameFeatureListener__uget_list(p_this), !l_l_gameConfiguration); $raise JRet());
     0LL
     )
   with ~JRet() => !jret

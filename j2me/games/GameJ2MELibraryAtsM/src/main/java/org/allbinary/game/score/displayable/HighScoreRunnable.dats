@@ -130,7 +130,7 @@ in
           (
             $break
           );
-        jr_discard(jm_onChangeRepaint_1__hO(jgetf_repaintBehavior(!l_l_highScoresCanvas), !l_l_highScoresCanvas));
+        jr_discard(jm_onChangeRepaint_1__hO__xHighScoresCanvas(jgetf_repaintBehavior(!l_l_highScoresCanvas), !l_l_highScoresCanvas));
         if (!jexc != 0LL) then
           (
             $break

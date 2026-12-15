@@ -73,7 +73,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ScrollSelectionFormHorizontalDx__m_getDx_4__pIOII (p_this: jl, p_p_index: jl, p_p_item: jl, p_p_dx: jl, p_p_dy: jl): jl = let
+implement ScrollSelectionFormHorizontalDx__m_getDx_4__pIOII__xint_ABCustomItem_int_int (p_this: jl, p_p_index: jl, p_p_item: jl, p_p_dx: jl, p_p_dy: jl): jl = let
   val l_l_index = ref<jl>(0LL)
   val l_l_item = ref<jl>(0LL)
   val l_l_dx = ref<jl>(0LL)
@@ -86,7 +86,7 @@ in
     !l_l_item := p_p_item;
     !l_l_dx := p_p_dx;
     !l_l_dy := p_p_dy;
-    (!jret := jm_getSelectedIndexForPointHorizontalDx_4__hIOII(ScrollSelectionFormHorizontalDx__uget_scrollSelectionForm(p_this), !l_l_index, !l_l_item, !l_l_dx, !l_l_dy); $raise JRet());
+    (!jret := jm_getSelectedIndexForPointHorizontalDx_4__hIOII__xint_ABCustomItem_int_int(ScrollSelectionFormHorizontalDx__uget_scrollSelectionForm(p_this), !l_l_index, !l_l_item, !l_l_dx, !l_l_dy); $raise JRet());
     0LL
     )
   with ~JRet() => !jret

@@ -120,7 +120,7 @@ in
     0LL
   )
 end
-implement LicenseUtil__m_shouldWait_1__pO (p_this: jl, p_p_commandListener: jl): jl = let
+implement LicenseUtil__m_shouldWait_1__pO__xCommandListener (p_this: jl, p_p_commandListener: jl): jl = let
   val l_l_commandListener = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in

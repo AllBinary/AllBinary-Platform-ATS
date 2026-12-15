@@ -155,7 +155,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ViewPosition__m_setAllbinaryLayer_1__pO (p_this: jl, p_p_allbinaryLayer: jl): jl = let
+implement ViewPosition__m_setAllbinaryLayer_1__pO__xAny (p_this: jl, p_p_allbinaryLayer: jl): jl = let
   val l_l_allbinaryLayer = ref<jl>(0LL)
 in
   (

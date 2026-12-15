@@ -73,7 +73,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement GeologicalGeographicMapCellPositionFactory__m_getInstance_7__pOIIIIII (p_this: jl, p_p_geographicMapInterface: jl, p_p_i_column: jl, p_p_i_row: jl, p_p_columns: jl, p_p_rows: jl, p_p_width: jl, p_p_height: jl): jl = let
+implement GeologicalGeographicMapCellPositionFactory__m_getInstance_7__pOIIIIII__xBasicGeographicMap_int_int_int_int_int_int (p_this: jl, p_p_geographicMapInterface: jl, p_p_i_column: jl, p_p_i_row: jl, p_p_columns: jl, p_p_rows: jl, p_p_width: jl, p_p_height: jl): jl = let
   val l_l_geographicMapInterface = ref<jl>(0LL)
   val l_l_i_column = ref<jl>(0LL)
   val l_l_i_row = ref<jl>(0LL)

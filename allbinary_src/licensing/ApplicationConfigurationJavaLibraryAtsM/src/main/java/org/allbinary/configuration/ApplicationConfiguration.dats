@@ -289,7 +289,7 @@ implement ApplicationConfiguration__m_write_0 (p_this: jl): jl = let
   val l_l_fileOutputStream = ref<jl>(0LL)
   val l_l_dataOutputStream = ref<jl>(0LL)
   val l_l_e = ref<jl>(0LL)
-  val l_jsave_N73076 = ref<jl>(0LL)
+  val l_jsave_N73196 = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
@@ -384,16 +384,16 @@ in
           )
       );
     (
-      !l_jsave_N73076 := !jexc;
+      !l_jsave_N73196 := !jexc;
       !jexc := 0LL;
-      jr_discard(jm_close_1__hO(StreamUtil__s_getInstance_0(), !l_l_closeable));
+      jr_discard(jm_close_1__hO__xCloseable(StreamUtil__s_getInstance_0(), !l_l_closeable));
       if (!jexc != 0LL) then
         (
           (!jret := 0LL; $raise JRet())
         );
       if (!jexc = 0LL) then
         (
-          !jexc := !l_jsave_N73076
+          !jexc := !l_jsave_N73196
         )
     );
     if (!jexc != 0LL) then
@@ -404,7 +404,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ApplicationConfiguration__m_update_1__pO (p_this: jl, p_p_gameFeature: jl): jl = let
+implement ApplicationConfiguration__m_update_1__pO__xFeature (p_this: jl, p_p_gameFeature: jl): jl = let
   val l_l_gameFeature = ref<jl>(0LL)
   val l_l_features = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -419,7 +419,7 @@ in
           (
             (!jret := 0LL; $raise JRet())
           );
-        if jt(jm_isFeature_1__hO(!l_l_features, !l_l_gameFeature)) then
+        if jt(jm_isFeature_1__hO__xFeature(!l_l_features, !l_l_gameFeature)) then
           (
             if jt(jnot(jm_isFullscreen_0(p_this))) then
               (

@@ -68,7 +68,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_addListener_1__hO(CompleteMotionGestureInputEventHandler__s_getInstance_0(), GameKeyFromMotionGestureEventListener__new_0()));
+    jr_discard(jm_addListener_1__hO__xGameKeyFromMotionGestureEventListener(CompleteMotionGestureInputEventHandler__s_getInstance_0(), GameKeyFromMotionGestureEventListener__new_0()));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -94,7 +94,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ResolveCompleteMotionGestureListener__m_onMotionGestureCompleted_1__pO (p_this: jl, p_p_list: jl): jl = let
+implement ResolveCompleteMotionGestureListener__m_onMotionGestureCompleted_1__pO__xBasicArrayList (p_this: jl, p_p_list: jl): jl = let
   val l_l_list = ref<jl>(0LL)
   val l_l_configuration = ref<jl>(0LL)
   val l_l_commandActionsList = ref<jl>(0LL)
@@ -142,14 +142,14 @@ in
             (
               $break
             );
-          if jt(jb((jm_isMotionGestureArrayEquals_1__hO(!l_l_association, !l_l_list) = 1LL))) then
+          if jt(jb((jm_isMotionGestureArrayEquals_1__hO__xBasicArrayList(!l_l_association, !l_l_list) = 1LL))) then
             (
               !l_l_completeMotionGestureInputEvent := jm_getCommandAction_0(!l_l_association);
               if (!jexc != 0LL) then
                 (
                   $break
                 );
-              jr_discard(jm_fireEvent_1__hO(CompleteMotionGestureInputEventHandler__s_getInstance_0(), !l_l_completeMotionGestureInputEvent));
+              jr_discard(jm_fireEvent_1__hO__xGameKeyCompleteMotionGestureInputEvent(CompleteMotionGestureInputEventHandler__s_getInstance_0(), !l_l_completeMotionGestureInputEvent));
               if (!jexc != 0LL) then
                 (
                   $break

@@ -132,7 +132,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI (p_this: jl, p_p_imageCache: jl, p_p_level: jl): jl = let
+implement BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI__xImageCache_int (p_this: jl, p_p_imageCache: jl, p_p_level: jl): jl = let
   val l_l_imageCache = ref<jl>(0LL)
   val l_l_level = ref<jl>(0LL)
 in
@@ -142,7 +142,7 @@ in
     0LL
   )
 end
-implement BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_add_2__pSO (p_this: jl, p_p_resource: jl, p_p_animationInterfaceFactoryInterface: jl): jl = let
+implement BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_add_2__pSO__xString_BasicAnimationInterfaceFactoryInterface (p_this: jl, p_p_resource: jl, p_p_animationInterfaceFactoryInterface: jl): jl = let
   val l_l_resource = ref<jl>(0LL)
   val l_l_animationInterfaceFactoryInterface = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -151,7 +151,7 @@ in
     (
     !l_l_resource := p_p_resource;
     !l_l_animationInterfaceFactoryInterface := p_p_animationInterfaceFactoryInterface;
-    if jt(jm_containsKey_1__hO(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_hashtable(p_this), !l_l_resource)) then
+    if jt(jm_containsKey_1__hO__xAny(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_hashtable(p_this), !l_l_resource)) then
       (
         jr_discard(jthrow(Exception__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("Resource Already Created: ")), !l_l_resource)))));
         if (!jexc != 0LL) then
@@ -159,7 +159,7 @@ in
             (!jret := 0LL; $raise JRet())
           )
       );
-    jr_discard(jm_put_2__hSO(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_hashtable(p_this), !l_l_resource, !l_l_animationInterfaceFactoryInterface));
+    jr_discard(jm_put_2__hSO__xString_BasicAnimationInterfaceFactoryInterface(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_hashtable(p_this), !l_l_resource, !l_l_animationInterfaceFactoryInterface));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -212,7 +212,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangle_2__pSO (p_this: jl, p_p_resource: jl, p_p_rectangle: jl): jl = let
+implement BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangle_2__pSO__xString_Rectangle (p_this: jl, p_p_resource: jl, p_p_rectangle: jl): jl = let
   val l_l_resource = ref<jl>(0LL)
   val l_l_rectangle = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -221,7 +221,7 @@ in
     (
     !l_l_resource := p_p_resource;
     !l_l_rectangle := p_p_rectangle;
-    jr_discard(jm_put_2__hSO(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_rectangleHashtable(p_this), !l_l_resource, !l_l_rectangle));
+    jr_discard(jm_put_2__hSO__xString_Rectangle(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_rectangleHashtable(p_this), !l_l_resource, !l_l_rectangle));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -257,7 +257,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangleArrayOfArrays_2__pSA (p_this: jl, p_p_resource: jl, p_p_rectangleArrayOfArrays: jl): jl = let
+implement BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangleArrayOfArrays_2__pSA__xString_RectangleAA (p_this: jl, p_p_resource: jl, p_p_rectangleArrayOfArrays: jl): jl = let
   val l_l_resource = ref<jl>(0LL)
   val l_l_rectangleArrayOfArrays = ref<jl>(0LL)
   val jret = ref<jl>(0LL)

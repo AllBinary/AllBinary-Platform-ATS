@@ -112,7 +112,7 @@ in
                 $break
               )
           );
-        jr_discard(jm_setWaypointPathsList_1__hU(!l_l_waypointBehavior, jm_getPathsListRunnable_1__hO(jm_getWaypoint_0(jm_getWaypointBehavior_0(WaypointPathRunnable__uget_targetPathFindingLayer(p_this))), !l_l_geographicMapCellPosition)));
+        jr_discard(jm_setWaypointPathsList_1__hU(!l_l_waypointBehavior, jm_getPathsListRunnable_1__hO__xGeographicMapCellPosition(jm_getWaypoint_0(jm_getWaypointBehavior_0(WaypointPathRunnable__uget_targetPathFindingLayer(p_this))), !l_l_geographicMapCellPosition)));
         if (!jexc != 0LL) then
           (
             $break

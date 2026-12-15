@@ -230,7 +230,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement HealthHudWidget__m_paint_1__pO (p_this: jl, p_p_graphics: jl): jl = let
+implement HealthHudWidget__m_paint_1__pO__xGraphics (p_this: jl, p_p_graphics: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
   val l_jfirst_N71174 = ref<bool>(false)
@@ -239,7 +239,7 @@ in
   try
     (
     !l_l_graphics := p_p_graphics;
-    jr_discard(jm_process_1__hO(HealthHudWidget__uget_myFontProcessor(p_this), !l_l_graphics));
+    jr_discard(jm_process_1__hO__xGraphics(HealthHudWidget__uget_myFontProcessor(p_this), !l_l_graphics));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -260,7 +260,7 @@ in
             );
           if jt(jm_isTime_1__hL(HealthHudWidget__uget_timeDelayHelper(p_this), jgetf_startTime(HealthHudWidget__uget_gameTickTimeDelayHelper(p_this)))) then
             (
-              jr_discard(jm_paintXY_3__hOII(HealthHudWidget__uget_animationInterface(p_this), !l_l_graphics, jr_aget(HealthHudWidget__uget_xArray(p_this), !l_l_index), jm_getY_0(p_this)));
+              jr_discard(jm_paintXY_3__hOII__xGraphics_int_int(HealthHudWidget__uget_animationInterface(p_this), !l_l_graphics, jr_aget(HealthHudWidget__uget_xArray(p_this), !l_l_index), jm_getY_0(p_this)));
               if (!jexc != 0LL) then
                 (
                   $break
@@ -276,7 +276,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement HealthHudWidget__m_paintThreed_1__pO (p_this: jl, p_p_graphics: jl): jl = let
+implement HealthHudWidget__m_paintThreed_1__pO__xGraphics (p_this: jl, p_p_graphics: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
 in
   (

@@ -75,7 +75,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_initCommands_1__hO(p_this, !l_l_commandListener));
+    jr_discard(jm_initCommands_1__hO__xCommandListener(p_this, !l_l_commandListener));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -101,7 +101,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement LoadGameForm__m_initCommands_1__pO (p_this: jl, p_p_cmdListener: jl): jl = let
+implement LoadGameForm__m_initCommands_1__pO__xCommandListener (p_this: jl, p_p_cmdListener: jl): jl = let
   val l_l_cmdListener = ref<jl>(0LL)
   val l_l_gameCommandsFactory = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -134,7 +134,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_setCommandListener_1__hO(p_this, !l_l_cmdListener));
+    jr_discard(jm_setCommandListener_1__hO__xCommandListener(p_this, !l_l_cmdListener));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -161,7 +161,7 @@ in
       );
     if jt(jb((jm_size_0(!l_l_list) > 0LL))) then
       (
-        jr_discard(jm_add_3__hOSI(p_this, !l_l_list, jr_str("Select A Saved Game"), Choice__sget_EXCLUSIVE()));
+        jr_discard(jm_add_3__hOSI__xBasicArrayList_String_int(p_this, !l_l_list, jr_str("Select A Saved Game"), Choice__sget_EXCLUSIVE()));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
@@ -186,7 +186,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement LoadGameForm__m_add_3__pOSI (p_this: jl, p_p_list: jl, p_p_name: jl, p_p_option: jl): jl = let
+implement LoadGameForm__m_add_3__pOSI__xBasicArrayList_String_int (p_this: jl, p_p_list: jl, p_p_name: jl, p_p_option: jl): jl = let
   val l_l_list = ref<jl>(0LL)
   val l_l_name = ref<jl>(0LL)
   val l_l_option = ref<jl>(0LL)
@@ -198,7 +198,7 @@ in
     !l_l_list := p_p_list;
     !l_l_name := p_p_name;
     !l_l_option := p_p_option;
-    !l_l_choiceGroup := jm_getChoiceGroup_3__hOSI(p_this, !l_l_list, !l_l_name, !l_l_option);
+    !l_l_choiceGroup := jm_getChoiceGroup_3__hOSI__xBasicArrayList_String_int(p_this, !l_l_list, !l_l_name, !l_l_option);
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -220,7 +220,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement LoadGameForm__m_getChoiceGroup_3__pOSI (p_this: jl, p_p_list: jl, p_p_name: jl, p_p_option: jl): jl = let
+implement LoadGameForm__m_getChoiceGroup_3__pOSI__xBasicArrayList_String_int (p_this: jl, p_p_list: jl, p_p_name: jl, p_p_option: jl): jl = let
   val l_l_list = ref<jl>(0LL)
   val l_l_name = ref<jl>(0LL)
   val l_l_option = ref<jl>(0LL)
@@ -229,7 +229,7 @@ implement LoadGameForm__m_getChoiceGroup_3__pOSI (p_this: jl, p_p_list: jl, p_p_
   val l_l_choiceGroup = ref<jl>(0LL)
   val l_l_size = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N80747 = ref<bool>(false)
+  val l_jfirst_N81226 = ref<bool>(false)
   val l_l_anyType = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -252,14 +252,14 @@ in
       );
     (
       !l_l_index := 0LL;
-      !l_jfirst_N80747 := true;
+      !l_jfirst_N81226 := true;
       while (true)
         (
-          if not(!l_jfirst_N80747) then
+          if not(!l_jfirst_N81226) then
             (
               !l_l_index := ji((!l_l_index + 1LL))
             );
-          !l_jfirst_N80747 := false;
+          !l_jfirst_N81226 := false;
           if not(jt(jb((!l_l_index < !l_l_size)))) then
             (
               $break

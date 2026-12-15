@@ -73,17 +73,17 @@ in
         (!jret := 0LL; $raise JRet())
       );
     jr_discard(Aggression__initFields(p_this));
-    jr_discard(jm_setRam_1__hO(p_this, !l_l_ram));
+    jr_discard(jm_setRam_1__hO__xInteger(p_this, !l_l_ram));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_setProjectile_1__hO(p_this, !l_l_projectile));
+    jr_discard(jm_setProjectile_1__hO__xInteger(p_this, !l_l_projectile));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_setDrops_1__hO(p_this, !l_l_drops));
+    jr_discard(jm_setDrops_1__hO__xInteger(p_this, !l_l_drops));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -119,7 +119,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement Aggression__m_setRam_1__pO (p_this: jl, p_p_ram: jl): jl = let
+implement Aggression__m_setRam_1__pO__xInteger (p_this: jl, p_p_ram: jl): jl = let
   val l_l_ram = ref<jl>(0LL)
 in
   (
@@ -138,7 +138,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement Aggression__m_setProjectile_1__pO (p_this: jl, p_p_projectile: jl): jl = let
+implement Aggression__m_setProjectile_1__pO__xInteger (p_this: jl, p_p_projectile: jl): jl = let
   val l_l_projectile = ref<jl>(0LL)
 in
   (
@@ -157,7 +157,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement Aggression__m_setDrops_1__pO (p_this: jl, p_p_drops: jl): jl = let
+implement Aggression__m_setDrops_1__pO__xInteger (p_this: jl, p_p_drops: jl): jl = let
   val l_l_drops = ref<jl>(0LL)
 in
   (

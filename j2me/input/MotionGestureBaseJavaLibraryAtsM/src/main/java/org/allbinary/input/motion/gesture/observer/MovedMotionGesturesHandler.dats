@@ -97,7 +97,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement MovedMotionGesturesHandler__m_process_2__pOO (p_this: jl, p_p_eventObject: jl, p_p_eventListenerInterface: jl): jl = let
+implement MovedMotionGesturesHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface (p_this: jl, p_p_eventObject: jl, p_p_eventListenerInterface: jl): jl = let
   val l_l_eventObject = ref<jl>(0LL)
   val l_l_eventListenerInterface = ref<jl>(0LL)
   val l_l_baseMotionGestureEventListener = ref<jl>(0LL)
@@ -108,7 +108,7 @@ in
     !l_l_eventObject := p_p_eventObject;
     !l_l_eventListenerInterface := p_p_eventListenerInterface;
     !l_l_baseMotionGestureEventListener := !l_l_eventListenerInterface;
-    jr_discard(jm_onMotionGestureEvent_1__hO(!l_l_baseMotionGestureEventListener, !l_l_eventObject));
+    jr_discard(jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(!l_l_baseMotionGestureEventListener, !l_l_eventObject));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

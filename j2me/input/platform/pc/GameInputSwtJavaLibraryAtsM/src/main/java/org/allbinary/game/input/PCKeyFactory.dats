@@ -500,7 +500,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement PCKeyFactory__m_isSubmission_1__pO (p_this: jl, p_p_input: jl): jl = let
+implement PCKeyFactory__m_isSubmission_1__pO__xInput (p_this: jl, p_p_input: jl): jl = let
   val l_l_input = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -516,7 +516,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement PCKeyFactory__m_isDelete_1__pO (p_this: jl, p_p_input: jl): jl = let
+implement PCKeyFactory__m_isDelete_1__pO__xInput (p_this: jl, p_p_input: jl): jl = let
   val l_l_input = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -532,7 +532,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement PCKeyFactory__m_isBackSpace_1__pO (p_this: jl, p_p_input: jl): jl = let
+implement PCKeyFactory__m_isBackSpace_1__pO__xInput (p_this: jl, p_p_input: jl): jl = let
   val l_l_input = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -548,7 +548,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement PCKeyFactory__m_isUp_1__pO (p_this: jl, p_p_input: jl): jl = let
+implement PCKeyFactory__m_isUp_1__pO__xInput (p_this: jl, p_p_input: jl): jl = let
   val l_l_input = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -564,7 +564,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement PCKeyFactory__m_isDown_1__pO (p_this: jl, p_p_input: jl): jl = let
+implement PCKeyFactory__m_isDown_1__pO__xInput (p_this: jl, p_p_input: jl): jl = let
   val l_l_input = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -580,7 +580,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement PCKeyFactory__m_isLeft_1__pO (p_this: jl, p_p_input: jl): jl = let
+implement PCKeyFactory__m_isLeft_1__pO__xInput (p_this: jl, p_p_input: jl): jl = let
   val l_l_input = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -596,7 +596,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement PCKeyFactory__m_isRight_1__pO (p_this: jl, p_p_input: jl): jl = let
+implement PCKeyFactory__m_isRight_1__pO__xInput (p_this: jl, p_p_input: jl): jl = let
   val l_l_input = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -612,7 +612,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement PCKeyFactory__m_isEnter_1__pO (p_this: jl, p_p_input: jl): jl = let
+implement PCKeyFactory__m_isEnter_1__pO__xInput (p_this: jl, p_p_input: jl): jl = let
   val l_l_input = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in

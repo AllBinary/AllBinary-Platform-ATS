@@ -85,19 +85,19 @@ in
     )
   with ~JRet() => !jret
 end
-implement PlayerGameInput__m_onPressGameKeyEvent_1__pO (p_this: jl, p_p_gameKeyEvent: jl): jl = let
+implement PlayerGameInput__m_onPressGameKeyEvent_1__pO__xGameKeyEvent (p_this: jl, p_p_gameKeyEvent: jl): jl = let
   val l_l_gameKeyEvent = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_gameKeyEvent := p_p_gameKeyEvent;
-    jr_discard(jm_add_1__hO(p_this, !l_l_gameKeyEvent));
+    jr_discard(jm_add_1__hO__xGameKeyEvent(p_this, !l_l_gameKeyEvent));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_addForRemoval_1__hO(p_this, !l_l_gameKeyEvent));
+    jr_discard(jm_addForRemoval_1__hO__xGameKeyEvent(p_this, !l_l_gameKeyEvent));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -106,14 +106,14 @@ in
     )
   with ~JRet() => !jret
 end
-implement PlayerGameInput__m_onDownGameKeyEvent_1__pO (p_this: jl, p_p_gameKeyEvent: jl): jl = let
+implement PlayerGameInput__m_onDownGameKeyEvent_1__pO__xGameKeyEvent (p_this: jl, p_p_gameKeyEvent: jl): jl = let
   val l_l_gameKeyEvent = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_gameKeyEvent := p_p_gameKeyEvent;
-    jr_discard(jm_add_1__hO(p_this, !l_l_gameKeyEvent));
+    jr_discard(jm_add_1__hO__xGameKeyEvent(p_this, !l_l_gameKeyEvent));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -122,19 +122,19 @@ in
     )
   with ~JRet() => !jret
 end
-implement PlayerGameInput__m_onDownKeyEvent_1__pO (p_this: jl, p_p_gameKeyEvent: jl): jl = let
+implement PlayerGameInput__m_onDownKeyEvent_1__pO__xGameKeyEvent (p_this: jl, p_p_gameKeyEvent: jl): jl = let
   val l_l_gameKeyEvent = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_gameKeyEvent := p_p_gameKeyEvent;
-    jr_discard(jm_add_1__hO(p_this, !l_l_gameKeyEvent));
+    jr_discard(jm_add_1__hO__xGameKeyEvent(p_this, !l_l_gameKeyEvent));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_addForRemoval_1__hO(p_this, !l_l_gameKeyEvent));
+    jr_discard(jm_addForRemoval_1__hO__xGameKeyEvent(p_this, !l_l_gameKeyEvent));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -143,7 +143,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement PlayerGameInput__m_onDownKey_1__pO (p_this: jl, p_p_gameKeyEvent: jl): jl = let
+implement PlayerGameInput__m_onDownKey_1__pO__xInteger (p_this: jl, p_p_gameKeyEvent: jl): jl = let
   val l_l_gameKeyEvent = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -159,14 +159,14 @@ in
     )
   with ~JRet() => !jret
 end
-implement PlayerGameInput__m_onUpGameKeyEvent_1__pO (p_this: jl, p_p_gameKeyEvent: jl): jl = let
+implement PlayerGameInput__m_onUpGameKeyEvent_1__pO__xGameKeyEvent (p_this: jl, p_p_gameKeyEvent: jl): jl = let
   val l_l_gameKeyEvent = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_gameKeyEvent := p_p_gameKeyEvent;
-    jr_discard(jm_addForRemoval_1__hO(p_this, !l_l_gameKeyEvent));
+    jr_discard(jm_addForRemoval_1__hO__xGameKeyEvent(p_this, !l_l_gameKeyEvent));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -175,7 +175,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement PlayerGameInput__m_onUpKeyEvent_1__pO (p_this: jl, p_p_gameKeyEvent: jl): jl = let
+implement PlayerGameInput__m_onUpKeyEvent_1__pO__xInteger (p_this: jl, p_p_gameKeyEvent: jl): jl = let
   val l_l_gameKeyEvent = ref<jl>(0LL)
 in
   (
@@ -183,7 +183,7 @@ in
     0LL
   )
 end
-implement PlayerGameInput__m_onEvent_1__pO (p_this: jl, p_p_eventObject: jl): jl = let
+implement PlayerGameInput__m_onEvent_1__pO__xAllBinaryEventObject (p_this: jl, p_p_eventObject: jl): jl = let
   val l_l_eventObject = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in

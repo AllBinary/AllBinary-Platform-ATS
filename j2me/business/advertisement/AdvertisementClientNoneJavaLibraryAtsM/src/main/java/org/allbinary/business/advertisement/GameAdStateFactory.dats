@@ -106,7 +106,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement GameAdStateFactory__m_getInstanceForApp_1__pO (p_this: jl, p_p_softwareInformation: jl): jl = let
+implement GameAdStateFactory__m_getInstanceForApp_1__pO__xSoftwareInformation (p_this: jl, p_p_softwareInformation: jl): jl = let
   val l_l_softwareInformation = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in

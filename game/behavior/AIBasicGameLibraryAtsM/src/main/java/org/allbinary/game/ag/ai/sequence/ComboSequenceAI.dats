@@ -75,12 +75,12 @@ in
     )
   with ~JRet() => !jret
 end
-implement ComboSequenceAI__m_processAI_1__pO (p_this: jl, p_p_allBinaryLayerManager: jl): jl = let
+implement ComboSequenceAI__m_processAI_1__pO__xAllBinaryLayerManager (p_this: jl, p_p_allBinaryLayerManager: jl): jl = let
   val l_l_allBinaryLayerManager = ref<jl>(0LL)
   val l_l_artificialIntelligenceInterfaceArray = ref<jl>(0LL)
   val l_l_size = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N70244 = ref<bool>(false)
+  val l_jfirst_N70259 = ref<bool>(false)
   val jret = ref<jl>(0LL)
 in
   try
@@ -94,14 +94,14 @@ in
     !l_l_size := jr_alen(!l_l_artificialIntelligenceInterfaceArray);
     (
       !l_l_index := 0LL;
-      !l_jfirst_N70244 := true;
+      !l_jfirst_N70259 := true;
       while (true)
         (
-          if not(!l_jfirst_N70244) then
+          if not(!l_jfirst_N70259) then
             (
               !l_l_index := ji((!l_l_index + 1LL))
             );
-          !l_jfirst_N70244 := false;
+          !l_jfirst_N70259 := false;
           if not(jt(jb((!l_l_index < !l_l_size)))) then
             (
               $break
@@ -111,7 +111,7 @@ in
             (
               $break
             );
-          jr_discard(SequenceAI__m_processAI_1__hO(p_this, !l_l_allBinaryLayerManager));
+          jr_discard(SequenceAI__m_processAI_1__hO__xAllBinaryLayerManager(p_this, !l_l_allBinaryLayerManager));
           if (!jexc != 0LL) then
             (
               $break

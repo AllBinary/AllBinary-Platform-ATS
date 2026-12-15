@@ -119,7 +119,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement PreGameSelectionGameInputProcessor__m_onInput_1__pO (p_this: jl, p_p_list: jl): jl = let
+implement PreGameSelectionGameInputProcessor__m_onInput_1__pO__xBasicArrayList (p_this: jl, p_p_list: jl): jl = let
   val l_l_list = ref<jl>(0LL)
   val l_l_size = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
@@ -156,7 +156,7 @@ in
             (
               $break
             );
-          !l_l_key := GameKeyEventUtil__s_getKey_1__hO(!l_l_anyType);
+          !l_l_key := GameKeyEventUtil__s_getKey_1__hO__xAny(!l_l_anyType);
           if (!jexc != 0LL) then
             (
               $break
@@ -194,7 +194,7 @@ in
                         (
                           $break
                         );
-                      jr_discard(jm_processThread_1__hO(ThreadObjectUtil__s_getInstance_0(), PreGameSelectionGameInputProcessor__uget_abRunnable(p_this)));
+                      jr_discard(jm_processThread_1__hO__xABRunnable(ThreadObjectUtil__s_getInstance_0(), PreGameSelectionGameInputProcessor__uget_abRunnable(p_this)));
                       if (!jexc != 0LL) then
                         (
                           $break
@@ -236,7 +236,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement PreGameSelectionGameInputProcessor__m_processInput_1__pO (p_this: jl, p_p_layerManager: jl): jl = let
+implement PreGameSelectionGameInputProcessor__m_processInput_1__pO__xAllBinaryLayerManager (p_this: jl, p_p_layerManager: jl): jl = let
   val l_l_layerManager = ref<jl>(0LL)
 in
   (
@@ -270,7 +270,7 @@ in
     )
   with ~JRet() => !jret
 end
-// jclass PreGameSelectionRunnable extends Processor
+// jclass PreGameSelectionRunnable extends ABRunnable
 // jfield PreGameSelectionRunnable jouter inputProcessor
 // jouter PreGameSelectionRunnable PreGameSelectionGameInputProcessor
 val PreGameSelectionRunnable__sinit = ref<jl>(0LL)
@@ -284,7 +284,7 @@ in
         (!jret := 0LL; $raise JRet())
       );
     !PreGameSelectionRunnable__sinit := 1LL;
-    jr_discard(Processor__clinit());
+    jr_discard(ABRunnable__clinit());
     0LL
     )
   with ~JRet() => !jret
@@ -295,33 +295,34 @@ in
     0LL
   )
 end
-implement PreGameSelectionGameInputProcessor__init_1 (p_this: jl, p_p_inputProcessor: jl): jl = let
+implement PreGameSelectionRunnable__init_2 (p_this: jl, p_p_jouter: jl, p_p_inputProcessor: jl): jl = let
   val l_l_inputProcessor = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
+    jr_discard(PreGameSelectionRunnable__uset_jouter(p_this, p_p_jouter));
     !l_l_inputProcessor := p_p_inputProcessor;
-    jr_discard(Processor__init_0(p_this));
+    jr_discard(ABRunnable__init_0(p_this));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(PreGameSelectionGameInputProcessor__initFields(p_this));
-    jr_discard(PreGameSelectionGameInputProcessor__uset_inputProcessor(p_this, !l_l_inputProcessor));
+    jr_discard(PreGameSelectionRunnable__initFields(p_this));
+    jr_discard(PreGameSelectionRunnable__uset_inputProcessor(p_this, !l_l_inputProcessor));
     0LL
     )
   with ~JRet() => !jret
 end
-implement PreGameSelectionGameInputProcessor__new_1 (p_p_inputProcessor: jl): jl = let
+implement PreGameSelectionRunnable__new_2 (p_p_jouter: jl, p_p_inputProcessor: jl): jl = let
   val l_this = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
-    jr_discard(PreGameSelectionGameInputProcessor__clinit());
-    !l_this := jnew(jcid_PreGameSelectionGameInputProcessor, jsize_PreGameSelectionGameInputProcessor);
-    jr_discard(PreGameSelectionGameInputProcessor__init_1(!l_this, p_p_inputProcessor));
+    jr_discard(PreGameSelectionRunnable__clinit());
+    !l_this := jnew(jcid_PreGameSelectionRunnable, jsize_PreGameSelectionRunnable);
+    jr_discard(PreGameSelectionRunnable__init_2(!l_this, p_p_jouter, p_p_inputProcessor));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -330,7 +331,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement PreGameSelectionGameInputProcessor__m_run_0 (p_this: jl): jl = let
+implement PreGameSelectionRunnable__m_run_0 (p_this: jl): jl = let
   val l_l_e = ref<jl>(0LL)
   val l_l_logUtil = ref<jl>(0LL)
   val l_l_commonStrings = ref<jl>(0LL)
@@ -350,12 +351,12 @@ in
           (
             $break
           );
-        jr_discard(jm_setGameState_1__hU(jgetf_gameCanvas(PreGameSelectionGameInputProcessor__uget_inputProcessor(p_this)), jgetf_nextGameState(PreGameSelectionGameInputProcessor__uget_inputProcessor(p_this))));
+        jr_discard(jm_setGameState_1__hU(jgetf_gameCanvas(PreGameSelectionRunnable__uget_inputProcessor(p_this)), jgetf_nextGameState(PreGameSelectionRunnable__uget_inputProcessor(p_this))));
         if (!jexc != 0LL) then
           (
             $break
           );
-        jr_discard(jm_removeListener_1__hU(GameKeyEventHandler__s_getInstance_0(), jm_getPlayerGameInput_0(PreGameSelectionGameInputProcessor__uget_inputProcessor(p_this))));
+        jr_discard(jm_removeListener_1__hU(GameKeyEventHandler__s_getInstance_0(), jm_getPlayerGameInput_0(PreGameSelectionRunnable__uget_inputProcessor(p_this))));
         if (!jexc != 0LL) then
           (
             $break

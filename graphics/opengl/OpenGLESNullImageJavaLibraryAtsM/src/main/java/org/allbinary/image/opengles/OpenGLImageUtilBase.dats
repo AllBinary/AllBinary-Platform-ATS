@@ -68,7 +68,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement OpenGLImageUtilBase__m_paint_3__pOOI (p_this: jl, p_p_alphaBitmap: jl, p_p_originalBitmap: jl, p_p_index: jl): jl = let
+implement OpenGLImageUtilBase__m_paint_3__pOOI__xOpenGLBitmap_OpenGLBitmap_int (p_this: jl, p_p_alphaBitmap: jl, p_p_originalBitmap: jl, p_p_index: jl): jl = let
   val l_l_alphaBitmap = ref<jl>(0LL)
   val l_l_originalBitmap = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
@@ -88,7 +88,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement OpenGLImageUtilBase__m_paint_4__pOOIO (p_this: jl, p_p_colorBitmap: jl, p_p_originalBitmap: jl, p_p_alpha: jl, p_p_basicColor: jl): jl = let
+implement OpenGLImageUtilBase__m_paint_4__pOOIO__xOpenGLBitmap_OpenGLBitmap_int_BasicColor (p_this: jl, p_p_colorBitmap: jl, p_p_originalBitmap: jl, p_p_alpha: jl, p_p_basicColor: jl): jl = let
   val l_l_colorBitmap = ref<jl>(0LL)
   val l_l_originalBitmap = ref<jl>(0LL)
   val l_l_alpha = ref<jl>(0LL)
@@ -126,7 +126,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement OpenGLImageUtilBase__m_createImageFromInputStream_1__pO (p_this: jl, p_p_inputStream: jl): jl = let
+implement OpenGLImageUtilBase__m_createImageFromInputStream_1__pO__xInputStream (p_this: jl, p_p_inputStream: jl): jl = let
   val l_l_inputStream = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in

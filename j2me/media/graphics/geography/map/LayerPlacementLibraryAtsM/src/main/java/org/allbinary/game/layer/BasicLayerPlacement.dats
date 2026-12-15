@@ -109,7 +109,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement BasicLayerPlacement__m_setLayerType_1__pO (p_this: jl, p_p_layerType: jl): jl = let
+implement BasicLayerPlacement__m_setLayerType_1__pO__xLayerPlacementType (p_this: jl, p_p_layerType: jl): jl = let
   val l_l_layerType = ref<jl>(0LL)
 in
   (

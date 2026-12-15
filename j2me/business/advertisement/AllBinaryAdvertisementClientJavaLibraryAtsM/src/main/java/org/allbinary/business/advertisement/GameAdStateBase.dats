@@ -81,7 +81,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement GameAdStateBase__m_initViewArray_1__pA (p_this: jl, p_p_viewArray: jl): jl = let
+implement GameAdStateBase__m_initViewArray_1__pA__xAnyA (p_this: jl, p_p_viewArray: jl): jl = let
   val l_l_viewArray = ref<jl>(0LL)
 in
   (
@@ -89,7 +89,7 @@ in
     0LL
   )
 end
-implement GameAdStateBase__m_onStart_1__pO (p_this: jl, p_p_anyType: jl): jl = let
+implement GameAdStateBase__m_onStart_1__pO__xAny (p_this: jl, p_p_anyType: jl): jl = let
   val l_l_anyType = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -145,7 +145,7 @@ in
     0LL
   )
 end
-implement GameAdStateBase__m_onEvent_1__pO (p_this: jl, p_p_eventObject: jl): jl = let
+implement GameAdStateBase__m_onEvent_1__pO__xAllBinaryEventObject (p_this: jl, p_p_eventObject: jl): jl = let
   val l_l_eventObject = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -161,7 +161,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement GameAdStateBase__m_processAdState_2__pOO (p_this: jl, p_p_gameState: jl, p_p_gameType: jl): jl = let
+implement GameAdStateBase__m_processAdState_2__pOO__xGameState_GameType (p_this: jl, p_p_gameState: jl, p_p_gameType: jl): jl = let
   val l_l_gameState = ref<jl>(0LL)
   val l_l_gameType = ref<jl>(0LL)
 in

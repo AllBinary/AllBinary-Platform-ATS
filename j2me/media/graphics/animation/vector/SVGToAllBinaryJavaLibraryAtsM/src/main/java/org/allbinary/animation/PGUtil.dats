@@ -82,7 +82,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement PGUtil__m_flattenCubicBezier_12__pIIIIIIIIAAAI (p_this: jl, p_p_x0: jl, p_p_y0: jl, p_p_x1: jl, p_p_y1: jl, p_p_x2: jl, p_p_y2: jl, p_p_x3: jl, p_p_y3: jl, p_p_outX: jl, p_p_outY: jl, p_p_count: jl, p_p_maxPoints: jl): jl = let
+implement PGUtil__m_flattenCubicBezier_12__pIIIIIIIIAAAI__xint_int_int_int_int_int_int_int_intA_intA_intA_int (p_this: jl, p_p_x0: jl, p_p_y0: jl, p_p_x1: jl, p_p_y1: jl, p_p_x2: jl, p_p_y2: jl, p_p_x3: jl, p_p_y3: jl, p_p_outX: jl, p_p_outY: jl, p_p_count: jl, p_p_maxPoints: jl): jl = let
   val l_l_x0 = ref<jl>(0LL)
   val l_l_y0 = ref<jl>(0LL)
   val l_l_x1 = ref<jl>(0LL)

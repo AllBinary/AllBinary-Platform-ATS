@@ -82,7 +82,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement AnyRandomDropCellPositionGenerator__m_update_2__pOO (p_this: jl, p_p_allBinaryGameLayerManager: jl, p_p_geographicMapInterface: jl): jl = let
+implement AnyRandomDropCellPositionGenerator__m_update_2__pOO__xAllBinaryGameLayerManager_BasicGeographicMap (p_this: jl, p_p_allBinaryGameLayerManager: jl, p_p_geographicMapInterface: jl): jl = let
   val l_l_allBinaryGameLayerManager = ref<jl>(0LL)
   val l_l_geographicMapInterface = ref<jl>(0LL)
   val l_l_basicGeographicMapCellPositionFactory = ref<jl>(0LL)
@@ -149,9 +149,9 @@ in
             (
               $break
             );
-          if jt(jm_isDropAllowedAt_1__hO(p_this, !l_l_geographicMapCellPosition)) then
+          if jt(jm_isDropAllowedAt_1__hO__xGeographicMapCellPosition(p_this, !l_l_geographicMapCellPosition)) then
             (
-              jr_discard(jm_add_1__hO(AnyRandomDropCellPositionGenerator__uget_list(p_this), !l_l_geographicMapCellPosition));
+              jr_discard(jm_add_1__hO__xGeographicMapCellPosition(AnyRandomDropCellPositionGenerator__uget_list(p_this), !l_l_geographicMapCellPosition));
               if (!jexc != 0LL) then
                 (
                   $break
@@ -167,7 +167,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement AnyRandomDropCellPositionGenerator__m_processTick_1__pO (p_this: jl, p_p_allBinaryLayerManager: jl): jl = let
+implement AnyRandomDropCellPositionGenerator__m_processTick_1__pO__xAllBinaryLayerManager (p_this: jl, p_p_allBinaryLayerManager: jl): jl = let
   val l_l_allBinaryLayerManager = ref<jl>(0LL)
 in
   (

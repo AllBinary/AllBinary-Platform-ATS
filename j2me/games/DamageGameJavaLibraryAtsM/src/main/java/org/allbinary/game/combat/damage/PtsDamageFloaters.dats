@@ -92,7 +92,7 @@ implement PtsDamageFloaters__init_1 (p_this: jl, p_p_layerInterface: jl): jl = l
   val l_l_layerInterface = ref<jl>(0LL)
   val l_l_CHAR_ARRAY = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N70656 = ref<bool>(false)
+  val l_jfirst_N70671 = ref<bool>(false)
   val jret = ref<jl>(0LL)
 in
   try
@@ -117,14 +117,14 @@ in
       );
     (
       !l_l_index := ji((jr_alen(PtsDamageFloaters__uget_lastDamageString(p_this)) - 1LL));
-      !l_jfirst_N70656 := true;
+      !l_jfirst_N70671 := true;
       while (true)
         (
-          if not(!l_jfirst_N70656) then
+          if not(!l_jfirst_N70671) then
             (
               !l_l_index := ji((!l_l_index - 1LL))
             );
-          !l_jfirst_N70656 := false;
+          !l_jfirst_N70671 := false;
           if not(jt(jb((!l_l_index >= 0LL)))) then
             (
               $break
@@ -198,13 +198,13 @@ in
     )
   with ~JRet() => !jret
 end
-implement PtsDamageFloaters__m_paint_1__pO (p_this: jl, p_p_graphics: jl): jl = let
+implement PtsDamageFloaters__m_paint_1__pO__xGraphics (p_this: jl, p_p_graphics: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
   val l_l_viewPosition = ref<jl>(0LL)
   val l_l_x = ref<jl>(0LL)
   val l_l_y = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N71316 = ref<bool>(false)
+  val l_jfirst_N71331 = ref<bool>(false)
   val l_l_delta = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -228,14 +228,14 @@ in
       );
     (
       !l_l_index := ji((jr_alen(PtsDamageFloaters__uget_lastDamage(p_this)) - 1LL));
-      !l_jfirst_N71316 := true;
+      !l_jfirst_N71331 := true;
       while (true)
         (
-          if not(!l_jfirst_N71316) then
+          if not(!l_jfirst_N71331) then
             (
               !l_l_index := ji((!l_l_index - 1LL))
             );
-          !l_jfirst_N71316 := false;
+          !l_jfirst_N71331 := false;
           if not(jt(jb((!l_l_index >= 0LL)))) then
             (
               $break

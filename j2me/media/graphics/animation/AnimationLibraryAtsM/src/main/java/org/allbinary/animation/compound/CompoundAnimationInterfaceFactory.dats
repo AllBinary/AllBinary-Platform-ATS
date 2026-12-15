@@ -135,7 +135,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement CompoundAnimationInterfaceFactory__m_createAnimation_1__pA (p_this: jl, p_p_animationInterfaceArray: jl): jl = let
+implement CompoundAnimationInterfaceFactory__m_createAnimation_1__pA__xAnimationA (p_this: jl, p_p_animationInterfaceArray: jl): jl = let
   val l_l_animationInterfaceArray = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -157,7 +157,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement CompoundAnimationInterfaceFactory__m_setInitialScale_1__pO (p_this: jl, p_p_scaleProperties: jl): jl = let
+implement CompoundAnimationInterfaceFactory__m_setInitialScale_1__pO__xScaleProperties (p_this: jl, p_p_scaleProperties: jl): jl = let
   val l_l_scaleProperties = ref<jl>(0LL)
   val l_l_size = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
@@ -182,7 +182,7 @@ in
             (
               $break
             );
-          jr_discard(jm_setInitialScale_1__hO(jr_aget(CompoundAnimationInterfaceFactory__uget_basicAnimationInterfaceFactoryInterfaceArrayP(p_this), !l_l_index), !l_l_scaleProperties));
+          jr_discard(jm_setInitialScale_1__hO__xScaleProperties(jr_aget(CompoundAnimationInterfaceFactory__uget_basicAnimationInterfaceFactoryInterfaceArrayP(p_this), !l_l_index), !l_l_scaleProperties));
           if (!jexc != 0LL) then
             (
               $break

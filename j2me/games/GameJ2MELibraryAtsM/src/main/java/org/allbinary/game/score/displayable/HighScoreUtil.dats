@@ -129,7 +129,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement HighScoreUtil__m_setHighScoresArray_1__pA (p_this: jl, p_p_highScoresArray: jl): jl = let
+implement HighScoreUtil__m_setHighScoresArray_1__pA__xHighScoresA (p_this: jl, p_p_highScoresArray: jl): jl = let
   val l_l_highScoresArray = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -173,7 +173,7 @@ implement HighScoreUtil__m_saveHighScore_0 (p_this: jl): jl = let
   val l_l_highScores = ref<jl>(0LL)
   val l_l_highScoresAsString = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N80081 = ref<bool>(false)
+  val l_jfirst_N80167 = ref<bool>(false)
   val jret = ref<jl>(0LL)
 in
   try
@@ -202,14 +202,14 @@ in
     !l_l_highScoresAsString := 0LL;
     (
       !l_l_index := 0LL;
-      !l_jfirst_N80081 := true;
+      !l_jfirst_N80167 := true;
       while (true)
         (
-          if not(!l_jfirst_N80081) then
+          if not(!l_jfirst_N80167) then
             (
               !l_l_index := ji((!l_l_index + 1LL))
             );
-          !l_jfirst_N80081 := false;
+          !l_jfirst_N80167 := false;
           if not(jt(jb((!l_l_index < !l_l_size)))) then
             (
               $break
@@ -249,7 +249,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement HighScoreUtil__m_submit_1__pO (p_this: jl, p_p_myCanvas: jl): jl = let
+implement HighScoreUtil__m_submit_1__pO__xMyCanvas (p_this: jl, p_p_myCanvas: jl): jl = let
   val l_l_myCanvas = ref<jl>(0LL)
   val l_l_commandListener = ref<jl>(0LL)
   val jret = ref<jl>(0LL)

@@ -77,7 +77,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement PathFinderGraphHackVisitor__m_visit_3__pOOO (p_this: jl, p_p_graph: jl, p_p_startPathFindingNodeList: jl, p_p_endPathFindingNodeList: jl): jl = let
+implement PathFinderGraphHackVisitor__m_visit_3__pOOO__xAny_BasicArrayList_BasicArrayList (p_this: jl, p_p_graph: jl, p_p_startPathFindingNodeList: jl, p_p_endPathFindingNodeList: jl): jl = let
   val l_l_graph = ref<jl>(0LL)
   val l_l_startPathFindingNodeList = ref<jl>(0LL)
   val l_l_endPathFindingNodeList = ref<jl>(0LL)
@@ -88,17 +88,17 @@ in
     !l_l_graph := p_p_graph;
     !l_l_startPathFindingNodeList := p_p_startPathFindingNodeList;
     !l_l_endPathFindingNodeList := p_p_endPathFindingNodeList;
-    jr_discard(jm_fixStart_2__hOO(p_this, !l_l_graph, !l_l_startPathFindingNodeList));
+    jr_discard(jm_fixStart_2__hOO__xAny_BasicArrayList(p_this, !l_l_graph, !l_l_startPathFindingNodeList));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_fixEnd_2__hOO(p_this, !l_l_graph, !l_l_endPathFindingNodeList));
+    jr_discard(jm_fixEnd_2__hOO__xAny_BasicArrayList(p_this, !l_l_graph, !l_l_endPathFindingNodeList));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_fixOverPassEdges_1__hO(p_this, !l_l_graph));
+    jr_discard(jm_fixOverPassEdges_1__hO__xAny(p_this, !l_l_graph));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -107,7 +107,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement PathFinderGraphHackVisitor__m_fixStart_2__pOO (p_this: jl, p_p_graph: jl, p_p_startPathFindingNodeList: jl): jl = let
+implement PathFinderGraphHackVisitor__m_fixStart_2__pOO__xAny_BasicArrayList (p_this: jl, p_p_graph: jl, p_p_startPathFindingNodeList: jl): jl = let
   val l_l_graph = ref<jl>(0LL)
   val l_l_startPathFindingNodeList = ref<jl>(0LL)
 in
@@ -117,7 +117,7 @@ in
     0LL
   )
 end
-implement PathFinderGraphHackVisitor__m_fixEnd_2__pOO (p_this: jl, p_p_graph: jl, p_p_endPathFindingNodeList: jl): jl = let
+implement PathFinderGraphHackVisitor__m_fixEnd_2__pOO__xAny_BasicArrayList (p_this: jl, p_p_graph: jl, p_p_endPathFindingNodeList: jl): jl = let
   val l_l_graph = ref<jl>(0LL)
   val l_l_endPathFindingNodeList = ref<jl>(0LL)
 in
@@ -127,7 +127,7 @@ in
     0LL
   )
 end
-implement PathFinderGraphHackVisitor__m_fixOverPassEdges_1__pO (p_this: jl, p_p_graph: jl): jl = let
+implement PathFinderGraphHackVisitor__m_fixOverPassEdges_1__pO__xAny (p_this: jl, p_p_graph: jl): jl = let
   val l_l_graph = ref<jl>(0LL)
 in
   (
@@ -135,7 +135,7 @@ in
     0LL
   )
 end
-implement PathFinderGraphHackVisitor__m_fixPath_3__pOOO (p_this: jl, p_p_startPathFindingNodeList: jl, p_p_endPathFindingNodeList: jl, p_p_pathList: jl): jl = let
+implement PathFinderGraphHackVisitor__m_fixPath_3__pOOO__xBasicArrayList_BasicArrayList_BasicArrayList (p_this: jl, p_p_startPathFindingNodeList: jl, p_p_endPathFindingNodeList: jl, p_p_pathList: jl): jl = let
   val l_l_startPathFindingNodeList = ref<jl>(0LL)
   val l_l_endPathFindingNodeList = ref<jl>(0LL)
   val l_l_pathList = ref<jl>(0LL)
@@ -147,7 +147,7 @@ in
     0LL
   )
 end
-implement PathFinderGraphHackVisitor__m_removeOverPassEdges_1__pO (p_this: jl, p_p_pathList: jl): jl = let
+implement PathFinderGraphHackVisitor__m_removeOverPassEdges_1__pO__xBasicArrayList (p_this: jl, p_p_pathList: jl): jl = let
   val l_l_pathList = ref<jl>(0LL)
 in
   (
@@ -155,7 +155,7 @@ in
     0LL
   )
 end
-implement PathFinderGraphHackVisitor__m_isValid_1__pO (p_this: jl, p_p_graphPath: jl): jl = let
+implement PathFinderGraphHackVisitor__m_isValid_1__pO__xAny (p_this: jl, p_p_graphPath: jl): jl = let
   val l_l_graphPath = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in

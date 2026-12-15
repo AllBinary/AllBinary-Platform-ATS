@@ -88,12 +88,12 @@ in
     jr_discard(SimpleGeographicMap__uset_name(p_this, !l_l_name));
     jr_discard(SimpleGeographicMap__uset_cellTypeIdToGeographicMapCellType(p_this, !l_l_cellTypeIdToGeographicMapCellType));
     jr_discard(SimpleGeographicMap__uset_tiledLayer(p_this, !l_l_tiledLayer));
-    jr_discard(jm_setBackgroundBasicColor_1__hO(p_this, !l_l_backgroundBasicColor));
+    jr_discard(jm_setBackgroundBasicColor_1__hO__xBasicColor(p_this, !l_l_backgroundBasicColor));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_setForegroundBasicColor_1__hO(p_this, !l_l_foregroundBasicColor));
+    jr_discard(jm_setForegroundBasicColor_1__hO__xBasicColor(p_this, !l_l_foregroundBasicColor));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -155,7 +155,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement SimpleGeographicMap__m_getCellTypeAt_1__pO (p_this: jl, p_p_cellPosition: jl): jl = let
+implement SimpleGeographicMap__m_getCellTypeAt_1__pO__xGeographicMapCellPosition (p_this: jl, p_p_cellPosition: jl): jl = let
   val l_l_cellPosition = ref<jl>(0LL)
   val l_l_i_column = ref<jl>(0LL)
   val l_l_i_row = ref<jl>(0LL)
@@ -215,7 +215,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement SimpleGeographicMap__m_setForegroundBasicColor_1__pO (p_this: jl, p_p_foregroundBasicColor: jl): jl = let
+implement SimpleGeographicMap__m_setForegroundBasicColor_1__pO__xBasicColor (p_this: jl, p_p_foregroundBasicColor: jl): jl = let
   val l_l_foregroundBasicColor = ref<jl>(0LL)
 in
   (
@@ -234,7 +234,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement SimpleGeographicMap__m_setBackgroundBasicColor_1__pO (p_this: jl, p_p_backgroundBasicColor: jl): jl = let
+implement SimpleGeographicMap__m_setBackgroundBasicColor_1__pO__xBasicColor (p_this: jl, p_p_backgroundBasicColor: jl): jl = let
   val l_l_backgroundBasicColor = ref<jl>(0LL)
 in
   (

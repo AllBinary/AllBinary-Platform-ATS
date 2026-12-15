@@ -104,7 +104,7 @@ in
     0LL
   )
 end
-implement PlayerGameInputGameLayer__m_processInput_1__pO (p_this: jl, p_p_myManager: jl): jl = let
+implement PlayerGameInputGameLayer__m_processInput_1__pO__xAllBinaryLayerManager (p_this: jl, p_p_myManager: jl): jl = let
   val l_l_myManager = ref<jl>(0LL)
 in
   (
@@ -112,7 +112,7 @@ in
     0LL
   )
 end
-implement PlayerGameInputGameLayer__m_paint_1__pO (p_this: jl, p_p_graphics: jl): jl = let
+implement PlayerGameInputGameLayer__m_paint_1__pO__xGraphics (p_this: jl, p_p_graphics: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
 in
   (

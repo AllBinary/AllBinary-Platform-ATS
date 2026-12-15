@@ -88,7 +88,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement BasicInputMappingHelpPaintable__m_update_2__pOO (p_this: jl, p_p_selectedGameKey: jl, p_p_selectedInput: jl): jl = let
+implement BasicInputMappingHelpPaintable__m_update_2__pOO__xGameKey_Input (p_this: jl, p_p_selectedGameKey: jl, p_p_selectedInput: jl): jl = let
   val l_l_selectedGameKey = ref<jl>(0LL)
   val l_l_selectedInput = ref<jl>(0LL)
   val l_l_gameKeyMapping = ref<jl>(0LL)
@@ -151,7 +151,7 @@ in
             (
               $break
             );
-          !l_l_list := jm_getMappedInput_1__hO(jm_getInputMapping_0(!l_l_gameKeyMapping), !l_l_gameKey);
+          !l_l_list := jm_getMappedInput_1__hO__xGameKey(jm_getInputMapping_0(!l_l_gameKeyMapping), !l_l_gameKey);
           if (!jexc != 0LL) then
             (
               $break
@@ -161,7 +161,7 @@ in
             (
               $break
             );
-          jr_discard(jr_aset(!l_l_keyInfo, !l_l_index, jm_toString_0(jm_append_1(jm_append_1__hS(jm_append_1__hS(!l_l_stringMaker, jm_getName_0(!l_l_gameInputMapping)), !l_l_EQUAL), jr_strOf(jm_get_1__hO(p_this, !l_l_list))))));
+          jr_discard(jr_aset(!l_l_keyInfo, !l_l_index, jm_toString_0(jm_append_1(jm_append_1__hS(jm_append_1__hS(!l_l_stringMaker, jm_getName_0(!l_l_gameInputMapping)), !l_l_EQUAL), jr_strOf(jm_get_1__hO__xBasicArrayList(p_this, !l_l_list))))));
           if (!jexc != 0LL) then
             (
               $break
@@ -181,7 +181,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement BasicInputMappingHelpPaintable__m_get_1__pO (p_this: jl, p_p_keyList: jl): jl = let
+implement BasicInputMappingHelpPaintable__m_get_1__pO__xBasicArrayList (p_this: jl, p_p_keyList: jl): jl = let
   val l_l_keyList = ref<jl>(0LL)
   val l_l_commonSeps = ref<jl>(0LL)
   val l_l_stringBuffer = ref<jl>(0LL)

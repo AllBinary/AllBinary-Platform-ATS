@@ -240,7 +240,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement Layer__m_paint_1__pO (p_this: jl, p_p_graphics: jl): jl = let
+implement Layer__m_paint_1__pO__xGraphics (p_this: jl, p_p_graphics: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
   val l_l_commonStrings = ref<jl>(0LL)
   val l_l_canvasStrings = ref<jl>(0LL)
@@ -308,7 +308,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement Layer__m_toStringAppend_1__pO (p_this: jl, p_p_stringBuffer: jl): jl = let
+implement Layer__m_toStringAppend_1__pO__xStringMaker (p_this: jl, p_p_stringBuffer: jl): jl = let
   val l_l_stringBuffer = ref<jl>(0LL)
 in
   (

@@ -68,7 +68,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement Paintable__m_setBasicColorP_1__pO (p_this: jl, p_p_basicColor: jl): jl = let
+implement Paintable__m_setBasicColorP_1__pO__xBasicColor (p_this: jl, p_p_basicColor: jl): jl = let
   val l_l_basicColor = ref<jl>(0LL)
 in
   (
@@ -76,7 +76,7 @@ in
     0LL
   )
 end
-implement Paintable__m_paint_1__pO (p_this: jl, p_p_graphics: jl): jl = let
+implement Paintable__m_paint_1__pO__xGraphics (p_this: jl, p_p_graphics: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
 in
   (
@@ -84,7 +84,7 @@ in
     0LL
   )
 end
-implement Paintable__m_paintThreed_1__pO (p_this: jl, p_p_graphics: jl): jl = let
+implement Paintable__m_paintThreed_1__pO__xGraphics (p_this: jl, p_p_graphics: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
 in
   (

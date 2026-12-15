@@ -190,7 +190,7 @@ in
   try
     (
     !l_l_value := p_p_value;
-    (!jret := (if jt((jb((!l_l_value < 0LL)))) then ji((0LL - !l_l_value)) else !l_l_value); $raise JRet());
+    (!jret := ((if jt((jb((!l_l_value < 0LL)))) then ji((0LL - !l_l_value)) else !l_l_value) : jl); $raise JRet());
     0LL
     )
   with ~JRet() => !jret
@@ -202,7 +202,7 @@ in
   try
     (
     !l_l_value := p_p_value;
-    (!jret := (if jt((jb((!l_l_value < 0LL)))) then jlneg(!l_l_value) else !l_l_value); $raise JRet());
+    (!jret := ((if jt((jb((!l_l_value < 0LL)))) then jlneg(!l_l_value) else !l_l_value) : jl); $raise JRet());
     0LL
     )
   with ~JRet() => !jret
@@ -216,7 +216,7 @@ in
     (
     !l_l_value := p_p_value;
     !l_l_value2 := p_p_value2;
-    (!jret := (if jt((jb((!l_l_value <= !l_l_value2)))) then !l_l_value else !l_l_value2); $raise JRet());
+    (!jret := ((if jt((jb((!l_l_value <= !l_l_value2)))) then !l_l_value else !l_l_value2) : jl); $raise JRet());
     0LL
     )
   with ~JRet() => !jret
@@ -230,7 +230,7 @@ in
     (
     !l_l_value := p_p_value;
     !l_l_value2 := p_p_value2;
-    (!jret := (if jt((jb((!l_l_value >= !l_l_value2)))) then !l_l_value else !l_l_value2); $raise JRet());
+    (!jret := ((if jt((jb((!l_l_value >= !l_l_value2)))) then !l_l_value else !l_l_value2) : jl); $raise JRet());
     0LL
     )
   with ~JRet() => !jret

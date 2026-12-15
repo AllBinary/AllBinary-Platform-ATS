@@ -69,7 +69,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement SingleLayerLayerProcessor__m_process_1__pO (p_this: jl, p_p_allBinaryLayerManager: jl): jl = let
+implement SingleLayerLayerProcessor__m_process_1__pO__xAllBinaryLayerManager (p_this: jl, p_p_allBinaryLayerManager: jl): jl = let
   val l_l_allBinaryLayerManager = ref<jl>(0LL)
   val l_l_layerManager = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -82,7 +82,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_processAt_3__hOOI(p_this, !l_l_allBinaryLayerManager, jm_getLayerAt_1__hI(!l_l_layerManager, 0LL), 0LL));
+    jr_discard(jm_processAt_3__hOOI__xAllBinaryLayerManager_AllBinaryLayer_int(p_this, !l_l_allBinaryLayerManager, jm_getLayerAt_1__hI(!l_l_layerManager, 0LL), 0LL));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

@@ -116,7 +116,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement PrimaryWaypointHelper__m_setWaypointLayer_1__pO (p_this: jl, p_p_waypointLayer: jl): jl = let
+implement PrimaryWaypointHelper__m_setWaypointLayer_1__pO__xWaypointLayer (p_this: jl, p_p_waypointLayer: jl): jl = let
   val l_l_waypointLayer = ref<jl>(0LL)
 in
   (

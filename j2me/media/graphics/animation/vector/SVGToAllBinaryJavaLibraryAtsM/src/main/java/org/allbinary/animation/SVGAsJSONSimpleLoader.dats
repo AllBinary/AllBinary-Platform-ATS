@@ -204,7 +204,7 @@ implement SVGAsJSONSimpleLoader__m_load_1__pS (p_this: jl, p_p_svgAsJson: jl): j
   val l_l_objectArray = ref<jl>(0LL)
   val l_l_size = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N70519 = ref<bool>(false)
+  val l_jfirst_N71140 = ref<bool>(false)
   val l_l_key = ref<jl>(0LL)
   val l_l_value = ref<jl>(0LL)
   val l_l_e = ref<jl>(0LL)
@@ -229,7 +229,7 @@ in
           (
             $break
           );
-        !l_l_svg := (if jt(jb((!l_l_svgValue = 0LL))) then !l_l_root else jm_asObject_2__hOS(p_this, !l_l_svgValue, SVGAsJSONSimpleLoader__uget_KEY_SVG(p_this)));
+        !l_l_svg := ((if jt(jb((!l_l_svgValue = 0LL))) then !l_l_root else jm_asObject_2__hOS__xAny_String(p_this, !l_l_svgValue, SVGAsJSONSimpleLoader__uget_KEY_SVG(p_this))) : jl);
         if (!jexc != 0LL) then
           (
             $break
@@ -247,14 +247,14 @@ in
         !l_l_size := jr_alen(!l_l_objectArray);
         (
           !l_l_index := 0LL;
-          !l_jfirst_N70519 := true;
+          !l_jfirst_N71140 := true;
           while (true)
             (
-              if not(!l_jfirst_N70519) then
+              if not(!l_jfirst_N71140) then
                 (
                   !l_l_index := ji((!l_l_index + 1LL))
                 );
-              !l_jfirst_N70519 := false;
+              !l_jfirst_N71140 := false;
               if not(jt(jb((!l_l_index < !l_l_size)))) then
                 (
                   $break
@@ -299,7 +299,7 @@ in
           (
             $break
           );
-        (!jret := jm_toPoints_1__hO(p_this, !l_l_pointVector); $raise JRet());
+        (!jret := jm_toPoints_1__hO__xBasicArrayList(p_this, !l_l_pointVector); $raise JRet());
         $break
       );
     if ((!jexc != 0LL) && (jr_catch(jcid_JSONException))) then
@@ -320,14 +320,14 @@ in
     )
   with ~JRet() => !jret
 end
-implement SVGAsJSONSimpleLoader__m_addShapes_3__pOOO (p_this: jl, p_p_pointVector: jl, p_p_value: jl, p_p_shapeType: jl): jl = let
+implement SVGAsJSONSimpleLoader__m_addShapes_3__pOOO__xBasicArrayList_Any_ShapeType (p_this: jl, p_p_pointVector: jl, p_p_value: jl, p_p_shapeType: jl): jl = let
   val l_l_pointVector = ref<jl>(0LL)
   val l_l_value = ref<jl>(0LL)
   val l_l_shapeType = ref<jl>(0LL)
   val l_l_array = ref<jl>(0LL)
   val l_l_size = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N71414 = ref<bool>(false)
+  val l_jfirst_N72035 = ref<bool>(false)
   val jret = ref<jl>(0LL)
 in
   try
@@ -345,14 +345,14 @@ in
           );
         (
           !l_l_index := 0LL;
-          !l_jfirst_N71414 := true;
+          !l_jfirst_N72035 := true;
           while (true)
             (
-              if not(!l_jfirst_N71414) then
+              if not(!l_jfirst_N72035) then
                 (
                   !l_l_index := ji((!l_l_index + 1LL))
                 );
-              !l_jfirst_N71414 := false;
+              !l_jfirst_N72035 := false;
               if not(jt(jb((!l_l_index < !l_l_size)))) then
                 (
                   $break
@@ -371,7 +371,7 @@ in
       )
     else
       (
-        jr_discard(jm_addShape_3__hOOO(p_this, !l_l_pointVector, !l_l_value, !l_l_shapeType));
+        jr_discard(jm_addShape_3__hOOO__xBasicArrayList_Any_ShapeType(p_this, !l_l_pointVector, !l_l_value, !l_l_shapeType));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
@@ -381,7 +381,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement SVGAsJSONSimpleLoader__m_addShape_3__pOOO (p_this: jl, p_p_pointVector: jl, p_p_value: jl, p_p_shapeType: jl): jl = let
+implement SVGAsJSONSimpleLoader__m_addShape_3__pOOO__xBasicArrayList_Any_ShapeType (p_this: jl, p_p_pointVector: jl, p_p_value: jl, p_p_shapeType: jl): jl = let
   val l_l_pointVector = ref<jl>(0LL)
   val l_l_value = ref<jl>(0LL)
   val l_l_shapeType = ref<jl>(0LL)
@@ -393,14 +393,14 @@ in
     !l_l_pointVector := p_p_pointVector;
     !l_l_value := p_p_value;
     !l_l_shapeType := p_p_shapeType;
-    !l_l_shape := jm_asObject_2__hOS(p_this, !l_l_value, jm_getName_0(!l_l_shapeType));
+    !l_l_shape := jm_asObject_2__hOS__xAny_String(p_this, !l_l_value, jm_getName_0(!l_l_shapeType));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
     if jt(jb((!l_l_shapeType = jgetf_LINE(SVGAsJSONSimpleLoader__uget_shapeTypeFactory(p_this))))) then
       (
-        jr_discard(jm_addLine_2__hOO(p_this, !l_l_pointVector, !l_l_shape));
+        jr_discard(jm_addLine_2__hOO__xBasicArrayList_JSONObject(p_this, !l_l_pointVector, !l_l_shape));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
@@ -408,7 +408,7 @@ in
       )
     else (if jt(jb((!l_l_shapeType = jgetf_CIRCLE(SVGAsJSONSimpleLoader__uget_shapeTypeFactory(p_this))))) then
       (
-        jr_discard(jm_addCircle_2__hOO(p_this, !l_l_pointVector, !l_l_shape));
+        jr_discard(jm_addCircle_2__hOO__xBasicArrayList_JSONObject(p_this, !l_l_pointVector, !l_l_shape));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
@@ -416,7 +416,7 @@ in
       )
     else
       (
-        jr_discard(jm_addRectangle_2__hOO(p_this, !l_l_pointVector, !l_l_shape));
+        jr_discard(jm_addRectangle_2__hOO__xBasicArrayList_JSONObject(p_this, !l_l_pointVector, !l_l_shape));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
@@ -426,7 +426,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement SVGAsJSONSimpleLoader__m_addLine_2__pOO (p_this: jl, p_p_pointVector: jl, p_p_line: jl): jl = let
+implement SVGAsJSONSimpleLoader__m_addLine_2__pOO__xBasicArrayList_JSONObject (p_this: jl, p_p_pointVector: jl, p_p_line: jl): jl = let
   val l_l_pointVector = ref<jl>(0LL)
   val l_l_line = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -435,17 +435,17 @@ in
     (
     !l_l_pointVector := p_p_pointVector;
     !l_l_line := p_p_line;
-    jr_discard(jm_addPoint_3__hOII(p_this, !l_l_pointVector, jm_readInt_2__hOS(p_this, !l_l_line, SVGAsJSONSimpleLoader__uget_KEY_X1(p_this)), jm_readInt_2__hOS(p_this, !l_l_line, SVGAsJSONSimpleLoader__uget_KEY_Y1(p_this))));
+    jr_discard(jm_addPoint_3__hOII__xBasicArrayList_int_int(p_this, !l_l_pointVector, jm_readInt_2__hOS__xJSONObject_String(p_this, !l_l_line, SVGAsJSONSimpleLoader__uget_KEY_X1(p_this)), jm_readInt_2__hOS__xJSONObject_String(p_this, !l_l_line, SVGAsJSONSimpleLoader__uget_KEY_Y1(p_this))));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_addPoint_3__hOII(p_this, !l_l_pointVector, jm_readInt_2__hOS(p_this, !l_l_line, SVGAsJSONSimpleLoader__uget_KEY_X2(p_this)), jm_readInt_2__hOS(p_this, !l_l_line, SVGAsJSONSimpleLoader__uget_KEY_Y2(p_this))));
+    jr_discard(jm_addPoint_3__hOII__xBasicArrayList_int_int(p_this, !l_l_pointVector, jm_readInt_2__hOS__xJSONObject_String(p_this, !l_l_line, SVGAsJSONSimpleLoader__uget_KEY_X2(p_this)), jm_readInt_2__hOS__xJSONObject_String(p_this, !l_l_line, SVGAsJSONSimpleLoader__uget_KEY_Y2(p_this))));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_addSeparator_1__hO(p_this, !l_l_pointVector));
+    jr_discard(jm_addSeparator_1__hO__xBasicArrayList(p_this, !l_l_pointVector));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -454,14 +454,14 @@ in
     )
   with ~JRet() => !jret
 end
-implement SVGAsJSONSimpleLoader__m_addCircle_2__pOO (p_this: jl, p_p_pointVector: jl, p_p_circle: jl): jl = let
+implement SVGAsJSONSimpleLoader__m_addCircle_2__pOO__xBasicArrayList_JSONObject (p_this: jl, p_p_pointVector: jl, p_p_circle: jl): jl = let
   val l_l_pointVector = ref<jl>(0LL)
   val l_l_circle = ref<jl>(0LL)
   val l_l_cx = ref<jl>(0LL)
   val l_l_cy = ref<jl>(0LL)
   val l_l_radius = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N72506 = ref<bool>(false)
+  val l_jfirst_N73127 = ref<bool>(false)
   val l_l_angle = ref<jl>(0LL)
   val l_l_x = ref<jl>(0LL)
   val l_l_y = ref<jl>(0LL)
@@ -471,31 +471,31 @@ in
     (
     !l_l_pointVector := p_p_pointVector;
     !l_l_circle := p_p_circle;
-    !l_l_cx := jm_readInt_2__hOS(p_this, !l_l_circle, SVGAsJSONSimpleLoader__uget_KEY_CX(p_this));
+    !l_l_cx := jm_readInt_2__hOS__xJSONObject_String(p_this, !l_l_circle, SVGAsJSONSimpleLoader__uget_KEY_CX(p_this));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    !l_l_cy := jm_readInt_2__hOS(p_this, !l_l_circle, SVGAsJSONSimpleLoader__uget_KEY_CY(p_this));
+    !l_l_cy := jm_readInt_2__hOS__xJSONObject_String(p_this, !l_l_circle, SVGAsJSONSimpleLoader__uget_KEY_CY(p_this));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    !l_l_radius := jm_readInt_2__hOS(p_this, !l_l_circle, SVGAsJSONSimpleLoader__uget_KEY_R(p_this));
+    !l_l_radius := jm_readInt_2__hOS__xJSONObject_String(p_this, !l_l_circle, SVGAsJSONSimpleLoader__uget_KEY_R(p_this));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
     (
       !l_l_index := 0LL;
-      !l_jfirst_N72506 := true;
+      !l_jfirst_N73127 := true;
       while (true)
         (
-          if not(!l_jfirst_N72506) then
+          if not(!l_jfirst_N73127) then
             (
               !l_l_index := ji((!l_l_index + 1LL))
             );
-          !l_jfirst_N72506 := false;
+          !l_jfirst_N73127 := false;
           if not(jt(jb((!l_l_index <= SVGAsJSONSimpleLoader__uget_CIRCLE_SEGMENTS(p_this))))) then
             (
               $break
@@ -511,7 +511,7 @@ in
             (
               $break
             );
-          jr_discard(jm_addPoint_3__hOII(p_this, !l_l_pointVector, !l_l_x, !l_l_y));
+          jr_discard(jm_addPoint_3__hOII__xBasicArrayList_int_int(p_this, !l_l_pointVector, !l_l_x, !l_l_y));
           if (!jexc != 0LL) then
             (
               $break
@@ -522,7 +522,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_addSeparator_1__hO(p_this, !l_l_pointVector));
+    jr_discard(jm_addSeparator_1__hO__xBasicArrayList(p_this, !l_l_pointVector));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -531,7 +531,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement SVGAsJSONSimpleLoader__m_addRectangle_2__pOO (p_this: jl, p_p_pointVector: jl, p_p_rectangle: jl): jl = let
+implement SVGAsJSONSimpleLoader__m_addRectangle_2__pOO__xBasicArrayList_JSONObject (p_this: jl, p_p_pointVector: jl, p_p_rectangle: jl): jl = let
   val l_l_pointVector = ref<jl>(0LL)
   val l_l_rectangle = ref<jl>(0LL)
   val l_l_x = ref<jl>(0LL)
@@ -544,52 +544,52 @@ in
     (
     !l_l_pointVector := p_p_pointVector;
     !l_l_rectangle := p_p_rectangle;
-    !l_l_x := jm_readInt_3__hOSI(p_this, !l_l_rectangle, SVGAsJSONSimpleLoader__uget_KEY_X(p_this), 0LL);
+    !l_l_x := jm_readInt_3__hOSI__xJSONObject_String_int(p_this, !l_l_rectangle, SVGAsJSONSimpleLoader__uget_KEY_X(p_this), 0LL);
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    !l_l_y := jm_readInt_3__hOSI(p_this, !l_l_rectangle, SVGAsJSONSimpleLoader__uget_KEY_Y(p_this), 0LL);
+    !l_l_y := jm_readInt_3__hOSI__xJSONObject_String_int(p_this, !l_l_rectangle, SVGAsJSONSimpleLoader__uget_KEY_Y(p_this), 0LL);
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    !l_l_width := jm_readInt_2__hOS(p_this, !l_l_rectangle, jgetf_WIDTH(SVGAsJSONSimpleLoader__uget_graphicsStrings(p_this)));
+    !l_l_width := jm_readInt_2__hOS__xJSONObject_String(p_this, !l_l_rectangle, jgetf_WIDTH(SVGAsJSONSimpleLoader__uget_graphicsStrings(p_this)));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    !l_l_height := jm_readInt_2__hOS(p_this, !l_l_rectangle, jgetf_HEIGHT(SVGAsJSONSimpleLoader__uget_graphicsStrings(p_this)));
+    !l_l_height := jm_readInt_2__hOS__xJSONObject_String(p_this, !l_l_rectangle, jgetf_HEIGHT(SVGAsJSONSimpleLoader__uget_graphicsStrings(p_this)));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_addPoint_3__hOII(p_this, !l_l_pointVector, !l_l_x, !l_l_y));
+    jr_discard(jm_addPoint_3__hOII__xBasicArrayList_int_int(p_this, !l_l_pointVector, !l_l_x, !l_l_y));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_addPoint_3__hOII(p_this, !l_l_pointVector, ji((!l_l_x + !l_l_width)), !l_l_y));
+    jr_discard(jm_addPoint_3__hOII__xBasicArrayList_int_int(p_this, !l_l_pointVector, ji((!l_l_x + !l_l_width)), !l_l_y));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_addPoint_3__hOII(p_this, !l_l_pointVector, ji((!l_l_x + !l_l_width)), ji((!l_l_y + !l_l_height))));
+    jr_discard(jm_addPoint_3__hOII__xBasicArrayList_int_int(p_this, !l_l_pointVector, ji((!l_l_x + !l_l_width)), ji((!l_l_y + !l_l_height))));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_addPoint_3__hOII(p_this, !l_l_pointVector, !l_l_x, ji((!l_l_y + !l_l_height))));
+    jr_discard(jm_addPoint_3__hOII__xBasicArrayList_int_int(p_this, !l_l_pointVector, !l_l_x, ji((!l_l_y + !l_l_height))));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_addPoint_3__hOII(p_this, !l_l_pointVector, !l_l_x, !l_l_y));
+    jr_discard(jm_addPoint_3__hOII__xBasicArrayList_int_int(p_this, !l_l_pointVector, !l_l_x, !l_l_y));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_addSeparator_1__hO(p_this, !l_l_pointVector));
+    jr_discard(jm_addSeparator_1__hO__xBasicArrayList(p_this, !l_l_pointVector));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -598,7 +598,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement SVGAsJSONSimpleLoader__m_addPoint_3__pOII (p_this: jl, p_p_pointVector: jl, p_p_x: jl, p_p_y: jl): jl = let
+implement SVGAsJSONSimpleLoader__m_addPoint_3__pOII__xBasicArrayList_int_int (p_this: jl, p_p_pointVector: jl, p_p_x: jl, p_p_y: jl): jl = let
   val l_l_pointVector = ref<jl>(0LL)
   val l_l_x = ref<jl>(0LL)
   val l_l_y = ref<jl>(0LL)
@@ -609,7 +609,7 @@ in
     !l_l_pointVector := p_p_pointVector;
     !l_l_x := p_p_x;
     !l_l_y := p_p_y;
-    jr_discard(jm_add_1__hA(!l_l_pointVector, jr_aput(jr_aput(jr_newArray(2LL), 0LL, !l_l_x), 1LL, !l_l_y)));
+    jr_discard(jm_add_1__hA__xintA(!l_l_pointVector, jr_aput(jr_aput(jr_newArray(2LL), 0LL, !l_l_x), 1LL, !l_l_y)));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -618,14 +618,14 @@ in
     )
   with ~JRet() => !jret
 end
-implement SVGAsJSONSimpleLoader__m_addSeparator_1__pO (p_this: jl, p_p_pointVector: jl): jl = let
+implement SVGAsJSONSimpleLoader__m_addSeparator_1__pO__xBasicArrayList (p_this: jl, p_p_pointVector: jl): jl = let
   val l_l_pointVector = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_pointVector := p_p_pointVector;
-    jr_discard(jm_add_1__hA(!l_l_pointVector, jr_aput(jr_aput(jr_newArray(2LL), 0LL, jr_aget(SVGAsJSONSimpleLoader__uget_SHAPE_SEPARATOR(p_this), 0LL)), 1LL, jr_aget(SVGAsJSONSimpleLoader__uget_SHAPE_SEPARATOR(p_this), 1LL))));
+    jr_discard(jm_add_1__hA__xintA(!l_l_pointVector, jr_aput(jr_aput(jr_newArray(2LL), 0LL, jr_aget(SVGAsJSONSimpleLoader__uget_SHAPE_SEPARATOR(p_this), 0LL)), 1LL, jr_aget(SVGAsJSONSimpleLoader__uget_SHAPE_SEPARATOR(p_this), 1LL))));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -634,7 +634,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement SVGAsJSONSimpleLoader__m_readInt_2__pOS (p_this: jl, p_p_anyType: jl, p_p_key: jl): jl = let
+implement SVGAsJSONSimpleLoader__m_readInt_2__pOS__xJSONObject_String (p_this: jl, p_p_anyType: jl, p_p_key: jl): jl = let
   val l_l_anyType = ref<jl>(0LL)
   val l_l_key = ref<jl>(0LL)
   val l_l_value = ref<jl>(0LL)
@@ -657,12 +657,12 @@ in
             (!jret := 0LL; $raise JRet())
           )
       );
-    (!jret := jm_toInt_2__hOS(p_this, !l_l_value, !l_l_key); $raise JRet());
+    (!jret := jm_toInt_2__hOS__xAny_String(p_this, !l_l_value, !l_l_key); $raise JRet());
     0LL
     )
   with ~JRet() => !jret
 end
-implement SVGAsJSONSimpleLoader__m_readInt_3__pOSI (p_this: jl, p_p_anyType: jl, p_p_key: jl, p_p_defaultValue: jl): jl = let
+implement SVGAsJSONSimpleLoader__m_readInt_3__pOSI__xJSONObject_String_int (p_this: jl, p_p_anyType: jl, p_p_key: jl, p_p_defaultValue: jl): jl = let
   val l_l_anyType = ref<jl>(0LL)
   val l_l_key = ref<jl>(0LL)
   val l_l_defaultValue = ref<jl>(0LL)
@@ -684,7 +684,7 @@ in
               (
                 $break
               );
-            (!jret := jm_toInt_2__hOS(p_this, !l_l_value, !l_l_key); $raise JRet())
+            (!jret := jm_toInt_2__hOS__xAny_String(p_this, !l_l_value, !l_l_key); $raise JRet())
           );
         $break
       );
@@ -707,7 +707,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement SVGAsJSONSimpleLoader__m_toInt_2__pOS (p_this: jl, p_p_value: jl, p_p_key: jl): jl = let
+implement SVGAsJSONSimpleLoader__m_toInt_2__pOS__xAny_String (p_this: jl, p_p_value: jl, p_p_key: jl): jl = let
   val l_l_value = ref<jl>(0LL)
   val l_l_key = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -722,7 +722,7 @@ in
       );
     if jt(jb(jisa(jclass(!l_l_value), jcid_String))) then
       (
-        (!jret := ji(Math__s_round_1(Double__s_parseDouble_1__hO(!l_l_value))); $raise JRet())
+        (!jret := ji(Math__s_round_1(Double__s_parseDouble_1__hO__xString(!l_l_value))); $raise JRet())
       );
     jr_discard(jthrow(IllegalArgumentException__new_1(jr_concat(SVGAsJSONSimpleLoader__uget_ERROR_INVALID_NUMBER_PREFIX(p_this), !l_l_key))));
     if (!jexc != 0LL) then
@@ -733,7 +733,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement SVGAsJSONSimpleLoader__m_asObject_2__pOS (p_this: jl, p_p_value: jl, p_p_name: jl): jl = let
+implement SVGAsJSONSimpleLoader__m_asObject_2__pOS__xAny_String (p_this: jl, p_p_value: jl, p_p_name: jl): jl = let
   val l_l_value = ref<jl>(0LL)
   val l_l_name = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -755,11 +755,11 @@ in
     )
   with ~JRet() => !jret
 end
-implement SVGAsJSONSimpleLoader__m_toPoints_1__pO (p_this: jl, p_p_pointVector: jl): jl = let
+implement SVGAsJSONSimpleLoader__m_toPoints_1__pO__xBasicArrayList (p_this: jl, p_p_pointVector: jl): jl = let
   val l_l_pointVector = ref<jl>(0LL)
   val l_l_points = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N75136 = ref<bool>(false)
+  val l_jfirst_N75757 = ref<bool>(false)
   val l_l_point = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -777,14 +777,14 @@ in
       );
     (
       !l_l_index := 0LL;
-      !l_jfirst_N75136 := true;
+      !l_jfirst_N75757 := true;
       while (true)
         (
-          if not(!l_jfirst_N75136) then
+          if not(!l_jfirst_N75757) then
             (
               !l_l_index := ji((!l_l_index + 1LL))
             );
-          !l_jfirst_N75136 := false;
+          !l_jfirst_N75757 := false;
           if not(jt(jb((!l_l_index < jm_size_0(!l_l_pointVector))))) then
             (
               $break
@@ -817,10 +817,10 @@ implement SVGAsJSONSimpleLoader__s_main_1__pA (p_p_args: jl): jl = let
   val l_l_stringBuilder = ref<jl>(0LL)
   val l_l_size = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N75695 = ref<bool>(false)
+  val l_jfirst_N76316 = ref<bool>(false)
   val l_l_size2 = ref<jl>(0LL)
   val l_l_index2 = ref<jl>(0LL)
-  val l_jfirst_N75761 = ref<bool>(false)
+  val l_jfirst_N76382 = ref<bool>(false)
   val jret = ref<jl>(0LL)
 in
   try
@@ -841,14 +841,14 @@ in
     !l_l_size := jr_alen(!l_l_points);
     (
       !l_l_index := 0LL;
-      !l_jfirst_N75695 := true;
+      !l_jfirst_N76316 := true;
       while (true)
         (
-          if not(!l_jfirst_N75695) then
+          if not(!l_jfirst_N76316) then
             (
               !l_l_index := ji((!l_l_index + 1LL))
             );
-          !l_jfirst_N75695 := false;
+          !l_jfirst_N76316 := false;
           if not(jt(jb((!l_l_index < !l_l_size)))) then
             (
               $break
@@ -860,14 +860,14 @@ in
             );
           (
             !l_l_index2 := 0LL;
-            !l_jfirst_N75761 := true;
+            !l_jfirst_N76382 := true;
             while (true)
               (
-                if not(!l_jfirst_N75761) then
+                if not(!l_jfirst_N76382) then
                   (
                     !l_l_index2 := ji((!l_l_index2 + 1LL))
                   );
-                !l_jfirst_N75761 := false;
+                !l_jfirst_N76382 := false;
                 if not(jt(jb((!l_l_index2 < !l_l_size2)))) then
                   (
                     $break

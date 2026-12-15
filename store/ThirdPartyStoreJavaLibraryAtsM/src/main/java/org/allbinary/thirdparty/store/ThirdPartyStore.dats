@@ -73,7 +73,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement ThirdPartyStore__m_authorize_1__pO (p_this: jl, p_p_clientInformationInterface: jl): jl = let
+implement ThirdPartyStore__m_authorize_1__pO__xAbeClientInformationInterface (p_this: jl, p_p_clientInformationInterface: jl): jl = let
   val l_l_clientInformationInterface = ref<jl>(0LL)
 in
   (

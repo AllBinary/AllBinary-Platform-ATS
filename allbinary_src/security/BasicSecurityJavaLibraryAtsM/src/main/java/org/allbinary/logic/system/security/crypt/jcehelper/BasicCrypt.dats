@@ -117,7 +117,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement BasicCrypt__m_encrypt_1__pA (p_this: jl, p_p_array: jl): jl = let
+implement BasicCrypt__m_encrypt_1__pA__xbyteA (p_this: jl, p_p_array: jl): jl = let
   val l_l_array = ref<jl>(0LL)
   val l_l_e = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -149,7 +149,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement BasicCrypt__m_decrypt_1__pA (p_this: jl, p_p_array: jl): jl = let
+implement BasicCrypt__m_decrypt_1__pA__xbyteA (p_this: jl, p_p_array: jl): jl = let
   val l_l_array = ref<jl>(0LL)
   val l_l_e = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -181,7 +181,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement BasicCrypt__m_mutilate_1__pA (p_this: jl, p_p_array: jl): jl = let
+implement BasicCrypt__m_mutilate_1__pA__xbyteA (p_this: jl, p_p_array: jl): jl = let
   val l_l_array = ref<jl>(0LL)
   val l_l_value = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)

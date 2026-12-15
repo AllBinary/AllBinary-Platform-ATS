@@ -99,7 +99,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement NullRTSLayer__m_processInput_1__pO (p_this: jl, p_p_layerManager: jl): jl = let
+implement NullRTSLayer__m_processInput_1__pO__xAllBinaryLayerManager (p_this: jl, p_p_layerManager: jl): jl = let
   val l_l_layerManager = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -157,7 +157,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement NullRTSLayer__m_setCurrentScrollSelectionForm_1__pO (p_this: jl, p_p_currentScrollSelectionForm: jl): jl = let
+implement NullRTSLayer__m_setCurrentScrollSelectionForm_1__pO__xScrollSelectionForm (p_this: jl, p_p_currentScrollSelectionForm: jl): jl = let
   val l_l_currentScrollSelectionForm = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -201,7 +201,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement NullRTSLayer__m_onEvent_1__pO (p_this: jl, p_p_eventObject: jl): jl = let
+implement NullRTSLayer__m_onEvent_1__pO__xAllBinaryEventObject (p_this: jl, p_p_eventObject: jl): jl = let
   val l_l_eventObject = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -217,7 +217,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement NullRTSLayer__m_onDestroyed_1__pO (p_this: jl, p_p_destroyedEvent: jl): jl = let
+implement NullRTSLayer__m_onDestroyed_1__pO__xDestroyedEvent (p_this: jl, p_p_destroyedEvent: jl): jl = let
   val l_l_destroyedEvent = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -233,7 +233,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement NullRTSLayer__m_processTick_1__pO (p_this: jl, p_p_allBinaryLayerManager: jl): jl = let
+implement NullRTSLayer__m_processTick_1__pO__xAllBinaryLayerManager (p_this: jl, p_p_allBinaryLayerManager: jl): jl = let
   val l_l_allBinaryLayerManager = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -273,7 +273,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement NullRTSLayer__m_add_1__pO (p_this: jl, p_p_sound: jl): jl = let
+implement NullRTSLayer__m_add_1__pO__xSound (p_this: jl, p_p_sound: jl): jl = let
   val l_l_sound = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in

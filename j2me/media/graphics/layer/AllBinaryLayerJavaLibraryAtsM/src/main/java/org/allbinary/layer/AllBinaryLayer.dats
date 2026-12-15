@@ -274,14 +274,14 @@ in
     )
   with ~JRet() => !jret
 end
-implement AllBinaryLayer__m_paint_1__pO (p_this: jl, p_p_graphics: jl): jl = let
+implement AllBinaryLayer__m_paint_1__pO__xGraphics (p_this: jl, p_p_graphics: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_graphics := p_p_graphics;
-    jr_discard(Layer__m_paint_1__hO(p_this, !l_l_graphics));
+    jr_discard(Layer__m_paint_1__hO__xGraphics(p_this, !l_l_graphics));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -290,7 +290,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement AllBinaryLayer__m_onChangeEvent_1__pO (p_this: jl, p_p_layerManagerEvent: jl): jl = let
+implement AllBinaryLayer__m_onChangeEvent_1__pO__xViewPositionEvent (p_this: jl, p_p_layerManagerEvent: jl): jl = let
   val l_l_layerManagerEvent = ref<jl>(0LL)
 in
   (
@@ -298,7 +298,7 @@ in
     0LL
   )
 end
-implement AllBinaryLayer__m_paintThreed_1__pO (p_this: jl, p_p_graphics: jl): jl = let
+implement AllBinaryLayer__m_paintThreed_1__pO__xGraphics (p_this: jl, p_p_graphics: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
 in
   (
@@ -404,7 +404,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement AllBinaryLayer__m_setViewPosition_1__pO (p_this: jl, p_p_viewPosition: jl): jl = let
+implement AllBinaryLayer__m_setViewPosition_1__pO__xViewPositionBase (p_this: jl, p_p_viewPosition: jl): jl = let
   val l_l_viewPosition = ref<jl>(0LL)
 in
   (
@@ -493,7 +493,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement AllBinaryLayer__m_toStringAppend_1__pO (p_this: jl, p_p_stringBuffer: jl): jl = let
+implement AllBinaryLayer__m_toStringAppend_1__pO__xStringMaker (p_this: jl, p_p_stringBuffer: jl): jl = let
   val l_l_stringBuffer = ref<jl>(0LL)
   val l_l_commonSeps = ref<jl>(0LL)
   val l_l_positionStrings = ref<jl>(0LL)
@@ -628,7 +628,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_toStringAppend_1__hO(p_this, !l_l_stringBuffer));
+    jr_discard(jm_toStringAppend_1__hO__xStringMaker(p_this, !l_l_stringBuffer));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

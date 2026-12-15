@@ -68,12 +68,12 @@ in
         (!jret := 0LL; $raise JRet())
       );
     jr_discard(WaypointLayer__initFields(p_this));
-    jr_discard(jm_setCollidableInferface_1__hO(p_this, CollidableWaypointBehavior__new_1(1LL)));
+    jr_discard(jm_setCollidableInferface_1__hO__xCollidableWaypointBehavior(p_this, CollidableWaypointBehavior__new_1(1LL)));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_setWaypoint_1__hO(jm_getWaypointBehavior_0(p_this), Waypoint__new_2(p_this, AttackSound__s_getInstance_0())));
+    jr_discard(jm_setWaypoint_1__hO__xWaypoint(jm_getWaypointBehavior_0(p_this), Waypoint__new_2(p_this, AttackSound__s_getInstance_0())));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -104,7 +104,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement WaypointLayer__m_construct_1__pO (p_this: jl, p_p_rtsPlayerLayerInterface: jl): jl = let
+implement WaypointLayer__m_construct_1__pO__xRTSPlayerLayerInterface (p_this: jl, p_p_rtsPlayerLayerInterface: jl): jl = let
   val l_l_rtsPlayerLayerInterface = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -112,7 +112,7 @@ in
     (
     !l_l_rtsPlayerLayerInterface := p_p_rtsPlayerLayerInterface;
     jr_discard(WaypointLayer__uset_percentCompleteP(p_this, 100LL));
-    jr_discard(jm_initVisibility_1__hO(p_this, !l_l_rtsPlayerLayerInterface));
+    jr_discard(jm_initVisibility_1__hO__xRTSPlayerLayerInterface(p_this, !l_l_rtsPlayerLayerInterface));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -121,7 +121,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement WaypointLayer__m_paint_1__pO (p_this: jl, p_p_graphics: jl): jl = let
+implement WaypointLayer__m_paint_1__pO__xGraphics (p_this: jl, p_p_graphics: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
@@ -130,7 +130,7 @@ in
     !l_l_graphics := p_p_graphics;
     if jt(jm_isVisible_0(p_this)) then
       (
-        jr_discard(AdvancedRTSGameLayer__m_paint_1__hO(p_this, !l_l_graphics));
+        jr_discard(AdvancedRTSGameLayer__m_paint_1__hO__xGraphics(p_this, !l_l_graphics));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
@@ -140,7 +140,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement WaypointLayer__m_processTick_1__pO (p_this: jl, p_p_allBinaryLayerManager: jl): jl = let
+implement WaypointLayer__m_processTick_1__pO__xAllBinaryLayerManager (p_this: jl, p_p_allBinaryLayerManager: jl): jl = let
   val l_l_allBinaryLayerManager = ref<jl>(0LL)
   val l_l_e = ref<jl>(0LL)
   val jret = ref<jl>(0LL)

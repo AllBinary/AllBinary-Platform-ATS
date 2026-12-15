@@ -145,7 +145,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement GeographicMapCellHistory__m_updateMeasurement_1__pO (p_this: jl, p_p_graphics: jl): jl = let
+implement GeographicMapCellHistory__m_updateMeasurement_1__pO__xGraphics (p_this: jl, p_p_graphics: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
   val l_l_font = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -202,7 +202,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement GeographicMapCellHistory__m_trackAll_1__pO (p_this: jl, p_p_list: jl): jl = let
+implement GeographicMapCellHistory__m_trackAll_1__pO__xBasicArrayList (p_this: jl, p_p_list: jl): jl = let
   val l_l_list = ref<jl>(0LL)
   val l_l_size = ref<jl>(0LL)
   val l_l_geographicMapCellPosition = ref<jl>(0LL)
@@ -248,7 +248,7 @@ in
             (
               $break
             );
-          jr_discard(jm_track_1__hO(p_this, !l_l_geographicMapCellPosition));
+          jr_discard(jm_track_1__hO__xGeographicMapCellPosition(p_this, !l_l_geographicMapCellPosition));
           if (!jexc != 0LL) then
             (
               $break
@@ -263,16 +263,16 @@ in
     )
   with ~JRet() => !jret
 end
-implement GeographicMapCellHistory__m_track_1__pO (p_this: jl, p_p_geographicMapCellPosition: jl): jl = let
+implement GeographicMapCellHistory__m_track_1__pO__xGeographicMapCellPosition (p_this: jl, p_p_geographicMapCellPosition: jl): jl = let
   val l_l_geographicMapCellPosition = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
 in
   try
     (
     !l_l_geographicMapCellPosition := p_p_geographicMapCellPosition;
-    if jt(jnot(jm_contains_1__hO(GeographicMapCellHistory__uget_list(p_this), !l_l_geographicMapCellPosition))) then
+    if jt(jnot(jm_contains_1__hO__xGeographicMapCellPosition(GeographicMapCellHistory__uget_list(p_this), !l_l_geographicMapCellPosition))) then
       (
-        jr_discard(jm_add_1__hO(GeographicMapCellHistory__uget_list(p_this), !l_l_geographicMapCellPosition));
+        jr_discard(jm_add_1__hO__xGeographicMapCellPosition(GeographicMapCellHistory__uget_list(p_this), !l_l_geographicMapCellPosition));
         if (!jexc != 0LL) then
           (
             (!jret := 0LL; $raise JRet())
@@ -307,7 +307,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement GeographicMapCellHistory__m_getAfterIfNotLast_1__pO (p_this: jl, p_p_geographicMapCellPosition: jl): jl = let
+implement GeographicMapCellHistory__m_getAfterIfNotLast_1__pO__xGeographicMapCellPosition (p_this: jl, p_p_geographicMapCellPosition: jl): jl = let
   val l_l_geographicMapCellPosition = ref<jl>(0LL)
   val l_l_localList = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
@@ -317,7 +317,7 @@ in
     (
     !l_l_geographicMapCellPosition := p_p_geographicMapCellPosition;
     !l_l_localList := GeographicMapCellHistory__uget_list(p_this);
-    !l_l_index := jm_indexOf_1__hO(!l_l_localList, !l_l_geographicMapCellPosition);
+    !l_l_index := jm_indexOf_1__hO__xGeographicMapCellPosition(!l_l_localList, !l_l_geographicMapCellPosition);
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -435,7 +435,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement GeographicMapCellHistory__m_getInPathButNotTracked_1__pO (p_this: jl, p_p_pathList: jl): jl = let
+implement GeographicMapCellHistory__m_getInPathButNotTracked_1__pO__xBasicArrayList (p_this: jl, p_p_pathList: jl): jl = let
   val l_l_pathList = ref<jl>(0LL)
   val l_l_inPathButNotTrackedList = ref<jl>(0LL)
   val l_l_localList = ref<jl>(0LL)
@@ -479,9 +479,9 @@ in
             (
               $break
             );
-          if jt(jnot(jm_contains_1__hO(!l_l_localList, !l_l_geographicMapCellPosition))) then
+          if jt(jnot(jm_contains_1__hO__xGeographicMapCellPosition(!l_l_localList, !l_l_geographicMapCellPosition))) then
             (
-              jr_discard(jm_add_1__hO(!l_l_inPathButNotTrackedList, !l_l_geographicMapCellPosition));
+              jr_discard(jm_add_1__hO__xGeographicMapCellPosition(!l_l_inPathButNotTrackedList, !l_l_geographicMapCellPosition));
               if (!jexc != 0LL) then
                 (
                   $break
@@ -498,7 +498,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement GeographicMapCellHistory__m_isVisited_1__pO (p_this: jl, p_p_geographicMapCellPosition: jl): jl = let
+implement GeographicMapCellHistory__m_isVisited_1__pO__xGeographicMapCellPosition (p_this: jl, p_p_geographicMapCellPosition: jl): jl = let
   val l_l_geographicMapCellPosition = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
   val l_l_value = ref<jl>(0LL)
@@ -507,7 +507,7 @@ in
   try
     (
     !l_l_geographicMapCellPosition := p_p_geographicMapCellPosition;
-    !l_l_index := jm_indexOf_1__hO(GeographicMapCellHistory__uget_list(p_this), !l_l_geographicMapCellPosition);
+    !l_l_index := jm_indexOf_1__hO__xGeographicMapCellPosition(GeographicMapCellHistory__uget_list(p_this), !l_l_geographicMapCellPosition);
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -531,7 +531,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement GeographicMapCellHistory__m_visit_1__pO (p_this: jl, p_p_geographicMapCellPosition: jl): jl = let
+implement GeographicMapCellHistory__m_visit_1__pO__xGeographicMapCellPosition (p_this: jl, p_p_geographicMapCellPosition: jl): jl = let
   val l_l_geographicMapCellPosition = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
   val l_l_value = ref<jl>(0LL)
@@ -541,7 +541,7 @@ in
   try
     (
     !l_l_geographicMapCellPosition := p_p_geographicMapCellPosition;
-    !l_l_index := jm_indexOf_1__hO(GeographicMapCellHistory__uget_list(p_this), !l_l_geographicMapCellPosition);
+    !l_l_index := jm_indexOf_1__hO__xGeographicMapCellPosition(GeographicMapCellHistory__uget_list(p_this), !l_l_geographicMapCellPosition);
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -557,7 +557,7 @@ in
         !l_l_TRUE := jgetf_TRUE(GeographicMapCellHistory__uget_booleanFactory(p_this));
         if jt(jb((!l_l_value != !l_l_TRUE))) then
           (
-            jr_discard(jm_set_2__hIO(GeographicMapCellHistory__uget_visitedList(p_this), !l_l_index, !l_l_TRUE));
+            jr_discard(jm_set_2__hIO__xint_Boolean(GeographicMapCellHistory__uget_visitedList(p_this), !l_l_index, !l_l_TRUE));
             if (!jexc != 0LL) then
               (
                 (!jret := 0LL; $raise JRet())
@@ -607,7 +607,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement GeographicMapCellHistory__m_isPortionVisited_1__pO (p_this: jl, p_p_basicDecimal: jl): jl = let
+implement GeographicMapCellHistory__m_isPortionVisited_1__pO__xBasicDecimal (p_this: jl, p_p_basicDecimal: jl): jl = let
   val l_l_basicDecimal = ref<jl>(0LL)
   val l_l_size = ref<jl>(0LL)
   val l_l_numberRequired = ref<jl>(0LL)
@@ -675,7 +675,7 @@ in
             (
               $break
             );
-          jr_discard(jm_set_2__hIO(!l_l_localVisitedList, !l_l_index, !l_l_localFalseBoolean));
+          jr_discard(jm_set_2__hIO__xint_Boolean(!l_l_localVisitedList, !l_l_index, !l_l_localFalseBoolean));
           if (!jexc != 0LL) then
             (
               $break
@@ -691,7 +691,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement GeographicMapCellHistory__m_paintNotVisitedRelativeToPoint_3__pOOO (p_this: jl, p_p_graphics: jl, p_p_tiledLayer: jl, p_p_point: jl): jl = let
+implement GeographicMapCellHistory__m_paintNotVisitedRelativeToPoint_3__pOOO__xGraphics_AllBinaryTiledLayer_GPoint (p_this: jl, p_p_graphics: jl, p_p_tiledLayer: jl, p_p_point: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
   val l_l_tiledLayer = ref<jl>(0LL)
   val l_l_point = ref<jl>(0LL)
@@ -724,7 +724,7 @@ in
           )
       );
     !l_l_height := ji((2LL * GeographicMapCellHistory__uget_fontHeight(p_this)));
-    jr_discard(jm_paintXY_3__hOII(GeographicMapCellHistory__uget_animation(p_this), !l_l_graphics, ji((!l_l_x + GeographicMapCellHistory__uget_halfWidth(p_this))), ji((!l_l_y + (!l_l_height)))));
+    jr_discard(jm_paintXY_3__hOII__xGraphics_int_int(GeographicMapCellHistory__uget_animation(p_this), !l_l_graphics, ji((!l_l_x + GeographicMapCellHistory__uget_halfWidth(p_this))), ji((!l_l_y + (!l_l_height)))));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -733,7 +733,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement GeographicMapCellHistory__m_paintNotVisited_2__pOO (p_this: jl, p_p_graphics: jl, p_p_geographicMapInterface: jl): jl = let
+implement GeographicMapCellHistory__m_paintNotVisited_2__pOO__xGraphics_BasicGeographicMap (p_this: jl, p_p_graphics: jl, p_p_geographicMapInterface: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
   val l_l_geographicMapInterface = ref<jl>(0LL)
   val l_l_localVisitedList = ref<jl>(0LL)
@@ -752,7 +752,7 @@ in
     !l_l_geographicMapInterface := p_p_geographicMapInterface;
     while (true)
       (
-        jr_discard(jm_process_1__hO(GeographicMapCellHistory__uget_myFontProcessor(p_this), !l_l_graphics));
+        jr_discard(jm_process_1__hO__xGraphics(GeographicMapCellHistory__uget_myFontProcessor(p_this), !l_l_graphics));
         if (!jexc != 0LL) then
           (
             $break

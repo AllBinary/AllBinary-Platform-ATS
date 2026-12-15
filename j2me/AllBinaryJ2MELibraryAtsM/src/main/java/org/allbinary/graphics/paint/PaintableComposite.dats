@@ -73,7 +73,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement PaintableComposite__m_paint_1__pO (p_this: jl, p_p_graphics: jl): jl = let
+implement PaintableComposite__m_paint_1__pO__xGraphics (p_this: jl, p_p_graphics: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
   val l_jfirst_N66519 = ref<bool>(false)
@@ -96,7 +96,7 @@ in
             (
               $break
             );
-          jr_discard(jm_paint_1__hO(jr_aget(PaintableComposite__uget_paintableArray(p_this), !l_l_index), !l_l_graphics));
+          jr_discard(jm_paint_1__hO__xGraphics(jr_aget(PaintableComposite__uget_paintableArray(p_this), !l_l_index), !l_l_graphics));
           if (!jexc != 0LL) then
             (
               $break
@@ -111,7 +111,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement PaintableComposite__m_paintThreed_1__pO (p_this: jl, p_p_graphics: jl): jl = let
+implement PaintableComposite__m_paintThreed_1__pO__xGraphics (p_this: jl, p_p_graphics: jl): jl = let
   val l_l_graphics = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
   val l_jfirst_N66722 = ref<bool>(false)
@@ -134,7 +134,7 @@ in
             (
               $break
             );
-          jr_discard(jm_paintThreed_1__hO(jr_aget(PaintableComposite__uget_paintableArray(p_this), !l_l_index), !l_l_graphics));
+          jr_discard(jm_paintThreed_1__hO__xGraphics(jr_aget(PaintableComposite__uget_paintableArray(p_this), !l_l_index), !l_l_graphics));
           if (!jexc != 0LL) then
             (
               $break

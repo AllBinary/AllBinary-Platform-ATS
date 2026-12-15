@@ -102,7 +102,7 @@ in
     )
   with ~JRet() => !jret
 end
-implement TimedFireAI__m_processAI_1__pO (p_this: jl, p_p_allBinaryLayerManager: jl): jl = let
+implement TimedFireAI__m_processAI_1__pO__xAllBinaryLayerManager (p_this: jl, p_p_allBinaryLayerManager: jl): jl = let
   val l_l_allBinaryLayerManager = ref<jl>(0LL)
   val l_l_timeFiredInterface = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
