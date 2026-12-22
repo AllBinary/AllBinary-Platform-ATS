@@ -26,3 +26,9 @@ Travis Berthelot travisberthelot@allbinary.com
 ## Instructions
 
 Use the instructions from https://github.com/AllBinary/AllBinary-Platform
+
+<!-- polyglot-cards -->
+## Language Honors
+
+<a href="https://github.com/AllBinary/LanguageCreators/blob/main/HongweiXi_ATS.png"><img src="https://raw.githubusercontent.com/AllBinary/LanguageCreators/main/HongweiXi_ATS.png" width="400" alt="Hongwei Xi — ATS"></a>
+<!-- /polyglot-cards -->
