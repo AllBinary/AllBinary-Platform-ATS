@@ -368,6 +368,7 @@ in
         (!jret := 0LL; $raise JRet())
       );
     jr_discard(PlayerGameNotificationHud__uset_processor(p_this, PlayerGameNotificationHud__uget_setAndRemoveProcessor(p_this)));
+    jr_discard(PlayerGameNotificationHud__uset_myFontProcessor(p_this, PlayerGameNotificationHud__uget_updateMyFontProcessor(p_this)));
     0LL
     )
   with ~JRet() => !jret
@@ -435,6 +436,7 @@ in
         (!jret := 0LL; $raise JRet())
       );
     jr_discard(PlayerGameNotificationHud__uset_processor(p_this, PlayerGameNotificationHud__uget_nextUnremoveableProcessor(p_this)));
+    jr_discard(PlayerGameNotificationHud__uset_myFontProcessor(p_this, PlayerGameNotificationHud__uget_updateMyFontProcessor(p_this)));
     0LL
     )
   with ~JRet() => !jret

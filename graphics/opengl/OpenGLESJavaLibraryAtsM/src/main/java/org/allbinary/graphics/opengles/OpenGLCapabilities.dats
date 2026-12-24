@@ -245,6 +245,7 @@ implement OpenGLCapabilities__m_initCapabilities_1__pO__xGL10 (p_this: jl, p_p_g
   val l_l_openGLImageSpecificFactory = ref<jl>(0LL)
   val l_l_stringBuffer = ref<jl>(0LL)
   val l_l_GL_SHADING_LANGUAGE_VERSION = ref<jl>(0LL)
+  val l_l_fixedES = ref<jl>(0LL)
   val l_l_startIndex = ref<jl>(0LL)
   val l_l_e = ref<jl>(0LL)
   val l_l_commonStrings = ref<jl>(0LL)
@@ -286,7 +287,12 @@ in
             $break
           );
         !l_l_GL_SHADING_LANGUAGE_VERSION := 35724LL;
-        jr_discard(OpenGLCapabilities__uset_glShaderVersionString(p_this, jm_glGetString_1__hI(!l_l_gl, !l_l_GL_SHADING_LANGUAGE_VERSION)));
+        !l_l_fixedES := jb((jt(jb((OpenGLCapabilities__uget_glVersionString(p_this) != 0LL))) && jt((jb((jt(jb((jt(jm_startsWith_1__hS(OpenGLCapabilities__uget_glVersionString(p_this), jr_str("OpenGL ES-CM 1."))) || jt(jm_startsWith_1__hS(OpenGLCapabilities__uget_glVersionString(p_this), jr_str("OpenGL ES-CL 1.")))))) || jt(jm_startsWith_1__hS(OpenGLCapabilities__uget_glVersionString(p_this), jr_str("OpenGL ES 1.")))))))));
+        if (!jexc != 0LL) then
+          (
+            $break
+          );
+        jr_discard(OpenGLCapabilities__uset_glShaderVersionString(p_this, ((if jt(!l_l_fixedES) then 0LL else jm_glGetString_1__hI(!l_l_gl, !l_l_GL_SHADING_LANGUAGE_VERSION)) : jl)));
         if (!jexc != 0LL) then
           (
             $break
@@ -398,10 +404,26 @@ in
           (
             jr_discard(OpenGLCapabilities__uset_glVersion(p_this, OpenGLCapabilities__uget_VERSION_1_1(p_this)))
           )
+        else (if jt(jm_startsWith_1__hS(OpenGLCapabilities__uget_glVersionString(p_this), jr_str("OpenGL ES 2.0"))) then
+          (
+            jr_discard(OpenGLCapabilities__uset_glVersion(p_this, OpenGLCapabilities__uget_VERSION_2_0(p_this)))
+          )
+        else (if jt(jm_startsWith_1__hS(OpenGLCapabilities__uget_glVersionString(p_this), jr_str("OpenGL ES 3.0"))) then
+          (
+            jr_discard(OpenGLCapabilities__uset_glVersion(p_this, OpenGLCapabilities__uget_VERSION_3_0(p_this)))
+          )
+        else (if jt(jm_startsWith_1__hS(OpenGLCapabilities__uget_glVersionString(p_this), jr_str("OpenGL ES 3.1"))) then
+          (
+            jr_discard(OpenGLCapabilities__uset_glVersion(p_this, OpenGLCapabilities__uget_VERSION_3_1(p_this)))
+          )
+        else (if jt(jm_startsWith_1__hS(OpenGLCapabilities__uget_glVersionString(p_this), jr_str("OpenGL ES 3.2"))) then
+          (
+            jr_discard(OpenGLCapabilities__uset_glVersion(p_this, OpenGLCapabilities__uget_VERSION_3_2(p_this)))
+          )
         else
           (
             jr_discard(OpenGLCapabilities__uset_glVersion(p_this, OpenGLCapabilities__uget_VERSION_UNK(p_this)))
-          )));
+          )))))));
         if jt(jb(jisa(jclass(!l_l_gl), jcid_GL11))) then
           (
             jr_discard(OpenGLCapabilities__uset_glInstanceVersion(p_this, OpenGLCapabilities__uget_VERSION_1_1(p_this)))
@@ -517,7 +539,7 @@ in
           (
             $break
           );
-        jr_discard(jm_glGetIntegerv_3__hIAI(!l_l_gl, GL10__sget_GL_MAX_TEXTURE_SIZE(), !l_l_maxTextureSizeArray, 0LL));
+        jr_discard(jm_glGetIntegerv_3__hIAI__xint_intA_int(!l_l_gl, GL10__sget_GL_MAX_TEXTURE_SIZE(), !l_l_maxTextureSizeArray, 0LL));
         if (!jexc != 0LL) then
           (
             $break
@@ -736,7 +758,7 @@ implement OpenGLCapabilities__m_toString_0 (p_this: jl): jl = let
   val l_l_list = ref<jl>(0LL)
   val l_l_size = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N80327 = ref<bool>(false)
+  val l_jfirst_N77966 = ref<bool>(false)
   val l_l_e = ref<jl>(0LL)
   val l_l_commonStrings = ref<jl>(0LL)
   val jret = ref<jl>(0LL)
@@ -867,14 +889,14 @@ in
           );
         (
           !l_l_index := 0LL;
-          !l_jfirst_N80327 := true;
+          !l_jfirst_N77966 := true;
           while (true)
             (
-              if not(!l_jfirst_N80327) then
+              if not(!l_jfirst_N77966) then
                 (
                   !l_l_index := ji((!l_l_index + 1LL))
                 );
-              !l_jfirst_N80327 := false;
+              !l_jfirst_N77966 := false;
               if not(jt(jb((!l_l_index < !l_l_size)))) then
                 (
                   $break

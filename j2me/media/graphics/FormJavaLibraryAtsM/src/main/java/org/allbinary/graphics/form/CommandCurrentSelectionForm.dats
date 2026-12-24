@@ -17,6 +17,22 @@
 // jclass CommandCurrentSelectionForm extends ScrollCurrentSelectionForm implements UpdateMyFontInterface
 // jfield CommandCurrentSelectionForm selectedAnimationArray unSelectedAnimationArray
 val CommandCurrentSelectionForm__sinit = ref<jl>(0LL)
+val CommandCurrentSelectionForm__sv_BUTTON_GAP = ref<jl>(0LL)
+implement CommandCurrentSelectionForm__sget_BUTTON_GAP (): jl = let
+in
+  (
+    jr_discard(CommandCurrentSelectionForm__clinit());
+    !CommandCurrentSelectionForm__sv_BUTTON_GAP
+  )
+end
+implement CommandCurrentSelectionForm__sset_BUTTON_GAP (p_v: jl): jl = let
+in
+  (
+    jr_discard(CommandCurrentSelectionForm__clinit());
+    !CommandCurrentSelectionForm__sv_BUTTON_GAP := p_v;
+    p_v
+  )
+end
 implement CommandCurrentSelectionForm__clinit (): jl = let
   val jret = ref<jl>(0LL)
 in
@@ -28,6 +44,7 @@ in
       );
     !CommandCurrentSelectionForm__sinit := 1LL;
     jr_discard(ScrollCurrentSelectionForm__clinit());
+    !CommandCurrentSelectionForm__sv_BUTTON_GAP := 3LL;
     0LL
     )
   with ~JRet() => !jret
@@ -47,6 +64,60 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
+    0LL
+    )
+  with ~JRet() => !jret
+end
+implement CommandCurrentSelectionForm__m_centeredLeft_1__pI (p_this: jl, p_p_width: jl): jl = let
+  val l_l_width = ref<jl>(0LL)
+  val jret = ref<jl>(0LL)
+in
+  try
+    (
+    !l_l_width := p_p_width;
+    (!jret := jidiv((ji((jm_getMaxX_0(CommandCurrentSelectionForm__uget_rectangle(p_this)) - !l_l_width))), 2LL); $raise JRet());
+    0LL
+    )
+  with ~JRet() => !jret
+end
+implement CommandCurrentSelectionForm__m_getXVerticalForm_4__pIOII__xint_ABCustomItem_int_int (p_this: jl, p_p_index: jl, p_p_item: jl, p_p_dx: jl, p_p_dy: jl): jl = let
+  val l_l_index = ref<jl>(0LL)
+  val l_l_item = ref<jl>(0LL)
+  val l_l_dx = ref<jl>(0LL)
+  val l_l_dy = ref<jl>(0LL)
+  val l_l_buttonWidth = ref<jl>(0LL)
+  val jret = ref<jl>(0LL)
+in
+  try
+    (
+    !l_l_index := p_p_index;
+    !l_l_item := p_p_item;
+    !l_l_dx := p_p_dx;
+    !l_l_dy := p_p_dy;
+    !l_l_buttonWidth := ji((ji((jm_getMinimumWidth_0(!l_l_item) + CommandCurrentSelectionForm__uget_border(p_this))) - CommandCurrentSelectionForm__sget_BUTTON_GAP()));
+    if (!jexc != 0LL) then
+      (
+        (!jret := 0LL; $raise JRet())
+      );
+    (!jret := ji((ji((ji((jm_centeredLeft_1__hI(p_this, !l_l_buttonWidth) - !l_l_dx)) + CommandCurrentSelectionForm__uget_halfBorder(p_this))) + CommandCurrentSelectionForm__sget_BUTTON_GAP())); $raise JRet());
+    0LL
+    )
+  with ~JRet() => !jret
+end
+implement CommandCurrentSelectionForm__m_getSelectedIndexForPointVerticalDx_4__pIOII__xint_ABCustomItem_int_int (p_this: jl, p_p_index: jl, p_p_item: jl, p_p_dx: jl, p_p_dy: jl): jl = let
+  val l_l_index = ref<jl>(0LL)
+  val l_l_item = ref<jl>(0LL)
+  val l_l_dx = ref<jl>(0LL)
+  val l_l_dy = ref<jl>(0LL)
+  val jret = ref<jl>(0LL)
+in
+  try
+    (
+    !l_l_index := p_p_index;
+    !l_l_item := p_p_item;
+    !l_l_dx := p_p_dx;
+    !l_l_dy := p_p_dy;
+    (!jret := jm_centeredLeft_1__hU(p_this, ji((jm_getMinimumWidth_0(!l_l_item) + CommandCurrentSelectionForm__uget_border(p_this)))); $raise JRet());
     0LL
     )
   with ~JRet() => !jret
@@ -79,7 +150,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    jr_discard(jm_addAll_1__hA(p_this, !l_l_items));
+    jr_discard(jm_addAll_1__hA__xABCustomItemA(p_this, !l_l_items));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())
@@ -129,9 +200,9 @@ end
 implement CommandCurrentSelectionForm__m_initAnimations_0 (p_this: jl): jl = let
   val l_l_nullAnimation = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N75437 = ref<bool>(false)
+  val l_jfirst_N78812 = ref<bool>(false)
   val l_l_index_2 = ref<jl>(0LL)
-  val l_jfirst_N75551 = ref<bool>(false)
+  val l_jfirst_N78926 = ref<bool>(false)
   val jret = ref<jl>(0LL)
 in
   try
@@ -143,10 +214,10 @@ in
       );
     (
       !l_l_index := jr_alen(CommandCurrentSelectionForm__uget_selectedAnimationArray(p_this));
-      !l_jfirst_N75437 := true;
+      !l_jfirst_N78812 := true;
       while (true)
         (
-          !l_jfirst_N75437 := false;
+          !l_jfirst_N78812 := false;
           if not(jt(jb((jr_predec(l_l_index) >= 0LL)))) then
             (
               $break
@@ -164,10 +235,10 @@ in
       );
     (
       !l_l_index_2 := jr_alen(CommandCurrentSelectionForm__uget_unSelectedAnimationArray(p_this));
-      !l_jfirst_N75551 := true;
+      !l_jfirst_N78926 := true;
       while (true)
         (
-          !l_jfirst_N75551 := false;
+          !l_jfirst_N78926 := false;
           if not(jt(jb((jr_predec(l_l_index_2) >= 0LL)))) then
             (
               $break
@@ -190,7 +261,7 @@ end
 implement CommandCurrentSelectionForm__m_addAll_1__pA__xABCustomItemA (p_this: jl, p_p_items: jl): jl = let
   val l_l_items = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N75690 = ref<bool>(false)
+  val l_jfirst_N79065 = ref<bool>(false)
   val jret = ref<jl>(0LL)
 in
   try
@@ -198,10 +269,10 @@ in
     !l_l_items := p_p_items;
     (
       !l_l_index := jr_alen(!l_l_items);
-      !l_jfirst_N75690 := true;
+      !l_jfirst_N79065 := true;
       while (true)
         (
-          !l_jfirst_N75690 := false;
+          !l_jfirst_N79065 := false;
           if not(jt(jb((jr_predec(l_l_index) >= 0LL)))) then
             (
               $break
@@ -256,7 +327,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    !l_l_adjustedBorder := 3LL;
+    !l_l_adjustedBorder := CommandCurrentSelectionForm__sget_BUTTON_GAP();
     !l_l_offset := ji((0LL - (ji((CommandCurrentSelectionForm__uget_halfBorder(p_this) + !l_l_adjustedBorder)))));
     !l_l_rectWidth := ji((ji((!l_l_width + CommandCurrentSelectionForm__uget_border(p_this))) - !l_l_adjustedBorder));
     !l_l_rectHeight := ji((ji((!l_l_height + CommandCurrentSelectionForm__uget_border(p_this))) - !l_l_adjustedBorder));
@@ -301,7 +372,7 @@ implement CommandCurrentSelectionForm__m_updateAll_2__pOA__xGraphics_ABCustomIte
   val l_l_graphics = ref<jl>(0LL)
   val l_l_items = ref<jl>(0LL)
   val l_l_index = ref<jl>(0LL)
-  val l_jfirst_N76875 = ref<bool>(false)
+  val l_jfirst_N80262 = ref<bool>(false)
   val jret = ref<jl>(0LL)
 in
   try
@@ -310,10 +381,10 @@ in
     !l_l_items := p_p_items;
     (
       !l_l_index := jr_alen(!l_l_items);
-      !l_jfirst_N76875 := true;
+      !l_jfirst_N80262 := true;
       while (true)
         (
-          !l_jfirst_N76875 := false;
+          !l_jfirst_N80262 := false;
           if not(jt(jb((jr_predec(l_l_index) >= 0LL)))) then
             (
               $break
@@ -377,7 +448,7 @@ in
       (
         (!jret := 0LL; $raise JRet())
       );
-    !l_l_adjustedBorder := 3LL;
+    !l_l_adjustedBorder := CommandCurrentSelectionForm__sget_BUTTON_GAP();
     !l_l_offset := ji((0LL - (ji((CommandCurrentSelectionForm__uget_halfBorder(p_this) + !l_l_adjustedBorder)))));
     !l_l_rectWidth := ji((ji((!l_l_width + CommandCurrentSelectionForm__uget_border(p_this))) - !l_l_adjustedBorder));
     !l_l_rectHeight := ji((ji((!l_l_height + CommandCurrentSelectionForm__uget_border(p_this))) - !l_l_adjustedBorder));

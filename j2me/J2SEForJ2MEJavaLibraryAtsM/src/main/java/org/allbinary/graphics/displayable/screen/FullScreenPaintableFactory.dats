@@ -54,7 +54,7 @@ implement FullScreenPaintableFactory__initFields (p_this: jl): jl = let
 in
   try
     (
-    jr_discard(FullScreenPaintableFactory__uset_paintable(p_this, NullPaintable__s_getInstance_0()));
+    jr_discard(FullScreenPaintableFactory__uset_paintable(p_this, FullScreenPaintable__s_getInstance_0()));
     if (!jexc != 0LL) then
       (
         (!jret := 0LL; $raise JRet())

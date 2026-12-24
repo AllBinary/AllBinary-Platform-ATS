@@ -170,6 +170,14 @@ in
           (
             (!jret := 0LL; $raise JRet())
           );
+        if jt(jb((!l_l_title = 0LL))) then
+          (
+            !l_l_title := jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
+            if (!jexc != 0LL) then
+              (
+                (!jret := 0LL; $raise JRet())
+              )
+          );
         jr_discard(jm_putF_3__hSOS(AllBinaryMidlet__uget_logUtil(p_this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), AllBinaryMidlet__uget_SETTING_(p_this)), !l_l_title), AllBinaryMidlet__uget__DISPLAY_(p_this)), jm_toString_1__hO__xDisplayable(StringUtil__s_getInstance_0(), !l_l_newDisplay))), p_this, AllBinaryMidlet__uget_SET_DISPLAY(p_this)));
         if (!jexc != 0LL) then
           (
